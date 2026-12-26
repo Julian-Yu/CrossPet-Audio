@@ -4,7 +4,7 @@
   "character": "豆包",
   "engine": "qwen",
   "model": "qwen-audio-3.1-tts-plus",
-  "voice_id": "qwen-audio-3.1-tts-plus-doubao-77ca0a7258ae43aeafe46e7958dbb40a",
+  "voice_id": "填入自己的音色",
   "source": "lines_breeze.json"
  },
  "entries": [

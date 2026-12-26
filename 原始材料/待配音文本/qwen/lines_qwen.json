@@ -4,7 +4,7 @@
   "character": "Qwen",
   "engine": "qwen",
   "model": "qwen-audio-3.1-tts-plus",
-  "voice_id": "qwen-audio-3.1-tts-plus-qwen-4c4afb18080b4f9abc8ab26e60679a26",
+  "voice_id": "填入自己的音色",
   "source": "lines_breeze.json"
  },
  "entries": [

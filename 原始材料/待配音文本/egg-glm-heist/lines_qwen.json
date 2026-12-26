@@ -4,7 +4,7 @@
   "character": "GLM",
   "engine": "qwen",
   "model": "qwen-audio-3.1-tts-plus",
-  "voice_id": "qwen-audio-3.1-tts-plus-glm-e50f0bd974ed41708ccb781e4e259701",
+  "voice_id": "填入自己的音色",
   "source": "lines_breeze.json"
  },
  "entries": [

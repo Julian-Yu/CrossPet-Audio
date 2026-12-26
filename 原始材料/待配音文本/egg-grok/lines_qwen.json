@@ -4,7 +4,7 @@
   "character": "DeepSeek",
   "engine": "qwen",
   "model": "qwen-audio-3.1-tts-plus",
-  "voice_id": "qwen-audio-3.1-tts-plus-deepseek-c1a360d6e9924706afb49b754a8efa96",
+  "voice_id": "填入自己的音色",
   "source": "lines_breeze.json",
   "theme_role": "Grok"
  },

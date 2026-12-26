@@ -4,7 +4,7 @@
   "character": "Gemini",
   "engine": "qwen",
   "model": "qwen-audio-3.1-tts-plus",
-  "voice_id": "qwen-audio-3.1-tts-plus-gemini-6a5f6d4398424ff7905c6c570913cc31",
+  "voice_id": "填入自己的音色",
   "source": "lines_breeze.json"
  },
  "entries": [

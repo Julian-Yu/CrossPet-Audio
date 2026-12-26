@@ -4,7 +4,7 @@
   "character": "MiniMax",
   "engine": "qwen",
   "model": "qwen-audio-3.1-tts-plus",
-  "voice_id": "qwen-audio-3.1-tts-plus-minimax-7057b3c59a68400fb87f83c63e3527d8",
+  "voice_id": "填入自己的音色",
   "source": "lines_breeze.json"
  },
  "entries": [

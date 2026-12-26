@@ -4,7 +4,7 @@
   "character": "Claude",
   "engine": "qwen",
   "model": "qwen-audio-3.1-tts-plus",
-  "voice_id": "qwen-audio-3.1-tts-plus-claude-cf7ebe9221bf4ccca12d2d51fe48ab8e",
+  "voice_id": "填入自己的音色",
   "source": "lines_breeze.json"
  },
  "entries": [

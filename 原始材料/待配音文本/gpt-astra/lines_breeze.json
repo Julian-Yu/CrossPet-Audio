@@ -1,7 +1,7 @@
 {
  "folder": "gpt-astra",
  "character": "GPT",
- "voice_id": "voc_tASmFOV5QkyNBry0WyPbviSm",
+ "voice_id": "填入自己的音色",
  "source": "characters/gpt-astra/character.json",
  "note": "角色按 name 字段判定（彩蛋 folder 名可能与角色不同）；en 条目来自 en-lines.js 翻译映射；{xxx} 为运行时变量，保留原样",
  "entries": []

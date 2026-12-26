@@ -4,7 +4,7 @@
   "character": "Kimi",
   "engine": "qwen",
   "model": "qwen-audio-3.1-tts-plus",
-  "voice_id": "qwen-audio-3.1-tts-plus-kimi-f23f1c8336574844afbb4ffda8a22826",
+  "voice_id": "填入自己的音色",
   "source": "lines_breeze.json"
  },
  "entries": [
