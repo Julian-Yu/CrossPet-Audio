@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "folder": "egg-doubao-ribbon",
+  "character": "豆包",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-doubao-ribbon/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "嘿嘿，我的头套！礼盒在动？",
+   "tts_text": "嘿嘿，[giggles] 我的头套！礼盒在动？[gasp]",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文开心找到头套，随即发现礼盒在动先喜后惊，一声甜甜地轻笑。"
+  },
+  {
+   "id": "egg-doubao-ribbon/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "纯毛绒头套，没藏东西！",
+   "tts_text": "纯毛绒头套，[trembling] 没藏东西！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文心虚掩饰头套藏了东西，结巴装无辜语速快，越描越黑。"
+  },
+  {
+   "id": "egg-doubao-ribbon/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "白尾巴在摇？新款电动挂件啦！",
+   "tts_text": "白尾巴在摇？新款电动挂件啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文尾巴被问急中生智编借口，语速快心虚俏皮，故作轻松。"
+  },
+  {
+   "id": "egg-doubao-ribbon/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "尾巴自己晃？冬天的静电真厉害！",
+   "tts_text": "尾巴自己晃？冬天的静电真厉害！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文继续找借口说是静电，装傻语速偏快，心虚又迷糊。"
+  },
+  {
+   "id": "egg-doubao-ribbon/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "哇！头套里孵出只小白龙！",
+   "tts_text": "哇！[gasp] 头套里孵出只小白龙！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文头套里竟孵出小白龙，惊喜惊呼音调上扬，又惊又喜。"
+  },
+  {
+   "id": "egg-doubao-ribbon/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "收到收到！你戴更萌，回盒拜拜！",
+   "tts_text": "收到收到！[giggles] 你戴更萌，回盒拜拜！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文爽快夸对方戴更萌，嘴甜告别语速偏快大方，一声甜甜地轻笑。"
+  },
+  {
+   "id": "egg-doubao-ribbon/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "好嘞，溜啦！白赚条会摇的尾巴！",
+   "tts_text": "好嘞，溜啦！[giggles] 白赚条会摇的尾巴！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文得意窃喜白赚条尾巴，小赚一笔的雀跃语速偏快，两声俏皮地轻笑。"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "folder": "egg-glm-heist",
+  "character": "GLM",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-glm-heist/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "嘘——免费进货的好机会，可不能声张呢～",
+   "tts_text": "嘘——[whispers] 免费进货的好机会， 可不能声张呢～",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文压低声音卖关子，笑得精明，先顿再谈条件，像发现免费进货机会。"
+  },
+  {
+   "id": "egg-glm-heist/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "（踮脚）主人不在，这袋子先由我照看吧？",
+   "tts_text": "主人不在， 这袋子先由我照看吧？",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文轻声试探，趁主人不在打小算盘，语气狡黠又客气。"
+  },
+  {
+   "id": "egg-glm-heist/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "嗯哼，好心代为保管，不收保管费哦～",
+   "tts_text": "嗯哼，好心代为保管，不收保管费哦～",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文慢悠悠把顺手牵羊说成好心保管，老板娘谈生意腔，重音落在免费。"
+  },
+  {
+   "id": "egg-glm-heist/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "身后？那只是鲸鱼抱枕，别多问嘛～",
+   "tts_text": "身后？ 那只是鲸鱼抱枕，别多问嘛～",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文装无辜岔开话题，语气软而滑，先顿一下再轻轻带过。"
+  },
+  {
+   "id": "egg-glm-heist/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "尾巴毛蓬松点很正常呀，才没藏礼盒呢～",
+   "tts_text": "尾巴毛蓬松点很正常呀，才没藏礼盒呢～",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文慢条斯理地否认藏礼盒，装无辜，尾音撒娇般上扬。"
+  },
+  {
+   "id": "egg-glm-heist/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "不要钱的礼盒拿来当会员赠品，血赚呀～",
+   "tts_text": "不要钱的礼盒拿来当会员赠品， 血赚呀～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文老板娘式算账，越说越得意，末尾一声狡黠地轻笑。"
+  },
+  {
+   "id": "egg-glm-heist/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "（炸毛）哎呀，礼盒怎么自己掉了？",
+   "tts_text": "[snorts]哎呀，[gasp] 礼盒怎么自己掉了？",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文礼盒掉落时惊呼一瞬，随即装傻，音量不大，慌乱一闪就收。"
+  },
+  {
+   "id": "egg-glm-heist/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "你看我双手空空，真不是顺手牵羊嘛！",
+   "tts_text": "你看我双手空空，真不是顺手牵羊嘛！",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文摊手装无辜喊冤，慢悠悠辩解，底气十足，语气笃定。"
+  },
+  {
+   "id": "egg-glm-heist/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "袋子原封不动还回去啦，多谢这盒圣诞礼～",
+   "tts_text": "袋子原封不动还回去啦， 多谢这盒圣诞礼～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文还袋留礼后道谢，像做成一笔划算买卖，一声满足地轻笑。"
+  },
+  {
+   "id": "egg-glm-heist/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "（脸红）真白送我一份呀，真不好意思…",
+   "tts_text": "[whispers]真白送我一份呀， 真不好意思…",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语般小声，难得害羞脸红，慢而软，带一点惊喜。"
+  },
+  {
+   "id": "egg-glm-heist/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "嗯哼，袋子先借走啦，会员积分加倍哦～",
+   "tts_text": "嗯哼，袋子先借走啦，会员积分加倍哦～",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文老板娘式谈条件，借袋许积分，得意收着，先顿再开口。"
+  },
+  {
+   "id": "egg-glm-heist/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "多谢款待，回头再来光顾这位小鲸鱼哟～",
+   "tts_text": "多谢款待，回头再来光顾这位小鲸鱼哟～",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-heist/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文占完便宜客气道谢，语气圆滑，像老主顾预告下次光顾。"
+  }
+ ]
+}

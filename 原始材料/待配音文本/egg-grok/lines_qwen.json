@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "folder": "egg-grok",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json",
+  "theme_role": "Grok"
+ },
+ "entries": [
+  {
+   "id": "egg-grok/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "嘘！我现在是 Grok",
+   "tts_text": "嘘！[whispers] 我现在是 Grok",
+   "lang": "zh",
+   "file": "../../音频/egg-grok/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语神秘得意语速慢，压低声音自称Grok，重音Grok。"
+  },
+  {
+   "id": "egg-grok/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "王冠有点大……没事",
+   "tts_text": "王冠有点大…… 没事[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-grok/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先迟疑后强撑，王冠大又嘴硬没事，转折俏皮，一声心虚地轻笑。"
+  },
+  {
+   "id": "egg-grok/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "@grok is this true? 真、真的！",
+   "tts_text": "@grok is this true? 真、真的！",
+   "lang": "zh",
+   "file": "../../音频/egg-grok/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先顺溜后结巴短促上扬，模仿查证说真的，心虚。"
+  },
+  {
+   "id": "egg-grok/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "我查过了！……手机拿反了？",
+   "tts_text": "我查过了！…… 手机拿反了？[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-grok/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先得意后卡壳，自夸查过又发现手机拿反，转折处一声尴尬地轻笑。"
+  },
+  {
+   "id": "egg-grok/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "就、就这？",
+   "tts_text": "就、就这？[snorts]",
+   "lang": "zh",
+   "file": "../../音频/egg-grok/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文结巴带冷笑短促上扬，学Grok冷笑就这，装腔可爱。"
+  },
+  {
+   "id": "egg-grok/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "Grok？！你怎么回来了！",
+   "tts_text": "Grok？！[gasp] 你怎么回来了！",
+   "lang": "zh",
+   "file": "../../音频/egg-grok/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促音调拔高语速快，Grok回来惊呼，重音怎么回来。"
+  },
+  {
+   "id": "egg-grok/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "我只是帮你看着衣服！",
+   "tts_text": "我只是帮你看着衣服！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-grok/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文轻快语速快，心虚辩帮看衣服，尾音上扬狡黠，一声心虚地轻笑。"
+  },
+  {
+   "id": "egg-grok/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "还你啦……其实挺帅的",
+   "tts_text": "还你啦…… 其实挺帅的[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-grok/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先傲娇后松口，还王冠嘴硬又夸帅，转折处一声心软地轻笑。"
+  },
+  {
+   "id": "egg-grok/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "下次还能借吗？",
+   "tts_text": "下次还能借吗？[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-grok/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文期待试探下次还能借吗，问句上扬，一声期待地轻笑。"
+  },
+  {
+   "id": "egg-grok/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "没人发现，今天我是 Grok",
+   "tts_text": "[whispers]没人发现，今天我是 Grok",
+   "lang": "zh",
+   "file": "../../音频/egg-grok/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语得意语速适中，庆幸没人见自称Grok，重音Grok。"
+  },
+  {
+   "id": "egg-grok/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "耶，溜了",
+   "tts_text": "耶，溜了[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-grok/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促轻快语速快，窃喜开溜，尾音上扬，一声窃喜地轻笑。"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "meta": {
+  "folder": "gpt-astra",
+  "character": "GPT",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json"
+ },
+ "entries": []
+}

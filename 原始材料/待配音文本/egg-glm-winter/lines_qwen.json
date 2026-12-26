@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "folder": "egg-glm-winter",
+  "character": "GLM",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-glm-winter/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "我是 DeepSeek……冬天版的。",
+   "tts_text": "我是 DeepSeek…… 冬天版的。",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文一本正经地胡说，扮雪人冒充冬天版鲸鱼，停顿后仍装镇定。"
+  },
+  {
+   "id": "egg-glm-winter/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "（一个雪人蹦了过来）",
+   "tts_text": "嗯……",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文保持安静，只留一个轻柔自然的停顿，气息平稳，不说话。",
+   "placeholder": true,
+   "wordless_anchor": true,
+   "needs_audition": true
+  },
+  {
+   "id": "egg-glm-winter/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "（一动不动）",
+   "tts_text": "嗯……",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文扮雪人一动不动，不出声，只留安静轻柔的停顿。",
+   "placeholder": true,
+   "wordless_anchor": true,
+   "needs_audition": true
+  },
+  {
+   "id": "egg-glm-winter/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "雪人是不会动的……尾巴也不会。",
+   "tts_text": "雪人是不会动的…… 尾巴也不会。",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文扮雪人嘴硬，慢而轻，尾巴露馅仍装静止，语气绷得住。"
+  },
+  {
+   "id": "egg-glm-winter/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "今天的 DeepSeek，是不是格外安静？",
+   "tts_text": "今天的 DeepSeek， 是不是格外安静？",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文明知故问地逗人，语速慢，尾音上扬，语气狡黠。"
+  },
+  {
+   "id": "egg-glm-winter/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "嘘——冬眠中。",
+   "tts_text": "嘘——[whispers] 冬眠中。",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文压低声装神秘，扮雪人卖关子，气息轻，短促收尾带笑。"
+  },
+  {
+   "id": "egg-glm-winter/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "哎呀，被看穿了～",
+   "tts_text": "哎呀， 被看穿了～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文伪装被识破后大方承认，先轻叹式停顿，再一声俏皮地轻笑。"
+  },
+  {
+   "id": "egg-glm-winter/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "往雪里钻一钻，狐狸的本能嘛。",
+   "tts_text": "往雪里钻一钻，狐狸的本能嘛。",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文拿狐狸本能当借口耍赖，慢条斯理，理直气壮不害羞。"
+  },
+  {
+   "id": "egg-glm-winter/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "兜帽挺暖和的，借我穿一下～",
+   "tts_text": "兜帽挺暖和的， 借我穿一下～",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文商量着借兜帽，口吻带笑，像谈一笔小交易，语速慢。"
+  },
+  {
+   "id": "egg-glm-winter/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "下次堆个更像的！",
+   "tts_text": "下次堆个更像的！",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文轻快自信地放话下次堆更好雪人，带笑意，不喊不嚷。"
+  },
+  {
+   "id": "egg-glm-winter/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "没人发现～雪人收工！",
+   "tts_text": "没人发现～[whispers] 雪人收工！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语般自语收工，恶作剧得逞，一声窃喜地轻笑。"
+  },
+  {
+   "id": "egg-glm-winter/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "冻僵了，回去烤火～",
+   "tts_text": "冻僵了， 回去烤火～",
+   "lang": "zh",
+   "file": "../../音频/egg-glm-winter/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文慢悠悠抱怨冻僵了要回去烤火，语气软带撒娇，不真恼。"
+  }
+ ]
+}

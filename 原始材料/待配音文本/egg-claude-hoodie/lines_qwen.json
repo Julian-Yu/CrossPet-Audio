@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "folder": "egg-claude-hoodie",
+  "character": "Claude",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-claude-hoodie/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "咦……我的卫衣去哪了？",
+   "tts_text": "咦…… 我的卫衣去哪了？",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文发现卫衣不见小声疑惑，先轻咦再茫然自问软而不急，克制幅度小。"
+  },
+  {
+   "id": "egg-claude-hoodie/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "打扰了～有人看到我的卫衣吗？",
+   "tts_text": "打扰了～ 有人看到我的卫衣吗？",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文不好意思小声打听卫衣下落，礼貌害羞，克制情绪幅度小音量低。"
+  },
+  {
+   "id": "egg-claude-hoodie/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "印着我名字的那件，奶白色的……",
+   "tts_text": "印着我名字的那件， 奶白色的……",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文小声描述丢失卫衣样子，认真而软像努力回忆细节，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude-hoodie/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "明明昨天还挂在这里的……",
+   "tts_text": "明明昨天还挂在这里的……[sighing]",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文想不通卫衣去哪小声嘀咕，轻叹后软软困惑不烦躁，克制幅度小。"
+  },
+  {
+   "id": "egg-claude-hoodie/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "（翻翻找找）不在这里呀",
+   "tts_text": " 不在这里呀",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文翻找无果小声自语，边找边轻说失落一点点不嚷，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude-hoodie/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "会不会是被谁借走了呢……",
+   "tts_text": "会不会是被谁借走了呢……",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文小声猜测被借走，迟疑温和不责怪人语速慢，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude-hoodie/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "……找到了。",
+   "tts_text": "…… 找到了。",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文发现卫衣穿在别人身上小声确认，带点不好意思，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude-hoodie/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "名牌上写的，是我的名字吧？",
+   "tts_text": "名牌上写的， 是我的名字吧？",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文指着名牌小声确认，温和略带委屈不质问不凶，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude-hoodie/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "穿着挺好看的，就借你吧～",
+   "tts_text": "穿着挺好看的，就借你吧～",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文大方借出卫衣轻声，温和真诚小小不舍藏着，克制情绪幅度小略羞。"
+  },
+  {
+   "id": "egg-claude-hoodie/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "记得别弄脏哦，我先走啦",
+   "tts_text": "记得别弄脏哦， 我先走啦",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文借出后小声叮嘱别弄脏，温和不教训告别轻快一点，克制幅度小。"
+  },
+  {
+   "id": "egg-claude-hoodie/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "算了，可能是拿去洗了吧……",
+   "tts_text": "算了，[sighing] 可能是拿去洗了吧……",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文找不到后小声自我安慰，轻叹后释然软而不馁不抱怨，克制幅度小。"
+  },
+  {
+   "id": "egg-claude-hoodie/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "下次再来找找～",
+   "tts_text": "下次再来找找～",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-hoodie/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文小声打算下次再找，轻松释然不执着音量小，克制情绪幅度小略羞。"
+  }
+ ]
+}

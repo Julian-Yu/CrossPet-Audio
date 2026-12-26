@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "folder": "egg-qwen",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json",
+  "theme_role": "Qwen"
+ },
+ "entries": [
+  {
+   "id": "egg-qwen/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "嘘……我就放这儿，一下下就好～",
+   "tts_text": "嘘……[whispers] 我就放这儿，一下下就好～",
+   "lang": "zh",
+   "file": "../../音频/egg-qwen/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语软糯讨好语速慢，偷偷放东西一下下，尾音拖长。"
+  },
+  {
+   "id": "egg-qwen/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "（踮脚）千问在吗？帮个小忙……",
+   "tts_text": "千问在吗？[whispers] 帮个小忙……",
+   "lang": "zh",
+   "file": "../../音频/egg-qwen/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语讨好语速慢，踮脚求千问帮小忙，尾音拖长心虚。"
+  },
+  {
+   "id": "egg-qwen/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "呼……zzZ……活交给千问啦……",
+   "tts_text": "[tired]呼…………活交给千问啦……",
+   "lang": "zh",
+   "file": "../../音频/egg-qwen/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先哈欠后含糊慢速拖长，把活甩给千问自己睡，慵懒。"
+  },
+  {
+   "id": "egg-qwen/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "（抱着枕头）……再睡五分钟……",
+   "tts_text": "……[whispers] 再睡五分钟……",
+   "lang": "zh",
+   "file": "../../音频/egg-qwen/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语软糯拖长，抱枕赖床再五分钟，迷糊慵懒。"
+  },
+  {
+   "id": "egg-qwen/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "……白米饭……奶茶……",
+   "tts_text": "……白米饭…… 奶茶……",
+   "lang": "zh",
+   "file": "../../音频/egg-qwen/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文含糊咽口水慢速拖长，梦里念白饭奶茶，馋。"
+  },
+  {
+   "id": "egg-qwen/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "诶！我、我没睡！是千问在帮我……",
+   "tts_text": "诶！[gasp] 我、我没睡！是千问在帮我……",
+   "lang": "zh",
+   "file": "../../音频/egg-qwen/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先惊呼后结巴语速快，被抓辩没睡千问在帮，心虚。"
+  },
+  {
+   "id": "egg-qwen/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "被、被发现了？！我只是闭目养神！",
+   "tts_text": "被、被发现了？！我只是闭目养神！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-qwen/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文结巴短促上扬，被识破辩闭目养神，可爱，一声心虚地轻笑。"
+  },
+  {
+   "id": "egg-qwen/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "谢谢千问的奶茶～下次还找你！",
+   "tts_text": "谢谢千问的奶茶～下次还找你！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-qwen/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文轻快甜语速快，谢千问奶茶下次还找，尾音上扬，一声欢快地轻笑。"
+  },
+  {
+   "id": "egg-qwen/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "活做完啦～……嘿嘿，这单算我的哦？",
+   "tts_text": "活做完啦～…… 嘿嘿，这单算我的哦？[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-qwen/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先轻快后狡黠，活做完讨这单算我的，转折问句上扬，一声狡黠地轻笑。"
+  },
+  {
+   "id": "egg-qwen/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "睡醒了，活也做完了～完美！",
+   "tts_text": "睡醒了，活也做完了～完美！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-qwen/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文得意轻快语速快，睡醒活也做完自夸完美，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "id": "egg-qwen/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "（吸奶茶）今天也是高效的一天呢～",
+   "tts_text": "今天也是高效的一天呢～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-qwen/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文含吸管含糊语速适中，吸奶茶自夸高效，尾音上扬咽口水，一声满足地轻笑。"
+  }
+ ]
+}

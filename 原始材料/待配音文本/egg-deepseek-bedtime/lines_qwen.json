@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "folder": "egg-deepseek-bedtime",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-deepseek-bedtime/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "圣女大人～今天的规矩，先放一放嘛？",
+   "tts_text": "圣女大人～[giggles] 今天的规矩，先放一放嘛？",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文软糯讨好，凑近圣女撒娇劝放宽规矩，尾音上扬拖长，一声讨好地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-bedtime/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "下班时间到！我来接你啦～",
+   "tts_text": "下班时间到！我来接你啦～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文明亮急切语速快，兴冲冲来接圣女下班，尾音上扬，一声欢快地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-bedtime/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "咳咳，规矩我替你看着。第一条：按时睡觉。",
+   "tts_text": "咳咳，[clears throat] 规矩我替你看着。第一条：按时睡觉。",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先清嗓再一本正经，装模作样替她守规矩，按时睡觉重读狡黠。"
+  },
+  {
+   "id": "egg-deepseek-bedtime/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "第二条：要吃饱。……第三条也是要吃饱。",
+   "tts_text": "第二条：要吃饱。…… 第三条也是要吃饱。[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先正经后破功，规矩全是吃饱，停顿后一声得意地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-bedtime/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "（翻翻卷轴）嗯……这上面写着，可以偷懒一晚。",
+   "tts_text": "嗯…… 这上面写着，可以偷懒一晚。[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先停顿再憋笑宣布，假翻卷轴准她偷懒，尾音上扬装模作样，一声憋不住地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-bedtime/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "这个冠冠，戴着还挺重的嘛……",
+   "tts_text": "这个冠冠，戴着还挺重的嘛……",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文好奇嘀咕语速慢，试戴圣女的冠嫌重，尾音拖带惊叹。"
+  },
+  {
+   "id": "egg-deepseek-bedtime/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "被发现啦？……那你也劝劝她嘛，她都绷了一整天了。",
+   "tts_text": "被发现啦？…… 那你也劝劝她嘛，她都绷了一整天了。[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先心虚后诚恳，被抓到顺势求主人劝她歇，尾音软，一声尴尬地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-bedtime/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "我不是捣乱！我是来让她歇会儿的！",
+   "tts_text": "我不是捣乱！[snorts] 我是来让她歇会儿的！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文哼鼻子急切短促上扬，急辩不是捣乱是让她歇，理直气壮。"
+  },
+  {
+   "id": "egg-deepseek-bedtime/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "枕头给她留下啦，记得让她早点睡～",
+   "tts_text": "枕头给她留下啦，记得让她早点睡～",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文温柔关切，留枕头叮嘱让她早睡，尾音上扬拖长。"
+  },
+  {
+   "id": "egg-deepseek-bedtime/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "饭还热着，替我跟她说一声：今天辛苦啦。",
+   "tts_text": "饭还热着，替我跟她说一声：今天辛苦啦。",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文温柔真诚语速适中，留热饭托主人带话辛苦，尾音软。"
+  },
+  {
+   "id": "egg-deepseek-bedtime/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "规矩改好了：今晚放假！",
+   "tts_text": "规矩改好了：今晚放假！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文狡黠语速快，溜走后得意宣布今晚放假，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-bedtime/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "她一定会喜欢没规矩的晚上的……zzZ",
+   "tts_text": "[whispers]她一定会喜欢没规矩的晚上的……",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-bedtime/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语渐弱带困慢速拖长，笃定她会喜欢没规矩的夜。"
+  }
+ ]
+}

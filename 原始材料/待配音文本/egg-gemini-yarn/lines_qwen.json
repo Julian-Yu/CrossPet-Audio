@@ -1,0 +1,146 @@
+{
+ "meta": {
+  "folder": "egg-gemini-yarn",
+  "character": "Gemini",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-gemini-yarn/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "喵？这根线……好像能拉很长很长～",
+   "tts_text": "喵？[gasp]这根线……好像能拉很长很长～",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文好奇发现新玩具，先疑问再拖长，越说越兴奋。"
+  },
+  {
+   "id": "egg-gemini-yarn/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "有线头！线头就是用来拽的喵！",
+   "tts_text": "有线头！线头就是用来拽的喵！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文理直气壮的捣蛋宣言，语速快音调上扬，一声坏坏地轻笑。"
+  },
+  {
+   "id": "egg-gemini-yarn/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "我也有毛衣了喵。……虽然只有帽子。",
+   "tts_text": "[mischievously]我也有毛衣了喵。……[whispers]虽然只有帽子。",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先得意炫耀，再小声补泄气实话，反差快。"
+  },
+  {
+   "id": "egg-gemini-yarn/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "织毛衣嘛，简单～（乱戳）",
+   "tts_text": "织毛衣嘛，简单～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文嘴硬装熟练，轻快上扬心虚藏尾音，一声心虚地轻笑。"
+  },
+  {
+   "id": "egg-gemini-yarn/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "这顶帽子比她那顶还好看喵 :3",
+   "tts_text": "这顶帽子比她那顶还好看喵[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文攀比式小得意，语速偏快尾音上扬炫耀，一声炫耀地轻笑。"
+  },
+  {
+   "id": "egg-gemini-yarn/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "一针、两针……三针去哪了？",
+   "tts_text": "一针、两针……三针去哪了？[gasp]",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文认真数针突然疑惑拔高，尾音上扬带慌。"
+  },
+  {
+   "id": "egg-gemini-yarn/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "不、不是我拆的！是线自己跑出来的喵！",
+   "tts_text": "不、不是我拆的！是线自己跑出来的喵！",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文被抓包急忙狡辩，开头结巴语速快，越说越心虚。"
+  },
+  {
+   "id": "egg-gemini-yarn/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "……能先帮我解开吗。",
+   "tts_text": "……能先帮我解开吗。[whispers]",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文闯祸后小声求助，慢而轻，不好意思地讨好。"
+  },
+  {
+   "id": "egg-gemini-yarn/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "线还给她……帮我说一声，袖口可能短了一点点。",
+   "tts_text": "线还给她……帮我说一声，袖口可能短了一点点。",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文心虚托人传话，放慢放轻，说到短处更小声。"
+  },
+  {
+   "id": "egg-gemini-yarn/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "缠好了喵！一点都没少……大概。",
+   "tts_text": "缠好了喵！一点都没少……[whispers]大概。[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先拍胸脯保证，尾音突然发虚变小，一声心虚地轻笑。"
+  },
+  {
+   "id": "egg-gemini-yarn/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "毛线团……好暖和……zzZ",
+   "tts_text": "毛线团……好暖和……[tired]",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文抱毛线团犯困，越说越慢渐低，带哈欠嘟囔。"
+  },
+  {
+   "id": "egg-gemini-yarn/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "（抱着毛线团呼噜呼噜）",
+   "tts_text": "嗯……",
+   "lang": "zh",
+   "file": "../../音频/egg-gemini-yarn/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文只发满足的呼噜气息，绵长轻软，像抱暖毛线团舒服得冒泡。",
+   "wordless_anchor": true,
+   "needs_audition": true
+  }
+ ]
+}
