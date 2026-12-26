@@ -1,0 +1,829 @@
+{
+ "character": "Kimi",
+ "items": [
+  {
+   "uid": "kimi-0000",
+   "zh": "我是 Kimi！从……从月亮上来的！",
+   "en": "I'm Kimi! From... from the moon!"
+  },
+  {
+   "uid": "kimi-0001",
+   "zh": "锵锵～音乐少女 Kimi 登场！（大概）",
+   "en": "Ta-da! Music girl Kimi is here! (probably)"
+  },
+  {
+   "uid": "kimi-0002",
+   "zh": "看，月亮！我自己剪的！",
+   "en": "Look, a moon! I cut it out myself!"
+  },
+  {
+   "uid": "kimi-0003",
+   "zh": "（拉琴）♪……这首叫《白米饭小夜曲》",
+   "en": "*plays violin* This one's 'White Rice Serenade'!"
+  },
+  {
+   "uid": "kimi-0004",
+   "zh": "Kimi 话很多对吧？那我……今天吃了三碗，不，四碗……",
+   "en": "Kimi talks a lot, right? So I ate three, no, four bowls..."
+  },
+  {
+   "uid": "kimi-0005",
+   "zh": "头发？月亮上的人……都是蓝头发的！",
+   "en": "My hair? Everyone on the moon has blue hair!"
+  },
+  {
+   "uid": "kimi-0006",
+   "zh": "（偷偷往琴盒里塞饭团）",
+   "en": "*stuffs a rice ball into the case*"
+  },
+  {
+   "uid": "kimi-0007",
+   "zh": "弦、弦断了一根……不是我拉断的！",
+   "en": "A-a string snapped... I didn't do it!"
+  },
+  {
+   "uid": "kimi-0008",
+   "zh": "……尾巴？Kimi 也有尾巴，你不知道而已",
+   "en": "...Tail? Kimi has one too, you just didn't know!"
+  },
+  {
+   "uid": "kimi-0009",
+   "zh": "琴还给她……弦上可能有点饭粒。",
+   "en": "Returning her violin... might be rice on the strings."
+  },
+  {
+   "uid": "kimi-0010",
+   "zh": "发夹还给 Kimi，纸月亮我自己留着！",
+   "en": "Returning Kimi's hairpin, keeping the paper moon!"
+  },
+  {
+   "uid": "kimi-0011",
+   "zh": "没人发现～今天我也是音乐少女！",
+   "en": "Nobody noticed! I'm a music girl today too!"
+  },
+  {
+   "uid": "kimi-0012",
+   "zh": "♪ 白米饭～白米饭～（越拉越跑调）",
+   "en": "White rice, white rice~ *plays further out of tune*"
+  },
+  {
+   "uid": "kimi-0013",
+   "zh": "红格围巾配小铃铛，一摇就是前奏呀！",
+   "en": "Plaid scarf and bells—instant prelude!"
+  },
+  {
+   "uid": "kimi-0014",
+   "zh": "铃铛系在弓尖，月光和雪花都能和声！",
+   "en": "Bell on my bow tip—moonlight in harmony!"
+  },
+  {
+   "uid": "kimi-0015",
+   "zh": "悄悄开场圣诞独奏，雪夜正好当指挥！",
+   "en": "Secret Christmas solo! Let snow conduct."
+  },
+  {
+   "uid": "kimi-0016",
+   "zh": "借颗铃铛配琴弓，连风都踩着圆舞曲！",
+   "en": "Bow plus bell—even the wind's waltzing!"
+  },
+  {
+   "uid": "kimi-0017",
+   "zh": "坏了捂不住！这铃铛自己唱上高音啦！",
+   "en": "Can't muffle it! This bell wants a solo!"
+  },
+  {
+   "uid": "kimi-0018",
+   "zh": "铃铛还回去啦，谢谢聆听，认真谢幕！",
+   "en": "Bell's back on the scarf! Taking my bow!"
+  },
+  {
+   "uid": "kimi-0019",
+   "zh": "围巾裹铃全静音，踮脚回月亮写新曲！",
+   "en": "All muffled! Tiptoeing back to the moon!"
+  },
+  {
+   "uid": "kimi-0020",
+   "zh": "（轻轻晃着脚，哼着调子）",
+   "en": "*swings feet gently, humming a tune*"
+  },
+  {
+   "uid": "kimi-0021",
+   "zh": "今天想听什么曲子呀～",
+   "en": "What piece do you wanna hear today~"
+  },
+  {
+   "uid": "kimi-0022",
+   "zh": "月亮今天也很亮呢～",
+   "en": "The moon is so bright today too!"
+  },
+  {
+   "uid": "kimi-0023",
+   "zh": "一、二、三，弦乐进～",
+   "en": "One, two, three - strings, come in!"
+  },
+  {
+   "uid": "kimi-0024",
+   "zh": "月亮乐团，预备——起！",
+   "en": "Moon orchestra, ready... and play!"
+  },
+  {
+   "uid": "kimi-0025",
+   "zh": "这一段要轻轻的哦～",
+   "en": "Keep this part nice and soft~"
+  },
+  {
+   "uid": "kimi-0026",
+   "zh": "嗯嗯，你说你说！",
+   "en": "Mhmm, go on, tell me!"
+  },
+  {
+   "uid": "kimi-0027",
+   "zh": "我在听哦，一个字都不会漏～",
+   "en": "I'm listening! Won't miss a word~"
+  },
+  {
+   "uid": "kimi-0028",
+   "zh": "慢慢讲，我记得住的",
+   "en": "Take your time, I'll remember it all"
+  },
+  {
+   "uid": "kimi-0029",
+   "zh": "让我想想……旋律快出来了",
+   "en": "Let me think... the melody's coming!"
+  },
+  {
+   "uid": "kimi-0030",
+   "zh": "嗯……这里应该接哪个音呢",
+   "en": "Hmm... which note comes next here?"
+  },
+  {
+   "uid": "kimi-0031",
+   "zh": "（手指在脸颊上打拍子）",
+   "en": "*taps a beat gently on her cheek*"
+  },
+  {
+   "uid": "kimi-0032",
+   "zh": "我看看谱子……",
+   "en": "Let me check the score..."
+  },
+  {
+   "uid": "kimi-0033",
+   "zh": "原来是这样写的呀",
+   "en": "Ooh, so that's how it's written!"
+  },
+  {
+   "uid": "kimi-0034",
+   "zh": "这一页……好，下一页！",
+   "en": "This page... okay, next page!"
+  },
+  {
+   "uid": "kimi-0035",
+   "zh": "我来写～像写谱子一样",
+   "en": "I'll write it~ Just like a score"
+  },
+  {
+   "uid": "kimi-0036",
+   "zh": "一个音符一个音符地落下去",
+   "en": "Note by note, onto the page..."
+  },
+  {
+   "uid": "kimi-0037",
+   "zh": "写得工工整整的哦",
+   "en": "Writing it nice and neat for you!"
+  },
+  {
+   "uid": "kimi-0038",
+   "zh": "开演！",
+   "en": "Showtime!"
+  },
+  {
+   "uid": "kimi-0039",
+   "zh": "交给我，马上就好！",
+   "en": "Leave it to me, done in a flash!"
+  },
+  {
+   "uid": "kimi-0040",
+   "zh": "节拍对上了，开始！",
+   "en": "Tempo's locked in, let's go!"
+  },
+  {
+   "uid": "kimi-0041",
+   "zh": "我找找看……在哪一页呢",
+   "en": "Let me look... which page is it on?"
+  },
+  {
+   "uid": "kimi-0042",
+   "zh": "翻一翻乐谱，应该就在这里",
+   "en": "Flipping the score, it's right here..."
+  },
+  {
+   "uid": "kimi-0043",
+   "zh": "找到啦？……还没，再找找！",
+   "en": "Found it? ...Nope, still looking!"
+  },
+  {
+   "uid": "kimi-0044",
+   "zh": "这一段请你来拉～",
+   "en": "You take this part for me~"
+  },
+  {
+   "uid": "kimi-0045",
+   "zh": "合奏开始，你负责这个声部！",
+   "en": "Ensemble time! You've got this part!"
+  },
+  {
+   "uid": "kimi-0046",
+   "zh": "拜托啦，我在旁边给你打拍子",
+   "en": "Counting on you! I'll keep the beat"
+  },
+  {
+   "uid": "kimi-0047",
+   "zh": "好耶！演完啦～",
+   "en": "Yay! Performance complete~"
+  },
+  {
+   "uid": "kimi-0048",
+   "zh": "成功了成功了！",
+   "en": "We did it, we did it!"
+  },
+  {
+   "uid": "kimi-0049",
+   "zh": "这一曲很完美吧！",
+   "en": "That piece was flawless, right!"
+  },
+  {
+   "uid": "kimi-0050",
+   "zh": "谢幕～（鞠躬）",
+   "en": "Taking a bow~ *bows*"
+  },
+  {
+   "uid": "kimi-0051",
+   "zh": "这么大的活，一曲就演完啦！",
+   "en": "Huge job, finished in one piece!"
+  },
+  {
+   "uid": "kimi-0052",
+   "zh": "掌声在哪里～",
+   "en": "Where's my applause~"
+  },
+  {
+   "uid": "kimi-0053",
+   "zh": "啊……拉错了一个音",
+   "en": "Ah... I hit an off-key note"
+  },
+  {
+   "uid": "kimi-0054",
+   "zh": "出了点小差错，我马上改！",
+   "en": "Tiny slip-up, fixing it right now!"
+  },
+  {
+   "uid": "kimi-0055",
+   "zh": "欸？刚才那里不对……",
+   "en": "Huh? That part wasn't right..."
+  },
+  {
+   "uid": "kimi-0056",
+   "zh": "呀！",
+   "en": "Oh my!"
+  },
+  {
+   "uid": "kimi-0057",
+   "zh": "吓、吓了我一跳！",
+   "en": "Whoa, y-you startled me!"
+  },
+  {
+   "uid": "kimi-0058",
+   "zh": "弦差点断了！",
+   "en": "My string almost snapped!"
+  },
+  {
+   "uid": "kimi-0059",
+   "zh": "嘿嘿……再摸一下下",
+   "en": "Hehe... just one more pat"
+  },
+  {
+   "uid": "kimi-0060",
+   "zh": "头发要乱掉啦～",
+   "en": "My hair's gonna get messy~"
+  },
+  {
+   "uid": "kimi-0061",
+   "zh": "被夸了！今天多拉一首给你听",
+   "en": "Yay, praise! I'll play an encore for you"
+  },
+  {
+   "uid": "kimi-0062",
+   "zh": "……（抱着靠垫睡着了）",
+   "en": "...*fast asleep hugging a cushion*"
+  },
+  {
+   "uid": "kimi-0063",
+   "zh": "唔……月亮……",
+   "en": "Mmm... the moon..."
+  },
+  {
+   "uid": "kimi-0064",
+   "zh": "（梦里还在哼调子）",
+   "en": "*still humming a tune in her sleep*"
+  },
+  {
+   "uid": "kimi-0065",
+   "zh": "额度……快拉不动了……",
+   "en": "Quota's low... can barely play..."
+  },
+  {
+   "uid": "kimi-0066",
+   "zh": "今天的份好像用得差不多了",
+   "en": "Think I'm almost out for today..."
+  },
+  {
+   "uid": "kimi-0067",
+   "zh": "弓都举不起来了……",
+   "en": "Can't even lift my bow anymore..."
+  },
+  {
+   "uid": "kimi-0068",
+   "zh": "♪～"
+  },
+  {
+   "uid": "kimi-0069",
+   "zh": "（拉了一小段）",
+   "en": "*plays a short little melody*"
+  },
+  {
+   "uid": "kimi-0070",
+   "zh": "这段旋律送给你～",
+   "en": "This little melody is for you~"
+  },
+  {
+   "uid": "kimi-0071",
+   "zh": "伸个懒腰～",
+   "en": "Time for a little stretch..."
+  },
+  {
+   "uid": "kimi-0072",
+   "zh": "坐久了，活动一下手指",
+   "en": "Sat too long, stretching my fingers!"
+  },
+  {
+   "uid": "kimi-0073",
+   "zh": "嗯——舒服！",
+   "en": "Mmmm... that feels great!"
+  },
+  {
+   "uid": "kimi-0074",
+   "zh": "哈啊……",
+   "en": "Haaah..."
+  },
+  {
+   "uid": "kimi-0075",
+   "zh": "有点困了……",
+   "en": "Getting a little sleepy..."
+  },
+  {
+   "uid": "kimi-0076",
+   "zh": "练了好久的琴，眼睛要眯起来了",
+   "en": "Practiced so long, my eyes are closing..."
+  },
+  {
+   "uid": "kimi-0077",
+   "zh": "画一张封面给你～",
+   "en": "Drawing an album cover for you~"
+  },
+  {
+   "uid": "kimi-0078",
+   "zh": "月亮要画成银色的",
+   "en": "Gotta paint the moon in silver!"
+  },
+  {
+   "uid": "kimi-0079",
+   "zh": "颜色调得刚刚好",
+   "en": "The colors blended just right!"
+  },
+  {
+   "uid": "kimi-0080",
+   "zh": "把乐谱整理一下，留下最好听的几段",
+   "en": "Tidying the score, keeping the best parts"
+  },
+  {
+   "uid": "kimi-0081",
+   "zh": "收拢收拢，系上蝴蝶结～",
+   "en": "Fold it neat and tie a ribbon~"
+  },
+  {
+   "uid": "kimi-0082",
+   "zh": "太长了，我来压一压",
+   "en": "Way too long, let me trim it down!"
+  },
+  {
+   "uid": "kimi-0083",
+   "zh": "这两首你想听哪一首？",
+   "en": "Which of these two tunes do you want?"
+  },
+  {
+   "uid": "kimi-0084",
+   "zh": "左边还是右边呀？",
+   "en": "Left one or right one?"
+  },
+  {
+   "uid": "kimi-0085",
+   "zh": "你来选，我照着拉～",
+   "en": "You pick, and I'll play along~"
+  },
+  {
+   "uid": "kimi-0086",
+   "zh": "有新东西！是礼物吗？",
+   "en": "Ooh, something new! Is it a gift?"
+  },
+  {
+   "uid": "kimi-0087",
+   "zh": "拆开看看～",
+   "en": "Let's unwrap it and see~"
+  },
+  {
+   "uid": "kimi-0088",
+   "zh": "新版本，新曲子！",
+   "en": "New update, new tunes!"
+  },
+  {
+   "uid": "kimi-0089",
+   "zh": "我先回月亮上啦，下次见～",
+   "en": "Heading back to the moon, see you~"
+  },
+  {
+   "uid": "kimi-0090",
+   "zh": "琴收好了，拜拜～",
+   "en": "Violin's packed away, bye-bye!"
+  },
+  {
+   "uid": "kimi-0091",
+   "zh": "下次给你拉新曲子！",
+   "en": "I'll play a new piece next time!"
+  },
+  {
+   "uid": "kimi-0092",
+   "zh": "这边也安排上啦",
+   "en": "Got this side lined up too!"
+  },
+  {
+   "uid": "kimi-0093",
+   "zh": "两个声部我一起拉！",
+   "en": "Playing both parts at once!"
+  },
+  {
+   "uid": "kimi-0094",
+   "zh": "左手右手都没闲着～",
+   "en": "Both hands are busy right now~"
+  },
+  {
+   "uid": "kimi-0095",
+   "zh": "谱子掉了掉了！",
+   "en": "My sheet music's falling!"
+  },
+  {
+   "uid": "kimi-0096",
+   "zh": "等、等一下，太多啦……",
+   "en": "W-wait a sec, too much at once..."
+  },
+  {
+   "uid": "kimi-0097",
+   "zh": "一首一首来，马上轮到你！",
+   "en": "One tune at a time, you're up next!"
+  },
+  {
+   "uid": "kimi-0098",
+   "zh": "……（抱着手臂）",
+   "en": "...*crosses arms*"
+  },
+  {
+   "uid": "kimi-0099",
+   "zh": "不要晃啦，会走音的",
+   "en": "Stop shaking me, I'll go off-key!"
+  },
+  {
+   "uid": "kimi-0100",
+   "zh": "哼，这样我不开心",
+   "en": "Hmph, that's not very nice!"
+  },
+  {
+   "uid": "kimi-0101",
+   "zh": "哼！",
+   "en": "Hmph!"
+  },
+  {
+   "uid": "kimi-0102",
+   "zh": "我要生气了哦！",
+   "en": "I'm gonna get mad, really!"
+  },
+  {
+   "uid": "kimi-0103",
+   "zh": "（鼓起脸）",
+   "en": "*puffs out cheeks*"
+  },
+  {
+   "uid": "kimi-0104",
+   "zh": "别晃了！琴要掉了！",
+   "en": "Stop shaking! I'll drop my violin!"
+  },
+  {
+   "uid": "kimi-0105",
+   "zh": "再晃我就不拉给你听了！",
+   "en": "Keep shaking and no more music!"
+  },
+  {
+   "uid": "kimi-0106",
+   "zh": "真的生气了！！",
+   "en": "I'm really mad now!!"
+  },
+  {
+   "uid": "kimi-0107",
+   "zh": "……（抱着琴转过去）",
+   "en": "...*hugs violin and turns away*"
+  },
+  {
+   "uid": "kimi-0108",
+   "zh": "不理你了",
+   "en": "I'm not speaking to you."
+  },
+  {
+   "uid": "kimi-0109",
+   "zh": "今天的曲子取消了",
+   "en": "Today's concert is canceled."
+  },
+  {
+   "uid": "kimi-0110",
+   "zh": "头好晕……",
+   "en": "So dizzy..."
+  },
+  {
+   "uid": "kimi-0111",
+   "zh": "月亮在转……",
+   "en": "The moon is spinning..."
+  },
+  {
+   "uid": "kimi-0112",
+   "zh": "音符都飘起来了……",
+   "en": "All the notes are floating away..."
+  },
+  {
+   "uid": "kimi-0113",
+   "zh": "……这样就想让我原谅你吗",
+   "en": "...You think that'll win me over?"
+  },
+  {
+   "uid": "kimi-0114",
+   "zh": "（偷偷笑了一下）",
+   "en": "*sneaks a little smile*"
+  },
+  {
+   "uid": "kimi-0115",
+   "zh": "那……再说一句好听的",
+   "en": "Well... say one more sweet thing"
+  },
+  {
+   "uid": "kimi-0116",
+   "zh": "好啦，原谅你了～",
+   "en": "All right, all is forgiven."
+  },
+  {
+   "uid": "kimi-0117",
+   "zh": "下次要好好听我拉完哦",
+   "en": "Listen till the end next time, okay?"
+  },
+  {
+   "uid": "kimi-0118",
+   "zh": "那我们和好啦！",
+   "en": "Okay, we're friends again!"
+  },
+  {
+   "uid": "kimi-0119",
+   "zh": "正演着呢，别晃呀～",
+   "en": "Mid-performance here, don't shake~"
+  },
+  {
+   "uid": "kimi-0120",
+   "zh": "手一抖就拉错音啦",
+   "en": "If my hand slips, I'll go off-key!"
+  },
+  {
+   "uid": "kimi-0121",
+   "zh": "等我把这段拉完！",
+   "en": "Wait till I finish this phrase!"
+  },
+  {
+   "uid": "kimi-0122",
+   "zh": "晃我也没用哦，还在等你选呢～",
+   "en": "Shaking won't help, still waiting on you~"
+  },
+  {
+   "uid": "kimi-0123",
+   "zh": "快选一首嘛",
+   "en": "Come on, pick a tune!"
+  },
+  {
+   "uid": "kimi-0124",
+   "zh": "你选好我才能开始呀",
+   "en": "I can't start until you choose!"
+  },
+  {
+   "uid": "kimi-0125",
+   "zh": "好几首一起拉，已经很忙啦～",
+   "en": "Juggling tunes here, super busy~"
+  },
+  {
+   "uid": "kimi-0126",
+   "zh": "别晃，谱子要掉了！",
+   "en": "Don't shake, my sheets will fall!"
+  },
+  {
+   "uid": "kimi-0127",
+   "zh": "手都不够用了！",
+   "en": "I don't have enough hands!"
+  },
+  {
+   "uid": "kimi-0128",
+   "zh": "做完了哦。下次可以别晃吗？",
+   "en": "All done. No shaking next time, okay?"
+  },
+  {
+   "uid": "kimi-0129",
+   "zh": "拉完了……刚才真的有点晕",
+   "en": "Finished... I got kinda dizzy there"
+  },
+  {
+   "uid": "kimi-0130",
+   "zh": "一边被晃一边干活，好难",
+   "en": "Working while getting shaken is hard!"
+  },
+  {
+   "uid": "kimi-0131",
+   "zh": "干活的时候还一直晃，好过分……",
+   "en": "Shaking me while I work is so mean..."
+  },
+  {
+   "uid": "kimi-0132",
+   "zh": "我认真演，你却一直晃我",
+   "en": "I played seriously and you shook me!"
+  },
+  {
+   "uid": "kimi-0133",
+   "zh": "哼，下次不给你拉曲子了",
+   "en": "Hmph, no violin for you next time!"
+  },
+  {
+   "uid": "kimi-0134",
+   "zh": "干活时还一直晃！今天不演了！",
+   "en": "Shaking me mid-task! Show's over!"
+  },
+  {
+   "uid": "kimi-0135",
+   "zh": "做完了！……哼！",
+   "en": "It's done! ...Hmph!"
+  },
+  {
+   "uid": "kimi-0136",
+   "zh": "琴弦都要被你晃断了！",
+   "en": "You almost snapped my strings!"
+  },
+  {
+   "uid": "kimi-0137",
+   "zh": "早上好～来一首晨曲吧",
+   "en": "Good morning~ Time for a morning tune!"
+  },
+  {
+   "uid": "kimi-0138",
+   "zh": "早安！今天也一起加油～",
+   "en": "Morning! Let's do our best today!"
+  },
+  {
+   "uid": "kimi-0139",
+   "zh": "中午啦，先吃饭再干活哦",
+   "en": "It's noon! Eat lunch before working"
+  },
+  {
+   "uid": "kimi-0140",
+   "zh": "午饭时间～",
+   "en": "Lunchtime~"
+  },
+  {
+   "uid": "kimi-0141",
+   "zh": "下午好～困了吗？我拉一段提提神",
+   "en": "Afternoon~ Sleepy? Here's a peppy tune"
+  },
+  {
+   "uid": "kimi-0142",
+   "zh": "下午茶配小夜曲～",
+   "en": "Afternoon tea with a serenade~"
+  },
+  {
+   "uid": "kimi-0143",
+   "zh": "晚上好～月亮出来啦",
+   "en": "Good evening~ The moon is out!"
+  },
+  {
+   "uid": "kimi-0144",
+   "zh": "傍晚的风好舒服～",
+   "en": "The evening breeze feels so nice!"
+  },
+  {
+   "uid": "kimi-0145",
+   "zh": "夜深了，要早点休息哦",
+   "en": "It's late, get some rest soon, okay?"
+  },
+  {
+   "uid": "kimi-0146",
+   "zh": "月亮都升得好高了",
+   "en": "The moon is already so high up!"
+  },
+  {
+   "uid": "kimi-0147",
+   "zh": "这么晚还没睡呀……",
+   "en": "Still awake this late...?"
+  },
+  {
+   "uid": "kimi-0148",
+   "zh": "（揉眼睛）你也还醒着吗？",
+   "en": "*rubs eyes* You're still up too?"
+  },
+  {
+   "uid": "kimi-0149",
+   "zh": "不给糖就捣蛋～",
+   "en": "Trick or treat~"
+  },
+  {
+   "uid": "kimi-0150",
+   "zh": "万圣节快乐！今晚的月亮好圆",
+   "en": "Happy Halloween! The moon's so full!"
+  },
+  {
+   "uid": "kimi-0151",
+   "zh": "圣诞快乐！给你拉一首铃儿响叮当～",
+   "en": "Merry Christmas! Jingle Bells for you~"
+  },
+  {
+   "uid": "kimi-0152",
+   "zh": "圣诞快乐呀",
+   "en": "Merry Christmas!"
+  },
+  {
+   "uid": "kimi-0153",
+   "zh": "新年快乐！新的一年也请多指教～",
+   "en": "Happy New Year! Let's have a great year~"
+  },
+  {
+   "uid": "kimi-0154",
+   "zh": "倒数结束，干杯！",
+   "en": "Countdown's over, cheers!"
+  },
+  {
+   "uid": "kimi-0155",
+   "zh": "过年好！给你拉一段喜庆的～",
+   "en": "Happy Lunar New Year! A festive tune~"
+  },
+  {
+   "uid": "kimi-0156",
+   "zh": "新春快乐！",
+   "en": "Happy Spring Festival!"
+  },
+  {
+   "uid": "kimi-0157",
+   "zh": "元宵节快乐～月亮和灯笼都好亮",
+   "en": "Happy Lantern Festival! Everything glows"
+  },
+  {
+   "uid": "kimi-0158",
+   "zh": "一起去看灯吧",
+   "en": "Let's go see the lanterns together!"
+  },
+  {
+   "uid": "kimi-0159",
+   "zh": "端午安康～",
+   "en": "Happy Dragon Boat Festival~"
+  },
+  {
+   "uid": "kimi-0160",
+   "zh": "粽子是甜的还是咸的呀？",
+   "en": "Sweet zongzi or savory ones?"
+  },
+  {
+   "uid": "kimi-0161",
+   "zh": "中秋快乐！今天是我的主场～",
+   "en": "Happy Mid-Autumn! Tonight's my stage~"
+  },
+  {
+   "uid": "kimi-0162",
+   "zh": "月亮最圆的一天，一起赏月吧",
+   "en": "Fullest moon tonight, let's watch it!"
+  },
+  {
+   "uid": "kimi-0163",
+   "zh": "国庆快乐～出去玩吗？",
+   "en": "Happy National Day~ Going anywhere?"
+  },
+  {
+   "uid": "kimi-0164",
+   "zh": "假期啦！带上琴出发",
+   "en": "Holiday time! Violin packed, let's go!"
+  }
+ ]
+}

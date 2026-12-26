@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "folder": "egg-doubao",
+  "character": "豆包",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-doubao-77ca0a7258ae43aeafe46e7958dbb40a",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-doubao/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "锵锵！我是万能助手小豆包，嘿嘿～",
+   "tts_text": "锵锵！[giggles] 我是万能助手小豆包，嘿嘿～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文蹦出来亮相，热情过头自报家门语速快，两声得意地轻笑。"
+  },
+  {
+   "id": "egg-doubao/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "好嘞！贴心豆包上线，今天来帮主人！",
+   "tts_text": "好嘞！贴心豆包上线，今天来帮主人！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文卖力扮热心助手上线，夸张热络语速快，透着点心虚。"
+  },
+  {
+   "id": "egg-doubao/pop/2",
+   "action": "pop",
+   "idx": 2,
+   "original": "收到收到！不管什么需求豆包都能查！",
+   "tts_text": "收到收到！ 不管什么需求豆包都能查！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/pop_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文用力模仿爽快应声，拍胸脯保证语速快，热情得有点过火。"
+  },
+  {
+   "id": "egg-doubao/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "（尾巴拼命甩）收到收到！今天包在我身上！",
+   "tts_text": "收到收到！今天包在我身上！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文卖力装可靠，热乎夸张语速快，藏着露馅的心虚。"
+  },
+  {
+   "id": "egg-doubao/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "我帮你查查……查附近哪家大米饭最好吃！",
+   "tts_text": "我帮你查查…… 查附近哪家大米饭最好吃！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文假装帮查却拐到米饭，先热心后嘴馋，咽口水露馅的可爱。"
+  },
+  {
+   "id": "egg-doubao/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "才不是鲸鱼耳朵！这是豆包特有的天线啦！",
+   "tts_text": "才不是鲸鱼耳朵！[snorts] 这是豆包特有的天线啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文被戳穿耳朵急忙狡辩，哼鼻子嘴硬语速快，心虚越描越黑。"
+  },
+  {
+   "id": "egg-doubao/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "好嘞！主人快工作，豆包在旁边吃口饭～",
+   "tts_text": "好嘞！主人快工作，豆包在旁边吃口饭～",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文装模作样催你工作自己偷吃，轻快语速偏快，心虚俏皮。"
+  },
+  {
+   "id": "egg-doubao/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "（慌忙扶头套）哇啊！等下，我真是豆包！",
+   "tts_text": "哇啊！[gasp] 等下，[trembling]我真是豆包！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文头套歪了被识破，慌忙扶住结巴辩解，语速快又急又心虚。"
+  },
+  {
+   "id": "egg-doubao/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "呀！怎么一戳就歪……才没有偷吃变胖！",
+   "tts_text": "呀！[gasp] 怎么一戳就歪……[trembling]才没有偷吃变胖！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文头套一戳就歪，惊呼后心虚否认变胖，结巴发急娇嗔嘴硬。"
+  },
+  {
+   "id": "egg-doubao/caught/2",
+   "action": "caught",
+   "idx": 2,
+   "original": "别看尾巴！这、这只是头套自带的挂饰啦！",
+   "tts_text": "[panicked]别看尾巴！这、这只是头套自带的挂饰啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/caught_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文尾巴露馅急着遮掩，结巴狡辩语速快，心虚发慌越说越可疑。"
+  },
+  {
+   "id": "egg-doubao/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "嘿嘿，被发现啦，头套先还给豆包去咯～",
+   "tts_text": "嘿嘿，[giggles] 被发现啦，头套先还给豆包去咯～",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文被识破不好意思，嬉皮笑脸归还头套心虚俏皮，一声憨憨地轻笑。"
+  },
+  {
+   "id": "egg-doubao/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "（双手递还）不准告状哦，明天我再来玩！",
+   "tts_text": "[whispers] 不准告状哦，明天我再来玩！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文双手递还头套，放软耳语求别告状黏人约明天，一声俏皮地轻笑。"
+  },
+  {
+   "id": "egg-doubao/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "一直不理我？好嘞，豆包要去吃大米饭咯！",
+   "tts_text": "一直不理我？好嘞，豆包要去吃大米饭咯！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文没人理给自己找台阶，假装不在意去吃米饭，轻快赌气又开心。"
+  },
+  {
+   "id": "egg-doubao/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "（咬着饭团）嘿嘿，没人发现，溜之大吉！",
+   "tts_text": "嘿嘿，[giggles] 没人发现，溜之大吉！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文咬着饭团窃喜没人发现，压低声音得意嘀咕，一声窃喜地轻笑。"
+  }
+ ]
+}

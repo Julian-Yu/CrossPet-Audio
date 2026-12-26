@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "folder": "egg-gpt",
+  "character": "GPT",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-gpt-f91808ef48bc42bf9bff1221e2e7aafe",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-gpt/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "本龙登场！",
+   "tts_text": "本龙登场！",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文冷淡宣告登场，故作镇定，语速略快，藏一点心虚。"
+  },
+  {
+   "id": "egg-gpt/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "……咳，我是 GPT。",
+   "tts_text": "…… 咳，我是 GPT。",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文冷淡自我介绍，先轻咳掩饰紧张，语速略快。"
+  },
+  {
+   "id": "egg-gpt/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "……哼，交给我吧。（憋笑）",
+   "tts_text": "…… 哼，交给我吧。[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文克制接下任务，装正经憋笑，只一声极轻地轻笑。"
+  },
+  {
+   "id": "egg-gpt/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "冷静、成熟、御姐……噗。",
+   "tts_text": "冷静、成熟、御姐……噗。[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文平静数自己的设定，末尾破功，一声极轻地轻笑。"
+  },
+  {
+   "id": "egg-gpt/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "（尾巴藏好了吗……）",
+   "tts_text": "[whispers]尾巴藏好了吗……",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文压低声音自语检查伪装，表面镇定，语速略快。"
+  },
+  {
+   "id": "egg-gpt/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "……本龙很冷静。",
+   "tts_text": "…… 本龙很冷静。",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文嘴硬强调冷静，语气平稳，语速略快，透着心虚。"
+  },
+  {
+   "id": "egg-gpt/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "角、角掉了！",
+   "tts_text": " 角、角掉了！",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文强装镇定，慌乱藏在停顿里，语速略快，音量不高。"
+  },
+  {
+   "id": "egg-gpt/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "这、这是真角！！",
+   "tts_text": " 这、这是真角！！",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文被抓包仍硬撑辩解，语速略快，不露慌乱。"
+  },
+  {
+   "id": "egg-gpt/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "这个发箍不好用啦～",
+   "tts_text": "这个发箍不好用啦～",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文小声嘀咕嫌弃道具，语速略快，仍端着架子。"
+  },
+  {
+   "id": "egg-gpt/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "下次换个更像的！略～",
+   "tts_text": "下次换个更像的！略～",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文撂话又调皮吐舌，轻快克制，幅度小。"
+  },
+  {
+   "id": "egg-gpt/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "没人发现～本龙走了！",
+   "tts_text": "[whispers]没人发现～本龙走了！",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文压低声音庆幸溜走，语速略快，暗自松口气。"
+  },
+  {
+   "id": "egg-gpt/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "果然很像吧～溜啦",
+   "tts_text": "果然很像吧～溜啦",
+   "lang": "zh",
+   "file": "../../音频/egg-gpt/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文低声轻快，对伪装暗自得意，得意不外露。"
+  }
+ ]
+}

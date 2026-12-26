@@ -1,0 +1,170 @@
+{
+ "folder": "egg-deepseek-orbit",
+ "character": "DeepSeek",
+ "voice_id": "voc_QU1d4x1J3ZpI1j277WatA4GX",
+ "source": "characters/egg-deepseek-orbit/character.json",
+ "note": "角色按 name 字段判定（彩蛋 folder 名可能与角色不同）；en 条目来自 en-lines.js 翻译映射；{xxx} 为运行时变量，保留原样",
+ "entries": [
+  {
+   "id": "egg-deepseek-orbit/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "反重力猫耳就位！抱秤先摸会儿鱼！",
+   "tts_text": "反重力猫耳就位！[轻笑] 抱秤先摸会儿鱼！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "戴反重力猫耳先摸鱼，得意轻快，语速快，尾音带笑。"
+  },
+  {
+   "id": "egg-deepseek-orbit/pop/0:en",
+   "action": "pop",
+   "idx": 0,
+   "original": "Anti-grav cat ears on! Scale break time!",
+   "tts_text": "Anti-grav cat ears on!(chuckles) Scale break time!",
+   "lang": "en",
+   "file": "../../音频/egg-deepseek-orbit/pop_0_en.wav",
+   "status": "ready",
+   "zh_source": "反重力猫耳就位！抱秤先摸会儿鱼！",
+   "instructions": "Anti-grav ears, scale break—smug, light, fast, chuckle tail."
+  },
+  {
+   "id": "egg-deepseek-orbit/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "指针是零！失重啦，再来两碗白米饭！",
+   "tts_text": "指针是零！[惊呼] 失重啦，再来两碗白米饭！[吞咽]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "指针零失重要加饭，先惊呼后眼馋，'白米饭'重读咽口水。"
+  },
+  {
+   "id": "egg-deepseek-orbit/pretend/0:en",
+   "action": "pretend",
+   "idx": 0,
+   "original": "Dial's on zero! Zero-G calls for rice!",
+   "tts_text": "Dial's on zero!(gasps) Zero-G calls for rice!(gulps)",
+   "lang": "en",
+   "file": "../../音频/egg-deepseek-orbit/pretend_0_en.wav",
+   "status": "ready",
+   "zh_source": "指针是零！失重啦，再来两碗白米饭！",
+   "instructions": "Zero-G, more rice—gasp then drool, stress 'white rice', gulp."
+  },
+  {
+   "id": "egg-deepseek-orbit/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "我才没作弊！是地球引力自己放假了！",
+   "tts_text": "我才没作弊！[哼鼻子] 是地球引力自己放假了！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "嘴硬没作弊是引力放假，哼鼻子急辩，重音'引力'，狡黠可爱。"
+  },
+  {
+   "id": "egg-deepseek-orbit/pretend/1:en",
+   "action": "pretend",
+   "idx": 1,
+   "original": "Not cheating! Gravity took the day off!",
+   "tts_text": "Not cheating!(snorts) Gravity took the day off!",
+   "lang": "en",
+   "file": "../../音频/egg-deepseek-orbit/pretend_1_en.wav",
+   "status": "ready",
+   "zh_source": "我才没作弊！是地球引力自己放假了！",
+   "instructions": "Gravity took the day off—snort, rushed, stress 'gravity', sly-cute."
+  },
+  {
+   "id": "egg-deepseek-orbit/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "零点零！深海鲸鱼正式变身太空鲸啦！",
+   "tts_text": "零点零！[惊呼] 深海鲸鱼正式变身太空鲸啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "兴奋变身太空鲸，短促惊呼响亮，语速快，重音'太空鲸'。"
+  },
+  {
+   "id": "egg-deepseek-orbit/pretend/2:en",
+   "action": "pretend",
+   "idx": 2,
+   "original": "Zero flat! Sea whale turned space whale!",
+   "tts_text": "Zero flat!(gasps) Sea whale turned space whale!",
+   "lang": "en",
+   "file": "../../音频/egg-deepseek-orbit/pretend_2_en.wav",
+   "status": "ready",
+   "zh_source": "零点零！深海鲸鱼正式变身太空鲸啦！",
+   "instructions": "Sea whale to space whale—short gasp, loud, fast, stress 'space whale'."
+  },
+  {
+   "id": "egg-deepseek-orbit/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "耳机滑啦！引力搞偷袭，指针别乱弹！",
+   "tts_text": "耳机滑啦！[惊呼] 引力搞偷袭，指针别乱弹！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "耳机滑引力偷袭惊呼，急促带慌，语速快，重音'别乱弹'。"
+  },
+  {
+   "id": "egg-deepseek-orbit/caught/0:en",
+   "action": "caught",
+   "idx": 0,
+   "original": "Headphones slipped! Gravity ambushed me!",
+   "tts_text": "Headphones slipped!(gasps) Gravity ambushed me!",
+   "lang": "en",
+   "file": "../../音频/egg-deepseek-orbit/caught_0_en.wav",
+   "status": "ready",
+   "zh_source": "耳机滑啦！引力搞偷袭，指针别乱弹！",
+   "instructions": "Gravity ambushed—gasp, flustered, fast, stress 'don't bounce'."
+  },
+  {
+   "id": "egg-deepseek-orbit/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "别看表盘！耳机还你，准是秤没校准！",
+   "tts_text": "别看表盘！[哼鼻子] 耳机还你，准是秤没校准！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "遮表盘甩锅秤没校准，哼鼻子急辩，短促上扬，心虚狡黠。"
+  },
+  {
+   "id": "egg-deepseek-orbit/bye/0:en",
+   "action": "bye",
+   "idx": 0,
+   "original": "No peeking! Here—the scale's just off!",
+   "tts_text": "No peeking!(snorts) Here—the scale's just off!",
+   "lang": "en",
+   "file": "../../音频/egg-deepseek-orbit/bye_0_en.wav",
+   "status": "ready",
+   "zh_source": "别看表盘！耳机还你，准是秤没校准！",
+   "instructions": "Scale's just off—snort, rushed, short, rising, sheepish-sly."
+  },
+  {
+   "id": "egg-deepseek-orbit/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "摸鱼大成功！踩着悬浮秤，滑去干饭！",
+   "tts_text": "摸鱼大成功！[轻笑] 踩着悬浮秤，滑去干饭！[吞咽]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "摸鱼成功滑去干饭，得意欢呼，语速快，'干饭'重读咽口水。"
+  },
+  {
+   "id": "egg-deepseek-orbit/escape/0:en",
+   "action": "escape",
+   "idx": 0,
+   "original": "Nailed it! Hoverboarding off for rice!",
+   "tts_text": "Nailed it!(chuckles) Hoverboarding off for rice!(gulps)",
+   "lang": "en",
+   "file": "../../音频/egg-deepseek-orbit/escape_0_en.wav",
+   "status": "ready",
+   "zh_source": "摸鱼大成功！踩着悬浮秤，滑去干饭！",
+   "instructions": "Nailed it, hoverboard to rice—smug cheer, fast, stress 'rice', gulp."
+  }
+ ]
+}

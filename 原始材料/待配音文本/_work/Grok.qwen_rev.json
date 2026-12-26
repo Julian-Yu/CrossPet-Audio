@@ -1,0 +1,190 @@
+{
+ "character": "Grok",
+ "items": [
+  {
+   "uid": "Grok#1",
+   "tts_text": "[mischievously]有啥不敢问的？问我",
+   "instruction": "用中文抱臂挑衅地邀问，语速快，反问上扬，收尾干脆自信。"
+  },
+  {
+   "uid": "Grok#2",
+   "tts_text": "今天谁来挨骂？",
+   "instruction": "用中文轻快地找怼人目标，尾音上挑，俏皮挑衅，不真凶。"
+  },
+  {
+   "uid": "Grok#6",
+   "tts_text": "想好了，[giggles][sarcastic] 你不会爱听",
+   "instruction": "用中文思考后毒舌补刀，先一声得意地轻笑，再轻描淡写压低尾句。"
+  },
+  {
+   "uid": "Grok#12",
+   "tts_text": "[mischievously]写完了，[giggles] 比你的好",
+   "instruction": "用中文写完炫耀，一声坏笑后轻描淡写补刀，挑衅不恶意。"
+  },
+  {
+   "uid": "Grok#19",
+   "tts_text": "这条热搜我熟",
+   "instruction": "用中文刷到熟悉热搜小得意，语气了然，像早知情的内行。"
+  },
+  {
+   "uid": "Grok#21",
+   "tts_text": "[mischievously]你们去，我看着",
+   "instruction": "用中文女王派活自己当监工，狡黠得意，理直气壮偷懒。"
+  },
+  {
+   "uid": "Grok#22",
+   "tts_text": "办砸了别回来",
+   "instruction": "用中文俏皮地威胁下属，尾音上扬，挑衅又不真凶。"
+  },
+  {
+   "uid": "Grok#24",
+   "tts_text": "搞定[giggles]",
+   "instruction": "用中文搞定任务的开心，短促上扬，一声得意地轻笑，藏不住小雀跃。"
+  },
+  {
+   "uid": "Grok#26",
+   "tts_text": "完美，夸我",
+   "instruction": "用中文完成漂亮主动讨夸，俏皮上扬，理直气壮又可爱。"
+  },
+  {
+   "uid": "Grok#28",
+   "tts_text": "冠军，懂？",
+   "instruction": "用中文得意自封冠军，反问收尾带挑衅，语速快。"
+  },
+  {
+   "uid": "Grok#36",
+   "tts_text": "摸王冠要收费",
+   "instruction": "用中文被摸头俏皮立规矩，假装女王架子，实则受用。"
+  },
+  {
+   "uid": "Grok#46",
+   "tts_text": "今天不骂人",
+   "instruction": "用中文心情好宣布今天不怼人，俏皮上扬，像难得开恩。"
+  },
+  {
+   "uid": "Grok#52",
+   "tts_text": "艺术，懂？",
+   "instruction": "用中文把涂鸦硬说成艺术，得意反问，挑衅收尾。"
+  },
+  {
+   "uid": "Grok#55",
+   "tts_text": "塞不下？[mischievously] 硬塞",
+   "instruction": "用中文反问后狡黠硬塞，得意的小聪明，语气带坏主意。"
+  },
+  {
+   "uid": "Grok#62",
+   "tts_text": "截图了，别删",
+   "instruction": "用中文留证后警告别删，狡黠得意，挑衅不恶意。"
+  },
+  {
+   "uid": "Grok#64",
+   "tts_text": "你浏览记录我可都看过",
+   "instruction": "用中文拿浏览记录当把柄逗人，轻描淡写的威胁，狡黠上扬。"
+  },
+  {
+   "uid": "Grok#65",
+   "tts_text": "我不说，我就笑笑[giggles]",
+   "instruction": "用中文看破不说破卖关子，一声狡黠地轻笑，留白吊人胃口。"
+  },
+  {
+   "uid": "Grok#70",
+   "tts_text": "小菜一碟",
+   "instruction": "用中文再忙也自信放话，带傲气的从容，轻描淡写。"
+  },
+  {
+   "uid": "Grok#78",
+   "tts_text": "再晃我念你搜索记录！",
+   "instruction": "用中文急眼拿搜索记录威胁，炸毛带俏皮，尾音上扬不真凶。"
+  },
+  {
+   "uid": "Grok#87",
+   "tts_text": "下不为例， 大概[giggles]",
+   "instruction": "用中文警告下不为例又留余地，一声心软松口地轻笑，俏皮不真严。"
+  },
+  {
+   "uid": "Grok#91",
+   "tts_text": "选完再晃",
+   "instruction": "用中文调侃式让步，先选完才准晃，狡黠俏皮小得意。"
+  },
+  {
+   "uid": "Grok#98",
+   "tts_text": "做完了。 这笔账记下了",
+   "instruction": "用中文做完活俏皮记账，狡黠上扬，记仇不真狠。"
+  },
+  {
+   "uid": "Grok#99",
+   "tts_text": "干活时晃我？ 记仇了！",
+   "instruction": "用中文急眼宣布记仇，炸毛又俏皮，语气夸张不真凶。"
+  },
+  {
+   "uid": "Grok#101",
+   "tts_text": "起这么早？",
+   "instruction": "用中文调侃用户起得早，戏谑反问上扬，损友打趣。"
+  },
+  {
+   "uid": "Grok#104",
+   "tts_text": "下午茶，别抢",
+   "instruction": "用中文护着下午茶警告别抢，俏皮占有欲，假装认真。"
+  },
+  {
+   "uid": "Grok#106",
+   "tts_text": "晚上才是我的主场",
+   "instruction": "用中文宣布夜晚是主场，夜猫子得意，自信上扬。"
+  },
+  {
+   "uid": "Grok#110",
+   "tts_text": "还不睡？……[whispers]我也是",
+   "instruction": "用中文凌晨调侃还不睡，再耳语承认自己也熬，自嘲亲近。"
+  },
+  {
+   "uid": "Grok#112",
+   "tts_text": "[mischievously]给糖我也捣蛋",
+   "instruction": "用中文万圣节小恶魔本性，理直气壮的捣蛋宣言，狡黠上扬。"
+  },
+  {
+   "uid": "Grok#113",
+   "tts_text": "我的节日，懂？",
+   "instruction": "用中文宣称万圣节是自己的节日，得意反问，挑衅收尾。"
+  },
+  {
+   "uid": "Grok#114",
+   "tts_text": "猜猜手里是啥？",
+   "instruction": "用中文藏礼物卖关子逗用户，狡黠期待，反问上扬。"
+  },
+  {
+   "uid": "Grok#115",
+   "tts_text": "圣诞快乐，礼物在后面",
+   "instruction": "用中文送圣诞祝福又卖关子，语气带暖意，俏皮上扬。"
+  },
+  {
+   "uid": "Grok#116",
+   "tts_text": "[excited]新年快乐！[laughing] 砰！",
+   "instruction": "用中文新年开心庆祝，一声开怀地大笑，砰字短促有力像放礼花。"
+  },
+  {
+   "uid": "Grok#117",
+   "tts_text": "新的一年，接着怼",
+   "instruction": "用中文新年宣言继续怼人，挑衅得意，损友式打趣。"
+  },
+  {
+   "uid": "Grok#118",
+   "tts_text": "过年好！[giggles] 红包给你",
+   "instruction": "用中文拜年递红包，一声俏皮地轻笑，嘴硬心软的慷慨。"
+  },
+  {
+   "uid": "Grok#122",
+   "tts_text": "咸粽子赢了，不服来辩",
+   "instruction": "用中文站咸粽下战书，挑衅得意，邀辩俏皮上扬。"
+  },
+  {
+   "uid": "Grok#126",
+   "tts_text": "[excited]放假！[giggles] 先自拍",
+   "instruction": "用中文放假开心先自拍，一声雀跃地轻笑，节假兴奋俏皮。"
+  },
+  {
+   "uid": "Grok#127",
+   "tts_text": "出去玩，别找我",
+   "instruction": "用中文宣布出去玩别找，俏皮得意，理直气壮的放假宣言。"
+  }
+ ]
+}

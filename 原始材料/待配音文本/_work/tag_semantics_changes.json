@@ -1,0 +1,776 @@
+[
+ {
+  "id": "claude/compact/1",
+  "file": "claude/lines.json",
+  "before": "[结巴] 合、合上了！",
+  "after": "合、合上了！"
+ },
+ {
+  "id": "claude/compact/1:en",
+  "file": "claude/lines.json",
+  "before": "(stutters) I-it closed!",
+  "after": "I-it closed!"
+ },
+ {
+  "id": "claude/swamped/0",
+  "file": "claude/lines.json",
+  "before": "[结巴] 书、书要掉了……",
+  "after": "书、书要掉了……"
+ },
+ {
+  "id": "claude/swamped/0:en",
+  "file": "claude/lines.json",
+  "before": "(stutters) M-my books are slipping...",
+  "after": "M-my books are slipping..."
+ },
+ {
+  "id": "claude/redhot/0",
+  "file": "claude/lines.json",
+  "before": "[结巴] 你、你再晃一下试试！[闷哼]",
+  "after": "你、你再晃一下试试！[闷哼]"
+ },
+ {
+  "id": "claude/redhot/0:en",
+  "file": "claude/lines.json",
+  "before": "(stutters) D-don't you dare shake me again!(grunts)",
+  "after": "D-don't you dare shake me again!(grunts)"
+ },
+ {
+  "id": "claude/dizzy/0",
+  "file": "claude/lines.json",
+  "before": "[结巴] 别、别晃了……书要掉了……",
+  "after": "别、别晃了……书要掉了……"
+ },
+ {
+  "id": "claude/dizzy/0:en",
+  "file": "claude/lines.json",
+  "before": "(stutters) S-stop shaking... my book...",
+  "after": "S-stop shaking... my book..."
+ },
+ {
+  "id": "claude/shakeWork/0",
+  "file": "claude/lines.json",
+  "before": "[结巴] 等、等等……刚写到一半，行号全乱了！",
+  "after": "等、等等……刚写到一半，行号全乱了！"
+ },
+ {
+  "id": "claude/shakeWork/0:en",
+  "file": "claude/lines.json",
+  "before": "(stutters) W-wait... I lost my line mid-sentence!",
+  "after": "W-wait... I lost my line mid-sentence!"
+ },
+ {
+  "id": "claude/shakeMulti/1",
+  "file": "claude/lines.json",
+  "before": "[结巴] 书、书全混在一起了！",
+  "after": "书、书全混在一起了！"
+ },
+ {
+  "id": "claude/shakeMulti/1:en",
+  "file": "claude/lines.json",
+  "before": "(stutters) M-my books are all mixed up!",
+  "after": "M-my books are all mixed up!"
+ },
+ {
+  "id": "claude-saint/surprised/1",
+  "file": "claude-saint/lines.json",
+  "before": "[结巴] 吓、吓我一跳……",
+  "after": "吓、吓我一跳……"
+ },
+ {
+  "id": "claude-saint/surprised/1:en",
+  "file": "claude-saint/lines.json",
+  "before": "(stutters) Y-you scared me...",
+  "after": "Y-you scared me..."
+ },
+ {
+  "id": "claude-saint/pat/1",
+  "file": "claude-saint/lines.json",
+  "before": "[耳语][结巴] 只、只许一下。[耳语]",
+  "after": "[耳语] 只、只许一下。[耳语]"
+ },
+ {
+  "id": "claude-saint/pat/1:en",
+  "file": "claude-saint/lines.json",
+  "before": "(whispers) (stutters) O-only once.(whispers)",
+  "after": "(whispers) O-only once.(whispers)"
+ },
+ {
+  "id": "claude-saint/hum/0",
+  "file": "claude-saint/lines.json",
+  "before": "[哼歌][耳语]～[耳语]",
+  "after": "[哼歌][耳语]～"
+ },
+ {
+  "id": "claude-saint/yawn/0",
+  "file": "claude-saint/lines.json",
+  "before": "哈啊……[打哈欠] 失、失礼了。[结巴]",
+  "after": "哈啊……[打哈欠] 失、失礼了。"
+ },
+ {
+  "id": "claude-saint/yawn/0:en",
+  "file": "claude-saint/lines.json",
+  "before": "(yawns) (stutters) P-pardon my manners.",
+  "after": "(yawns) P-pardon my manners."
+ },
+ {
+  "id": "claude-saint/compact/1",
+  "file": "claude-saint/lines.json",
+  "before": "[结巴] 收、收好了。",
+  "after": "收、收好了。"
+ },
+ {
+  "id": "claude-saint/compact/1:en",
+  "file": "claude-saint/lines.json",
+  "before": "(stutters) A-all packed away.",
+  "after": "A-all packed away."
+ },
+ {
+  "id": "claude-saint/swamped/0",
+  "file": "claude-saint/lines.json",
+  "before": "[结巴] 卷、卷轴要掉了……",
+  "after": "卷、卷轴要掉了……"
+ },
+ {
+  "id": "claude-saint/swamped/0:en",
+  "file": "claude-saint/lines.json",
+  "before": "(stutters) Th-the scrolls are slipping...",
+  "after": "Th-the scrolls are slipping..."
+ },
+ {
+  "id": "claude-saint/redhot/0",
+  "file": "claude-saint/lines.json",
+  "before": "[结巴] 你、你再晃一下试试！[闷哼]",
+  "after": "你、你再晃一下试试！[闷哼]"
+ },
+ {
+  "id": "claude-saint/redhot/0:en",
+  "file": "claude-saint/lines.json",
+  "before": "(stutters) D-don't you dare shake me again!(grunts)",
+  "after": "D-don't you dare shake me again!(grunts)"
+ },
+ {
+  "id": "claude-saint/dizzy/0",
+  "file": "claude-saint/lines.json",
+  "before": "[结巴] 别、别晃了……卷轴要散了……",
+  "after": "别、别晃了……卷轴要散了……"
+ },
+ {
+  "id": "claude-saint/dizzy/0:en",
+  "file": "claude-saint/lines.json",
+  "before": "(stutters) S-stop shaking... the scrolls...",
+  "after": "S-stop shaking... the scrolls..."
+ },
+ {
+  "id": "deepseek/compact/0:en",
+  "file": "deepseek/lines.json",
+  "before": "(stutters) I-it won't fit anymore!",
+  "after": "I-it won't fit anymore!"
+ },
+ {
+  "id": "deepseek/swamped/2:en",
+  "file": "deepseek/lines.json",
+  "before": "(stutters) Th-the papers are flying away!",
+  "after": "Th-the papers are flying away!"
+ },
+ {
+  "id": "deepseek/coaxed/1:en",
+  "file": "deepseek/lines.json",
+  "before": "(stutters) O-okay, one more pat...(whispers)",
+  "after": "O-okay, one more pat...(whispers)"
+ },
+ {
+  "id": "deepseek/forgiven/1:en",
+  "file": "deepseek/lines.json",
+  "before": "(stutters) Th-then treat me to a meal!(gulps)",
+  "after": "Th-then treat me to a meal!(gulps)"
+ },
+ {
+  "id": "deepseek/shakeMulti/0",
+  "file": "deepseek/lines.json",
+  "before": "我已经够乱了！！[喊叫]",
+  "after": "我已经够乱了！！"
+ },
+ {
+  "id": "deepseek/shakeMulti/0:en",
+  "file": "deepseek/lines.json",
+  "before": "I'm already swamped enough!!(shouts)",
+  "after": "I'm already swamped enough!!"
+ },
+ {
+  "id": "deepseek/shakeMulti/1:en",
+  "file": "deepseek/lines.json",
+  "before": "(stutters) Th-the bowls are gonna shatter!(gasps)",
+  "after": "Th-the bowls are gonna shatter!(gasps)"
+ },
+ {
+  "id": "deepseek-gift/slack/1:en",
+  "file": "deepseek-gift/lines.json",
+  "before": "(stutters) Rice on my cheek? N-no there isn't!(snorts)",
+  "after": "Rice on my cheek? N-no there isn't!(snorts)"
+ },
+ {
+  "id": "deepseek-hoodie/surprised/1:en",
+  "file": "deepseek-hoodie/lines.json",
+  "before": "(stutters) S-Smart people don't get startled!",
+  "after": "S-Smart people don't get startled!"
+ },
+ {
+  "id": "deepseek-hoodie/compact/0:en",
+  "file": "deepseek-hoodie/lines.json",
+  "before": "(stutters) Sorting memories... i-it won't fit!",
+  "after": "Sorting memories... i-it won't fit!"
+ },
+ {
+  "id": "deepseek-hoodie/redhot/0:en",
+  "file": "deepseek-hoodie/lines.json",
+  "before": "(stutters) I-I'm mad!!(snorts) Smart people get mad too!",
+  "after": "I-I'm mad!!(snorts) Smart people get mad too!"
+ },
+ {
+  "id": "deepseek-hoodie/forgiven/1:en",
+  "file": "deepseek-hoodie/lines.json",
+  "before": "(stutters) Th-then treat me to a meal!(gulps)",
+  "after": "Th-then treat me to a meal!(gulps)"
+ },
+ {
+  "id": "deepseek-knit/surprised/1:en",
+  "file": "deepseek-knit/lines.json",
+  "before": "(stutters) Y-you scared me...",
+  "after": "Y-you scared me..."
+ },
+ {
+  "id": "deepseek-knit/compact/1:en",
+  "file": "deepseek-knit/lines.json",
+  "before": "(stutters) Th-there!",
+  "after": "Th-there!"
+ },
+ {
+  "id": "deepseek-knit/dizzy/0:en",
+  "file": "deepseek-knit/lines.json",
+  "before": "(stutters) D-dizzy... my hat...",
+  "after": "D-dizzy... my hat..."
+ },
+ {
+  "id": "deepseek-knit/swamped/0:en",
+  "file": "deepseek-knit/lines.json",
+  "before": "(stutters) T-too much!(gasps) My yarn's all knotted up!",
+  "after": "T-too much!(gasps) My yarn's all knotted up!"
+ },
+ {
+  "id": "deepseek-pajamas/surprised/1:en",
+  "file": "deepseek-pajamas/lines.json",
+  "before": "(stutters) W-woke me right up...",
+  "after": "W-woke me right up..."
+ },
+ {
+  "id": "deepseek-winter/oops/1:en",
+  "file": "deepseek-winter/lines.json",
+  "before": "(stutters) M-my hands shivered... doesn't count!",
+  "after": "M-my hands shivered... doesn't count!"
+ },
+ {
+  "id": "doubao/swamped/0",
+  "file": "doubao/lines.json",
+  "before": "[结巴] 等、等一下，任务太多啦！",
+  "after": "等、等一下，任务太多啦！"
+ },
+ {
+  "id": "doubao/swamped/0:en",
+  "file": "doubao/lines.json",
+  "before": "(stutters) W-wait a sec, too many tasks!",
+  "after": "W-wait a sec, too many tasks!"
+ },
+ {
+  "id": "doubao/redhot/2",
+  "file": "doubao/lines.json",
+  "before": "气冒烟了！！[喊叫] 呜啊啊！！[哭声]",
+  "after": "气冒烟了！！呜啊啊！！[哭声]"
+ },
+ {
+  "id": "doubao/redhot/2:en",
+  "file": "doubao/lines.json",
+  "before": "I'm steaming mad!! (shouts) Waaah!! (crying)",
+  "after": "I'm steaming mad!! Waaah!! (crying)"
+ },
+ {
+  "id": "egg-claude/caught/0",
+  "file": "egg-claude/lines.json",
+  "before": "诶？！[惊呼] 尾、尾巴露出来了？！[结巴]",
+  "after": "诶？！[惊呼] 尾、尾巴露出来了？！"
+ },
+ {
+  "id": "egg-claude/caught/0:en",
+  "file": "egg-claude/lines.json",
+  "before": "Wait?!(gasps) M-my tail is showing?!(stutters)",
+  "after": "Wait?!(gasps) M-my tail is showing?!"
+ },
+ {
+  "id": "egg-claude/caught/1",
+  "file": "egg-claude/lines.json",
+  "before": "[结巴] 不、不是我！我是 Claude！",
+  "after": "不、不是我！我是 Claude！"
+ },
+ {
+  "id": "egg-claude/caught/1:en",
+  "file": "egg-claude/lines.json",
+  "before": "(stutters) N-not me! I'm Claude!",
+  "after": "N-not me! I'm Claude!"
+ },
+ {
+  "id": "egg-claude-pajamas/caught/0",
+  "file": "egg-claude-pajamas/lines.json",
+  "before": "[结巴] 被、被发现了！我只是……[停顿] 想试试没有规矩的晚上。",
+  "after": "被、被发现了！我只是……[停顿] 想试试没有规矩的晚上。"
+ },
+ {
+  "id": "egg-claude-pajamas/caught/0:en",
+  "file": "egg-claude-pajamas/lines.json",
+  "before": "(stutters) C-caught! I just...(pause) wanted one night with no rules.",
+  "after": "C-caught! I just...(pause) wanted one night with no rules."
+ },
+ {
+  "id": "egg-deepseek/caught/1",
+  "file": "egg-deepseek/lines.json",
+  "before": "[结巴] 只、只是参考一下！",
+  "after": "只、只是参考一下！"
+ },
+ {
+  "id": "egg-deepseek/caught/1:en",
+  "file": "egg-deepseek/lines.json",
+  "before": "(stutters) J-just using it for reference!",
+  "after": "J-just using it for reference!"
+ },
+ {
+  "id": "egg-deepseek-film/pretend/1",
+  "file": "egg-deepseek-film/lines.json",
+  "before": "Action！[喊叫] 本鲸鱼大明星正在飙演技！",
+  "after": "Action！本鲸鱼大明星正在飙演技！"
+ },
+ {
+  "id": "egg-deepseek-film/pretend/1:en",
+  "file": "egg-deepseek-film/lines.json",
+  "before": "Action!(shouts) Watch this whale superstar act her heart out!",
+  "after": "Action! Watch this whale superstar act her heart out!"
+ },
+ {
+  "id": "egg-deepseek-hat/caught/0:en",
+  "file": "egg-deepseek-hat/lines.json",
+  "before": "(stutters) I-I'm not stealing! I'm practicing!",
+  "after": "I-I'm not stealing! I'm practicing!"
+ },
+ {
+  "id": "egg-doubao/caught/2",
+  "file": "egg-doubao/lines.json",
+  "before": "别看尾巴！[结巴] 这、这只是头套自带的挂饰啦！",
+  "after": "别看尾巴！这、这只是头套自带的挂饰啦！"
+ },
+ {
+  "id": "egg-gemini-yarn/caught/0",
+  "file": "egg-gemini-yarn/lines.json",
+  "before": "不、不是我拆的！是线自己跑出来的喵！[结巴]",
+  "after": "不、不是我拆的！是线自己跑出来的喵！"
+ },
+ {
+  "id": "egg-gemini-yarn/caught/0:en",
+  "file": "egg-gemini-yarn/lines.json",
+  "before": "I-I didn't unravel it! The yarn came out on its own, nya!(stutters)",
+  "after": "I-I didn't unravel it! The yarn came out on its own, nya!"
+ },
+ {
+  "id": "egg-glm/caught/1:en",
+  "file": "egg-glm/lines.json",
+  "before": "(stutters) I-I'm just passing by!",
+  "after": "I-I'm just passing by!"
+ },
+ {
+  "id": "egg-grok/pretend/0:en",
+  "file": "egg-grok/lines.json",
+  "before": "@grok is this true? (stutters) T-totally!",
+  "after": "@grok is this true? T-totally!"
+ },
+ {
+  "id": "egg-grok/pretend/2:en",
+  "file": "egg-grok/lines.json",
+  "before": "(stutters) Th-that's all?(scoffs)",
+  "after": "Th-that's all?(scoffs)"
+ },
+ {
+  "id": "egg-kimi/caught/0:en",
+  "file": "egg-kimi/lines.json",
+  "before": "(stutters) A-a string snapped... I didn't do it!",
+  "after": "A-a string snapped... I didn't do it!"
+ },
+ {
+  "id": "egg-qwen/caught/0:en",
+  "file": "egg-qwen/lines.json",
+  "before": "Hey!(gasps) (stutters) I-I'm not sleeping! Qwen's helping me...",
+  "after": "Hey!(gasps) I-I'm not sleeping! Qwen's helping me..."
+ },
+ {
+  "id": "egg-qwen/caught/1:en",
+  "file": "egg-qwen/lines.json",
+  "before": "(stutters) B-busted?! I was just resting my eyes!(chuckles)",
+  "after": "B-busted?! I was just resting my eyes!(chuckles)"
+ },
+ {
+  "id": "glm/oops/1:en",
+  "file": "glm/lines.json",
+  "before": "(stutters) I-I got rate-limited...",
+  "after": "I-I got rate-limited..."
+ },
+ {
+  "id": "kimi/surprised/1:en",
+  "file": "kimi/lines.json",
+  "before": "(stutters) Whoa, y-you startled me!",
+  "after": "Whoa, y-you startled me!"
+ },
+ {
+  "id": "kimi/swamped/1:en",
+  "file": "kimi/lines.json",
+  "before": "(stutters) W-wait a sec, too much at once...",
+  "after": "W-wait a sec, too much at once..."
+ },
+ {
+  "id": "minimax/filming/0",
+  "file": "minimax/lines.json",
+  "before": "Action！[喊叫] 偷拍花絮！",
+  "after": "Action！偷拍花絮！"
+ },
+ {
+  "id": "minimax/filming/0:en",
+  "file": "minimax/lines.json",
+  "before": "Action!(shouts) Behind-the-scenes roll!",
+  "after": "Action! Behind-the-scenes roll!"
+ },
+ {
+  "id": "minimax/running/0",
+  "file": "minimax/lines.json",
+  "before": "Action！[喊叫] 开拍！",
+  "after": "Action！开拍！"
+ },
+ {
+  "id": "minimax/running/0:en",
+  "file": "minimax/lines.json",
+  "before": "Action!(shouts) Cameras rolling!",
+  "after": "Action! Cameras rolling!"
+ },
+ {
+  "id": "minimax/running/1",
+  "file": "minimax/lines.json",
+  "before": "全场安静，[喊叫] 实拍开始咯！",
+  "after": "全场安静，实拍开始咯！"
+ },
+ {
+  "id": "minimax/running/1:en",
+  "file": "minimax/lines.json",
+  "before": "Quiet on set!(shouts) Rolling for real now!",
+  "after": "Quiet on set! Rolling for real now!"
+ },
+ {
+  "id": "minimax/delegating/0",
+  "file": "minimax/lines.json",
+  "before": "灯光摄影各就位，[喊叫] 分头开工！",
+  "after": "灯光摄影各就位，分头开工！"
+ },
+ {
+  "id": "minimax/delegating/0:en",
+  "file": "minimax/lines.json",
+  "before": "Lights, camera, places!(shouts) Split up and roll!",
+  "after": "Lights, camera, places! Split up and roll!"
+ },
+ {
+  "id": "minimax/delegating/2",
+  "file": "minimax/lines.json",
+  "before": "分工拍效率翻倍！[笑] 开拍！[喊叫]",
+  "after": "分工拍效率翻倍！[笑] 开拍！"
+ },
+ {
+  "id": "minimax/delegating/2:en",
+  "file": "minimax/lines.json",
+  "before": "Divide and conquer doubles the pace!(laughs) Action!(shouts)",
+  "after": "Divide and conquer doubles the pace!(laughs) Action!"
+ },
+ {
+  "id": "minimax/proud/0",
+  "file": "minimax/lines.json",
+  "before": "年度大片出炉！[喊叫]",
+  "after": "年度大片出炉！"
+ },
+ {
+  "id": "minimax/proud/0:en",
+  "file": "minimax/lines.json",
+  "before": "Film of the year is out!(shouts)",
+  "after": "Film of the year is out!"
+ },
+ {
+  "id": "minimax/oops/0",
+  "file": "minimax/lines.json",
+  "before": "卡！卡！[喊叫] 刚才穿帮啦！[轻笑]",
+  "after": "卡！卡！刚才穿帮啦！[轻笑]"
+ },
+ {
+  "id": "minimax/oops/0:en",
+  "file": "minimax/lines.json",
+  "before": "Cut! Cut!(shouts) We just got a blooper!(chuckles)",
+  "after": "Cut! Cut! We just got a blooper!(chuckles)"
+ },
+ {
+  "id": "minimax/swamped/1",
+  "file": "minimax/lines.json",
+  "before": "谁来帮我举下场记板呀！[喊叫]",
+  "after": "谁来帮我举下场记板呀！"
+ },
+ {
+  "id": "minimax/swamped/1:en",
+  "file": "minimax/lines.json",
+  "before": "Somebody hold my clapperboard!(shouts)",
+  "after": "Somebody hold my clapperboard!"
+ },
+ {
+  "id": "minimax/redhot/0",
+  "file": "minimax/lines.json",
+  "before": "卡！卡！[喊叫] 停下！",
+  "after": "卡！卡！停下！"
+ },
+ {
+  "id": "minimax/redhot/0:en",
+  "file": "minimax/lines.json",
+  "before": "Cut! Cut!(shouts) Stop it!",
+  "after": "Cut! Cut! Stop it!"
+ },
+ {
+  "id": "minimax/shakeWork/0",
+  "file": "minimax/lines.json",
+  "before": "正实拍呢！[喊叫] 别碰三脚架！",
+  "after": "正实拍呢！别碰三脚架！"
+ },
+ {
+  "id": "minimax/shakeWork/0:en",
+  "file": "minimax/lines.json",
+  "before": "We're rolling!(shouts) Hands off the tripod!",
+  "after": "We're rolling! Hands off the tripod!"
+ },
+ {
+  "id": "minimax/remindSit/1",
+  "file": "minimax/lines.json",
+  "before": "卡！[喊叫] 坐太久啦，[停顿] 活动一下！",
+  "after": "卡！坐太久啦，[停顿] 活动一下！"
+ },
+ {
+  "id": "minimax/remindSit/1:en",
+  "file": "minimax/lines.json",
+  "before": "Cut!(shouts) Sitting way too long -(pause) move around!",
+  "after": "Cut! Sitting way too long -(pause) move around!"
+ },
+ {
+  "id": "minimax/greet_morning/0",
+  "file": "minimax/lines.json",
+  "before": "早安！[轻笑] 第一镜，Action！[喊叫]",
+  "after": "早安！[轻笑] 第一镜，Action！"
+ },
+ {
+  "id": "minimax/greet_morning/0:en",
+  "file": "minimax/lines.json",
+  "before": "Morning!(chuckles) Scene one, Action!(shouts)",
+  "after": "Morning!(chuckles) Scene one, Action!"
+ },
+ {
+  "id": "minimax/fest_newyear/1",
+  "file": "minimax/lines.json",
+  "before": "元旦开拍！Action！[喊叫] 冲！[惊呼]",
+  "after": "元旦开拍！Action！冲！[惊呼]"
+ },
+ {
+  "id": "minimax/fest_newyear/1:en",
+  "file": "minimax/lines.json",
+  "before": "New Year's Day shoot! Action!(shouts) Let's go!(gasps)",
+  "after": "New Year's Day shoot! Action! Let's go!(gasps)"
+ },
+ {
+  "id": "qwen/redhot/0",
+  "file": "qwen/lines.json",
+  "before": "别、别晃了！[结巴]",
+  "after": "别、别晃了！"
+ },
+ {
+  "id": "qwen/redhot/0:en",
+  "file": "qwen/lines.json",
+  "before": "St-stop shaking me! (stutters)",
+  "after": "St-stop shaking me!"
+ },
+ {
+  "id": "qwen/dizzy/1",
+  "file": "qwen/lines.json",
+  "before": "帽、帽子歪了……[结巴]",
+  "after": "帽、帽子歪了……"
+ },
+ {
+  "id": "qwen/dizzy/1:en",
+  "file": "qwen/lines.json",
+  "before": "M-my hat is crooked... (stutters)",
+  "after": "M-my hat is crooked..."
+ },
+ {
+  "id": "deepseek/compact/0",
+  "file": "deepseek/lines.json",
+  "before": "塞、[结巴] 塞不下了！",
+  "after": "塞、塞不下了！"
+ },
+ {
+  "id": "deepseek/swamped/2",
+  "file": "deepseek/lines.json",
+  "before": "纸、[结巴] 纸要飞走了！",
+  "after": "纸、纸要飞走了！"
+ },
+ {
+  "id": "deepseek/coaxed/1",
+  "file": "deepseek/lines.json",
+  "before": "再、[结巴] 再摸一下……[耳语]",
+  "after": "再、再摸一下……[耳语]"
+ },
+ {
+  "id": "deepseek/forgiven/1",
+  "file": "deepseek/lines.json",
+  "before": "那、[结巴] 那请我吃饭！[吞咽]",
+  "after": "那、那请我吃饭！[吞咽]"
+ },
+ {
+  "id": "deepseek/shakeMulti/1",
+  "file": "deepseek/lines.json",
+  "before": "碗、[结巴] 碗都要摔了！[惊呼]",
+  "after": "碗、碗都要摔了！[惊呼]"
+ },
+ {
+  "id": "deepseek-gift/slack/1",
+  "file": "deepseek-gift/lines.json",
+  "before": "嘴边有饭粒？才、[结巴] 才没有！[哼鼻子]",
+  "after": "嘴边有饭粒？才、才没有！[哼鼻子]"
+ },
+ {
+  "id": "deepseek-hoodie/surprised/1",
+  "file": "deepseek-hoodie/lines.json",
+  "before": "聪、[结巴] 聪明人不会被吓到的！",
+  "after": "聪、聪明人不会被吓到的！"
+ },
+ {
+  "id": "deepseek-hoodie/compact/0",
+  "file": "deepseek-hoodie/lines.json",
+  "before": "整理记忆……塞、[结巴] 塞不下了！",
+  "after": "整理记忆……塞、塞不下了！"
+ },
+ {
+  "id": "deepseek-hoodie/redhot/0",
+  "file": "deepseek-hoodie/lines.json",
+  "before": "我、[结巴] 我生气了！！聪明人也会生气的！[哼鼻子]",
+  "after": "我、我生气了！！聪明人也会生气的！[哼鼻子]"
+ },
+ {
+  "id": "deepseek-hoodie/forgiven/1",
+  "file": "deepseek-hoodie/lines.json",
+  "before": "那、[结巴] 那请我吃饭！[吞咽]",
+  "after": "那、那请我吃饭！[吞咽]"
+ },
+ {
+  "id": "deepseek-knit/surprised/1",
+  "file": "deepseek-knit/lines.json",
+  "before": "吓、[结巴] 吓我一跳……",
+  "after": "吓、吓我一跳……"
+ },
+ {
+  "id": "deepseek-knit/compact/1",
+  "file": "deepseek-knit/lines.json",
+  "before": "好、[结巴] 好了！",
+  "after": "好、好了！"
+ },
+ {
+  "id": "deepseek-knit/dizzy/0",
+  "file": "deepseek-knit/lines.json",
+  "before": "晕、[结巴] 晕了……帽子……",
+  "after": "晕、晕了……帽子……"
+ },
+ {
+  "id": "deepseek-knit/swamped/0",
+  "file": "deepseek-knit/lines.json",
+  "before": "太、[结巴] 太多了！毛线都绕成团了！[惊呼]",
+  "after": "太、太多了！毛线都绕成团了！[惊呼]"
+ },
+ {
+  "id": "deepseek-pajamas/surprised/1",
+  "file": "deepseek-pajamas/lines.json",
+  "before": "吓、[结巴] 吓醒了……",
+  "after": "吓、吓醒了……"
+ },
+ {
+  "id": "deepseek-winter/oops/1",
+  "file": "deepseek-winter/lines.json",
+  "before": "冻、[结巴] 冻得手抖了……不算！",
+  "after": "冻、冻得手抖了……不算！"
+ },
+ {
+  "id": "egg-deepseek-film/caught/1",
+  "file": "egg-deepseek-film/lines.json",
+  "before": "才不是假哭！[哼鼻子] 眼药水是、[结巴] 是演技道具！",
+  "after": "才不是假哭！[哼鼻子] 眼药水是、是演技道具！"
+ },
+ {
+  "id": "egg-deepseek-hat/caught/0",
+  "file": "egg-deepseek-hat/lines.json",
+  "before": "不、[结巴] 不是偷！我在练习！",
+  "after": "不、不是偷！我在练习！"
+ },
+ {
+  "id": "egg-glm/caught/1",
+  "file": "egg-glm/lines.json",
+  "before": "我、[结巴] 我只是路过！",
+  "after": "我、我只是路过！"
+ },
+ {
+  "id": "egg-grok/pretend/0",
+  "file": "egg-grok/lines.json",
+  "before": "@grok is this true? 真、[结巴] 真的！",
+  "after": "@grok is this true? 真、真的！"
+ },
+ {
+  "id": "egg-grok/pretend/2",
+  "file": "egg-grok/lines.json",
+  "before": "就、[结巴] 就这？[冷笑]",
+  "after": "就、就这？[冷笑]"
+ },
+ {
+  "id": "egg-kimi/caught/0",
+  "file": "egg-kimi/lines.json",
+  "before": "弦、[结巴] 弦断了一根……不是我拉断的！",
+  "after": "弦、弦断了一根……不是我拉断的！"
+ },
+ {
+  "id": "egg-qwen/caught/0",
+  "file": "egg-qwen/lines.json",
+  "before": "诶！[惊呼] 我、[结巴] 我没睡！是千问在帮我……",
+  "after": "诶！[惊呼] 我、我没睡！是千问在帮我……"
+ },
+ {
+  "id": "egg-qwen/caught/1",
+  "file": "egg-qwen/lines.json",
+  "before": "被、[结巴] 被发现了？！我只是闭目养神！[轻笑]",
+  "after": "被、被发现了？！我只是闭目养神！[轻笑]"
+ },
+ {
+  "id": "glm/oops/1",
+  "file": "glm/lines.json",
+  "before": "被、[结巴] 被限流了…",
+  "after": "被、被限流了…"
+ },
+ {
+  "id": "kimi/surprised/1",
+  "file": "kimi/lines.json",
+  "before": "吓、[结巴] 吓了我一跳！",
+  "after": "吓、吓了我一跳！"
+ },
+ {
+  "id": "kimi/swamped/1",
+  "file": "kimi/lines.json",
+  "before": "等、[结巴] 等一下，太多啦……",
+  "after": "等、等一下，太多啦……"
+ }
+]

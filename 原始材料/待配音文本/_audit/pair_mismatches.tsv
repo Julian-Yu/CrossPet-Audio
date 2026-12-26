@@ -1,0 +1,54 @@
+file	base_id	zh_line	zh_original	zh_tts_text	zh_tags	en_line	en_original	en_tts_text	en_tags	missing_in_zh	missing_in_en
+claude-antlers/lines.json	claude-antlers/idle/1	34	泡杯热茶，慢慢看书吧。	泡杯热茶，[停顿] 慢慢看书吧。	停顿	44	Let's have hot tea and read a bit.	Let's have hot tea and read a bit.(chuckles)	轻笑	轻笑	停顿
+claude-saint/lines.json	claude-saint/hum/0	978	♪～（小声）	[哼歌][耳语]～（小声）	哼歌|耳语	988	*hums softly*	(humming) *hums softly*	哼歌		耳语
+claude-saint/lines.json	claude-saint/sleeping/1	873	……呼……	……呼……		883	...Zzz...	...(exhales)...	呼气	呼气	
+claude-saint/lines.json	claude-saint/yawn/0	1083	哈啊……失、失礼了。	哈啊……[打哈欠] 失、失礼了。[结巴]	打哈欠|结巴	1093	*yawns* P-pardon my manners.	*yawns* (stutters) P-pardon my manners.	结巴		打哈欠
+claude/lines.json	claude/sleeping/1	894	……呼……	……呼……		904	...Zzz...	...(exhales)...	呼气	呼气	
+deepseek-gift/lines.json	deepseek-gift/hum/0	643	♪ 游啊游，海浪轻轻拍～	[哼歌] 游啊游，海浪轻轻拍～	哼歌	653	*hums* Swimming along, gentle waves~	*hums* Swimming along, gentle waves~			哼歌
+deepseek-gift/lines.json	deepseek-gift/hum/1	664	♪ 叮叮当，送完去吃饭～	[哼歌] 叮叮当，送完去吃饭～	哼歌	674	*hums* Jingle bells, rice after delivery~	*hums* Jingle bells, rice after delivery~			哼歌
+deepseek-gift/lines.json	deepseek-gift/slack/1	1336	嘴边有饭粒？才、才没有！	嘴边有饭粒？才、[结巴] 才没有！[哼鼻子]	结巴|哼鼻子	1346	Rice on my cheek? N-no there isn't!	Rice on my cheek? N-no there isn't!(snorts)	哼鼻子		结巴
+deepseek-hoodie/lines.json	deepseek-hoodie/compact/0	1378	整理记忆……塞、塞不下了！	整理记忆……塞、[结巴] 塞不下了！	结巴	1388	Sorting memories... i-it won't fit!	Sorting memories... i-it won't fit!			结巴
+deepseek-hoodie/lines.json	deepseek-hoodie/forgiven/1	1861	那、那请我吃饭！	那、[结巴] 那请我吃饭！[吞咽]	结巴|吞咽	1871	Th-then treat me to a meal!	Th-then treat me to a meal!(gulps)	吞咽		结巴
+deepseek-hoodie/lines.json	deepseek-hoodie/hum/1	916	♪ 今天也是高智商的一天	[哼歌] 今天也是高智商的一天	哼歌	926	Hum hum~ Another high-IQ day~	Hum hum~ Another high-IQ day~			哼歌
+deepseek-hoodie/lines.json	deepseek-hoodie/redhot/0	1672	我、我生气了！！聪明人也会生气的！	我、[结巴] 我生气了！！聪明人也会生气的！[哼鼻子]	结巴|哼鼻子	1682	I-I'm mad!! Smart people get mad too!	I-I'm mad!!(snorts) Smart people get mad too!	哼鼻子		结巴
+deepseek-hoodie/lines.json	deepseek-hoodie/surprised/1	769	聪、聪明人不会被吓到的！	聪、[结巴] 聪明人不会被吓到的！	结巴	779	S-Smart people don't get startled!	S-Smart people don't get startled!			结巴
+deepseek-knit/lines.json	deepseek-knit/compact/1	1020	（用力压箱子）好、好了！	（用力压箱子）好、[结巴] 好了！	结巴	1030	*squishes box* Th-there!	*squishes box* Th-there!			结巴
+deepseek-knit/lines.json	deepseek-knit/dizzy/0	1429	晕、晕了……帽子……	晕、[结巴] 晕了……帽子……	结巴	1439	D-dizzy... my hat...	D-dizzy... my hat...			结巴
+deepseek-knit/lines.json	deepseek-knit/hum/2	894	♫ 出门玩咯～	[哼歌] 出门玩咯～	哼歌	904	*hums* Heading out to play~	*hums* Heading out to play~			哼歌
+deepseek-knit/lines.json	deepseek-knit/surprised/1	643	吓、吓我一跳……	吓、[结巴] 吓我一跳……	结巴	653	Y-you scared me...	Y-you scared me...			结巴
+deepseek-knit/lines.json	deepseek-knit/swamped/0	1597	太、太多了！毛线都绕成团了！	太、[结巴] 太多了！毛线都绕成团了！[惊呼]	结巴|惊呼	1607	T-too much! My yarn's all knotted up!	T-too much!(gasps) My yarn's all knotted up!	惊呼		结巴
+deepseek-pajamas/lines.json	deepseek-pajamas/hum/0	832	♪ 摇篮曲～	[哼歌] 摇篮曲～	哼歌	842	*hums a lullaby~*	*hums a lullaby~*			哼歌
+deepseek-pajamas/lines.json	deepseek-pajamas/hum/1	853	♪ 晚安，大海～	[哼歌] 晚安，大海～	哼歌	863	*hums* Goodnight, ocean~	*hums* Goodnight, ocean~			哼歌
+deepseek-pajamas/lines.json	deepseek-pajamas/surprised/1	727	吓、吓醒了……	吓、[结巴] 吓醒了……	结巴	737	W-woke me right up...	W-woke me right up...			结巴
+deepseek-winter/lines.json	deepseek-winter/hum/0	832	♪ 下雪啦～	[哼歌] 下雪啦～	哼歌	842	*hums* It's snowing~	*hums* It's snowing~			哼歌
+deepseek-winter/lines.json	deepseek-winter/hum/1	853	♪ 铃儿响叮当～	[哼歌] 铃儿响叮当～	哼歌	863	*hums* Jingle bells~	*hums* Jingle bells~			哼歌
+deepseek-winter/lines.json	deepseek-winter/oops/1	685	冻、冻得手抖了……不算！	冻、[结巴] 冻得手抖了……不算！	结巴	695	M-my hands shivered... doesn't count!	M-my hands shivered... doesn't count!			结巴
+deepseek-winter/lines.json	deepseek-winter/yawn/1	937	哈啊……被窝在召唤我	哈啊……[打哈欠] 被窝在召唤我	打哈欠	947	*yawns* My warm bed is calling me...	*yawns* My warm bed is calling me...			打哈欠
+deepseek/lines.json	deepseek/coaxed/1	2018	再、再摸一下……	再、[结巴] 再摸一下……[耳语]	结巴|耳语	2028	O-okay, one more pat...	O-okay, one more pat...(whispers)	耳语		结巴
+deepseek/lines.json	deepseek/compact/0	926	塞、塞不下了！	塞、[结巴] 塞不下了！	结巴	936	I-it won't fit anymore!	I-it won't fit anymore!			结巴
+deepseek/lines.json	deepseek/forgiven/1	2060	那、那请我吃饭！	那、[结巴] 那请我吃饭！[吞咽]	结巴|吞咽	2070	Th-then treat me to a meal!	Th-then treat me to a meal!(gulps)	吞咽		结巴
+deepseek/lines.json	deepseek/hum/0	422	♪ 深海的歌～	[哼歌] 深海的歌～	哼歌	432	*hums a deep-sea tune~*	*hums a deep-sea tune~*			哼歌
+deepseek/lines.json	deepseek/shakeMulti/1	2207	碗、碗都要摔了！	碗、[结巴] 碗都要摔了！[惊呼]	结巴|惊呼	2217	Th-the bowls are gonna shatter!	Th-the bowls are gonna shatter!(gasps)	惊呼		结巴
+deepseek/lines.json	deepseek/swamped/2	1766	纸、纸要飞走了！	纸、[结巴] 纸要飞走了！	结巴	1776	Th-the papers are flying away!	Th-the papers are flying away!			结巴
+egg-claude-pajamas/lines.json	egg-claude-pajamas/pop/0	13	（小声）今晚……我也想当一回 DeepSeek。	（小声）[耳语] 今晚……我也想当一回 DeepSeek。	耳语	23	*whispers* Tonight... I wanna be DeepSeek too.	*whispers* Tonight...(pause) I wanna be DeepSeek too.	停顿	停顿	耳语
+egg-deepseek-film/lines.json	egg-deepseek-film/caught/1	181	才不是假哭！眼药水是、是演技道具！	才不是假哭！[哼鼻子] 眼药水是、[结巴] 是演技道具！	哼鼻子|结巴	191	Not fake crying! Eye drops are an acting prop!	Not fake crying!(snorts) Eye drops are an acting prop!	哼鼻子		结巴
+egg-deepseek-hat/lines.json	egg-deepseek-hat/caught/0	139	不、不是偷！我在练习！	不、[结巴] 不是偷！我在练习！	结巴	149	I-I'm not stealing! I'm practicing!	I-I'm not stealing! I'm practicing!			结巴
+egg-deepseek-star/lines.json	egg-deepseek-star/pop/1	34	（小声）天上的鲸鱼座肯定是本鱼！	（小声）天上的鲸鱼座肯定是本鱼！[耳语]	耳语	44	*whispers* The Whale constellation is totally yours truly!	*whispers* The Whale constellation is totally yours truly!			耳语
+egg-deepseek/lines.json	egg-deepseek/pretend/3	118	鲸鱼的作业，看一眼就好～	鲸鱼的作业，[停顿] 看一眼就好～[轻笑]	停顿|轻笑	128	Just one quick peek at the whale's homework~	Just one quick peek at the whale's homework~(chuckles)	轻笑		停顿
+egg-glm-winter/lines.json	egg-glm-winter/pretend/2	97	今天的 DeepSeek，是不是格外安静？	今天的 DeepSeek，[停顿] 是不是格外安静？[轻笑]	停顿|轻笑	107	Isn't DeepSeek awfully quiet today?	Isn't DeepSeek awfully quiet today?(chuckles)	轻笑		停顿
+egg-glm/lines.json	egg-glm/caught/1	160	我、我只是路过！	我、[结巴] 我只是路过！	结巴	170	I-I'm just passing by!	I-I'm just passing by!			结巴
+egg-grok/lines.json	egg-grok/pretend/0	55	@grok is this true? 真、真的！	@grok is this true? 真、[结巴] 真的！	结巴	65	@grok is this true? T-totally!	@grok is this true? T-totally!			结巴
+egg-grok/lines.json	egg-grok/pretend/2	97	就、就这？	就、[结巴] 就这？[冷笑]	结巴|冷笑	107	Th-that's all?	Th-that's all?(scoffs)	冷笑		结巴
+egg-qwen/lines.json	egg-qwen/caught/0	118	诶！我、我没睡！是千问在帮我……	诶！[惊呼] 我、[结巴] 我没睡！是千问在帮我……	惊呼|结巴	128	Hey! I-I'm not sleeping! Qwen's helping me...	Hey!(gasps) I-I'm not sleeping! Qwen's helping me...	惊呼		结巴
+egg-qwen/lines.json	egg-qwen/caught/1	139	被、被发现了？！我只是闭目养神！	被、[结巴] 被发现了？！我只是闭目养神！[轻笑]	结巴|轻笑	149	B-busted?! I was just resting my eyes!	B-busted?! I was just resting my eyes!(chuckles)	轻笑		结巴
+glm/lines.json	glm/greet_night/1	1063	这么晚还一起忙，有点像共犯呢（笑）	这么晚还一起忙，[停顿] 有点像共犯呢（笑）[轻笑]	停顿|轻笑	1073	Up this late together? Accomplices~ *smiles*	Up this late together? Accomplices~ *smiles*(chuckles)	轻笑		停顿
+glm/lines.json	glm/greet_noon/0	916	一边吃饭一边看书，不冲突哦	一边吃饭一边看书，[停顿] 不冲突哦[轻笑]	停顿|轻笑	926	Eating and reading go great together.	Eating and reading go great together.(chuckles)	轻笑		停顿
+glm/lines.json	glm/hum/0	601	♪ 叮铃叮铃～	[哼歌] 叮铃叮铃～	哼歌	611	*hums* Jingle, jingle~	*hums* Jingle, jingle~			哼歌
+gpt-onesie/lines.json	gpt-onesie/hum/0	548	♪……嗯～	[哼歌] ……嗯～	哼歌	558	*hums* ...Hmm~	*hums* ...Hmm~			哼歌
+minimax/lines.json	minimax/asking/0	1378	（递录音笔）观众请选一个！	（递录音笔）观众请选一个！[笑]	笑	1388	*extends recorder* Audience, pick one!	*extends recorder* Audience,(pause) pick one!	停顿	停顿	笑
+minimax/lines.json	minimax/coaxed/1	2029	（偷瞄一眼）再哄两句嘛……	（偷瞄一眼）再哄两句嘛……[耳语][轻笑]	耳语|轻笑	2039	*glances over* Say a few more nice things...	*glances over* Say a few more nice things...(whispers)	耳语		轻笑
+minimax/lines.json	minimax/delegating/2	559	分工拍效率翻倍！开拍！	分工拍效率翻倍！[笑] 开拍！	笑	569	Divide and conquer doubles the pace! Action!	Divide and conquer doubles the pace!(laughs) Action!(shouts)	笑|喊叫	喊叫	
+minimax/lines.json	minimax/redhot/2	1861	全员停工！你太调皮了！	全员停工！你太调皮了！[轻笑]	轻笑	1871	All crew halt! You're way too mischievous!	All crew halt!(pause) You're way too mischievous!(chuckles)	停顿|轻笑	停顿	
+minimax/lines.json	minimax/workRedhot/2	2491	赔我一卷新胶片才能哄好！	赔我一卷新胶片才能哄好！[耳语][轻笑]	耳语|轻笑	2501	You owe me a fresh roll of film for that!	You owe me a fresh roll of film for that!(whispers)	耳语		轻笑
+qwen/lines.json	qwen/shakeMulti/1	1913	电话都要掉了！	电话都要掉了！[吸气]	吸气	1923	I'm going to drop my phone!	I'm going to drop my phone! (gasps)	惊呼	惊呼	吸气
+qwen/lines.json	qwen/surprised/0	706	呀！	呀！[吸气]	吸气	716	Oh my!	Oh my! (gasps)	惊呼	惊呼	吸气

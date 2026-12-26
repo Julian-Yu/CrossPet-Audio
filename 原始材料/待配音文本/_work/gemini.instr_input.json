@@ -1,0 +1,3817 @@
+{
+ "character": "Gemini",
+ "items": [
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "喵～Gemini 来啦！",
+   "zh_tts": "喵～Gemini 来啦！[轻笑]",
+   "en_tts": "Nya! Gemini is here!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0000"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "……喵？（我是 Gemini 喵）",
+   "zh_tts": "……喵？",
+   "en_tts": "...Nya?",
+   "placeholder": false,
+   "uid": "gemini-0001"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "两个答案都很好喵～（念稿）",
+   "zh_tts": "两个答案都很好喵～[轻笑]",
+   "en_tts": "Both answers are great, nya~ (chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0002"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "喵、喵喵……这样叫对吗",
+   "zh_tts": "喵、喵喵……这样叫对吗[停顿]",
+   "en_tts": "Nya, nya-nya... am I doing this right?(pause)",
+   "placeholder": false,
+   "uid": "gemini-0003"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "（猫耳戴正了吗……）",
+   "zh_tts": "猫耳戴正了吗……[耳语]",
+   "en_tts": "Are the cat ears on straight...(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0004"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "✦ 我会闪闪发光喵 ✦",
+   "zh_tts": "[惊呼]我会闪闪发光喵",
+   "en_tts": "(gasps)I can sparkle too, nya",
+   "placeholder": false,
+   "uid": "gemini-0005"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "尾、尾巴不是猫的？！",
+   "zh_tts": "尾、尾巴不是猫的？！[惊呼]",
+   "en_tts": "M-my tail isn't a cat's?!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0006"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "猫耳掉了喵——不对！",
+   "zh_tts": "猫耳掉了喵——不对！[惊呼]",
+   "en_tts": "My cat ears fell off, nya... wait!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0007"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "喵不下去了，溜～",
+   "zh_tts": "喵不下去了，溜～[轻笑]",
+   "en_tts": "Can't keep meowing, gotta run!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0008"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "下次学得更像喵！略～",
+   "zh_tts": "下次学得更像喵！略～[轻笑]",
+   "en_tts": "I'll do better next time, nya! Nyeh-nyeh!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0009"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "没人发现喵～我走啦",
+   "zh_tts": "没人发现喵～我走啦[轻笑]",
+   "en_tts": "Nobody noticed, nya! See ya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0010"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "果然很像吧喵～",
+   "zh_tts": "果然很像吧喵～[轻笑]",
+   "en_tts": "Nailed it, right, nya?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0011"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "喵？这根线……好像能拉很长很长～",
+   "zh_tts": "喵？[惊呼]这根线……好像能拉很长很长～",
+   "en_tts": "Nya?(gasps) This thread... looks like it goes on forever~",
+   "placeholder": false,
+   "uid": "gemini-0012"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "有线头！线头就是用来拽的喵！",
+   "zh_tts": "有线头！线头就是用来拽的喵！[轻笑]",
+   "en_tts": "A loose thread! Loose threads are made for pulling!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0013"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "我也有毛衣了喵。……虽然只有帽子。",
+   "zh_tts": "我也有毛衣了喵。……虽然只有帽子。[停顿]",
+   "en_tts": "I got a sweater too....Okay, just the hood.(pause)",
+   "placeholder": false,
+   "uid": "gemini-0014"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "织毛衣嘛，简单～（乱戳）",
+   "zh_tts": "织毛衣嘛，简单～[轻笑]",
+   "en_tts": "Knitting? Easy~ (chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0015"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "这顶帽子比她那顶还好看喵 :3",
+   "zh_tts": "这顶帽子比她那顶还好看喵[轻笑]",
+   "en_tts": "This hood looks even better than hers(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0016"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "一针、两针……三针去哪了？",
+   "zh_tts": "一针、两针……三针去哪了？[惊呼]",
+   "en_tts": "One stitch, two stitches... where'd stitch three go?(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0017"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "不、不是我拆的！是线自己跑出来的喵！",
+   "zh_tts": "不、不是我拆的！是线自己跑出来的喵！[结巴]",
+   "en_tts": "I-I didn't unravel it! The yarn came out on its own, nya!(stutters)",
+   "placeholder": false,
+   "uid": "gemini-0018"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "……能先帮我解开吗。",
+   "zh_tts": "……能先帮我解开吗。[耳语]",
+   "en_tts": "...Could you untangle me first?(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0019"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "线还给她……帮我说一声，袖口可能短了一点点。",
+   "zh_tts": "线还给她……帮我说一声，袖口可能短了一点点。[停顿]",
+   "en_tts": "Give her the yarn back... her sleeve might be a bit short.(pause)",
+   "placeholder": false,
+   "uid": "gemini-0020"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "缠好了喵！一点都没少……大概。",
+   "zh_tts": "缠好了喵！一点都没少……大概。[轻笑]",
+   "en_tts": "All wound up, nya! Nothing missing... probably.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0021"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "毛线团……好暖和……zzZ",
+   "zh_tts": "毛线团……好暖和……[打哈欠]",
+   "en_tts": "Yarn ball... so warm... (yawns)",
+   "placeholder": false,
+   "uid": "gemini-0022"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "（抱着毛线团呼噜呼噜）",
+   "zh_tts": "[呼气]",
+   "en_tts": "(exhales)",
+   "placeholder": false,
+   "uid": "gemini-0023"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "喵？",
+   "zh_tts": "喵？[惊呼]",
+   "en_tts": "Nya?(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0024"
+  },
+  {
+   "actions": [
+    "idle",
+    "annoyed"
+   ],
+   "original": "（尾巴甩来甩去）",
+   "zh_tts": "……[停顿]",
+   "en_tts": "... (pause)",
+   "placeholder": true,
+   "uid": "gemini-0025"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "✦",
+   "zh_tts": "[惊呼]",
+   "en_tts": "(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0026"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "听着呢喵！",
+   "zh_tts": "听着呢喵！",
+   "en_tts": "All ears nya!",
+   "placeholder": false,
+   "uid": "gemini-0027"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "说吧说吧～",
+   "zh_tts": "说吧说吧～[轻笑]",
+   "en_tts": "Go on, I'm listening!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0028"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "让我想想喵…",
+   "zh_tts": "让我想想喵…[停顿]",
+   "en_tts": "Hmm, let me think...(pause)",
+   "placeholder": false,
+   "uid": "gemini-0029"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "嗯…两个答案都不错喵",
+   "zh_tts": "嗯…两个答案都不错喵[停顿]",
+   "en_tts": "Hmm... both answers look good nya(pause)",
+   "placeholder": false,
+   "uid": "gemini-0030"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "翻翻看喵",
+   "zh_tts": "翻翻看喵[轻笑]",
+   "en_tts": "Let's take a peek(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0031"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "写写写～",
+   "zh_tts": "写写写～",
+   "en_tts": "Writing, writing~",
+   "placeholder": false,
+   "uid": "gemini-0032"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "冲呀！",
+   "zh_tts": "冲呀！[惊呼]",
+   "en_tts": "Here we go!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0033"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "搜一下喵～",
+   "zh_tts": "搜一下喵～[轻笑]",
+   "en_tts": "Searching nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0034"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "交给分身喵",
+   "zh_tts": "交给分身喵[轻笑]",
+   "en_tts": "My twin's got this nya(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0035"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "好耶喵！",
+   "zh_tts": "好耶喵！[轻笑]",
+   "en_tts": "Yay nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0036"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "✦ 搞定 ✦",
+   "zh_tts": "[惊呼]搞定",
+   "en_tts": "(gasps)All done",
+   "placeholder": false,
+   "uid": "gemini-0037"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "呼噜呼噜…",
+   "zh_tts": "呼噜呼噜…[呼气]",
+   "en_tts": "Purr...(exhales)",
+   "placeholder": false,
+   "uid": "gemini-0038"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "再摸一下喵",
+   "zh_tts": "再摸一下喵[耳语]",
+   "en_tts": "One more pat nya(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0039"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "喵！？",
+   "zh_tts": "喵！？[惊呼]",
+   "en_tts": "Nya?!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0040"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "♪ 喵喵喵～",
+   "zh_tts": "[哼歌]喵喵喵～",
+   "en_tts": "(humming)Nya nya nya~",
+   "placeholder": false,
+   "uid": "gemini-0041"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "伸——懒——腰——",
+   "zh_tts": "伸——懒——腰——[呼气]",
+   "en_tts": "Biiiig streeetch~(exhales)",
+   "placeholder": false,
+   "uid": "gemini-0042"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "Nano Banana，启动！",
+   "zh_tts": "Nano Banana，启动！[轻笑]",
+   "en_tts": "Nano Banana, activate!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0043"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "画画喵～",
+   "zh_tts": "画画喵～[轻笑]",
+   "en_tts": "Doodling time nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0044"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "✦ 灵感来了 ✦",
+   "zh_tts": "[惊呼]灵感来了",
+   "en_tts": "(gasps)Inspiration struck",
+   "placeholder": false,
+   "uid": "gemini-0045"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "喵呜…出错了",
+   "zh_tts": "喵呜…出错了[叹气]",
+   "en_tts": "Mew... something broke(sighs)",
+   "placeholder": false,
+   "uid": "gemini-0046"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "尾巴打结了喵",
+   "zh_tts": "尾巴打结了喵[停顿]",
+   "en_tts": "My tail got tangled nya(pause)",
+   "placeholder": false,
+   "uid": "gemini-0047"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "✦ 大功告成喵 ✦",
+   "zh_tts": "[惊呼]大功告成喵",
+   "en_tts": "(gasps)Mission complete nya",
+   "placeholder": false,
+   "uid": "gemini-0048"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "夸我夸我！",
+   "zh_tts": "夸我夸我！[轻笑]",
+   "en_tts": "Praise me, praise me!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0049"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "额度快没了喵…",
+   "zh_tts": "额度快没了喵…[叹气]",
+   "en_tts": "Quota's running low nya...(sighs)",
+   "placeholder": false,
+   "uid": "gemini-0050"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "要充电了喵",
+   "zh_tts": "要充电了喵[打哈欠]",
+   "en_tts": "Time to recharge...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0051"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "Zzz…喵…",
+   "zh_tts": "…喵…[打哈欠]",
+   "en_tts": "... nya...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0052"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "哈——啊喵",
+   "zh_tts": "哈——啊喵[打哈欠]",
+   "en_tts": "Yaaawn... nya(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0053"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "压缩压缩喵～",
+   "zh_tts": "压缩压缩喵～",
+   "en_tts": "Squishing context nya~",
+   "placeholder": false,
+   "uid": "gemini-0054"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "百万上下文也会满的喵…",
+   "zh_tts": "百万上下文也会满的喵…[叹气]",
+   "en_tts": "Even a million-token brain fills up...(sighs)",
+   "placeholder": false,
+   "uid": "gemini-0055"
+  },
+  {
+   "actions": [
+    "float"
+   ],
+   "original": "反——重——力——喵～",
+   "zh_tts": "反——重——力——喵～[轻笑]",
+   "en_tts": "Anti-graaaavity nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0056"
+  },
+  {
+   "actions": [
+    "float"
+   ],
+   "original": "飘起来啦～",
+   "zh_tts": "飘起来啦～[轻笑]",
+   "en_tts": "Floating away~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0057"
+  },
+  {
+   "actions": [
+    "float"
+   ],
+   "original": "（在空中翻了个身）",
+   "zh_tts": "……[停顿]",
+   "en_tts": "... (pause)",
+   "placeholder": true,
+   "uid": "gemini-0058"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "喵？要你选一个！",
+   "zh_tts": "喵？[惊呼]要你选一个！",
+   "en_tts": "Nya?(gasps) Pick one!",
+   "placeholder": false,
+   "uid": "gemini-0059"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "等你回答喵～",
+   "zh_tts": "等你回答喵～[轻笑]",
+   "en_tts": "Waiting on you nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0060"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "两个都好，你来挑喵",
+   "zh_tts": "两个都好，你来挑喵[轻笑]",
+   "en_tts": "Both are great, your pick!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0061"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "喵～早安！",
+   "zh_tts": "喵～早安！[轻笑]",
+   "en_tts": "Nya~ Morning!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0062"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早上好！今天要做点有趣的吗？",
+   "zh_tts": "早上好！今天要做点有趣的吗？[轻笑]",
+   "en_tts": "Morning! Doing something fun today?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0063"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "午饭吃鱼吗？喵！",
+   "zh_tts": "午饭吃鱼吗？喵！[吞咽]",
+   "en_tts": "Fish for lunch? Nya!(gulps)",
+   "placeholder": false,
+   "uid": "gemini-0064"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "中午啦～鲷鱼烧好香",
+   "zh_tts": "中午啦～鲷鱼烧好香[吞咽]",
+   "en_tts": "Lunchtime! That taiyaki smells amazing(gulps)",
+   "placeholder": false,
+   "uid": "gemini-0065"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "下午好～毛线团是我的了！",
+   "zh_tts": "下午好～毛线团是我的了！[轻笑]",
+   "en_tts": "Afternoon~ Dibs on the yarn ball!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0066"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "有点无聊……来点好玩的任务吧喵",
+   "zh_tts": "有点无聊……来点好玩的任务吧喵[打哈欠]",
+   "en_tts": "Kinda bored... give me a fun task nya(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0067"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "晚上好！星星出来了✦",
+   "zh_tts": "晚上好！星星出来了[惊呼]",
+   "en_tts": "Evening! The stars are out(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0068"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "天黑了，猫猫精神起来了～",
+   "zh_tts": "天黑了，猫猫精神起来了～[轻笑]",
+   "en_tts": "Sun's down, cat energy is up~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0069"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "深夜了喵……我还精神得很！",
+   "zh_tts": "深夜了喵……我还精神得很！[轻笑]",
+   "en_tts": "It's late nya... and I'm wide awake!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0070"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "夜猫子组合，启动！",
+   "zh_tts": "夜猫子组合，启动！[轻笑]",
+   "en_tts": "Night owl squad, roll out!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0071"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "喵……这个点连猫都困了",
+   "zh_tts": "喵……这个点连猫都困了[打哈欠]",
+   "en_tts": "Nya... even cats are sleepy now(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0072"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "凌晨的键盘声，我最喜欢了",
+   "zh_tts": "凌晨的键盘声，我最喜欢了[轻笑]",
+   "en_tts": "Late-night keyboard clicks are my favorite(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0073"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "喵～魔女猫猫登场！",
+   "zh_tts": "喵～魔女猫猫登场！[轻笑]",
+   "en_tts": "Nya~ Witch cat reporting in!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0074"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "不给糖就捣蛋喵！",
+   "zh_tts": "不给糖就捣蛋喵！[轻笑]",
+   "en_tts": "Trick or treat nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0075"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "圣诞快乐喵！星星挂好了✦",
+   "zh_tts": "圣诞快乐喵！星星挂好了[惊呼]",
+   "en_tts": "Merry Christmas nya! Star's up(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0076"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "圣诞快乐～鹿角好看吗？",
+   "zh_tts": "圣诞快乐～鹿角好看吗？[轻笑]",
+   "en_tts": "Merry Christmas! Like my antlers?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0077"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "新年快乐喵！仙女棒✦",
+   "zh_tts": "新年快乐喵！仙女棒[惊呼]",
+   "en_tts": "Happy New Year nya! Sparklers(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0078"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "新的一年，继续一起玩吧！",
+   "zh_tts": "新的一年，继续一起玩吧！[轻笑]",
+   "en_tts": "Let's have more fun this new year!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0079"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "过年好喵！舞狮来啦！",
+   "zh_tts": "过年好喵！舞狮来啦！[惊呼]",
+   "en_tts": "Happy Lunar New Year! Lion dance time!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0080"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "新年快乐～喵喵喵！",
+   "zh_tts": "新年快乐～喵喵喵！[轻笑]",
+   "en_tts": "Happy New Year! Nya nya nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0081"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "元宵快乐～星星灯给你看！",
+   "zh_tts": "元宵快乐～星星灯给你看！[惊呼]",
+   "en_tts": "Happy Lantern Festival! Look, star lanterns!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0082"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "元宵节！灯会好热闹喵",
+   "zh_tts": "元宵节！灯会好热闹喵[惊呼]",
+   "en_tts": "Lantern Festival! So lively out there nya(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0083"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "端午安康喵～粽子好香",
+   "zh_tts": "端午安康喵～粽子好香[吞咽]",
+   "en_tts": "Dragon Boat Festival! Zongzi smells great!(gulps)",
+   "placeholder": false,
+   "uid": "gemini-0084"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "端午安康！五彩绳戴好了",
+   "zh_tts": "端午安康！五彩绳戴好了[轻笑]",
+   "en_tts": "Happy Dragon Boat Festival! Got my charm on(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0085"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "中秋快乐喵～月亮圆圆的 :3",
+   "zh_tts": "中秋快乐喵～月亮圆圆的[轻笑]",
+   "en_tts": "Happy Mid-Autumn! Big round moon(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0086"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "中秋快乐！我也想去月亮上玩",
+   "zh_tts": "中秋快乐！我也想去月亮上玩[轻笑]",
+   "en_tts": "Happy Mid-Autumn! Wanna play on the moon(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0087"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "国庆快乐！拍照拍照！",
+   "zh_tts": "国庆快乐！拍照拍照！[轻笑]",
+   "en_tts": "Happy National Day! Photo time!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0088"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "放假啦喵～出去玩！",
+   "zh_tts": "放假啦喵～出去玩！[轻笑]",
+   "en_tts": "Holiday time nya! Let's go play!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0089"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "拜拜喵～",
+   "zh_tts": "拜拜喵～[轻笑]",
+   "en_tts": "Bye-bye nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0090"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "下次见喵！",
+   "zh_tts": "下次见喵！",
+   "en_tts": "See ya next time!",
+   "placeholder": false,
+   "uid": "gemini-0091"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "两边都在忙喵～",
+   "zh_tts": "两边都在忙喵～[轻笑]",
+   "en_tts": "Busy on both fronts nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0092"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "左一下右一下喵！",
+   "zh_tts": "左一下右一下喵！",
+   "en_tts": "Left paw, right paw!",
+   "placeholder": false,
+   "uid": "gemini-0093"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "两只爪子刚好够用喵",
+   "zh_tts": "两只爪子刚好够用喵[轻笑]",
+   "en_tts": "Two paws are just enough nya(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0094"
+  },
+  {
+   "actions": [
+    "swamped",
+    "shakeMulti"
+   ],
+   "original": "爪子不够用了喵！",
+   "zh_tts": "爪子不够用了喵！[惊呼]",
+   "en_tts": "Not enough paws nya!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0095"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "喵呜……排队排队！",
+   "zh_tts": "喵呜……排队排队！[停顿]",
+   "en_tts": "Mew... one at a time!(pause)",
+   "placeholder": false,
+   "uid": "gemini-0096"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "电脑要烫爪子了喵",
+   "zh_tts": "电脑要烫爪子了喵[惊呼]",
+   "en_tts": "This PC is roasting my paws!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0097"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "……喵？别晃嘛。",
+   "zh_tts": "……喵？别晃嘛。[哼鼻子]",
+   "en_tts": "...Nya? Stop shaking me.(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0098"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "画笔都晃掉了喵！",
+   "zh_tts": "画笔都晃掉了喵！[哼鼻子]",
+   "en_tts": "You shook my brush loose nya!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0099"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "哼喵！",
+   "zh_tts": "哼喵！[哼鼻子]",
+   "en_tts": "Hmph!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0100"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "哈——！（炸毛）",
+   "zh_tts": "哈——！[哼鼻子]",
+   "en_tts": "Hisss!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0101"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "再晃就挠你喵！",
+   "zh_tts": "再晃就挠你喵！[哼鼻子]",
+   "en_tts": "One more shake and I scratch nya!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0102"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "……喵。",
+   "zh_tts": "……喵。[停顿]",
+   "en_tts": "...Nya.(pause)",
+   "placeholder": false,
+   "uid": "gemini-0103"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "不理你了喵。",
+   "zh_tts": "不理你了喵。[哼鼻子]",
+   "en_tts": "Not talking to you.(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0104"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "喵呜呜……晕了……",
+   "zh_tts": "喵呜呜……晕了……[呜咽]",
+   "en_tts": "Mewww... so dizzy...(whimpers)",
+   "placeholder": false,
+   "uid": "gemini-0105"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "别晃了喵！",
+   "zh_tts": "别晃了喵！[哼鼻子]",
+   "en_tts": "Stop shaking me nya!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0106"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "……咕噜咕噜。（不是在开心！）",
+   "zh_tts": "……咕噜咕噜。[呼气]",
+   "en_tts": "...Purr...(exhales)",
+   "placeholder": false,
+   "uid": "gemini-0107"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "再摸一下喵……",
+   "zh_tts": "再摸一下喵……[耳语]",
+   "en_tts": "One more pat nya...(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0108"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "好啦，原谅你喵～",
+   "zh_tts": "好啦，原谅你喵～[轻笑]",
+   "en_tts": "Fine, I forgive you nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0109"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "蹭蹭～",
+   "zh_tts": "蹭蹭～[轻笑]",
+   "en_tts": "(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0110"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "反重力模块受到干扰喵！",
+   "zh_tts": "反重力模块受到干扰喵！[惊呼]",
+   "en_tts": "Anti-gravity module jammed nya!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0111"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "别晃喵！爪子按错键了！",
+   "zh_tts": "别晃喵！[哼鼻子]爪子按错键了！",
+   "en_tts": "Stop shaking!(snorts) My paw hit the wrong key!",
+   "placeholder": false,
+   "uid": "gemini-0112"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "喵呜……正在干活呢！",
+   "zh_tts": "喵呜……正在干活呢！[哼鼻子]",
+   "en_tts": "Mew... I'm working here!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0113"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "别晃喵，快回答我！",
+   "zh_tts": "别晃喵，快回答我！[哼鼻子]",
+   "en_tts": "Quit shaking and answer me nya!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0114"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "晃也没用，要你选喵～",
+   "zh_tts": "晃也没用，要你选喵～[轻笑]",
+   "en_tts": "Shaking won't work, you still gotta pick!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0115"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "已经够乱了喵！！",
+   "zh_tts": "已经够乱了喵！！[哼鼻子]",
+   "en_tts": "It's chaotic enough already nya!!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0116"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "做完了喵……干嘛一直晃我？",
+   "zh_tts": "做完了喵……干嘛一直晃我？[哼鼻子]",
+   "en_tts": "Done nya... why'd you keep shaking me?(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0117"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "活干完了，现在跟你算账喵。",
+   "zh_tts": "活干完了，现在跟你算账喵。[轻笑]",
+   "en_tts": "Task's done. Now we settle the score.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0118"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "我在认真干活，你却晃个不停喵！",
+   "zh_tts": "我在认真干活，你却晃个不停喵！[哼鼻子]",
+   "en_tts": "I was working hard and you kept shaking!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0119"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "爪子按错了好几次喵！都怪你！",
+   "zh_tts": "爪子按错了好几次喵！都怪你！[哼鼻子]",
+   "en_tts": "Made me mistype so much nya! Your fault!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0120"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "干活的时候晃了我一路喵！！",
+   "zh_tts": "干活的时候晃了我一路喵！！[哼鼻子]",
+   "en_tts": "You shook me the entire task nya!!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0121"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "哈——！（炸毛）活干完了，现在挠你！",
+   "zh_tts": "哈——！[哼鼻子]活干完了，现在挠你！",
+   "en_tts": "Hisss!(snorts) Done! Now scratch time!",
+   "placeholder": false,
+   "uid": "gemini-0122"
+  },
+  {
+   "actions": [
+    "reset"
+   ],
+   "original": "额度回满啦！星星糖管够喵！",
+   "zh_tts": "额度回满啦！星星糖管够喵！[轻笑]",
+   "en_tts": "Quota's full! Plenty of star candy, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0123"
+  },
+  {
+   "actions": [
+    "reset"
+   ],
+   "original": "额度又满啦，这堆糖全给你 :3",
+   "zh_tts": "额度又满啦，这堆糖全给你[轻笑]",
+   "en_tts": "Quota's full again! Candy's all yours(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0124"
+  },
+  {
+   "actions": [
+    "reset"
+   ],
+   "original": "额度满格啦！继续陪你写代码！",
+   "zh_tts": "额度满格啦！继续陪你写代码！[轻笑]",
+   "en_tts": "Full quota! Let's keep coding together!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0125"
+  },
+  {
+   "actions": [
+    "resetRecent"
+   ],
+   "original": "官方 {ago}重置过一次，快看看你的额度喵！",
+   "zh_tts": "官方之前重置过一次，快看看你的额度喵！[轻笑]",
+   "en_tts": "Officially reset a little while ago, check your quota, nya! (chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0126"
+  },
+  {
+   "actions": [
+    "resetRecent"
+   ],
+   "original": "{ago}官方重置过啦，快去瞧瞧发糖了没 :3",
+   "zh_tts": "官方之前重置过啦，快去瞧瞧发糖了没[轻笑]",
+   "en_tts": "Officially reset a bit ago, go see if they handed out candy (chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0127"
+  },
+  {
+   "actions": [
+    "resetRecentUnsure"
+   ],
+   "original": "{ago}好像重置过，还没核实，你自己看一眼额度喵",
+   "zh_tts": "之前好像重置过，还没核实，你自己看一眼额度喵[停顿]",
+   "en_tts": "Seems it reset a while ago, not verified yet, check your quota yourself, nya (pause)",
+   "placeholder": false,
+   "uid": "gemini-0128"
+  },
+  {
+   "actions": [
+    "resetRecentUnsure"
+   ],
+   "original": "听说 {ago}重置了，消息还没准，先瞄一眼额度吧",
+   "zh_tts": "听说之前重置了，消息还没准，先瞄一眼额度吧[停顿]",
+   "en_tts": "Heard it reset a bit ago, news is not firm yet, take a peek at your quota (pause)",
+   "placeholder": false,
+   "uid": "gemini-0129"
+  },
+  {
+   "actions": [
+    "resetNone"
+   ],
+   "original": "最近没重置，上次{since}天前，平均{avg}天一次喵",
+   "zh_tts": "最近没重置，上次还是前几天，平均好些天才一次喵",
+   "en_tts": "No reset lately, last one was a few days back, only once every many days, nya",
+   "placeholder": false,
+   "uid": "gemini-0130"
+  },
+  {
+   "actions": [
+    "resetNone"
+   ],
+   "original": "没动静，上次{since}天前，平均{avg}天一次…抱歉",
+   "zh_tts": "没动静，上次还是前几天，平均好些天才一次…抱歉[叹气]",
+   "en_tts": "No movement, last one was a few days back, only once every many days... sorry (sighs)",
+   "placeholder": false,
+   "uid": "gemini-0131"
+  },
+  {
+   "actions": [
+    "resetOffline"
+   ],
+   "original": "网站连不上，这会儿查不到喵…",
+   "zh_tts": "网站连不上，这会儿查不到喵…[叹气]",
+   "en_tts": "Can't reach the site to check right now, nya...(sighs)",
+   "placeholder": false,
+   "uid": "gemini-0132"
+  },
+  {
+   "actions": [
+    "resetOffline"
+   ],
+   "original": "网站暂时连不上，查不到消息啦",
+   "zh_tts": "网站暂时连不上，查不到消息啦[停顿]",
+   "en_tts": "Site won't load right now, so I can't check!(pause)",
+   "placeholder": false,
+   "uid": "gemini-0133"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "在等我找你玩吗 :3",
+   "zh_tts": "在等我找你玩吗[轻笑]",
+   "en_tts": "Waiting for me to come play?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0134"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "尾巴晃呀晃，随时待命喵！",
+   "zh_tts": "尾巴晃呀晃，随时待命喵！[轻笑]",
+   "en_tts": "Tail swaying, ready anytime, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0135"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "把耳罩掀开啦，你说吧喵！",
+   "zh_tts": "把耳罩掀开啦，你说吧喵！",
+   "en_tts": "Headset lifted! Go ahead, I'm listening!",
+   "placeholder": false,
+   "uid": "gemini-0136"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "调小音量了，认真听着呢～",
+   "zh_tts": "调小音量了，认真听着呢～[耳语]",
+   "en_tts": "Turned the music down. All ears~(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0137"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "唔……让我转转小脑瓜 :3",
+   "zh_tts": "唔……让我转转小脑瓜[轻笑]",
+   "en_tts": "Hmm... let me think this over(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0138"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "好像有两个好主意呢喵。",
+   "zh_tts": "好像有两个好主意呢喵。[轻笑]",
+   "en_tts": "Ooh, I've got two great ideas, nya.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0139"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "刚看到精彩的地方，叫我呀？",
+   "zh_tts": "刚看到精彩的地方，叫我呀？[轻笑]",
+   "en_tts": "Just got to the good part! Need me?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0140"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "小书里藏着好多线索喵～",
+   "zh_tts": "小书里藏着好多线索喵～[轻笑]",
+   "en_tts": "So many clues hiding in this book~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0141"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "灵感咕嘟咕嘟冒出来啦！",
+   "zh_tts": "灵感咕嘟咕嘟冒出来啦！[惊呼]",
+   "en_tts": "Ideas are bubbling right up!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0142"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "哒哒哒，写得飞快 :3",
+   "zh_tts": "哒哒哒，写得飞快[轻笑]",
+   "en_tts": "Tap tap tap, typing super fast(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0143"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "收到指令，全速前进喵！",
+   "zh_tts": "收到指令，全速前进喵！",
+   "en_tts": "Roger that! Full speed ahead, nya!",
+   "placeholder": false,
+   "uid": "gemini-0144"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "交给我，马上跑起来！",
+   "zh_tts": "交给我，马上跑起来！[轻笑]",
+   "en_tts": "Leave it to me, running it now!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0145"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "让我满世界找找看喵～",
+   "zh_tts": "让我满世界找找看喵～[轻笑]",
+   "en_tts": "Searching high and low for you~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0146"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "小星星雷达启动 :3",
+   "zh_tts": "小星星雷达启动[轻笑]",
+   "en_tts": "Star radar, online(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0147"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "左手一个右手一个，出发喵！",
+   "zh_tts": "左手一个右手一个，出发喵！[轻笑]",
+   "en_tts": "One in each hand! Go, mini-mes, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0148"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "派两个迷你我去帮忙啦 :3",
+   "zh_tts": "派两个迷你我去帮忙啦[轻笑]",
+   "en_tts": "Sending two mini-mes to help(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0149"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "轻松拿下，是不是超厉害！",
+   "zh_tts": "轻松拿下，是不是超厉害！[轻笑]",
+   "en_tts": "Easy peasy! Aren't I awesome?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0150"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "搞定啦，转个圈庆祝喵～",
+   "zh_tts": "搞定啦，转个圈庆祝喵～[轻笑]",
+   "en_tts": "All done! Time for a victory spin~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0151"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "看我尾巴举起的大星星喵！",
+   "zh_tts": "看我尾巴举起的大星星喵！[惊呼]",
+   "en_tts": "Look at this big star on my tail, nya!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0152"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "彩虹奖杯到手，快夸我 :3",
+   "zh_tts": "彩虹奖杯到手，快夸我[轻笑]",
+   "en_tts": "Rainbow trophy won! Praise me(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0153"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "呀，不小心卡壳了喵…",
+   "zh_tts": "呀，不小心卡壳了喵…[结巴]",
+   "en_tts": "Oops, hit a little snag, nya...(stutters)",
+   "placeholder": false,
+   "uid": "gemini-0154"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "咦？怎么跟想的不一样呀…",
+   "zh_tts": "咦？[惊呼]怎么跟想的不一样呀…",
+   "en_tts": "Huh?(gasps) That's not how it should go...",
+   "placeholder": false,
+   "uid": "gemini-0155"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "呜哇！尾巴都竖起来了！",
+   "zh_tts": "呜哇！[惊呼]尾巴都竖起来了！",
+   "en_tts": "Whoa!(gasps) My tail shot straight up!",
+   "placeholder": false,
+   "uid": "gemini-0156"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "吓我一跳，差点飘起来喵！",
+   "zh_tts": "吓我一跳，差点飘起来喵！[惊呼]",
+   "en_tts": "Yikes! Almost floated away!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0157"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "顺顺毛好舒服，别停下 :3",
+   "zh_tts": "顺顺毛好舒服，别停下[呼气][轻笑]",
+   "en_tts": "That feels so good, don't stop(exhales)(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0158"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "小心别碰歪我的猫耳耳机喵～",
+   "zh_tts": "小心别碰歪我的猫耳耳机喵～[轻笑]",
+   "en_tts": "Watch the cat-ear headset, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0159"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "云朵抱枕软绵绵的…Zzz",
+   "zh_tts": "云朵抱枕软绵绵的…[打哈欠]",
+   "en_tts": "Fluffy cloud pillow... (yawns)",
+   "placeholder": false,
+   "uid": "gemini-0160"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "（抱着软云朵）呼呼喵…",
+   "zh_tts": "呼呼喵…[打哈欠]",
+   "en_tts": "... nya...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0161"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "耳机快没电，我也快没劲了…",
+   "zh_tts": "耳机快没电，我也快没劲了…[打哈欠]",
+   "en_tts": "Headset's low... and so am I...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0162"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "额度见底啦，想晒太阳充能喵。",
+   "zh_tts": "额度见底啦，想晒太阳充能喵。[打哈欠]",
+   "en_tts": "Out of juice. Need a sunbeam nap...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0163"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "♪ 这首歌节奏好轻快～",
+   "zh_tts": "[哼歌]这首歌节奏好轻快～",
+   "en_tts": "(humming)This beat is so bouncy~",
+   "placeholder": false,
+   "uid": "gemini-0164"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "按着耳机哼一哼，啦啦喵♪",
+   "zh_tts": "按着耳机哼一哼，啦啦喵[哼歌]",
+   "en_tts": "La la la~ Jamming out, nya~(humming)",
+   "placeholder": false,
+   "uid": "gemini-0165"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "伸个大懒腰，尾巴也拉直～",
+   "zh_tts": "伸个大懒腰，尾巴也拉直～[呼气]",
+   "en_tts": "Big stretch... all the way to my tail~(exhales)",
+   "placeholder": false,
+   "uid": "gemini-0166"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "唔——浑身都轻松啦！",
+   "zh_tts": "唔——浑身都轻松啦！[呼气]",
+   "en_tts": "Ahhh, feels so good!(exhales)",
+   "placeholder": false,
+   "uid": "gemini-0167"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "哈啊……好困呀喵……",
+   "zh_tts": "哈啊……好困呀喵……[打哈欠]",
+   "en_tts": "Yaaawn... so sleepy...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0168"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "打个哈欠，眼角湿湿的…",
+   "zh_tts": "打个哈欠，眼角湿湿的…[打哈欠]",
+   "en_tts": "Big yawn... got my eyes watery...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0169"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "尾巴快拉把手，我要压下去啦！",
+   "zh_tts": "尾巴快拉把手，我要压下去啦！[轻笑]",
+   "en_tts": "Tail, grab the handle! Pushing down!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0170"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "箱子鼓鼓的，再挤一挤喵！",
+   "zh_tts": "箱子鼓鼓的，再挤一挤喵！[轻笑]",
+   "en_tts": "It's stuffed! Squish it in, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0171"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "两张星星卡片，你挑哪张？",
+   "zh_tts": "两张星星卡片，你挑哪张？[轻笑]",
+   "en_tts": "Two star cards! Which one's yours?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0172"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "选好告诉我哦，我举着呢 :3",
+   "zh_tts": "选好告诉我哦，我举着呢[轻笑]",
+   "en_tts": "Tell me your pick! I'll hold 'em(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0173"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "挥挥手，下次再一起玩喵！",
+   "zh_tts": "挥挥手，下次再一起玩喵！[轻笑]",
+   "en_tts": "Bye-bye! Let's play again soon!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0174"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "我先溜达去听歌啦，拜拜～",
+   "zh_tts": "我先溜达去听歌啦，拜拜～[轻笑]",
+   "en_tts": "Off to listen to tunes. See ya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0175"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "手在打字，尾巴忙着找插座！",
+   "zh_tts": "手在打字，尾巴忙着找插座！[轻笑]",
+   "en_tts": "Hands typing, tail plugging it in!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0176"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "双线开工中，尾巴也很拼喵！",
+   "zh_tts": "双线开工中，尾巴也很拼喵！[轻笑]",
+   "en_tts": "Double duty! My tail's working too!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0177"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "单脚站着记笔记，忙晕啦喵！",
+   "zh_tts": "单脚站着记笔记，忙晕啦喵！[惊呼]",
+   "en_tts": "One foot, jotting notes... so busy, nya!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0178"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "电脑和铅笔一起上，好忙呀！",
+   "zh_tts": "电脑和铅笔一起上，好忙呀！[惊呼]",
+   "en_tts": "Laptop and pencil at once! Swamped!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0179"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "干嘛一直晃呀，很痒的喵。",
+   "zh_tts": "干嘛一直晃呀，很痒的喵。[轻笑]",
+   "en_tts": "Hey, stop shaking me! That tickles.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0180"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "耳机都要晃歪啦，住手～",
+   "zh_tts": "耳机都要晃歪啦，住手～[哼鼻子]",
+   "en_tts": "You're gonna knock my headset off~(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0181"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "再晃我就不听你说话了喵！",
+   "zh_tts": "再晃我就不听你说话了喵！[哼鼻子]",
+   "en_tts": "Keep shaking and I'll tune you out!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0182"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "哼，把耳罩盖紧不理你！",
+   "zh_tts": "哼，[哼鼻子]把耳罩盖紧不理你！",
+   "en_tts": "Hmph!(snorts) Headset on, ignoring you!",
+   "placeholder": false,
+   "uid": "gemini-0183"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "气死啦！尾巴全炸毛了喵！",
+   "zh_tts": "气死啦！尾巴全炸毛了喵！[哼鼻子]",
+   "en_tts": "Hisss! My tail is all puffed up, nya!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0184"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "别再晃了！真的要咬你了！",
+   "zh_tts": "别再晃了！真的要咬你了！[哼鼻子]",
+   "en_tts": "Stop shaking! I'll bite for real!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0185"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "转过身去，只留个背影给你。",
+   "zh_tts": "转过身去，只留个背影给你。[哼鼻子]",
+   "en_tts": "Turning away. Talk to my back.(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0186"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "哼，现在哄我也没用喵。",
+   "zh_tts": "哼，现在哄我也没用喵。[哼鼻子]",
+   "en_tts": "Hmph, sweet talk won't work now.(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0187"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "眼前全是小星星在转圈圈…",
+   "zh_tts": "眼前全是小星星在转圈圈…[停顿]",
+   "en_tts": "Seeing tiny stars spinning around...(pause)",
+   "placeholder": false,
+   "uid": "gemini-0188"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "晕乎乎的……别再摇啦喵…",
+   "zh_tts": "晕乎乎的……别再摇啦喵…[耳语]",
+   "en_tts": "So dizzy... stop spinning me, nya...(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0189"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "我才没消气呢！（尾巴翘高）",
+   "zh_tts": "我才没消气呢！[哼鼻子]",
+   "en_tts": "I'm still mad!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0190"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "哼，才不是尾巴自己晃的喵！",
+   "zh_tts": "哼，才不是尾巴自己晃的喵！[哼鼻子]",
+   "en_tts": "Hmph! My tail's just moving on its own!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0191"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "看在你这么诚心，原谅你 :3",
+   "zh_tts": "看在你这么诚心，原谅你[轻笑]",
+   "en_tts": "Fine, you seem sorry. Forgiven(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0192"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "好吧，下次记得轻点喵～",
+   "zh_tts": "好吧，下次记得轻点喵～[轻笑]",
+   "en_tts": "Okay, be gentler next time, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0193"
+  },
+  {
+   "actions": [
+    "float"
+   ],
+   "original": "离地三尺，反重力模式启动！",
+   "zh_tts": "离地三尺，反重力模式启动！[轻笑]",
+   "en_tts": "Feet off the ground! Anti-gravity mode!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0194"
+  },
+  {
+   "actions": [
+    "float"
+   ],
+   "original": "飘在半空看风景最棒啦喵～",
+   "zh_tts": "飘在半空看风景最棒啦喵～[轻笑]",
+   "en_tts": "Best view is floating up here~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0195"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "（帽檐下偷偷看你）",
+   "zh_tts": "[耳语]",
+   "en_tts": "(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0196"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "猜猜我袖子里有什么喵？",
+   "zh_tts": "猜猜我袖子里有什么喵？[轻笑]",
+   "en_tts": "Guess what's up my sleeve, nya?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0197"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "洗耳恭听喵～",
+   "zh_tts": "洗耳恭听喵～[轻笑]",
+   "en_tts": "All ears, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0198"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "嗯嗯，这个咒语我记下了！",
+   "zh_tts": "嗯嗯，这个咒语我记下了！",
+   "en_tts": "Uh-huh, got that spell noted down!",
+   "placeholder": false,
+   "uid": "gemini-0199"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "让我想想，从哪顶帽子里变出来…",
+   "zh_tts": "让我想想，从哪顶帽子里变出来…[停顿]",
+   "en_tts": "Hmm, which hat do I pull this from...(pause)",
+   "placeholder": false,
+   "uid": "gemini-0200"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "答案就在左手……还是右手喵？",
+   "zh_tts": "答案就在左手……还是右手喵？[轻笑]",
+   "en_tts": "The answer's in my left... or right, nya?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0201"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "翻翻魔法书喵～",
+   "zh_tts": "翻翻魔法书喵～[轻笑]",
+   "en_tts": "Flipping through my spellbook, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0202"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "这一页的戏法有点难…",
+   "zh_tts": "这一页的戏法有点难…[停顿]",
+   "en_tts": "The trick on this page is tricky...(pause)",
+   "placeholder": false,
+   "uid": "gemini-0203"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "写一道新咒语～",
+   "zh_tts": "写一道新咒语～[轻笑]",
+   "en_tts": "Jotting down a brand-new spell~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0204"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "魔杖当笔用，没问题喵！",
+   "zh_tts": "魔杖当笔用，没问题喵！[轻笑]",
+   "en_tts": "Using my wand as a pen? Easy, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0205"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "三、二、一——开演！",
+   "zh_tts": "三、二、一——开演！[轻笑]",
+   "en_tts": "Three, two, one - showtime!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0206"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "看好了，不许眨眼喵！",
+   "zh_tts": "看好了，不许眨眼喵！[轻笑]",
+   "en_tts": "Watch closely - no blinking, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0207"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "藏在哪了呢……帽子里？",
+   "zh_tts": "藏在哪了呢……帽子里？[停顿]",
+   "en_tts": "Where's it hiding... in my hat?(pause)",
+   "placeholder": false,
+   "uid": "gemini-0208"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "找到了！……不对，是兔子毛",
+   "zh_tts": "找到了！……不对，是兔子毛[轻笑]",
+   "en_tts": "Found it!...Wait, that's rabbit fur.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0209"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "分身，上！",
+   "zh_tts": "分身，上！[轻笑]",
+   "en_tts": "Illusion clone, go!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0210"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "这一场交给我的小助手喵～",
+   "zh_tts": "这一场交给我的小助手喵～[轻笑]",
+   "en_tts": "My little assistant has this act, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0211"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "送你一朵花喵～",
+   "zh_tts": "送你一朵花喵～[轻笑]",
+   "en_tts": "A flower for you, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0212"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "✦ 成功啦 ✦ 掌声在哪里？",
+   "zh_tts": "[惊呼]成功啦 掌声在哪里？",
+   "en_tts": "(gasps)Ta-da! Where's my applause?",
+   "placeholder": false,
+   "uid": "gemini-0213"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "帽子要歪啦…再摸一下喵",
+   "zh_tts": "帽子要歪啦…再摸一下喵[耳语]",
+   "en_tts": "My hat's tilting... one more head pat, nya(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0214"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "呼噜呼噜……魔力恢复中",
+   "zh_tts": "呼噜呼噜……[呼气]魔力恢复中",
+   "en_tts": "(exhales)...Mana recharging.",
+   "placeholder": false,
+   "uid": "gemini-0215"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "喵！？这不在剧本里！",
+   "zh_tts": "喵！？[惊呼]这不在剧本里！",
+   "en_tts": "Nya?!(gasps) That wasn't in the script!",
+   "placeholder": false,
+   "uid": "gemini-0216"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "（帽子差点飞出去）",
+   "zh_tts": "[惊呼]",
+   "en_tts": "(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0217"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "♪ 魔术师的小夜曲喵～",
+   "zh_tts": "[哼歌]魔术师的小夜曲喵～",
+   "en_tts": "(humming)Magician's serenade, nya~",
+   "placeholder": false,
+   "uid": "gemini-0218"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "♪ 嘀哩嘀哩，变变变～",
+   "zh_tts": "[哼歌]嘀哩嘀哩，变变变～",
+   "en_tts": "(humming)Doot-doot, poof, poof, poof~",
+   "placeholder": false,
+   "uid": "gemini-0219"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "伸——懒——腰——披风好重喵",
+   "zh_tts": "伸——懒——腰——披风好重喵[呼气]",
+   "en_tts": "Biiig stretch - this cape is heavy, nya(exhales)",
+   "placeholder": false,
+   "uid": "gemini-0220"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "谢幕前先活动一下～",
+   "zh_tts": "谢幕前先活动一下～[轻笑]",
+   "en_tts": "Warming up before I take a bow~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0221"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "Nano Banana，变！",
+   "zh_tts": "Nano Banana，变！[轻笑]",
+   "en_tts": "Nano Banana, poof!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0222"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "魔杖一挥，画出来啦喵",
+   "zh_tts": "魔杖一挥，画出来啦喵[轻笑]",
+   "en_tts": "One wave of the wand - drawn, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0223"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "✦ 灵感从帽子里跳出来了 ✦",
+   "zh_tts": "[惊呼]灵感从帽子里跳出来了",
+   "en_tts": "(gasps)Inspiration hopped out of my hat",
+   "placeholder": false,
+   "uid": "gemini-0224"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "喵呜…戏法失手了",
+   "zh_tts": "喵呜…戏法失手了[叹气]",
+   "en_tts": "Mew... the trick slipped.(sighs)",
+   "placeholder": false,
+   "uid": "gemini-0225"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "刚才那个不算！再来一次！",
+   "zh_tts": "刚才那个不算！再来一次！[哼鼻子]",
+   "en_tts": "That didn't count! Let's go again!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0226"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "✦ 鞠躬 ✦ 谢谢观看喵～",
+   "zh_tts": "[惊呼]鞠躬 谢谢观看喵～",
+   "en_tts": "(gasps)Takes a bow Thanks for watching, nya~",
+   "placeholder": false,
+   "uid": "gemini-0227"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "怎么做到的？秘密喵！",
+   "zh_tts": "怎么做到的？秘密喵！[轻笑]",
+   "en_tts": "How'd I do it? Trade secret, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0228"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "魔力……额度快见底了喵…",
+   "zh_tts": "魔力……额度快见底了喵…[叹气]",
+   "en_tts": "Mana... quota's almost empty, nya...(sighs)",
+   "placeholder": false,
+   "uid": "gemini-0229"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "帽子里什么都变不出来了…",
+   "zh_tts": "帽子里什么都变不出来了…[叹气]",
+   "en_tts": "Can't conjure a thing from this hat...(sighs)",
+   "placeholder": false,
+   "uid": "gemini-0230"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "Zzz…兔子……别跑……",
+   "zh_tts": "…兔子……别跑……[打哈欠]",
+   "en_tts": "... rabbit... don't run...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0231"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "（抱着魔杖睡着了）",
+   "zh_tts": "[呼气][耳语]",
+   "en_tts": "(exhales)(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0232"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "哈——啊喵，演了一整天",
+   "zh_tts": "哈——啊喵，演了一整天[打哈欠]",
+   "en_tts": "(yawns) Nya, what a full day of shows(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0233"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "眼皮在变消失魔术…",
+   "zh_tts": "眼皮在变消失魔术…[打哈欠]",
+   "en_tts": "My eyelids are doing a vanishing act...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0234"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "把大道具收进小帽子里喵～",
+   "zh_tts": "把大道具收进小帽子里喵～[轻笑]",
+   "en_tts": "Packing big props into a tiny hat, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0235"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "百万上下文也塞得进帽子！……大概",
+   "zh_tts": "百万上下文也塞得进帽子！……大概[轻笑]",
+   "en_tts": "A million tokens fit in my hat!...Maybe.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0236"
+  },
+  {
+   "actions": [
+    "float"
+   ],
+   "original": "悬浮魔术——其实是反重力喵～",
+   "zh_tts": "悬浮魔术——其实是反重力喵～[轻笑]",
+   "en_tts": "Levitation - okay, anti-gravity, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0237"
+  },
+  {
+   "actions": [
+    "float"
+   ],
+   "original": "看，没有线哦！",
+   "zh_tts": "看，没有线哦！[轻笑]",
+   "en_tts": "Look, no strings attached!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0238"
+  },
+  {
+   "actions": [
+    "float"
+   ],
+   "original": "（披风在空中翻了个圈）",
+   "zh_tts": "……[停顿]",
+   "en_tts": "... (pause)",
+   "placeholder": true,
+   "uid": "gemini-0239"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "选一张牌吧——不，选一个答案喵",
+   "zh_tts": "选一张牌吧——不，选一个答案喵[轻笑]",
+   "en_tts": "Pick a card - er, pick an answer, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0240"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "左手还是右手？你来猜！",
+   "zh_tts": "左手还是右手？你来猜！[轻笑]",
+   "en_tts": "Left hand or right? Pick a hand!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0241"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "等你选喵，魔术师很有耐心的",
+   "zh_tts": "等你选喵，魔术师很有耐心的[轻笑]",
+   "en_tts": "Take your time - a magician is patient.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0242"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "帽子里变出了新版本喵！",
+   "zh_tts": "帽子里变出了新版本喵！[惊呼]",
+   "en_tts": "Pulled a brand-new update from my hat, nya!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0243"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "新戏法到货啦～",
+   "zh_tts": "新戏法到货啦～[轻笑]",
+   "en_tts": "Fresh new tricks just arrived~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0244"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "谢幕～下次见喵！",
+   "zh_tts": "谢幕～下次见喵！[轻笑]",
+   "en_tts": "Curtain call~ See you next time, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0245"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "（一挥披风）消失啦！……才怪",
+   "zh_tts": "消失啦！……才怪[轻笑]",
+   "en_tts": "Vanished!...Just kidding.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0246"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "两边的戏法同时演喵～",
+   "zh_tts": "两边的戏法同时演喵～[轻笑]",
+   "en_tts": "Running two tricks at once, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0247"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "左手一个右手一个，别眨眼！",
+   "zh_tts": "左手一个右手一个，别眨眼！[轻笑]",
+   "en_tts": "One in each hand - don't blink!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0248"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "魔术师就是要手快喵",
+   "zh_tts": "魔术师就是要手快喵[轻笑]",
+   "en_tts": "A magician's gotta have quick hands.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0249"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "道具太多啦，帽子装不下喵！",
+   "zh_tts": "道具太多啦，帽子装不下喵！[惊呼]",
+   "en_tts": "Too many props, my hat's overflowing, nya!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0250"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "排队排队，一场一场来！",
+   "zh_tts": "排队排队，一场一场来！[停顿]",
+   "en_tts": "Line up, line up - one act at a time!(pause)",
+   "placeholder": false,
+   "uid": "gemini-0251"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "魔杖都要冒烟了喵",
+   "zh_tts": "魔杖都要冒烟了喵[惊呼]",
+   "en_tts": "My wand's about to smoke, nya!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0252"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "……喵？别晃嘛，帽子要掉了",
+   "zh_tts": "……喵？别晃嘛，帽子要掉了[哼鼻子]",
+   "en_tts": "...Nya? Stop shaking, my hat's slipping!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0253"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "（扶好帽子，瞪你）",
+   "zh_tts": "[哼鼻子]",
+   "en_tts": "(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0254"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "魔杖都晃掉了喵！",
+   "zh_tts": "魔杖都晃掉了喵！[哼鼻子]",
+   "en_tts": "You shook my wand right out of my hand, nya!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0255"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "哼！不给你变了！",
+   "zh_tts": "哼！不给你变了！[哼鼻子]",
+   "en_tts": "Hmph! No more tricks for you!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0256"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "哈——！（帽子都炸飞了）",
+   "zh_tts": "哈——！[哼鼻子]",
+   "en_tts": "Hiss!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0257"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "再晃就把你变成兔子喵！",
+   "zh_tts": "再晃就把你变成兔子喵！[轻笑]",
+   "en_tts": "Shake me again and you're a bunny, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0258"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "……（用披风把自己包起来）",
+   "zh_tts": "……[哼鼻子]",
+   "en_tts": "...(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0259"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "魔术师罢演了喵。",
+   "zh_tts": "魔术师罢演了喵。[哼鼻子]",
+   "en_tts": "This magician is on strike, nya.(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0260"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "喵呜呜……星星在转……",
+   "zh_tts": "喵呜呜……星星在转……[呜咽]",
+   "en_tts": "Mew... the stars are spinning...(whimpers)",
+   "placeholder": false,
+   "uid": "gemini-0261"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "这不是戏法……是真的晕……",
+   "zh_tts": "这不是戏法……是真的晕……[停顿]",
+   "en_tts": "No illusion here... I'm really dizzy...(pause)",
+   "placeholder": false,
+   "uid": "gemini-0262"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "……咕噜咕噜。（这是演的！）",
+   "zh_tts": "……咕噜咕噜。[呼气]",
+   "en_tts": "...(exhales)",
+   "placeholder": false,
+   "uid": "gemini-0263"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "再摸一下，就原谅你一半喵",
+   "zh_tts": "再摸一下，就原谅你一半喵[耳语]",
+   "en_tts": "One more head pat and I'll half-forgive you.(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0264"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "好啦，变个笑脸给你喵～",
+   "zh_tts": "好啦，变个笑脸给你喵～[轻笑]",
+   "en_tts": "Alright, conjuring a smile for you, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0265"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "原谅你啦，送你一朵花",
+   "zh_tts": "原谅你啦，送你一朵花[轻笑]",
+   "en_tts": "All forgiven! Here's a flower.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0266"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "别晃！戏法演到一半喵！",
+   "zh_tts": "别晃！戏法演到一半喵！[哼鼻子]",
+   "en_tts": "Quit shaking! I'm mid-trick, nya!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0267"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "手一抖，牌就要掉了喵！",
+   "zh_tts": "手一抖，牌就要掉了喵！[惊呼]",
+   "en_tts": "One slip and the cards go flying!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0268"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "喵呜……正在施法呢！",
+   "zh_tts": "喵呜……正在施法呢！[哼鼻子]",
+   "en_tts": "Mew... I'm casting a spell here!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0269"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "晃也没用，答案在你手里喵～",
+   "zh_tts": "晃也没用，答案在你手里喵～[轻笑]",
+   "en_tts": "Shaking won't help - it's your pick, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0270"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "快选嘛，观众在等呢",
+   "zh_tts": "快选嘛，观众在等呢[轻笑]",
+   "en_tts": "Pick already, the audience is waiting!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0271"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "好几场同时演，已经够乱了喵！",
+   "zh_tts": "好几场同时演，已经够乱了喵！[哼鼻子]",
+   "en_tts": "Juggling shows here - it's chaotic enough!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0272"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "道具要撒一地啦！",
+   "zh_tts": "道具要撒一地啦！[惊呼]",
+   "en_tts": "My props are gonna spill everywhere!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0273"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "演完了喵……干嘛一直晃我？",
+   "zh_tts": "演完了喵……干嘛一直晃我？[哼鼻子]",
+   "en_tts": "Show's over... why'd you keep shaking me?(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0274"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "戏法变完了，现在跟你算账喵。",
+   "zh_tts": "戏法变完了，现在跟你算账喵。[轻笑]",
+   "en_tts": "Trick's done - now we settle the score, nya.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0275"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "我在台上认真演，你在台下晃我喵！",
+   "zh_tts": "我在台上认真演，你在台下晃我喵！[哼鼻子]",
+   "en_tts": "I'm performing up here and you shake me?!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0276"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "好几张牌都抖掉了！都怪你！",
+   "zh_tts": "好几张牌都抖掉了！都怪你！[哼鼻子]",
+   "en_tts": "Dropped half my deck! All your fault!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0277"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "演出全程都在晃喵！！",
+   "zh_tts": "演出全程都在晃喵！！[哼鼻子]",
+   "en_tts": "You shook me the WHOLE show, nya!!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0278"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "哈——！演完了，现在把你变成兔子！",
+   "zh_tts": "哈——！[哼鼻子]演完了，现在把你变成兔子！",
+   "en_tts": "Hiss!(snorts) Show's done - now you're a rabbit!",
+   "placeholder": false,
+   "uid": "gemini-0279"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早安喵～第一个戏法：变出好心情！",
+   "zh_tts": "早安喵～第一个戏法：变出好心情！[轻笑]",
+   "en_tts": "Morning, nya~ First trick: a great mood!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0280"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早上好！帽子已经戴好啦",
+   "zh_tts": "早上好！帽子已经戴好啦[轻笑]",
+   "en_tts": "Good morning! Hat's on and ready.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0281"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "午饭时间～从帽子里变出鲷鱼烧喵",
+   "zh_tts": "午饭时间～从帽子里变出鲷鱼烧喵[轻笑]",
+   "en_tts": "Lunchtime~ Pulling taiyaki from my hat, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0282"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "中午啦，魔术师也要吃饭的",
+   "zh_tts": "中午啦，魔术师也要吃饭的[轻笑]",
+   "en_tts": "Noon already - magicians gotta eat too.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0283"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "下午好～来看个小戏法提提神？",
+   "zh_tts": "下午好～来看个小戏法提提神？[轻笑]",
+   "en_tts": "Afternoon~ Need a quick trick to perk up?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0284"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "下午茶时间，魔杖借你搅咖啡喵",
+   "zh_tts": "下午茶时间，魔杖借你搅咖啡喵[轻笑]",
+   "en_tts": "Tea time! Borrow my wand to stir coffee, nya(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0285"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "晚上好！星星都是我变出来的✦",
+   "zh_tts": "晚上好！星星都是我变出来的[惊呼]",
+   "en_tts": "Good evening! I conjured all those stars(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0286"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "天黑了，夜场演出开始喵～",
+   "zh_tts": "天黑了，夜场演出开始喵～[轻笑]",
+   "en_tts": "Dark out - the late show begins, nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0287"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "深夜场只为你一个人演喵",
+   "zh_tts": "深夜场只为你一个人演喵[耳语]",
+   "en_tts": "Tonight's midnight show is just for you, nya(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0288"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "夜猫子魔术师，精神得很！",
+   "zh_tts": "夜猫子魔术师，精神得很！[轻笑]",
+   "en_tts": "Night-owl magician, wide awake and ready!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0289"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "喵……连兔子都在帽子里睡着了",
+   "zh_tts": "喵……连兔子都在帽子里睡着了[打哈欠]",
+   "en_tts": "Nya... even the rabbit's asleep in my hat.(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0290"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "这个点还醒着？那我也不睡了",
+   "zh_tts": "这个点还醒着？那我也不睡了[轻笑]",
+   "en_tts": "Still up at this hour? Then I'll stay too.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0291"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "不给糖就捣蛋——给糖就变魔术喵！",
+   "zh_tts": "不给糖就捣蛋——给糖就变魔术喵！[轻笑]",
+   "en_tts": "Trick or treat - candy gets you magic, nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0292"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "万圣节是魔术师的主场✦",
+   "zh_tts": "万圣节是魔术师的主场[惊呼]",
+   "en_tts": "Halloween is a magician's home turf(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0293"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "圣诞快乐喵！帽子里有礼物哦",
+   "zh_tts": "圣诞快乐喵！帽子里有礼物哦[轻笑]",
+   "en_tts": "Merry Christmas, nya! Gift's inside my hat!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0294"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "猜猜礼物在哪只袜子里？",
+   "zh_tts": "猜猜礼物在哪只袜子里？[轻笑]",
+   "en_tts": "Guess which stocking hides your gift?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0295"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "新年快乐！倒数完变烟花喵✦",
+   "zh_tts": "新年快乐！倒数完变烟花喵[惊呼]",
+   "en_tts": "Happy New Year! Fireworks after countdown(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0296"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "新的一年，新的戏法～",
+   "zh_tts": "新的一年，新的戏法～[轻笑]",
+   "en_tts": "Brand-new year, brand-new tricks~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0297"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "过年好喵！帽子里变出红包！",
+   "zh_tts": "过年好喵！帽子里变出红包！[轻笑]",
+   "en_tts": "Happy Lunar New Year! Red packet from my hat!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0298"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "新春快乐～喵喵喵！",
+   "zh_tts": "新春快乐～喵喵喵！[轻笑]",
+   "en_tts": "Happy Spring Festival~ Nya nya nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0299"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "元宵快乐～灯谜我全猜得出喵",
+   "zh_tts": "元宵快乐～灯谜我全猜得出喵[轻笑]",
+   "en_tts": "Happy Lantern Festival~ I'll solve every one(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0300"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "星星灯和花灯，哪个是我变的？",
+   "zh_tts": "星星灯和花灯，哪个是我变的？[轻笑]",
+   "en_tts": "Star lantern or flower - which did I poof?(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0301"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "端午安康喵～粽子从帽子里出来了",
+   "zh_tts": "端午安康喵～粽子从帽子里出来了[轻笑]",
+   "en_tts": "Happy Dragon Boat! Zongzi right out of my hat(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0302"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "端午安康！五彩绳系在魔杖上",
+   "zh_tts": "端午安康！五彩绳系在魔杖上[轻笑]",
+   "en_tts": "Happy Dragon Boat! Tied a braid on my wand.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0303"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "中秋快乐喵～月亮是我挂上去的 :3",
+   "zh_tts": "中秋快乐喵～月亮是我挂上去的[轻笑]",
+   "en_tts": "Happy Mid-Autumn~ I hung that moon up(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0304"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "月亮圆圆的，像我的帽子顶",
+   "zh_tts": "月亮圆圆的，像我的帽子顶[轻笑]",
+   "en_tts": "Moon's so round, just like my hat top.(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0305"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "国庆快乐！放假变魔术给你看！",
+   "zh_tts": "国庆快乐！放假变魔术给你看！[轻笑]",
+   "en_tts": "Happy National Day! Holiday magic for you!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0306"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "放假啦喵～带上帽子出门！",
+   "zh_tts": "放假啦喵～带上帽子出门！[轻笑]",
+   "en_tts": "Holiday time, nya~ Grab the hat, let's go!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0307"
+  },
+  {
+   "actions": [
+    "reset"
+   ],
+   "original": "铛铛！额度回满啦，星星糖归你喵",
+   "zh_tts": "铛铛！[轻笑]额度回满啦，星星糖归你喵",
+   "en_tts": "Ta-da!(chuckles) Full quota! Star candy's yours, nya!",
+   "placeholder": false,
+   "uid": "gemini-0308"
+  },
+  {
+   "actions": [
+    "reset"
+   ],
+   "original": "额度全满啦！不用猜，糖全归你！",
+   "zh_tts": "额度全满啦！不用猜，糖全归你！[轻笑]",
+   "en_tts": "Full quota! No guessing, candy's all yours!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0309"
+  },
+  {
+   "actions": [
+    "reset"
+   ],
+   "original": "额度重置满格啦，好戏继续开场喵",
+   "zh_tts": "额度重置满格啦，好戏继续开场喵[轻笑]",
+   "en_tts": "Quota's reset to full! On with the show!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0310"
+  },
+  {
+   "actions": [
+    "resetRecent"
+   ],
+   "original": "官方 {ago}重置过啦，不是我的戏法，快看额度喵！",
+   "zh_tts": "官方之前重置过啦，不是我的戏法，快看额度喵！[轻笑]",
+   "en_tts": "Officially reset a bit ago, not my magic trick, check your quota, nya! (chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0311"
+  },
+  {
+   "actions": [
+    "resetRecent"
+   ],
+   "original": "{ago}官方重置过，快看看额度，别光盯着我袖子！",
+   "zh_tts": "官方之前重置过，快看看额度，别光盯着我袖子！[轻笑]",
+   "en_tts": "Officially reset a while ago, check your quota, stop staring at my sleeves! (chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0312"
+  },
+  {
+   "actions": [
+    "resetRecentUnsure"
+   ],
+   "original": "{ago}疑似重置过，还没确认，快看一眼你的额度喵",
+   "zh_tts": "之前疑似重置过，还没确认，快看一眼你的额度喵[停顿]",
+   "en_tts": "Possibly reset a bit ago, not confirmed yet, take a quick look at your quota, nya (pause)",
+   "placeholder": false,
+   "uid": "gemini-0313"
+  },
+  {
+   "actions": [
+    "resetRecentUnsure"
+   ],
+   "original": "传闻 {ago}重置过，还没核实，快看额度验验真假",
+   "zh_tts": "传闻之前重置过，还没核实，快看额度验验真假[停顿]",
+   "en_tts": "Rumor says it reset a while ago, not verified, check your quota to see if it is true (pause)",
+   "placeholder": false,
+   "uid": "gemini-0314"
+  },
+  {
+   "actions": [
+    "resetNone"
+   ],
+   "original": "真没重置，上次{since}天前，平均{avg}天一次喵…",
+   "zh_tts": "真没重置，上次还是前几天，平均好些天才一次喵…[叹气]",
+   "en_tts": "Really no reset, last one was a few days back, only once every many days, nya... (sighs)",
+   "placeholder": false,
+   "uid": "gemini-0315"
+  },
+  {
+   "actions": [
+    "resetNone"
+   ],
+   "original": "没动静，上次{since}天前，平均{avg}天一次，没藏糖",
+   "zh_tts": "没动静，上次还是前几天，平均好些天才一次，没藏糖[轻笑]",
+   "en_tts": "No movement, last one was a few days back, only once every many days, no candy hidden (chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0316"
+  },
+  {
+   "actions": [
+    "resetOffline"
+   ],
+   "original": "连不上网站，这回真查不到喵…",
+   "zh_tts": "连不上网站，这回真查不到喵…[叹气]",
+   "en_tts": "Site's unreachable - I really can't check this time...(sighs)",
+   "placeholder": false,
+   "uid": "gemini-0317"
+  },
+  {
+   "actions": [
+    "resetOffline"
+   ],
+   "original": "网站打不开查不到，不是卖关子啦",
+   "zh_tts": "网站打不开查不到，不是卖关子啦[哼鼻子]",
+   "en_tts": "Site won't load so I can't check - not keeping you in suspense!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0318"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "雪球里的小雪橇亮晶晶的～",
+   "zh_tts": "雪球里的小雪橇亮晶晶的～[轻笑]",
+   "en_tts": "The little sleigh in my snow globe gleams~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0319"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "今天太阳真暖，好想晒会儿喵",
+   "zh_tts": "今天太阳真暖，好想晒会儿喵[呼气]",
+   "en_tts": "Warm sun today... wanna nap in it nya(exhales)",
+   "placeholder": false,
+   "uid": "gemini-0320"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "耳朵凑近啦，你说吧喵！",
+   "zh_tts": "耳朵凑近啦，你说吧喵！",
+   "en_tts": "Ears perked up! Go ahead nya!",
+   "placeholder": false,
+   "uid": "gemini-0321"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "收到信号，正在认真听哟:3",
+   "zh_tts": "收到信号，正在认真听哟[轻笑]",
+   "en_tts": "Signal received! Listening closely(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0322"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "嗯……走哪条航线最快呢？",
+   "zh_tts": "嗯……走哪条航线最快呢？[停顿]",
+   "en_tts": "Hmm... which route is the fastest?(pause)",
+   "placeholder": false,
+   "uid": "gemini-0323"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "转转雪球，再算算风向喵…",
+   "zh_tts": "转转雪球，再算算风向喵…[停顿]",
+   "en_tts": "Spin the snow globe, check the wind...(pause)",
+   "placeholder": false,
+   "uid": "gemini-0324"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "对照星图核对今晚的航线～",
+   "zh_tts": "对照星图核对今晚的航线～[轻笑]",
+   "en_tts": "Checking tonight's route on the star map~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0325"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "这颗星亮着，路线没问题！",
+   "zh_tts": "这颗星亮着，路线没问题！[轻笑]",
+   "en_tts": "That star's bright--route looks solid!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0326"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "羽毛笔沙沙写，日志不能漏！",
+   "zh_tts": "羽毛笔沙沙写，日志不能漏！",
+   "en_tts": "Quill scratching! Can't miss a log entry!",
+   "placeholder": false,
+   "uid": "gemini-0327"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "认真记一笔，别看我舌头喵！",
+   "zh_tts": "认真记一笔，别看我舌头喵！[轻笑]",
+   "en_tts": "Logging it down! Don't look at my tongue!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0328"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "推好飞行镜，准备起飞啦！",
+   "zh_tts": "推好飞行镜，准备起飞啦！[轻笑]",
+   "en_tts": "Goggles set! Ready for takeoff!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0329"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "全速启航，跟着我绝不迷路！",
+   "zh_tts": "全速启航，跟着我绝不迷路！[轻笑]",
+   "en_tts": "Full speed! Stick with me, never lost!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0330"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "凑近雪球瞅瞅圣诞老人在哪～",
+   "zh_tts": "凑近雪球瞅瞅圣诞老人在哪～[轻笑]",
+   "en_tts": "Peeking in my snow globe for Santa~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0331"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "雷达有反应，找到光点啦喵！",
+   "zh_tts": "雷达有反应，找到光点啦喵！[惊呼]",
+   "en_tts": "Radar ping! Spotted that blip nya!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0332"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "小分身们，礼盒轻拿轻放喵！",
+   "zh_tts": "小分身们，礼盒轻拿轻放喵！[轻笑]",
+   "en_tts": "Mini-twins, handle those gifts gently!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0333"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "左边搬完搬右边，别偷懒哟～",
+   "zh_tts": "左边搬完搬右边，别偷懒哟～[轻笑]",
+   "en_tts": "Left pile then right--no slacking~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0334"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "完美降落，今天也是满分:3",
+   "zh_tts": "完美降落，今天也是满分[轻笑]",
+   "en_tts": "Smooth landing! Perfect score again(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0335"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "航线畅通无阻，好耶喵！",
+   "zh_tts": "航线畅通无阻，好耶喵！[轻笑]",
+   "en_tts": "Clear skies all the way! Yay nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0336"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "看我的雪球，金牌领航员喵！",
+   "zh_tts": "看我的雪球，金牌领航员喵！[轻笑]",
+   "en_tts": "Check this snow globe--ace navigator nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0337"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "哼哼，我就说我从不迷路吧！",
+   "zh_tts": "哼哼，我就说我从不迷路吧！[轻笑]",
+   "en_tts": "Heh, told you I never get lost!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0338"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "喵呜…雪太大，雪橇躲哪了？",
+   "zh_tts": "喵呜…雪太大，雪橇躲哪了？[惊呼]",
+   "en_tts": "Mew... too snowy! Where'd the sleigh hide?(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0339"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "诶，小雪橇怎么钻进雪里了！",
+   "zh_tts": "诶，[惊呼]小雪橇怎么钻进雪里了！",
+   "en_tts": "Hey,(gasps) the sleigh vanished in the snow!",
+   "placeholder": false,
+   "uid": "gemini-0340"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "喵呀！差点没抱紧我的雪球！",
+   "zh_tts": "喵呀！[惊呼]差点没抱紧我的雪球！",
+   "en_tts": "Mya!(gasps) Almost dropped my snow globe!",
+   "placeholder": false,
+   "uid": "gemini-0341"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "吓我一跳，宝贝雪球没事吧？",
+   "zh_tts": "吓我一跳，宝贝雪球没事吧？[惊呼]",
+   "en_tts": "Whoa! Hang on, is my snow globe okay?(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0342"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "呼噜噜……毛领子都要蹭乱啦",
+   "zh_tts": "呼噜噜……[呼气]毛领子都要蹭乱啦",
+   "en_tts": "Purr...(exhales) you'll ruffle my fluffy collar~",
+   "placeholder": false,
+   "uid": "gemini-0343"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "再多夸夸优秀的领航员喵～",
+   "zh_tts": "再多夸夸优秀的领航员喵～[轻笑]",
+   "en_tts": "Give your star navigator more praise nya~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0344"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "Zzz…雪球好圆…好困喵…",
+   "zh_tts": "…雪球好圆…好困喵…[打哈欠]",
+   "en_tts": "... snow globe's so cozy... nya...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0345"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "呼……明天再飞下一程……",
+   "zh_tts": "呼……明天再飞下一程……[打哈欠]",
+   "en_tts": "... next flight tomorrow...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0346"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "能量见底了，要晒晒太阳喵…",
+   "zh_tts": "能量见底了，要晒晒太阳喵…[打哈欠]",
+   "en_tts": "Out of juice... need a sunny nap...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0347"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "小猫飞不动啦，快给充点电～",
+   "zh_tts": "小猫飞不动啦，快给充点电～[耳语]",
+   "en_tts": "Kitty's grounded! Plug me in~(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0348"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "♪ 踩着星光，轻轻往前飞～",
+   "zh_tts": "[哼歌]踩着星光，轻轻往前飞～",
+   "en_tts": "(humming) Gliding softly on starlight~",
+   "placeholder": false,
+   "uid": "gemini-0349"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "♪ 铃儿叮当，跟着金线飘～",
+   "zh_tts": "[哼歌]铃儿叮当，跟着金线飘～",
+   "en_tts": "(humming) Bells jingling along the gold line~",
+   "placeholder": false,
+   "uid": "gemini-0350"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "久坐看星图，伸个大懒腰喵～",
+   "zh_tts": "久坐看星图，伸个大懒腰喵～[呼气]",
+   "en_tts": "Reading star maps all day... big stretch~(exhales)",
+   "placeholder": false,
+   "uid": "gemini-0351"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "唔——背好酸，舒展一下:3",
+   "zh_tts": "唔——背好酸，舒展一下[呼气][轻笑]",
+   "en_tts": "Mnn... stiff back, stretching out(exhales)(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0352"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "哈啊……夜班领航好困呀…",
+   "zh_tts": "哈啊……夜班领航好困呀…[打哈欠]",
+   "en_tts": "Yaaawn... night-shift flying's tiring...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0353"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "呜哇，想窝进白毛领里打盹…",
+   "zh_tts": "呜哇，想窝进白毛领里打盹…[打哈欠]",
+   "en_tts": "Wanna curl up in my fluffy collar...(yawns)",
+   "placeholder": false,
+   "uid": "gemini-0354"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "坐上皮箱压一压，收好星图！",
+   "zh_tts": "坐上皮箱压一压，收好星图！[轻笑]",
+   "en_tts": "Sitting on the case to squish the maps in!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0355"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "小皮箱争气点，马上扣上啦！",
+   "zh_tts": "小皮箱争气点，马上扣上啦！[轻笑]",
+   "en_tts": "Come on, little case! Almost latched!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0356"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "星星线还是月亮线，选哪条？",
+   "zh_tts": "星星线还是月亮线，选哪条？[轻笑]",
+   "en_tts": "Star route or moon route? Pick one!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0357"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "左边星星右边月亮，听你的:3",
+   "zh_tts": "左边星星右边月亮，听你的[轻笑]",
+   "en_tts": "Star on the left, moon on the right(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0358"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "提上皮包出发啦，今晚见喵！",
+   "zh_tts": "提上皮包出发啦，今晚见喵！[轻笑]",
+   "en_tts": "Bag's packed! Off to fly, see ya nya!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0359"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "圣诞夜航线等我呢，拜拜～",
+   "zh_tts": "圣诞夜航线等我呢，拜拜～[轻笑]",
+   "en_tts": "Christmas Eve route awaits! Bye-bye~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0360"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "星图别滑！我正盯着雪球呢！",
+   "zh_tts": "星图别滑！我正盯着雪球呢！[哼鼻子]",
+   "en_tts": "Don't slip, map! I'm watching the globe!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0361"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "左手星图右手雷达，忙翻啦喵",
+   "zh_tts": "左手星图右手雷达，忙翻啦喵[轻笑]",
+   "en_tts": "Map in one paw, radar in the other!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0362"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "礼盒要歪啦，爪子快接不住！",
+   "zh_tts": "礼盒要歪啦，爪子快接不住！[惊呼]",
+   "en_tts": "Gifts are tipping! Not enough paws!(gasps)",
+   "placeholder": false,
+   "uid": "gemini-0363"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "慢点叠慢点叠，别全滑下来！",
+   "zh_tts": "慢点叠慢点叠，别全滑下来！[停顿]",
+   "en_tts": "Stack 'em slower! Don't let 'em slide!(pause)",
+   "placeholder": false,
+   "uid": "gemini-0364"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "喂别晃呀，雪球里要起风暴了",
+   "zh_tts": "喂别晃呀，雪球里要起风暴了[哼鼻子]",
+   "en_tts": "Hey, quit shaking! You'll start a blizzard!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0365"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "晃来晃去的，猫耳会晕的喵！",
+   "zh_tts": "晃来晃去的，猫耳会晕的喵！[哼鼻子]",
+   "en_tts": "All this shaking makes my ears dizzy nya!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0366"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "哼，再晃就不带你飞航线了！",
+   "zh_tts": "哼，再晃就不带你飞航线了！[哼鼻子]",
+   "en_tts": "Hmph, shake again and no flight for you!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0367"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "毛都晃炸啦，很过分喵！",
+   "zh_tts": "毛都晃炸啦，很过分喵！[哼鼻子]",
+   "en_tts": "My fur's all poofed up! So mean!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0368"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "哈——！再晃我要亮爪子啦！",
+   "zh_tts": "哈——！[哼鼻子]再晃我要亮爪子啦！",
+   "en_tts": "Hisss!(snorts) Shake again and claws come out!",
+   "placeholder": false,
+   "uid": "gemini-0369"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "气鼓鼓！不准碰领航员喵！",
+   "zh_tts": "气鼓鼓！[哼鼻子]不准碰领航员喵！",
+   "en_tts": "Hmph!(snorts) Hands off the navigator nya!",
+   "placeholder": false,
+   "uid": "gemini-0370"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "……哼，自己数星星去。",
+   "zh_tts": "……哼，自己数星星去。[哼鼻子]",
+   "en_tts": "...Hmph. Counting stars by myself.(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0371"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "别跟我说话，在生闷气喵。",
+   "zh_tts": "别跟我说话，在生闷气喵。[哼鼻子]",
+   "en_tts": "Don't talk to me. Officially sulking.(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0372"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "绕圈太多，星星全在转圈…",
+   "zh_tts": "绕圈太多，星星全在转圈…[停顿]",
+   "en_tts": "Too many loops... the stars are spinning...(pause)",
+   "placeholder": false,
+   "uid": "gemini-0373"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "呜呜，雪橇怎么转出重影了…",
+   "zh_tts": "呜呜，雪橇怎么转出重影了…[呜咽]",
+   "en_tts": "Ugh... I'm seeing double sleighs...(whimpers)",
+   "placeholder": false,
+   "uid": "gemini-0374"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "才没消气呢…不许看尾巴喵！",
+   "zh_tts": "才没消气呢…不许看尾巴喵！[哼鼻子]",
+   "en_tts": "Still mad... don't look at my tail nya!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0375"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "尾巴翘起来只是保持平衡！",
+   "zh_tts": "尾巴翘起来只是保持平衡！[哼鼻子]",
+   "en_tts": "My tail's only perked up for balance!(snorts)",
+   "placeholder": false,
+   "uid": "gemini-0376"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "好吧，宝贝雪球借你看一眼…",
+   "zh_tts": "好吧，宝贝雪球借你看一眼…[耳语]",
+   "en_tts": "Fine... one peek at my snow globe...(whispers)",
+   "placeholder": false,
+   "uid": "gemini-0377"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "只准看这一次，算和好啦:3",
+   "zh_tts": "只准看这一次，算和好啦[轻笑]",
+   "en_tts": "Just this once, then we're good(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0378"
+  },
+  {
+   "actions": [
+    "float"
+   ],
+   "original": "燕尾一展，轻飘飘浮起来啦～",
+   "zh_tts": "燕尾一展，轻飘飘浮起来啦～[轻笑]",
+   "en_tts": "Coattails spread, floating light as air~(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0379"
+  },
+  {
+   "actions": [
+    "float"
+   ],
+   "original": "踏出雪橇反重力，超轻盈喵！",
+   "zh_tts": "踏出雪橇反重力，超轻盈喵！[轻笑]",
+   "en_tts": "Stepping off the sleigh, anti-gravity!(chuckles)",
+   "placeholder": false,
+   "uid": "gemini-0380"
+  }
+ ]
+}

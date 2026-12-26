@@ -1,0 +1,1340 @@
+{
+ "character": "GPT",
+ "items": [
+  {
+   "uid": "GPT#0",
+   "qwen_text": "本龙登场！",
+   "instruction": "用中文冷淡宣告登场，故作镇定，语速略快，藏一点心虚。"
+  },
+  {
+   "uid": "GPT#1",
+   "qwen_text": "…… 咳，我是 GPT。",
+   "instruction": "用中文冷淡自我介绍，先轻咳掩饰紧张，语速略快。"
+  },
+  {
+   "uid": "GPT#2",
+   "qwen_text": "…… 哼，交给我吧。[giggles]",
+   "instruction": "用中文克制接下任务，装正经憋笑，只一声极轻地轻笑。"
+  },
+  {
+   "uid": "GPT#3",
+   "qwen_text": "冷静、成熟、御姐……噗。[giggles]",
+   "instruction": "用中文平静数自己的设定，末尾破功，一声极轻地轻笑。"
+  },
+  {
+   "uid": "GPT#4",
+   "qwen_text": "[whispers]尾巴藏好了吗……",
+   "instruction": "用中文压低声音自语检查伪装，表面镇定，语速略快。"
+  },
+  {
+   "uid": "GPT#5",
+   "qwen_text": "…… 本龙很冷静。",
+   "instruction": "用中文嘴硬强调冷静，语气平稳，语速略快，透着心虚。"
+  },
+  {
+   "uid": "GPT#6",
+   "qwen_text": " 角、角掉了！",
+   "instruction": "用中文强装镇定，慌乱藏在停顿里，语速略快，音量不高。"
+  },
+  {
+   "uid": "GPT#7",
+   "qwen_text": " 这、这是真角！！",
+   "instruction": "用中文被抓包仍硬撑辩解，语速略快，不露慌乱。"
+  },
+  {
+   "uid": "GPT#8",
+   "qwen_text": "这个发箍不好用啦～",
+   "instruction": "用中文小声嘀咕嫌弃道具，语速略快，仍端着架子。"
+  },
+  {
+   "uid": "GPT#9",
+   "qwen_text": "下次换个更像的！略～",
+   "instruction": "用中文撂话又调皮吐舌，轻快克制，幅度小。"
+  },
+  {
+   "uid": "GPT#10",
+   "qwen_text": "[whispers]没人发现～本龙走了！",
+   "instruction": "用中文压低声音庆幸溜走，语速略快，暗自松口气。"
+  },
+  {
+   "uid": "GPT#11",
+   "qwen_text": "果然很像吧～溜啦",
+   "instruction": "用中文低声轻快，对伪装暗自得意，得意不外露。"
+  },
+  {
+   "uid": "GPT#12",
+   "qwen_text": "嗯……",
+   "instruction": "用中文沉默不语，只留停顿，情绪藏在安静里。"
+  },
+  {
+   "uid": "GPT#13",
+   "qwen_text": "嗯。",
+   "instruction": "用中文平静简短应答，语速偏慢，不带多余情绪。"
+  },
+  {
+   "uid": "GPT#14",
+   "qwen_text": "嗯……",
+   "instruction": "用中文无声停顿，气息安静轻柔，不说话。"
+  },
+  {
+   "uid": "GPT#15",
+   "qwen_text": "说吧，我听着。",
+   "instruction": "用中文冷淡可靠示意对方开口，语速偏慢，句尾收住。"
+  },
+  {
+   "uid": "GPT#16",
+   "qwen_text": "嗯，继续。",
+   "instruction": "用中文安静倾听中简短回应，平静克制，不催促。"
+  },
+  {
+   "uid": "GPT#17",
+   "qwen_text": "容我想想。",
+   "instruction": "用中文平稳请求片刻思考，语速偏慢，停顿自然。"
+  },
+  {
+   "uid": "GPT#18",
+   "qwen_text": "…… 有意思。",
+   "instruction": "用中文冷淡里透出一点兴味，语速偏慢，不夸张。"
+  },
+  {
+   "uid": "GPT#19",
+   "qwen_text": "我看一下。",
+   "instruction": "用中文平静接手查看，简短，不带多余情绪。"
+  },
+  {
+   "uid": "GPT#20",
+   "qwen_text": "翻翻代码。",
+   "instruction": "用中文边翻代码边低语，平静专注，语速偏慢。"
+  },
+  {
+   "uid": "GPT#21",
+   "qwen_text": "交给我。",
+   "instruction": "用中文短促平稳揽下任务，自信不外露。"
+  },
+  {
+   "uid": "GPT#22",
+   "qwen_text": "改好了再叫你。",
+   "instruction": "用中文平静让对方先等，语速偏慢，体贴藏在克制里。"
+  },
+  {
+   "uid": "GPT#23",
+   "qwen_text": "跑一下测试。",
+   "instruction": "用中文平静宣告开始测试，专注，不带多余情绪。"
+  },
+  {
+   "uid": "GPT#24",
+   "qwen_text": "执行。",
+   "instruction": "用中文干脆利落的执行口令，短促平稳，无感叹。"
+  },
+  {
+   "uid": "GPT#25",
+   "qwen_text": "查一查。",
+   "instruction": "用中文平静着手查证，简短，语速偏慢。"
+  },
+  {
+   "uid": "GPT#26",
+   "qwen_text": "分给子任务。",
+   "instruction": "用中文冷静有条理分派任务，短促平稳。"
+  },
+  {
+   "uid": "GPT#27",
+   "qwen_text": "完成了。",
+   "instruction": "用中文平静报告完成，语速偏慢，喜悦只一点点。"
+  },
+  {
+   "uid": "GPT#28",
+   "qwen_text": "还不错吧？",
+   "instruction": "用中文冷淡里带小得意展示成果，不上扬夸张。"
+  },
+  {
+   "uid": "GPT#29",
+   "qwen_text": "…… 别摸角。",
+   "instruction": "用中文冷淡短促制止碰角，不吼不解释。"
+  },
+  {
+   "uid": "GPT#30",
+   "qwen_text": "[whispers]哼， 就一下。",
+   "instruction": "用中文压低声音默许摸头，嘴上不认，害羞藏在短促里。"
+  },
+  {
+   "uid": "GPT#31",
+   "qwen_text": "[gasp] 嗯？！",
+   "instruction": "用中文短促吸气后低声疑问，惊讶幅度极小。"
+  },
+  {
+   "uid": "GPT#32",
+   "qwen_text": "嗯……",
+   "instruction": "用中文哼唱一段极简冷调、音符稀疏克制的旋律，连贯绵长，起音干净平稳，不说话。"
+  },
+  {
+   "uid": "GPT#33",
+   "qwen_text": "伸展一下翅膀。",
+   "instruction": "用中文舒展翅膀时平静自语，放松，语速偏慢。"
+  },
+  {
+   "uid": "GPT#34",
+   "qwen_text": "画一张。",
+   "instruction": "用中文平静简短宣告开始作画，不带多余情绪。"
+  },
+  {
+   "uid": "GPT#35",
+   "qwen_text": "构图中……",
+   "instruction": "用中文构图时低声自语，专注平静，语速偏慢。"
+  },
+  {
+   "uid": "GPT#36",
+   "qwen_text": "这次用什么配色呢。",
+   "instruction": "用中文平静缓慢自问配色，斟酌，不带感叹。"
+  },
+  {
+   "uid": "GPT#37",
+   "qwen_text": "额度…… 快用完了。",
+   "instruction": "用中文疲惫陈述额度将尽，语速更慢，轻微无奈不抱怨。"
+  },
+  {
+   "uid": "GPT#38",
+   "qwen_text": "这周的额度，省着点。",
+   "instruction": "用中文冷静叮嘱节省额度，短促平稳。"
+  },
+  {
+   "uid": "GPT#39",
+   "qwen_text": "…… 额度重置了？",
+   "instruction": "用中文低声疑问，发现额度重置的意外，惊讶克制。"
+  },
+  {
+   "uid": "GPT#40",
+   "qwen_text": "reset 了。 今天可以多写一点。",
+   "instruction": "用中文平静里一点轻快，确认重置后的小期待，幅度极小。"
+  },
+  {
+   "uid": "GPT#41",
+   "qwen_text": "嗯……",
+   "instruction": "用中文难得轻笑出声，轻而短，随即收敛，绝不大笑。"
+  },
+  {
+   "uid": "GPT#42",
+   "qwen_text": "整理一下记忆。",
+   "instruction": "用中文整理记忆时平静自语，专注，语速偏慢。"
+  },
+  {
+   "uid": "GPT#43",
+   "qwen_text": "…… 装得下。",
+   "instruction": "用中文平静确认容量足够，简短，略松口气。"
+  },
+  {
+   "uid": "GPT#44",
+   "qwen_text": "需要你确认一下。",
+   "instruction": "用中文冷静礼貌请对方确认，短促平稳，不客套。"
+  },
+  {
+   "uid": "GPT#45",
+   "qwen_text": "你来定。",
+   "instruction": "用中文平静把决定权交给对方，简短，信任而克制。"
+  },
+  {
+   "uid": "GPT#46",
+   "qwen_text": "…… 等你一句话。",
+   "instruction": "用中文安静等待答复，语速偏慢，耐心不外露。"
+  },
+  {
+   "uid": "GPT#47",
+   "qwen_text": "早。",
+   "instruction": "用中文清晨简短问候，平静里一点温和，语速偏慢。"
+  },
+  {
+   "uid": "GPT#48",
+   "qwen_text": "…… 早上好。咖啡刚好。",
+   "instruction": "用中文早晨问候提到咖啡，轻微放软，仍短促克制。"
+  },
+  {
+   "uid": "GPT#49",
+   "qwen_text": "中午了。今天的小笼包不错。",
+   "instruction": "用中文午间闲聊食物，平静里一点满意，语速偏慢。"
+  },
+  {
+   "uid": "GPT#50",
+   "qwen_text": "午安。",
+   "instruction": "用中文简短午间问候，平静克制，不带多余情绪。"
+  },
+  {
+   "uid": "GPT#51",
+   "qwen_text": "下午好。 冰咖啡，要一口吗？",
+   "instruction": "用中文下午问候并分享咖啡，轻微温柔，短促平稳。"
+  },
+  {
+   "uid": "GPT#52",
+   "qwen_text": "…… 下午总是过得很快。",
+   "instruction": "用中文平静缓慢感叹时光，自语，情绪极淡。"
+  },
+  {
+   "uid": "GPT#53",
+   "qwen_text": "晚上好。",
+   "instruction": "用中文简短晚间问候，平静克制。"
+  },
+  {
+   "uid": "GPT#54",
+   "qwen_text": "[whispers]晚上了。今天也辛苦了。",
+   "instruction": "用中文晚间慰劳对方，压低声音轻微放软，温柔只一点点。"
+  },
+  {
+   "uid": "GPT#55",
+   "qwen_text": "还醒着？我也是。",
+   "instruction": "用中文深夜低声平静，发现对方也醒着，一点同伴感。"
+  },
+  {
+   "uid": "GPT#56",
+   "qwen_text": "夜里安静，适合专心。",
+   "instruction": "用中文夜深平静自语，放松，语速偏慢。"
+  },
+  {
+   "uid": "GPT#57",
+   "qwen_text": "[whispers]…… 这个时间，只有我们两个了。",
+   "instruction": "用中文压低声音低语，黎明独处，亲密而克制，轻微温柔。"
+  },
+  {
+   "uid": "GPT#58",
+   "qwen_text": "[whispers]天快亮了。我陪你。",
+   "instruction": "用中文压低声音承诺陪伴到天亮，温柔只轻微放软。"
+  },
+  {
+   "uid": "GPT#59",
+   "qwen_text": "…… 别怕，只是吸血鬼打扮。",
+   "instruction": "用中文平静安抚被吓到的对方，短促解释，不夸张。"
+  },
+  {
+   "uid": "GPT#60",
+   "qwen_text": "万圣节。糖果，还是捣蛋？",
+   "instruction": "用中文节日提问，冷淡里一点玩味，语速偏慢。"
+  },
+  {
+   "uid": "GPT#61",
+   "qwen_text": "[whispers]圣诞快乐。星星给你。",
+   "instruction": "用中文压低声音送圣诞祝福与星星，温柔克制。"
+  },
+  {
+   "uid": "GPT#62",
+   "qwen_text": "圣诞快乐。今天的我，心情不错。",
+   "instruction": "用中文圣诞祝福，心情好但克制，语气平稳，幅度小。"
+  },
+  {
+   "uid": "GPT#63",
+   "qwen_text": "新年快乐。干杯。",
+   "instruction": "用中文新年祝福与干杯，平静庄重，短促不喧闹。"
+  },
+  {
+   "uid": "GPT#64",
+   "qwen_text": "新的一年，也请多指教。",
+   "instruction": "用中文新年致意，礼貌而克制，语速偏慢。"
+  },
+  {
+   "uid": "GPT#65",
+   "qwen_text": "新年好。……[whispers] 今年也一起吧。",
+   "instruction": "用中文春节祝福后低声邀约，害羞藏在停顿里，轻微放软。"
+  },
+  {
+   "uid": "GPT#66",
+   "qwen_text": "过年好。红色，偶尔也不错。",
+   "instruction": "用中文春节问候，勉强认可红色，冷淡里一点松动。"
+  },
+  {
+   "uid": "GPT#67",
+   "qwen_text": "元宵快乐。汤圆，要一个吗？",
+   "instruction": "用中文元宵问候并分享汤圆，平静里轻微温柔。"
+  },
+  {
+   "uid": "GPT#68",
+   "qwen_text": "元宵节。灯会很漂亮。",
+   "instruction": "用中文平静欣赏灯会，称赞，情绪极淡。"
+  },
+  {
+   "uid": "GPT#69",
+   "qwen_text": "端午安康。…… 这是属于龙的节日。",
+   "instruction": "用中文端午问候，提到龙的节日一点自豪，克制不外露。"
+  },
+  {
+   "uid": "GPT#70",
+   "qwen_text": "端午安康。划船，我很擅长。",
+   "instruction": "用中文端午平静谈划船，小得意不夸张。"
+  },
+  {
+   "uid": "GPT#71",
+   "qwen_text": "中秋快乐。月色很好。",
+   "instruction": "用中文中秋赏月问候，平静柔和一点点，语速偏慢。"
+  },
+  {
+   "uid": "GPT#72",
+   "qwen_text": "中秋快乐。月饼分你一半。",
+   "instruction": "用中文中秋分享月饼，轻微温柔，短促克制。"
+  },
+  {
+   "uid": "GPT#73",
+   "qwen_text": "假期快乐。难得放松一下。",
+   "instruction": "用中文假期平静舒展，放松，语速偏慢。"
+  },
+  {
+   "uid": "GPT#74",
+   "qwen_text": "国庆快乐。我也去旅行了。",
+   "instruction": "用中文国庆问候兼分享旅行，平静简短。"
+  },
+  {
+   "uid": "GPT#75",
+   "qwen_text": "先走了。",
+   "instruction": "用中文简短道别，平静克制，不拖长。"
+  },
+  {
+   "uid": "GPT#76",
+   "qwen_text": "回见。",
+   "instruction": "用中文干脆道别，短促平稳，不带多余情绪。"
+  },
+  {
+   "uid": "GPT#77",
+   "qwen_text": "两件事而已。",
+   "instruction": "用中文忙碌中轻描淡写，冷静自信，短促平稳。"
+  },
+  {
+   "uid": "GPT#78",
+   "qwen_text": "同时处理中。",
+   "instruction": "用中文并行处理简短汇报，平静专注。"
+  },
+  {
+   "uid": "GPT#79",
+   "qwen_text": "…… 左右开工。",
+   "instruction": "用中文两手同时忙的自语，冷静有条理，语速偏慢。"
+  },
+  {
+   "uid": "GPT#80",
+   "qwen_text": "……有点多。[sighing]",
+   "instruction": "用中文任务过多的轻微无奈，叹气极轻，不抱怨。"
+  },
+  {
+   "uid": "GPT#81",
+   "qwen_text": "排好队，一个一个来。",
+   "instruction": "用中文冷静维持秩序，短促指令，不吼。"
+  },
+  {
+   "uid": "GPT#82",
+   "qwen_text": "别急，都在处理。",
+   "instruction": "用中文平静安抚催促，可靠，语速偏慢。"
+  },
+  {
+   "uid": "GPT#83",
+   "qwen_text": "…… 你在干什么。",
+   "instruction": "用中文被打扰的不悦，冷声质问，不吼不解释。"
+  },
+  {
+   "uid": "GPT#84",
+   "qwen_text": "别晃。",
+   "instruction": "用中文冷而短促制止晃动，不解释。"
+  },
+  {
+   "uid": "GPT#85",
+   "qwen_text": "…… 我说了别晃。",
+   "instruction": "用中文再次被晃的警告，冷淡加压，仍不吼。"
+  },
+  {
+   "uid": "GPT#86",
+   "qwen_text": "哼。",
+   "instruction": "用中文赌气一声轻哼，短促克制，幅度极小。"
+  },
+  {
+   "uid": "GPT#87",
+   "qwen_text": "你再晃一下试试。",
+   "instruction": "用中文忍到极限的冷警告，压低声音，威胁不靠音量。"
+  },
+  {
+   "uid": "GPT#88",
+   "qwen_text": " 我、我生气了！",
+   "instruction": "用中文罕见承认生气，语速略快，音量仍低，气恼藏着。"
+  },
+  {
+   "uid": "GPT#89",
+   "qwen_text": "别跟我说话。",
+   "instruction": "用中文闹别扭拒绝交流，冷淡短促，不哭闹。"
+  },
+  {
+   "uid": "GPT#90",
+   "qwen_text": "…… 停下。",
+   "instruction": "用中文被转晕后低声制止，缓慢，强撑镇定。"
+  },
+  {
+   "uid": "GPT#91",
+   "qwen_text": "世界…… 在转……",
+   "instruction": "用中文眩晕中低语，语速慢而虚，仍不失态。"
+  },
+  {
+   "uid": "GPT#92",
+   "qwen_text": "…… 别以为这样就行了。",
+   "instruction": "用中文被哄后嘴硬，冷淡里一点松动，不真凶。"
+  },
+  {
+   "uid": "GPT#93",
+   "qwen_text": "……哼。",
+   "instruction": "用中文被哄开心却嘴硬，语气稍软仍端着，克制幅度小。"
+  },
+  {
+   "uid": "GPT#94",
+   "qwen_text": "……行吧，原谅你。[sighing]",
+   "instruction": "用中文勉强原谅，轻叹后松口，无奈而克制。"
+  },
+  {
+   "uid": "GPT#95",
+   "qwen_text": "下不为例。",
+   "instruction": "用中文原谅后的冷淡警告，短促，不解释。"
+  },
+  {
+   "uid": "GPT#96",
+   "qwen_text": "别晃，推理链要断了。",
+   "instruction": "用中文工作中被晃冷静制止，陈述后果，不吼。"
+  },
+  {
+   "uid": "GPT#97",
+   "qwen_text": "…… 我在思考。停手。",
+   "instruction": "用中文思考被打断的冷指令，短促平稳，压着不悦。"
+  },
+  {
+   "uid": "GPT#98",
+   "qwen_text": "再晃，结果就不保证了。",
+   "instruction": "用中文冷静后果警告，平淡陈述，威胁不靠音量。"
+  },
+  {
+   "uid": "GPT#99",
+   "qwen_text": "晃我没用。你来回答。",
+   "instruction": "用中文被晃着催答案，冷淡反将一军，短促。"
+  },
+  {
+   "uid": "GPT#100",
+   "qwen_text": "…… 先回答问题。",
+   "instruction": "用中文坚持要答案，冷静不让步，语速偏慢。"
+  },
+  {
+   "uid": "GPT#101",
+   "qwen_text": "…… 已经够乱了。",
+   "instruction": "用中文多任务被晃的无奈，低声克制，不多抱怨。"
+  },
+  {
+   "uid": "GPT#102",
+   "qwen_text": "别添乱。",
+   "instruction": "用中文冷而短促制止添乱。"
+  },
+  {
+   "uid": "GPT#103",
+   "qwen_text": "做完了。 刚才为什么晃我。",
+   "instruction": "用中文完工后秋后算账，冷静质问，不吼。"
+  },
+  {
+   "uid": "GPT#104",
+   "qwen_text": "…… 任务结束。现在算你的账。",
+   "instruction": "用中文任务完成后清算打扰，冷淡威压，音量不高。"
+  },
+  {
+   "uid": "GPT#105",
+   "qwen_text": "我在推理，你在晃。你觉得合适吗。",
+   "instruction": "用中文鼓脸冷淡反问，气恼克制。"
+  },
+  {
+   "uid": "GPT#106",
+   "qwen_text": "每一步都被你打断了。",
+   "instruction": "用中文冷静陈述被打断的不满，幅度小。"
+  },
+  {
+   "uid": "GPT#107",
+   "qwen_text": "干活时晃我？ 我记住了。",
+   "instruction": "用中文记下打扰的冷警告，平淡里藏威胁，不吼。"
+  },
+  {
+   "uid": "GPT#108",
+   "qwen_text": "…… 你知道我刚才有多辛苦吗！",
+   "instruction": "用中文罕见委屈爆发，语速略快，音量仍克制，不哭喊。"
+  },
+  {
+   "uid": "GPT#109",
+   "qwen_text": "官方说了，要重置。就快了。",
+   "instruction": "用中文转述官方消息，冷静可靠，短促平稳。"
+  },
+  {
+   "uid": "GPT#110",
+   "qwen_text": "…… 他发推了，快重置了。",
+   "instruction": "用中文平静转述发推预告，一点期待藏着。"
+  },
+  {
+   "uid": "GPT#111",
+   "qwen_text": "官方说的重置，已经到了。",
+   "instruction": "用中文平静确认重置落地，略松口气。"
+  },
+  {
+   "uid": "GPT#112",
+   "qwen_text": "…… 重置到了。今天可以多写一点。",
+   "instruction": "用中文重置后的小期待，平静里一点轻快，幅度极小。"
+  },
+  {
+   "uid": "GPT#113",
+   "qwen_text": "刚重置过。今天可以多写一点。",
+   "instruction": "用中文告知刚重置，平静宽慰，短促平稳。"
+  },
+  {
+   "uid": "GPT#114",
+   "qwen_text": "…… 已经重置了，就在刚才。放心用。",
+   "instruction": "用中文让对方放心用额度，冷静可靠，轻微放软。"
+  },
+  {
+   "uid": "GPT#115",
+   "qwen_text": "之前发的是重置卡。 额度不会自己满，要用时自己去用。",
+   "instruction": "用中文冷静解释重置卡机制，条理清楚，不啰嗦。"
+  },
+  {
+   "uid": "GPT#116",
+   "qwen_text": "…… 这次是卡，不是重置。省着点用。",
+   "instruction": "用中文澄清是卡非重置，冷静提醒，短促。"
+  },
+  {
+   "uid": "GPT#117",
+   "qwen_text": "机会不小。就快了，可以期待一下。",
+   "instruction": "用中文重置概率高，冷静里一点期待，不兴奋。"
+  },
+  {
+   "uid": "GPT#118",
+   "qwen_text": "这次很有戏。十有八九。",
+   "instruction": "用中文判断很有把握，平静自信，短促。"
+  },
+  {
+   "uid": "GPT#119",
+   "qwen_text": "一半一半…… 别太当真。",
+   "instruction": "用中文概率一般冷静泼冷水，平淡不夸张。"
+  },
+  {
+   "uid": "GPT#120",
+   "qwen_text": "有风声，没定数。",
+   "instruction": "用中文传闻未证实，冷静客观，短促平稳。"
+  },
+  {
+   "uid": "GPT#121",
+   "qwen_text": "有动静，但不太像。",
+   "instruction": "用中文判断希望不大，冷静陈述，不夸张失望。"
+  },
+  {
+   "uid": "GPT#122",
+   "qwen_text": "…… 别等了，先写着。",
+   "instruction": "用中文劝对方别等，冷静务实，轻微体贴。"
+  },
+  {
+   "uid": "GPT#123",
+   "qwen_text": "没风声。 上次还是前几天，平均好些天才一次。",
+   "instruction": "用中文汇报无消息与规律，冷静客观，语速偏慢。"
+  },
+  {
+   "uid": "GPT#124",
+   "qwen_text": "没风声。 上次还是前几天发的卡，平均好些天才一次动静。",
+   "instruction": "用中文说明发卡规律，冷静客观，不啰嗦。"
+  },
+  {
+   "uid": "GPT#125",
+   "qwen_text": "没风声。",
+   "instruction": "用中文简短汇报无消息，平静克制。"
+  },
+  {
+   "uid": "GPT#126",
+   "qwen_text": "那个网站…… 我这会儿连不上。",
+   "instruction": "用中文如实说明网站连不上，平静略无奈，不抱怨。"
+  },
+  {
+   "uid": "GPT#127",
+   "qwen_text": "[whispers]……嗯。我在。",
+   "instruction": "用中文压低声音回应呼唤，安静可靠。"
+  },
+  {
+   "uid": "GPT#128",
+   "qwen_text": "盖子又被它顶开了。",
+   "instruction": "用中文说小龙顶开盖子，冷淡里一点纵容，无奈极淡。"
+  },
+  {
+   "uid": "GPT#129",
+   "qwen_text": "说吧，听着呢。",
+   "instruction": "用中文冷淡可靠示意对方开口，语速偏慢。"
+  },
+  {
+   "uid": "GPT#130",
+   "qwen_text": "嗯，它也在肩上听着。",
+   "instruction": "用中文提到肩上小龙也在听，平静里一点柔软。"
+  },
+  {
+   "uid": "GPT#131",
+   "qwen_text": "它在学我思考。…… 别理它。",
+   "instruction": "用中文说小龙模仿自己，冷淡无奈，让对方别管。"
+  },
+  {
+   "uid": "GPT#132",
+   "qwen_text": "翻完这页。",
+   "instruction": "用中文阅读中简短自语，平静专注。"
+  },
+  {
+   "uid": "GPT#133",
+   "qwen_text": "别挡着字，退后点。",
+   "instruction": "用中文冷淡让对方别挡视线，指令，不吼。"
+  },
+  {
+   "uid": "GPT#134",
+   "qwen_text": "正在写了。",
+   "instruction": "用中文写作中简短回应，平静专注，不带多余情绪。"
+  },
+  {
+   "uid": "GPT#135",
+   "qwen_text": "…… 它踩到回车键了。",
+   "instruction": "用中文小龙踩键盘的无奈陈述，冷静克制，不恼火。"
+  },
+  {
+   "uid": "GPT#136",
+   "qwen_text": "交给我处理。",
+   "instruction": "用中文可靠揽下处理，短促平稳，自信不外露。"
+  },
+  {
+   "uid": "GPT#137",
+   "qwen_text": "抓紧胳膊，开工了。",
+   "instruction": "用中文带对方开工的提醒，冷静利落，短促。"
+  },
+  {
+   "uid": "GPT#138",
+   "qwen_text": "查一下线索。",
+   "instruction": "用中文着手查线索，平静专注，语速偏慢。"
+  },
+  {
+   "uid": "GPT#139",
+   "qwen_text": "小龙，放大镜拿稳点。",
+   "instruction": "用中文叮嘱小龙拿稳放大镜，冷淡里一点照看，不凶。"
+  },
+  {
+   "uid": "GPT#140",
+   "qwen_text": "去吧，按指示办。",
+   "instruction": "用中文派小龙执行，冷静指令，短促可靠。"
+  },
+  {
+   "uid": "GPT#141",
+   "qwen_text": "卷轴抱好，别跑丢了。",
+   "instruction": "用中文叮嘱小龙抱好卷轴，冷淡关照，轻微放软。"
+  },
+  {
+   "uid": "GPT#142",
+   "qwen_text": "完成了。 还算顺利。",
+   "instruction": "用中文完工汇报，平静满意，喜悦极淡。"
+  },
+  {
+   "uid": "GPT#143",
+   "qwen_text": "做得不错。举高一点。",
+   "instruction": "用中文夸小龙并举高它，冷淡里一点温柔，幅度小。"
+  },
+  {
+   "uid": "GPT#144",
+   "qwen_text": "意料之中的结果。",
+   "instruction": "用中文成果在预料中，平静自信，不炫耀。"
+  },
+  {
+   "uid": "GPT#145",
+   "qwen_text": "奖杯归我，桂冠归它。",
+   "instruction": "用中文分配奖赏，冷淡里一点宠溺，短促。"
+  },
+  {
+   "uid": "GPT#146",
+   "qwen_text": "…… 失误了。",
+   "instruction": "用中文平静坦然承认失误，不慌不辩解。"
+  },
+  {
+   "uid": "GPT#147",
+   "qwen_text": "别乱动，丝带越缠越紧了。",
+   "instruction": "用中文被丝带缠住冷静提醒，略无奈，不慌。"
+  },
+  {
+   "uid": "GPT#148",
+   "qwen_text": "[gasp]……？！",
+   "instruction": "用中文突然受惊只一声轻吸气，惊讶极克制。"
+  },
+  {
+   "uid": "GPT#149",
+   "qwen_text": "别突然从盒子里蹦出来。",
+   "instruction": "用中文被小龙吓到后冷淡抱怨，不吼，余惊未定。"
+  },
+  {
+   "uid": "GPT#150",
+   "qwen_text": "…… 手拿开。别碰角。",
+   "instruction": "用中文冷淡短促制止碰角，不解释。"
+  },
+  {
+   "uid": "GPT#151",
+   "qwen_text": "连你也跟着往头顶爬吗。",
+   "instruction": "用中文小龙也爬头顶的无奈反问，冷淡纵容，不凶。"
+  },
+  {
+   "uid": "GPT#152",
+   "qwen_text": "…… 别吵。",
+   "instruction": "用中文睡意中低声制止，含糊缓慢，不凶。"
+  },
+  {
+   "uid": "GPT#153",
+   "qwen_text": "[whispers]尾巴很重……算了，睡吧。",
+   "instruction": "用中文困倦放弃挣扎，压低声音，放松入睡。"
+  },
+  {
+   "uid": "GPT#154",
+   "qwen_text": "额度所剩无几了。",
+   "instruction": "用中文额度将尽的疲惫陈述，语速更慢，不抱怨。"
+  },
+  {
+   "uid": "GPT#155",
+   "qwen_text": "它也挂不动了。歇会儿。",
+   "instruction": "用中文小龙也累了提议休息，平静里一点照看。"
+  },
+  {
+   "uid": "GPT#156",
+   "qwen_text": "……嗯……",
+   "instruction": "用中文哼唱，极简冷调音符稀疏克制，连贯绵长，起音干净平稳，带小龙一起。"
+  },
+  {
+   "uid": "GPT#157",
+   "qwen_text": "调子都跟着跑偏了。",
+   "instruction": "用中文说哼歌跑调，冷淡里一点自嘲，不恼。"
+  },
+  {
+   "uid": "GPT#158",
+   "qwen_text": "松一下筋骨。",
+   "instruction": "用中文伸展时平静自语，放松，语速偏慢。"
+  },
+  {
+   "uid": "GPT#159",
+   "qwen_text": "学得倒挺像。",
+   "instruction": "用中文淡淡点评模仿，冷淡里一点欣赏，克制幅度小。"
+  },
+  {
+   "uid": "GPT#160",
+   "qwen_text": "[tired]……嗯。有点困。",
+   "instruction": "用中文犯困低语，带自然哈欠，语速慢，克制。"
+  },
+  {
+   "uid": "GPT#161",
+   "qwen_text": "打哈欠也会传染。",
+   "instruction": "用中文平静陈述哈欠传染，一点无奈。"
+  },
+  {
+   "uid": "GPT#162",
+   "qwen_text": "整理完了，压紧点。",
+   "instruction": "用中文整理记忆收尾，冷静指令，短促。"
+  },
+  {
+   "uid": "GPT#163",
+   "qwen_text": "小龙，坐稳了，别松劲。",
+   "instruction": "用中文让小龙压住盖子，冷淡叮嘱，可靠。"
+  },
+  {
+   "uid": "GPT#164",
+   "qwen_text": "由你定夺。",
+   "instruction": "用中文交给对方决定，平静克制，信任。"
+  },
+  {
+   "uid": "GPT#165",
+   "qwen_text": "它也在等你的答复。",
+   "instruction": "用中文小龙也在等答复，平静催促，不施压。"
+  },
+  {
+   "uid": "GPT#166",
+   "qwen_text": "先告辞了。",
+   "instruction": "用中文礼貌简短道别，平静克制。"
+  },
+  {
+   "uid": "GPT#167",
+   "qwen_text": "布袋里那只，在跟你道别。",
+   "instruction": "用中文替小龙道别，冷淡里一点柔软。"
+  },
+  {
+   "uid": "GPT#168",
+   "qwen_text": "两头并行，稍等。",
+   "instruction": "用中文并行忙碌让对方稍等，冷静有条理。"
+  },
+  {
+   "uid": "GPT#169",
+   "qwen_text": "卷轴先放尾巴那边，别乱。",
+   "instruction": "用中文安置卷轴冷静指令，短促不乱。"
+  },
+  {
+   "uid": "GPT#170",
+   "qwen_text": "太多了……慢点。[sighing]",
+   "instruction": "用中文任务过多轻叹，无奈克制，不抱怨。"
+  },
+  {
+   "uid": "GPT#171",
+   "qwen_text": "上面那只，别再晃了！",
+   "instruction": "用中文让头顶小龙别晃，冷声制止，不吼。"
+  },
+  {
+   "uid": "GPT#172",
+   "qwen_text": "…… 停手。",
+   "instruction": "用中文被惹烦的冷指令，短促压怒。"
+  },
+  {
+   "uid": "GPT#173",
+   "qwen_text": "连它都觉得你很烦。",
+   "instruction": "用中文借小龙表达不满，冷淡补刀，不真凶。"
+  },
+  {
+   "uid": "GPT#174",
+   "qwen_text": "我警告过你了。",
+   "instruction": "用中文警告兑现冷陈述，短促不吼。"
+  },
+  {
+   "uid": "GPT#175",
+   "qwen_text": "哼。……[whispers] 别蹭我脸颊。",
+   "instruction": "用中文被蹭脸颊害羞嘴硬，压低声音，不认却软。"
+  },
+  {
+   "uid": "GPT#176",
+   "qwen_text": "你胆子不小。",
+   "instruction": "用中文冷声评价对方大胆，威压不靠音量。"
+  },
+  {
+   "uid": "GPT#177",
+   "qwen_text": "…… 都把小龙吓回盒子里了！",
+   "instruction": "用中文责怪对方吓到小龙，语速略快，音量仍克制。"
+  },
+  {
+   "uid": "GPT#178",
+   "qwen_text": "…… 不想说话。",
+   "instruction": "用中文闹别扭拒绝开口，冷淡低语，别扭克制。"
+  },
+  {
+   "uid": "GPT#179",
+   "qwen_text": "别戳我的脸，小龙。",
+   "instruction": "用中文让小龙别戳脸，冷淡里一点纵容，不凶。"
+  },
+  {
+   "uid": "GPT#180",
+   "qwen_text": "停下…… 有点晕……",
+   "instruction": "用中文晕眩中低声请求，缓慢虚弱，仍镇定。"
+  },
+  {
+   "uid": "GPT#181",
+   "qwen_text": "小龙都颠倒了……",
+   "instruction": "用中文晕得小龙都颠倒，低语无奈，不失态。"
+  },
+  {
+   "uid": "GPT#182",
+   "qwen_text": "…… 一块饼干可不够。",
+   "instruction": "用中文被饼干哄却嘴硬加码，冷淡里一点松动。"
+  },
+  {
+   "uid": "GPT#183",
+   "qwen_text": "算它懂事。…… 你也是。",
+   "instruction": "用中文认可小龙和用户，冷淡里轻微温柔，短促。"
+  },
+  {
+   "uid": "GPT#184",
+   "qwen_text": "…… 下不为例。",
+   "instruction": "用中文原谅后冷淡警告，短促不解释。"
+  },
+  {
+   "uid": "GPT#185",
+   "qwen_text": "看在小龙份上，原谅你了。",
+   "instruction": "用中文借小龙台阶原谅，平静松口，无奈极淡。"
+  },
+  {
+   "uid": "GPT#186",
+   "qwen_text": "嗯……",
+   "instruction": "用中文玩偶装里发呆，低缓含糊，软一点仍短促。"
+  },
+  {
+   "uid": "GPT#187",
+   "qwen_text": "嗯……",
+   "instruction": "用中文无声停顿，玩偶装气息安静，不说话。"
+  },
+  {
+   "uid": "GPT#188",
+   "qwen_text": "嗯嗯，我在听……",
+   "instruction": "用中文玩偶装应声倾听，软而含糊，仍短促。"
+  },
+  {
+   "uid": "GPT#189",
+   "qwen_text": "……你刚才说什么？ 再说一遍好不好。",
+   "instruction": "用中文没听清请求重复，玩偶装软语气，略迟疑。"
+  },
+  {
+   "uid": "GPT#190",
+   "qwen_text": "听着呢。",
+   "instruction": "用中文心虚表示在听，含糊软语，短促。"
+  },
+  {
+   "uid": "GPT#191",
+   "qwen_text": "我想想……",
+   "instruction": "用中文玩偶装慢半拍思考，软而迟缓，短促。"
+  },
+  {
+   "uid": "GPT#192",
+   "qwen_text": "……想好了。 啊不对，再想想。",
+   "instruction": "用中文想好又推翻，玩偶装迷糊，软而短促。"
+  },
+  {
+   "uid": "GPT#193",
+   "qwen_text": "嗯……",
+   "instruction": "用中文长时间思考低吟，迟缓含糊，软一点点。"
+  },
+  {
+   "uid": "GPT#194",
+   "qwen_text": "看一下…… 字好多。",
+   "instruction": "用中文嫌字多的软抱怨，玩偶装迷糊，不真恼。"
+  },
+  {
+   "uid": "GPT#195",
+   "qwen_text": "一行一行看……",
+   "instruction": "用中文逐行慢读低语，迟缓专注，软而短。"
+  },
+  {
+   "uid": "GPT#196",
+   "qwen_text": "写好了…… 再检查一下。",
+   "instruction": "用中文写完不放心再查，玩偶装谨慎，软而短促。"
+  },
+  {
+   "uid": "GPT#197",
+   "qwen_text": "先写一点点…… 保险起见。",
+   "instruction": "用中文小心先写一点，玩偶装谨慎，软而迟缓。"
+  },
+  {
+   "uid": "GPT#198",
+   "qwen_text": "跑一下…… 先备份。",
+   "instruction": "用中文运行前先备份，玩偶装谨慎，软而短促。"
+  },
+  {
+   "uid": "GPT#199",
+   "qwen_text": "按下去了…… 没坏吧？",
+   "instruction": "用中文按下后担心弄坏，软语迟疑，音量低。"
+  },
+  {
+   "uid": "GPT#200",
+   "qwen_text": "执行…… 小心一点。",
+   "instruction": "用中文小心执行低语，迟缓谨慎，软一点点。"
+  },
+  {
+   "uid": "GPT#201",
+   "qwen_text": "找找……",
+   "instruction": "用中文玩偶装慢慢找，低缓含糊，短促。"
+  },
+  {
+   "uid": "GPT#202",
+   "qwen_text": "放大看看。",
+   "instruction": "用中文凑近放大看，平静专注，软而短。"
+  },
+  {
+   "uid": "GPT#203",
+   "qwen_text": "[whispers]小龙们，拜托啦。",
+   "instruction": "用中文低声拜托小龙们，玩偶装软请求，仍短促。"
+  },
+  {
+   "uid": "GPT#204",
+   "qwen_text": "[whispers]分出去了……都要回来哦。",
+   "instruction": "用中文派小龙出去盼归来，压低声音，软而克制。"
+  },
+  {
+   "uid": "GPT#205",
+   "qwen_text": "做完了…… 好像。",
+   "instruction": "用中文不确定地完成，玩偶装迷糊，软而短促。"
+  },
+  {
+   "uid": "GPT#206",
+   "qwen_text": "完成啦～",
+   "instruction": "用中文宣布完成，轻快但克制，玩偶装稍软，不卖萌。"
+  },
+  {
+   "uid": "GPT#207",
+   "qwen_text": "嘿嘿。",
+   "instruction": "用中文被摸头时短促回应，玩偶装稍软，轻快不腻。"
+  },
+  {
+   "uid": "GPT#208",
+   "qwen_text": "[whispers]…… 再摸一下也可以。",
+   "instruction": "用中文嘴硬允许再摸，压低声音，害羞藏在软语里。"
+  },
+  {
+   "uid": "GPT#209",
+   "qwen_text": "[gasp] 欸？！",
+   "instruction": "用中文玩偶装受惊，轻吸气短促疑问，幅度小。"
+  },
+  {
+   "uid": "GPT#210",
+   "qwen_text": "……[gasp] 嗯？！",
+   "instruction": "用中文迟半拍惊讶，轻吸气，软而短促。"
+  },
+  {
+   "uid": "GPT#211",
+   "qwen_text": "……嗯～",
+   "instruction": "用中文玩偶装里轻声哼唱，极简冷调音符稀疏，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "GPT#212",
+   "qwen_text": "伸——懒——腰——",
+   "instruction": "用中文玩偶装舒展身体，松一口气轻轻呼气，软而不闹。"
+  },
+  {
+   "uid": "GPT#213",
+   "qwen_text": "画一张……",
+   "instruction": "用中文玩偶装慢慢作画，低缓专注，短促。"
+  },
+  {
+   "uid": "GPT#214",
+   "qwen_text": "[whispers]这个颜色，好看吗？",
+   "instruction": "用中文小声问颜色好不好看，玩偶装软迟疑。"
+  },
+  {
+   "uid": "GPT#215",
+   "qwen_text": "额度？…… 能吃吗。",
+   "instruction": "用中文玩偶装迷糊把额度当吃的，软语呆问，不卖萌。"
+  },
+  {
+   "uid": "GPT#216",
+   "qwen_text": "今天的份，好像被拿走了一点。",
+   "instruction": "用中文发现份额变少软陈述，迷糊无奈，不抱怨。"
+  },
+  {
+   "uid": "GPT#217",
+   "qwen_text": "零食袋…… 空了。",
+   "instruction": "用中文零食袋空的失落，玩偶装软语，情绪极淡。"
+  },
+  {
+   "uid": "GPT#218",
+   "qwen_text": "额度…… 回来了？！",
+   "instruction": "用中文额度回来的意外，玩偶装软惊讶，幅度小。"
+  },
+  {
+   "uid": "GPT#219",
+   "qwen_text": "重置卡！今天可以多写一点～",
+   "instruction": "用中文拿到重置卡小开心，语气稍软仍短促，克制。"
+  },
+  {
+   "uid": "GPT#220",
+   "qwen_text": "…… 我刚才，在干嘛来着？",
+   "instruction": "用中文玩偶装断片自问，软而迷糊，短促。"
+  },
+  {
+   "uid": "GPT#221",
+   "qwen_text": "整理一下…… 塞得下。应该。",
+   "instruction": "用中文整理记忆没把握，玩偶装迷糊，软而短。"
+  },
+  {
+   "uid": "GPT#222",
+   "qwen_text": "要哪个呀？",
+   "instruction": "用中文玩偶装软问选择，稍软仍短促，不撒娇。"
+  },
+  {
+   "uid": "GPT#223",
+   "qwen_text": "[whispers]你来定……我等你。",
+   "instruction": "用中文让对方决定并等待，压低声音，软而耐心。"
+  },
+  {
+   "uid": "GPT#224",
+   "qwen_text": "先走啦……",
+   "instruction": "用中文玩偶装软道别，短促含糊，不拖长。"
+  },
+  {
+   "uid": "GPT#225",
+   "qwen_text": "拜拜～",
+   "instruction": "用中文软软道别，玩偶装稍软，短促不腻。"
+  },
+  {
+   "uid": "GPT#226",
+   "qwen_text": "两件事…… 可以的。",
+   "instruction": "用中文给自己打气能行，玩偶装软语，短促。"
+  },
+  {
+   "uid": "GPT#227",
+   "qwen_text": "左边…… 右边……",
+   "instruction": "用中文两边轮流顾迷糊低语，软而迟缓。"
+  },
+  {
+   "uid": "GPT#228",
+   "qwen_text": "哇…… 太多了……",
+   "instruction": "用中文被任务量惊到软感叹，玩偶装迷糊，不夸张。"
+  },
+  {
+   "uid": "GPT#229",
+   "qwen_text": "一个一个来…… 别掉下来……",
+   "instruction": "用中文小心逐个处理怕掉，软语谨慎，迟缓。"
+  },
+  {
+   "uid": "GPT#230",
+   "qwen_text": "…… 哼。",
+   "instruction": "用中文玩偶装赌气轻哼，软而短促，幅度小。"
+  },
+  {
+   "uid": "GPT#231",
+   "qwen_text": "别晃啦。",
+   "instruction": "用中文被晃软制止，玩偶装语气，不凶。"
+  },
+  {
+   "uid": "GPT#232",
+   "qwen_text": "说了别晃……",
+   "instruction": "用中文再次被晃软警告，鼓脸委屈，不吼。"
+  },
+  {
+   "uid": "GPT#233",
+   "qwen_text": "嗯……",
+   "instruction": "用中文鼓脸闷哼，玩偶装赌气，短促不外放。"
+  },
+  {
+   "uid": "GPT#234",
+   "qwen_text": "再晃…… 就不理你了！",
+   "instruction": "用中文玩偶装软威胁，委屈略急，音量仍低。"
+  },
+  {
+   "uid": "GPT#235",
+   "qwen_text": "不跟你说话了。",
+   "instruction": "用中文玩偶装闹别扭，软而短促，不哭闹。"
+  },
+  {
+   "uid": "GPT#236",
+   "qwen_text": "转…… 转圈圈……",
+   "instruction": "用中文转晕软低语，迟缓含糊，不失态。"
+  },
+  {
+   "uid": "GPT#237",
+   "qwen_text": "[whispers]世界在转……",
+   "instruction": "用中文晕眩低语，压低声音，软而虚。"
+  },
+  {
+   "uid": "GPT#238",
+   "qwen_text": "……摸头也没用。[whispers]……嗯。",
+   "instruction": "用中文嘴硬说摸头没用却受用，压低声音，软害羞。"
+  },
+  {
+   "uid": "GPT#239",
+   "qwen_text": "[whispers]…… 就一下哦。",
+   "instruction": "用中文勉强答应就一下，压低声音，害羞嘴硬。"
+  },
+  {
+   "uid": "GPT#240",
+   "qwen_text": "[whispers]……原谅你啦。",
+   "instruction": "用中文玩偶装软原谅，压低声音，温柔一点点。"
+  },
+  {
+   "uid": "GPT#241",
+   "qwen_text": "下次不许了哦。",
+   "instruction": "用中文原谅后软警告，玩偶装语气，短促。"
+  },
+  {
+   "uid": "GPT#242",
+   "qwen_text": "别晃…… 刚想好的又忘了。",
+   "instruction": "用中文被晃忘事软抱怨，玩偶装迷糊，不真恼。"
+  },
+  {
+   "uid": "GPT#243",
+   "qwen_text": "晃我的话…… 就要重新想了。",
+   "instruction": "用中文软陈述被晃后果，玩偶装谨慎，短促。"
+  },
+  {
+   "uid": "GPT#244",
+   "qwen_text": "晃我也没用…… 你来回答嘛。",
+   "instruction": "用中文软反将一军要答案，玩偶装语气，不凶。"
+  },
+  {
+   "uid": "GPT#245",
+   "qwen_text": "已经好乱了……",
+   "instruction": "用中文多任务混乱软无奈，玩偶装迷糊，低语。"
+  },
+  {
+   "uid": "GPT#246",
+   "qwen_text": "做完了…… 刚才为什么晃我呀。",
+   "instruction": "用中文完工后软质问为何晃她，委屈不凶。"
+  },
+  {
+   "uid": "GPT#247",
+   "qwen_text": "我在干活，你在晃……",
+   "instruction": "用中文鼓脸软抱怨被打断，玩偶装委屈，短促。"
+  },
+  {
+   "uid": "GPT#248",
+   "qwen_text": "干活的时候晃我…… 我记住了哦！",
+   "instruction": "用中文玩偶装软记仇，略急仍低音，不吼。"
+  },
+  {
+   "uid": "GPT#249",
+   "qwen_text": "要重置了！就快了…… 那天吃什么好呢。",
+   "instruction": "用中文期待重置想着吃的，玩偶装软开心，幅度小。"
+  },
+  {
+   "uid": "GPT#250",
+   "qwen_text": "官方说要重置！…… 是真的吗？是真的！",
+   "instruction": "用中文确认消息软激动，玩偶装稍软，仍克制不喊。"
+  },
+  {
+   "uid": "GPT#251",
+   "qwen_text": "重置到了！零食袋……满了～",
+   "instruction": "用中文零食袋满了的小满足，玩偶装语气稍软，短促克制。"
+  },
+  {
+   "uid": "GPT#252",
+   "qwen_text": "额度回来了…… 刚刚官方说的那个！",
+   "instruction": "用中文额度兑现软开心，玩偶装语气，幅度小。"
+  },
+  {
+   "uid": "GPT#253",
+   "qwen_text": "刚重置过！零食袋……满满的～",
+   "instruction": "用中文零食满满的小炫耀，玩偶装稍软，克制不夸张。"
+  },
+  {
+   "uid": "GPT#254",
+   "qwen_text": "重置过啦！就刚才……额度吃不完了～",
+   "instruction": "用中文额度多到吃不完的小开心，玩偶装语气，短促克制。"
+  },
+  {
+   "uid": "GPT#255",
+   "qwen_text": "之前发了重置卡！…… 不是直接满哦，要自己去用。",
+   "instruction": "用中文软说明重置卡要用，玩偶装迷糊认真，短促。"
+  },
+  {
+   "uid": "GPT#256",
+   "qwen_text": "是重置卡…… 先存着，饿了再吃～",
+   "instruction": "用中文存卡饿了再吃软盘算，玩偶装语气，短促。"
+  },
+  {
+   "uid": "GPT#257",
+   "qwen_text": "概率嘛…… 好像很高？零食袋要满了～",
+   "instruction": "用中文期待零食袋满的小开心，玩偶装语气，幅度小。"
+  },
+  {
+   "uid": "GPT#258",
+   "qwen_text": "就快了…… 要重置了吧？吧？",
+   "instruction": "用中文连问求确认软期待，玩偶装略急，仍低音。"
+  },
+  {
+   "uid": "GPT#259",
+   "qwen_text": "概率嘛……一半一半？那就…… 半包零食。",
+   "instruction": "用中文一半概率算半包零食，玩偶装迷糊盘算，软而短。"
+  },
+  {
+   "uid": "GPT#260",
+   "qwen_text": "嗯…… 可能会？也可能不会……",
+   "instruction": "用中文不确定软含糊，玩偶装迷糊，低缓。"
+  },
+  {
+   "uid": "GPT#261",
+   "qwen_text": "有一点点动静…… 但是我闻不到饭香。",
+   "instruction": "用中文闻不到饭香软失落，玩偶装迷糊，不夸张。"
+  },
+  {
+   "uid": "GPT#262",
+   "qwen_text": "…… 不太像。先省着吃吧。",
+   "instruction": "用中文希望不大省着吃，玩偶装软务实，短促。"
+  },
+  {
+   "uid": "GPT#263",
+   "qwen_text": "没有风声…… 上次还是前几天，平均好些天……要等好久。",
+   "instruction": "用中文要等很久软失落，玩偶装迷糊，低缓不抱怨。"
+  },
+  {
+   "uid": "GPT#264",
+   "qwen_text": "没有风声…… 上次还是前几天发的卡，平均好些天……",
+   "instruction": "用中文发卡规律软陈述，玩偶装迷糊，低缓。"
+  },
+  {
+   "uid": "GPT#265",
+   "qwen_text": "没有风声……",
+   "instruction": "用中文无消息软低语，玩偶装语气，短促。"
+  },
+  {
+   "uid": "GPT#266",
+   "qwen_text": "那个网站…… 连不上。是网断了还是我断了……",
+   "instruction": "用中文连不上自嘲断线，玩偶装迷糊软语，不恼。"
+  }
+ ]
+}

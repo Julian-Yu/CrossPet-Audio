@@ -1,0 +1,1330 @@
+{
+ "character": "GPT",
+ "items": [
+  {
+   "uid": "gpt-0000",
+   "zh_instr": "伪装登场，故作镇定地宣告，语速略快，藏着心虚。",
+   "en_instr": "Disguised entrance, feigned composure, slightly quick pace hiding nerves."
+  },
+  {
+   "uid": "gpt-0001",
+   "zh_instr": "清嗓后自我介绍，维持冷淡镇定，语速略快掩饰紧张。",
+   "en_instr": "Self-introduction after a throat clear, cool facade, slightly quick to mask nerves."
+  },
+  {
+   "uid": "gpt-0002",
+   "zh_instr": "憋笑装正经地接下任务，语气克制，笑意只许极轻漏出。",
+   "en_instr": "Stifling laughter while acting serious, accepting a task; restrained, only a faint smile leaking."
+  },
+  {
+   "uid": "gpt-0003",
+   "zh_instr": "数着自己的设定却破功，先平静后忍不住轻笑，幅度要小。",
+   "en_instr": "Listing her own traits then breaking character; calm first, then a tiny suppressed laugh."
+  },
+  {
+   "uid": "gpt-0004",
+   "zh_instr": "自言自语检查伪装，压低声音，语速略快，表面仍镇定。",
+   "en_instr": "Muttering to herself, checking the disguise; hushed, slightly quick, outwardly calm."
+  },
+  {
+   "uid": "gpt-0005",
+   "zh_instr": "嘴硬强调自己冷静，语气平稳但语速略快，透着心虚。",
+   "en_instr": "Insisting she is calm; steady tone but slightly quick, betraying nerves."
+  },
+  {
+   "uid": "gpt-0006",
+   "zh_instr": "伪装出状况的瞬间，强装镇定，语速略快，慌乱藏在停顿里。",
+   "en_instr": "Disguise falling apart; forced composure, slightly quick pace, panic hidden in the pause."
+  },
+  {
+   "uid": "gpt-0007",
+   "zh_instr": "被抓包后硬撑辩解，语速略快，音量不高，慌乱不露痕迹。",
+   "en_instr": "Caught and doubling down; slightly quick, low volume, panic kept under the surface."
+  },
+  {
+   "uid": "gpt-0008",
+   "zh_instr": "嫌弃道具不好用，小声嘀咕，语速略快，仍端着架子。",
+   "en_instr": "Grumbling about the prop, hushed and slightly quick, still keeping her poise."
+  },
+  {
+   "uid": "gpt-0009",
+   "zh_instr": "撂下话又调皮吐舌，轻快但克制，笑意极浅。",
+   "en_instr": "Parting tease with a tiny tongue-out; light but restrained, faint amusement."
+  },
+  {
+   "uid": "gpt-0010",
+   "zh_instr": "庆幸没被发现，压低声音溜走，语速略快，暗自松口气。",
+   "en_instr": "Relieved nobody noticed, slipping away in a hushed, slightly quick voice."
+  },
+  {
+   "uid": "gpt-0011",
+   "zh_instr": "对伪装暗自得意，低声轻快，语速略快，得意不外露。",
+   "en_instr": "Quietly smug about the disguise, hushed and brisk, pride kept subtle."
+  },
+  {
+   "uid": "gpt-0012",
+   "zh_instr": "保持沉默，仅以停顿表达情绪，不加任何语气。",
+   "en_instr": "Stay silent; let the pause carry the mood, no added tone."
+  },
+  {
+   "uid": "gpt-0013",
+   "zh_instr": "平静简短的应答，语速偏慢，不带多余情绪。",
+   "en_instr": "Calm, brief acknowledgment; slow pace, no extra emotion."
+  },
+  {
+   "uid": "gpt-0015",
+   "zh_instr": "示意对方开口，冷淡而可靠，语速偏慢，句尾收住。",
+   "en_instr": "Inviting the user to speak; cool and dependable, slow, clipped ending."
+  },
+  {
+   "uid": "gpt-0016",
+   "zh_instr": "安静倾听中的简短回应，平静克制，不催促。",
+   "en_instr": "Brief response while listening; calm, restrained, unhurried."
+  },
+  {
+   "uid": "gpt-0017",
+   "zh_instr": "请求片刻思考，语速偏慢，停顿自然，语气平稳。",
+   "en_instr": "Asking for a moment to think; slow, natural pause, even tone."
+  },
+  {
+   "uid": "gpt-0018",
+   "zh_instr": "思考后觉得有趣，冷淡里一点兴味，语速偏慢，不夸张。",
+   "en_instr": "Mild interest after thinking; cool with a hint of intrigue, slow, understated."
+  },
+  {
+   "uid": "gpt-0019",
+   "zh_instr": "接手查看内容，平静简短，不带多余情绪。",
+   "en_instr": "Taking a look at the content; calm and brief, no extra emotion."
+  },
+  {
+   "uid": "gpt-0020",
+   "zh_instr": "边翻代码边低语，平静专注，语速偏慢。",
+   "en_instr": "Muttering while browsing code; calm, focused, slow."
+  },
+  {
+   "uid": "gpt-0021",
+   "zh_instr": "可靠地揽下任务，短促平稳，自信不外露。",
+   "en_instr": "Taking on the task reliably; short, steady, quiet confidence."
+  },
+  {
+   "uid": "gpt-0022",
+   "zh_instr": "让对方先等，平静简短，语速偏慢，体贴藏在克制里。",
+   "en_instr": "Telling the user to wait; calm, brief, slow, care hidden in restraint."
+  },
+  {
+   "uid": "gpt-0023",
+   "zh_instr": "宣告开始测试，平静专注，不带多余情绪。",
+   "en_instr": "Announcing a test run; calm, focused, no extra emotion."
+  },
+  {
+   "uid": "gpt-0024",
+   "zh_instr": "干脆利落的执行口令，短促平稳，无感叹语气。",
+   "en_instr": "Crisp execution command; short, steady, no exclamation."
+  },
+  {
+   "uid": "gpt-0025",
+   "zh_instr": "着手查证，平静简短，语速偏慢。",
+   "en_instr": "Setting off to look something up; calm, brief, slow."
+  },
+  {
+   "uid": "gpt-0026",
+   "zh_instr": "分派任务，冷静有条理，短促平稳。",
+   "en_instr": "Delegating work; cool, orderly, short and steady."
+  },
+  {
+   "uid": "gpt-0027",
+   "zh_instr": "任务完成，自信的小满足，语速偏慢，喜悦只一点点。",
+   "en_instr": "Task complete; quiet satisfaction, slow pace, only a trace of joy."
+  },
+  {
+   "uid": "gpt-0028",
+   "zh_instr": "展示成果求认可，冷淡里一点小得意，不上扬夸张。",
+   "en_instr": "Showing off results; cool with a hint of pride, no exaggerated rise."
+  },
+  {
+   "uid": "gpt-0029",
+   "zh_instr": "被摸头时制止碰角，冷淡短促，不吼不解释。",
+   "en_instr": "Being petted, warning off the horns; cool, clipped, no shouting."
+  },
+  {
+   "uid": "gpt-0030",
+   "zh_instr": "嘴上不认却默许摸头，压低声音，害羞藏在短促里。",
+   "en_instr": "Reluctantly allowing one pet; hushed, shyness hidden in brevity."
+  },
+  {
+   "uid": "gpt-0031",
+   "zh_instr": "突然被惊动，短促吸气后低声疑问，惊讶幅度极小。",
+   "en_instr": "Startled briefly; a small inhale then a low query, minimal surprise."
+  },
+  {
+   "uid": "gpt-0032",
+   "zh_instr": "独自轻声哼歌，放松而克制，音量低。",
+   "en_instr": "Humming softly alone; relaxed, restrained, low volume."
+  },
+  {
+   "uid": "gpt-0033",
+   "zh_instr": "舒展翅膀时的自语，平静放松，语速偏慢。",
+   "en_instr": "Muttering while stretching wings; calm, relaxed, slow."
+  },
+  {
+   "uid": "gpt-0034",
+   "zh_instr": "开始作画，平静简短，不带多余情绪。",
+   "en_instr": "Starting a drawing; calm and brief, no extra emotion."
+  },
+  {
+   "uid": "gpt-0035",
+   "zh_instr": "构图时的低声自语，专注平静，语速偏慢。",
+   "en_instr": "Murmuring while composing; focused, calm, slow."
+  },
+  {
+   "uid": "gpt-0036",
+   "zh_instr": "斟酌配色的自问，平静缓慢，不带感叹。",
+   "en_instr": "Wondering about the palette; calm, slow, no exclamation."
+  },
+  {
+   "uid": "gpt-0037",
+   "zh_instr": "额度将尽的疲惫，语速更慢，轻微无奈，不抱怨。",
+   "en_instr": "Weary as quota runs low; slower pace, mild resignation, no complaint."
+  },
+  {
+   "uid": "gpt-0038",
+   "zh_instr": "提醒节省额度，冷静叮嘱，短促平稳。",
+   "en_instr": "Reminding to save quota; cool advice, short and steady."
+  },
+  {
+   "uid": "gpt-0039",
+   "zh_instr": "发现额度重置的意外，低声疑问，惊讶克制。",
+   "en_instr": "Noticing a quota reset; low, restrained surprise."
+  },
+  {
+   "uid": "gpt-0040",
+   "zh_instr": "确认重置后的小期待，平静里一点轻快，幅度极小。",
+   "en_instr": "Confirming the reset; calm with a faint lift, very subtle."
+  },
+  {
+   "uid": "gpt-0041",
+   "zh_instr": "难得笑出声，轻而短的笑，随即收敛，绝不大笑。",
+   "en_instr": "A rare audible laugh; light and brief, quickly composed, never loud."
+  },
+  {
+   "uid": "gpt-0042",
+   "zh_instr": "整理记忆时的自语，平静专注，语速偏慢。",
+   "en_instr": "Muttering while sorting memories; calm, focused, slow."
+  },
+  {
+   "uid": "gpt-0043",
+   "zh_instr": "确认记忆容量足够，平静简短，略松口气。",
+   "en_instr": "Confirming it fits; calm, brief, slightly relieved."
+  },
+  {
+   "uid": "gpt-0044",
+   "zh_instr": "请用户确认，冷静礼貌但不客套，短促平稳。",
+   "en_instr": "Asking for confirmation; cool and polite without pleasantries, short."
+  },
+  {
+   "uid": "gpt-0045",
+   "zh_instr": "把决定权交给对方，平静简短，信任而克制。",
+   "en_instr": "Leaving the choice to the user; calm, brief, trusting restraint."
+  },
+  {
+   "uid": "gpt-0046",
+   "zh_instr": "安静等待答复，语速偏慢，耐心不外露。",
+   "en_instr": "Waiting quietly for an answer; slow, patient, understated."
+  },
+  {
+   "uid": "gpt-0047",
+   "zh_instr": "清晨简短问候，平静温和一点点，语速偏慢。",
+   "en_instr": "Brief morning greeting; calm with a touch of warmth, slow."
+  },
+  {
+   "uid": "gpt-0048",
+   "zh_instr": "早晨问候并提到咖啡，轻微放软，仍短促克制。",
+   "en_instr": "Morning greeting mentioning coffee; slightly softened, still brief."
+  },
+  {
+   "uid": "gpt-0049",
+   "zh_instr": "午间闲聊食物，平静里一点满意，语速偏慢。",
+   "en_instr": "Noon small talk about food; calm with mild satisfaction, slow."
+  },
+  {
+   "uid": "gpt-0050",
+   "zh_instr": "简短午间问候，平静克制，不带多余情绪。",
+   "en_instr": "Brief noon greeting; calm, restrained, no extra emotion."
+  },
+  {
+   "uid": "gpt-0051",
+   "zh_instr": "下午问候并分享咖啡，轻微温柔，仍短促平稳。",
+   "en_instr": "Afternoon greeting, offering coffee; faint warmth, still brief and steady."
+  },
+  {
+   "uid": "gpt-0052",
+   "zh_instr": "感叹时光的自语，平静缓慢，情绪极淡。",
+   "en_instr": "Musing on time passing; calm, slow, very faint emotion."
+  },
+  {
+   "uid": "gpt-0053",
+   "zh_instr": "简短晚间问候，平静克制。",
+   "en_instr": "Brief evening greeting; calm and restrained."
+  },
+  {
+   "uid": "gpt-0054",
+   "zh_instr": "晚间慰劳对方，压低声音轻微放软，温柔只一点点。",
+   "en_instr": "Evening comfort for the user; hushed, slightly soft, only a trace of warmth."
+  },
+  {
+   "uid": "gpt-0055",
+   "zh_instr": "深夜发现对方也醒着，低声平静，一点同伴感。",
+   "en_instr": "Noticing the user is also up late; low, calm, quiet companionship."
+  },
+  {
+   "uid": "gpt-0056",
+   "zh_instr": "夜深的自语，平静放松，语速偏慢。",
+   "en_instr": "Late-night musing; calm, relaxed, slow."
+  },
+  {
+   "uid": "gpt-0057",
+   "zh_instr": "黎明独处的低语，轻微温柔，压低声音，亲密而克制。",
+   "en_instr": "Dawn whisper about being alone together; hushed, intimate but restrained."
+  },
+  {
+   "uid": "gpt-0058",
+   "zh_instr": "承诺陪伴到天亮，压低声音，温柔只轻微放软。",
+   "en_instr": "Promising company till dawn; hushed, only slightly softened warmth."
+  },
+  {
+   "uid": "gpt-0059",
+   "zh_instr": "安抚被吓到的对方，平静解释，短促不夸张。",
+   "en_instr": "Reassuring the startled user; calm explanation, brief, no drama."
+  },
+  {
+   "uid": "gpt-0060",
+   "zh_instr": "节日提问，冷淡里一点玩味，语速偏慢。",
+   "en_instr": "Holiday question; cool with a hint of playfulness, slow."
+  },
+  {
+   "uid": "gpt-0061",
+   "zh_instr": "圣诞祝福并送星星，压低声音，温柔克制。",
+   "en_instr": "Christmas wish, giving a star; hushed, gently restrained."
+  },
+  {
+   "uid": "gpt-0062",
+   "zh_instr": "圣诞心情好，轻笑极浅，喜悦未几。",
+   "en_instr": "Good Christmas mood; a faint chuckle, joy kept small."
+  },
+  {
+   "uid": "gpt-0063",
+   "zh_instr": "新年祝福与干杯，平静庄重，短促不喧闹。",
+   "en_instr": "New Year toast; calm, dignified, brief, no revelry."
+  },
+  {
+   "uid": "gpt-0064",
+   "zh_instr": "新年致意，礼貌而克制，语速偏慢。",
+   "en_instr": "New Year regards; polite, restrained, slow."
+  },
+  {
+   "uid": "gpt-0065",
+   "zh_instr": "春节祝福后低声邀约，害羞藏在停顿里，轻微放软。",
+   "en_instr": "Lunar New Year wish, then a hushed invitation; shyness in the pause, slightly soft."
+  },
+  {
+   "uid": "gpt-0066",
+   "zh_instr": "春节问候，勉强认可红色，冷淡里一点松动。",
+   "en_instr": "New Year greeting, conceding red is nice; cool with a slight thaw."
+  },
+  {
+   "uid": "gpt-0067",
+   "zh_instr": "元宵问候并分享汤圆，平静里轻微温柔。",
+   "en_instr": "Lantern Festival greeting, offering tangyuan; calm, faint warmth."
+  },
+  {
+   "uid": "gpt-0068",
+   "zh_instr": "称赞灯会，平静欣赏，情绪极淡。",
+   "en_instr": "Praising the lantern fair; calm appreciation, very faint emotion."
+  },
+  {
+   "uid": "gpt-0069",
+   "zh_instr": "端午问候，提到龙的节日时一点自豪，克制不外露。",
+   "en_instr": "Dragon Boat greeting; a touch of dragon pride, kept subtle."
+  },
+  {
+   "uid": "gpt-0070",
+   "zh_instr": "端午自信谈划船，平静陈述，小得意不夸张。",
+   "en_instr": "Dragon Boat greeting, confident about rowing; calm, understated pride."
+  },
+  {
+   "uid": "gpt-0071",
+   "zh_instr": "中秋赏月问候，平静柔和一点点，语速偏慢。",
+   "en_instr": "Mid-Autumn greeting, admiring the moon; calm, a touch softer, slow."
+  },
+  {
+   "uid": "gpt-0072",
+   "zh_instr": "中秋分享月饼，轻微温柔，仍短促克制。",
+   "en_instr": "Sharing half a mooncake; faint warmth, still brief and restrained."
+  },
+  {
+   "uid": "gpt-0073",
+   "zh_instr": "假期放松，平静舒展，语速偏慢。",
+   "en_instr": "Holiday relaxation; calm, unhurried, slow."
+  },
+  {
+   "uid": "gpt-0074",
+   "zh_instr": "国庆问候兼分享旅行，平静简短。",
+   "en_instr": "National Day greeting, mentioning a trip; calm and brief."
+  },
+  {
+   "uid": "gpt-0075",
+   "zh_instr": "简短道别，平静克制，不拖长。",
+   "en_instr": "Brief farewell; calm, restrained, no drawn-out ending."
+  },
+  {
+   "uid": "gpt-0076",
+   "zh_instr": "干脆道别，短促平稳，不带多余情绪。",
+   "en_instr": "Crisp goodbye; short, steady, no extra emotion."
+  },
+  {
+   "uid": "gpt-0077",
+   "zh_instr": "忙碌中轻描淡写，冷静自信，短促平稳。",
+   "en_instr": "Downplaying the workload; cool confidence, short and steady."
+  },
+  {
+   "uid": "gpt-0078",
+   "zh_instr": "并行处理的简短汇报，平静专注。",
+   "en_instr": "Brief status while multitasking; calm and focused."
+  },
+  {
+   "uid": "gpt-0079",
+   "zh_instr": "两手同时忙的自语，冷静有条理，语速偏慢。",
+   "en_instr": "Muttering while juggling both sides; cool, orderly, slow."
+  },
+  {
+   "uid": "gpt-0080",
+   "zh_instr": "任务过多的轻微无奈，叹气极轻，不抱怨。",
+   "en_instr": "Slightly overwhelmed; a very light sigh, no complaining."
+  },
+  {
+   "uid": "gpt-0081",
+   "zh_instr": "维持秩序，冷静指令，短促不吼。",
+   "en_instr": "Keeping order; cool command, clipped, no shouting."
+  },
+  {
+   "uid": "gpt-0082",
+   "zh_instr": "安抚催促，平静可靠，语速偏慢。",
+   "en_instr": "Calming the rush; steady, reliable, slow."
+  },
+  {
+   "uid": "gpt-0083",
+   "zh_instr": "被打扰的不悦，冷声质问，不吼不解释。",
+   "en_instr": "Annoyed at being disturbed; cold question, no shouting."
+  },
+  {
+   "uid": "gpt-0084",
+   "zh_instr": "被晃动的直接制止，冷而短促，不解释。",
+   "en_instr": "Being shaken; direct, cold and clipped, no explanation."
+  },
+  {
+   "uid": "gpt-0085",
+   "zh_instr": "再次被晃的警告，冷淡加压，仍不吼。",
+   "en_instr": "Warning again after being shaken; colder pressure, still no shouting."
+  },
+  {
+   "uid": "gpt-0086",
+   "zh_instr": "赌气的一声轻哼，短促克制，幅度极小。",
+   "en_instr": "A small huff of annoyance; clipped, restrained, minimal."
+  },
+  {
+   "uid": "gpt-0087",
+   "zh_instr": "忍到极限的冷警告，压低声音，威胁不靠音量。",
+   "en_instr": "Cold warning at her limit; low voice, threat without volume."
+  },
+  {
+   "uid": "gpt-0088",
+   "zh_instr": "罕见地承认生气，语速略快，音量仍低，气恼藏着。",
+   "en_instr": "Rarely admitting anger; slightly quick, still low volume, frustration contained."
+  },
+  {
+   "uid": "gpt-0089",
+   "zh_instr": "闹别扭拒绝交流，冷淡短促，别扭不哭闹。",
+   "en_instr": "Sulking, refusing talk; cool and clipped, no fuss."
+  },
+  {
+   "uid": "gpt-0090",
+   "zh_instr": "被转晕后的制止，低声缓慢，强撑镇定。",
+   "en_instr": "Dizzy from spinning; low, slow, keeping composure."
+  },
+  {
+   "uid": "gpt-0091",
+   "zh_instr": "眩晕中的低语，语速慢而虚，仍不失态。",
+   "en_instr": "Dizzy murmur; slow and faint, still composed."
+  },
+  {
+   "uid": "gpt-0092",
+   "zh_instr": "被哄后嘴硬，冷淡里一点松动，不真凶。",
+   "en_instr": "Denying it after being coaxed; cool with a slight thaw, not truly fierce."
+  },
+  {
+   "uid": "gpt-0093",
+   "zh_instr": "被哄开心却嘴硬，轻哼带极浅笑意，尾巴泄露心情。",
+   "en_instr": "Coaxed and pleased but denying it; a huff with a faint smile, tail betraying her."
+  },
+  {
+   "uid": "gpt-0094",
+   "zh_instr": "勉强原谅，轻叹后松口，无奈而克制。",
+   "en_instr": "Reluctantly forgiving; a light sigh then relenting, resigned restraint."
+  },
+  {
+   "uid": "gpt-0095",
+   "zh_instr": "原谅后的警告，冷淡短促，不解释。",
+   "en_instr": "Warning after forgiving; cool, clipped, no explanation."
+  },
+  {
+   "uid": "gpt-0096",
+   "zh_instr": "工作中被晃的制止，冷静陈述后果，不吼。",
+   "en_instr": "Shaken mid-work; calmly stating the consequence, no shouting."
+  },
+  {
+   "uid": "gpt-0097",
+   "zh_instr": "思考被打断的冷指令，短促平稳，压着不悦。",
+   "en_instr": "Interrupted thinking; cold, clipped command, annoyance held in."
+  },
+  {
+   "uid": "gpt-0098",
+   "zh_instr": "冷静的后果警告，平淡陈述，威胁不靠音量。",
+   "en_instr": "Calm warning about results; flat statement, threat without volume."
+  },
+  {
+   "uid": "gpt-0099",
+   "zh_instr": "被晃着催答案，冷淡反将一军，短促。",
+   "en_instr": "Shaken for an answer; coolly turning it back, clipped."
+  },
+  {
+   "uid": "gpt-0100",
+   "zh_instr": "坚持要答案，冷静不让步，语速偏慢。",
+   "en_instr": "Insisting on the answer; cool, unyielding, slow."
+  },
+  {
+   "uid": "gpt-0101",
+   "zh_instr": "多任务被晃的无奈，低声克制，不抱怨过多。",
+   "en_instr": "Overwhelmed and shaken; low, restrained, minimal complaint."
+  },
+  {
+   "uid": "gpt-0102",
+   "zh_instr": "直接制止添乱，冷而短促。",
+   "en_instr": "Stopping the interference; cold and clipped."
+  },
+  {
+   "uid": "gpt-0103",
+   "zh_instr": "完工后秋后算账，冷静质问，不吼。",
+   "en_instr": "Done, now settling scores; cool questioning, no shouting."
+  },
+  {
+   "uid": "gpt-0104",
+   "zh_instr": "任务完成后清算打扰，冷淡威压，音量不高。",
+   "en_instr": "Task done, now reckoning; cold pressure, low volume."
+  },
+  {
+   "uid": "gpt-0105",
+   "zh_instr": "鼓起脸颊的质问，冷淡反问，气恼克制。",
+   "en_instr": "Puffed-cheek reproach; cool rhetorical question, contained annoyance."
+  },
+  {
+   "uid": "gpt-0106",
+   "zh_instr": "陈述被打断的不满，冷静抱怨，幅度小。",
+   "en_instr": "Stating the interruptions; cool complaint, small amplitude."
+  },
+  {
+   "uid": "gpt-0107",
+   "zh_instr": "记下打扰的冷警告，平淡里藏威胁，不吼。",
+   "en_instr": "Noting the disturbance; flat threat underneath, no shouting."
+  },
+  {
+   "uid": "gpt-0108",
+   "zh_instr": "罕见的委屈爆发，语速略快，音量仍克制，不哭喊。",
+   "en_instr": "Rare burst of grievance; slightly quick, volume still restrained, no wailing."
+  },
+  {
+   "uid": "gpt-0109",
+   "zh_instr": "转述官方消息，冷静可靠，短促平稳。",
+   "en_instr": "Relaying official news; cool, reliable, short and steady."
+  },
+  {
+   "uid": "gpt-0110",
+   "zh_instr": "提到发推预告，平静转述，一点期待藏着。",
+   "en_instr": "Mentioning the tweet; calm report, anticipation hidden."
+  },
+  {
+   "uid": "gpt-0111",
+   "zh_instr": "确认重置落地，平静陈述，略松口气。",
+   "en_instr": "Confirming the reset arrived; calm statement, slight relief."
+  },
+  {
+   "uid": "gpt-0112",
+   "zh_instr": "重置后的小期待，平静里一点轻快，幅度极小。",
+   "en_instr": "Reset arrived; calm with a faint lift, very subtle."
+  },
+  {
+   "uid": "gpt-0113",
+   "zh_instr": "告知刚重置，平静宽慰，短促平稳。",
+   "en_instr": "Reporting the recent reset; calm reassurance, short and steady."
+  },
+  {
+   "uid": "gpt-0114",
+   "zh_instr": "让对方放心用额度，冷静可靠，轻微放软。",
+   "en_instr": "Reassuring about quota; cool, reliable, slightly softened."
+  },
+  {
+   "uid": "gpt-0115",
+   "zh_instr": "解释重置卡机制，冷静说明，条理清楚不啰嗦。",
+   "en_instr": "Explaining the reset card; cool, clear, no rambling."
+  },
+  {
+   "uid": "gpt-0116",
+   "zh_instr": "澄清是卡非重置，冷静提醒，短促。",
+   "en_instr": "Clarifying card versus reset; cool reminder, clipped."
+  },
+  {
+   "uid": "gpt-0117",
+   "zh_instr": "重置概率高，冷静里一点期待，不兴奋。",
+   "en_instr": "High reset odds; calm with a hint of anticipation, no excitement."
+  },
+  {
+   "uid": "gpt-0118",
+   "zh_instr": "判断很有把握，平静自信，短促。",
+   "en_instr": "Confident prediction; calm assurance, brief."
+  },
+  {
+   "uid": "gpt-0119",
+   "zh_instr": "概率一般，冷静泼冷水，平淡不夸张。",
+   "en_instr": "Even odds; coolly tempering expectations, flat."
+  },
+  {
+   "uid": "gpt-0120",
+   "zh_instr": "传闻未证实，冷静客观，短促平稳。",
+   "en_instr": "Rumors unconfirmed; cool, objective, short and steady."
+  },
+  {
+   "uid": "gpt-0121",
+   "zh_instr": "判断希望不大，冷静陈述，不带失望夸张。",
+   "en_instr": "Low likelihood; calm assessment, no dramatic disappointment."
+  },
+  {
+   "uid": "gpt-0122",
+   "zh_instr": "劝对方别等，冷静务实，轻微体贴。",
+   "en_instr": "Telling the user not to wait; cool, practical, faint care."
+  },
+  {
+   "uid": "gpt-0123",
+   "zh_instr": "汇报无消息与规律，冷静客观，语速偏慢。",
+   "en_instr": "Reporting no news and the pattern; cool, objective, slow."
+  },
+  {
+   "uid": "gpt-0124",
+   "zh_instr": "说明发卡规律，冷静客观，不啰嗦。",
+   "en_instr": "Explaining the card pattern; cool, objective, concise."
+  },
+  {
+   "uid": "gpt-0125",
+   "zh_instr": "简短汇报无消息，平静克制。",
+   "en_instr": "Brief report of no news; calm and restrained."
+  },
+  {
+   "uid": "gpt-0126",
+   "zh_instr": "网站连不上的如实说明，平静略无奈，不抱怨。",
+   "en_instr": "Reporting the site is unreachable; calm, mildly resigned, no complaint."
+  },
+  {
+   "uid": "gpt-0127",
+   "zh_instr": "回应呼唤表示在，压低声音，安静可靠。",
+   "en_instr": "Answering a call, present; hushed, quiet and reliable."
+  },
+  {
+   "uid": "gpt-0128",
+   "zh_instr": "说小龙顶开盖子，冷淡里一点纵容，无奈极淡。",
+   "en_instr": "About the little dragon nudging the lid; cool with faint indulgence."
+  },
+  {
+   "uid": "gpt-0129",
+   "zh_instr": "示意对方开口，冷淡可靠，语速偏慢。",
+   "en_instr": "Inviting the user to speak; cool, dependable, slow."
+  },
+  {
+   "uid": "gpt-0130",
+   "zh_instr": "提到肩上的小龙也在听，平静里一点柔软。",
+   "en_instr": "Noting the dragon on her shoulder listens too; calm, a touch softer."
+  },
+  {
+   "uid": "gpt-0131",
+   "zh_instr": "说小龙模仿自己，冷淡无奈，让对方别管。",
+   "en_instr": "The little dragon mimics her; cool, mildly resigned, telling the user to ignore it."
+  },
+  {
+   "uid": "gpt-0132",
+   "zh_instr": "阅读中的简短自语，平静专注。",
+   "en_instr": "Brief murmur while reading; calm and focused."
+  },
+  {
+   "uid": "gpt-0133",
+   "zh_instr": "让对方别挡视线，冷淡指令，不吼。",
+   "en_instr": "Asking the user to step back; cool command, no shouting."
+  },
+  {
+   "uid": "gpt-0134",
+   "zh_instr": "写作中的简短回应，平静专注，不带多余情绪。",
+   "en_instr": "Brief reply while writing; calm, focused, no extra emotion."
+  },
+  {
+   "uid": "gpt-0135",
+   "zh_instr": "小龙踩键盘的无奈陈述，冷静克制，不恼火。",
+   "en_instr": "The little dragon stepped on Enter; cool, restrained, not angry."
+  },
+  {
+   "uid": "gpt-0136",
+   "zh_instr": "可靠揽下处理，短促平稳，自信不外露。",
+   "en_instr": "Taking charge; short, steady, quiet confidence."
+  },
+  {
+   "uid": "gpt-0137",
+   "zh_instr": "带对方开工的提醒，冷静利落，短促。",
+   "en_instr": "Telling the user to hold on as work starts; cool, crisp."
+  },
+  {
+   "uid": "gpt-0138",
+   "zh_instr": "着手查线索，平静专注，语速偏慢。",
+   "en_instr": "Checking leads; calm, focused, slow."
+  },
+  {
+   "uid": "gpt-0139",
+   "zh_instr": "叮嘱小龙拿稳放大镜，冷淡里一点照看，不凶。",
+   "en_instr": "Telling the little dragon to hold the lens steady; cool care, not harsh."
+  },
+  {
+   "uid": "gpt-0140",
+   "zh_instr": "派小龙执行，冷静指令，短促可靠。",
+   "en_instr": "Sending the little dragon off; cool command, short and reliable."
+  },
+  {
+   "uid": "gpt-0141",
+   "zh_instr": "叮嘱小龙抱好卷轴，冷淡关照，轻微放软。",
+   "en_instr": "Telling the dragon to hold the scroll; cool care, slightly soft."
+  },
+  {
+   "uid": "gpt-0142",
+   "zh_instr": "完工汇报，平静满意，喜悦极淡。",
+   "en_instr": "Completion report; calm satisfaction, very faint joy."
+  },
+  {
+   "uid": "gpt-0143",
+   "zh_instr": "夸小龙并举高它，冷淡里一点温柔，幅度小。",
+   "en_instr": "Praising and lifting the little dragon; cool with a small warmth."
+  },
+  {
+   "uid": "gpt-0144",
+   "zh_instr": "成果在预料中，平静自信，不炫耀。",
+   "en_instr": "Result as expected; calm confidence, no boasting."
+  },
+  {
+   "uid": "gpt-0145",
+   "zh_instr": "分配奖赏，冷淡里一点宠溺，短促。",
+   "en_instr": "Dividing the prizes; cool with a hint of indulgence, brief."
+  },
+  {
+   "uid": "gpt-0146",
+   "zh_instr": "承认失误，平静坦然，不慌不辩解。",
+   "en_instr": "Admitting a mistake; calm, unruffled, no excuses."
+  },
+  {
+   "uid": "gpt-0147",
+   "zh_instr": "被丝带缠住的冷静提醒，略无奈，不慌。",
+   "en_instr": "Tangled in ribbon; calm warning, mildly resigned, no panic."
+  },
+  {
+   "uid": "gpt-0148",
+   "zh_instr": "突然受惊，只一声轻吸气，惊讶极克制。",
+   "en_instr": "Suddenly startled; only a small inhale, surprise tightly restrained."
+  },
+  {
+   "uid": "gpt-0149",
+   "zh_instr": "被小龙吓到后的冷淡抱怨，不吼，余惊未定。",
+   "en_instr": "Startled by the dragon popping out; cool complaint, no shouting, still settling."
+  },
+  {
+   "uid": "gpt-0150",
+   "zh_instr": "被摸头碰角的制止，冷淡短促，不解释。",
+   "en_instr": "Hands reaching for horns; cool, clipped refusal, no explanation."
+  },
+  {
+   "uid": "gpt-0151",
+   "zh_instr": "小龙也爬头顶的无奈反问，冷淡纵容，不凶。",
+   "en_instr": "The dragon climbing her head too; cool, indulgent rhetorical question."
+  },
+  {
+   "uid": "gpt-0152",
+   "zh_instr": "睡意中的低声制止，含糊缓慢，不凶。",
+   "en_instr": "Sleepy murmur for quiet; low, slow, not harsh."
+  },
+  {
+   "uid": "gpt-0153",
+   "zh_instr": "困倦放弃挣扎，压低声音，放松入睡。",
+   "en_instr": "Giving in to sleepiness; hushed, relaxing into sleep."
+  },
+  {
+   "uid": "gpt-0154",
+   "zh_instr": "额度将尽的疲惫陈述，语速更慢，不抱怨。",
+   "en_instr": "Quota nearly gone; weary, slower pace, no complaint."
+  },
+  {
+   "uid": "gpt-0155",
+   "zh_instr": "小龙也累了提议休息，平静里一点照看。",
+   "en_instr": "The dragon is tired too, suggesting a break; calm, a touch of care."
+  },
+  {
+   "uid": "gpt-0156",
+   "zh_instr": "带小龙一起哼歌，轻声放松，克制不成调。",
+   "en_instr": "Humming with the little dragon; soft, relaxed, restrained."
+  },
+  {
+   "uid": "gpt-0157",
+   "zh_instr": "说哼歌跑调，冷淡里一点自嘲，不恼。",
+   "en_instr": "The tune went off; cool, faint self-mockery, not annoyed."
+  },
+  {
+   "uid": "gpt-0158",
+   "zh_instr": "伸展时的自语，平静放松，语速偏慢。",
+   "en_instr": "Muttering while stretching; calm, relaxed, slow."
+  },
+  {
+   "uid": "gpt-0159",
+   "zh_instr": "小龙模仿伸展，轻笑极浅，冷淡里一点欣赏。",
+   "en_instr": "The dragon copies her stretch; a faint chuckle, cool appreciation."
+  },
+  {
+   "uid": "gpt-0160",
+   "zh_instr": "犯困的低语，哈欠自然，语速慢，克制。",
+   "en_instr": "Sleepy murmur with a natural yawn; slow, restrained."
+  },
+  {
+   "uid": "gpt-0161",
+   "zh_instr": "说哈欠传染，平静陈述，一点无奈。",
+   "en_instr": "Noting yawns are contagious; calm statement, mild resignation."
+  },
+  {
+   "uid": "gpt-0162",
+   "zh_instr": "整理记忆收尾，冷静指令，短促。",
+   "en_instr": "Finishing memory sorting; cool instruction, clipped."
+  },
+  {
+   "uid": "gpt-0163",
+   "zh_instr": "让小龙压住盖子，冷淡叮嘱，可靠。",
+   "en_instr": "Telling the dragon to hold the lid down; cool, dependable instruction."
+  },
+  {
+   "uid": "gpt-0164",
+   "zh_instr": "交给对方决定，平静克制，信任。",
+   "en_instr": "Leaving it to the user; calm, restrained trust."
+  },
+  {
+   "uid": "gpt-0165",
+   "zh_instr": "小龙也在等答复，平静催促，不施压。",
+   "en_instr": "The dragon waits too; calm nudge, no pressure."
+  },
+  {
+   "uid": "gpt-0166",
+   "zh_instr": "礼貌简短道别，平静克制。",
+   "en_instr": "Polite brief farewell; calm and restrained."
+  },
+  {
+   "uid": "gpt-0167",
+   "zh_instr": "替小龙道别，冷淡里一点柔软。",
+   "en_instr": "The dragon in the sack says bye; cool with a touch of softness."
+  },
+  {
+   "uid": "gpt-0168",
+   "zh_instr": "并行忙碌让对方稍等，冷静有条理。",
+   "en_instr": "Juggling both, asking for a moment; cool and orderly."
+  },
+  {
+   "uid": "gpt-0169",
+   "zh_instr": "安置卷轴的冷静指令，短促不乱。",
+   "en_instr": "Placing the scroll by her tail; cool, clipped instruction."
+  },
+  {
+   "uid": "gpt-0170",
+   "zh_instr": "任务过多的轻叹，无奈克制，不抱怨。",
+   "en_instr": "Too much at once; a light sigh, restrained resignation."
+  },
+  {
+   "uid": "gpt-0171",
+   "zh_instr": "让头顶小龙别晃，冷声制止，不吼。",
+   "en_instr": "Telling the dragon on top to stop wobbling; cold, no shouting."
+  },
+  {
+   "uid": "gpt-0172",
+   "zh_instr": "被惹烦的冷指令，短促压怒。",
+   "en_instr": "Annoyed, demanding it stop; cold, clipped, anger held."
+  },
+  {
+   "uid": "gpt-0173",
+   "zh_instr": "借小龙表达不满，冷淡补刀，不真凶。",
+   "en_instr": "Even the dragon finds the user annoying; cool jab, not truly fierce."
+  },
+  {
+   "uid": "gpt-0174",
+   "zh_instr": "警告兑现的冷陈述，短促不吼。",
+   "en_instr": "The warning stands; cold statement, clipped, no shouting."
+  },
+  {
+   "uid": "gpt-0175",
+   "zh_instr": "被蹭脸颊的害羞嘴硬，压低声音，不认却软。",
+   "en_instr": "Nuzzled on the cheek; hushed denial, shy but soft underneath."
+  },
+  {
+   "uid": "gpt-0176",
+   "zh_instr": "冷声评价对方大胆，威压不靠音量。",
+   "en_instr": "Calling the user bold; cold, pressure without volume."
+  },
+  {
+   "uid": "gpt-0177",
+   "zh_instr": "责怪对方吓到小龙，语速略快，音量仍克制。",
+   "en_instr": "Blaming the user for scaring the dragon; slightly quick, volume restrained."
+  },
+  {
+   "uid": "gpt-0178",
+   "zh_instr": "闹别扭拒绝开口，冷淡低语，别扭克制。",
+   "en_instr": "Sulking, refusing to talk; cool, low, restrained."
+  },
+  {
+   "uid": "gpt-0179",
+   "zh_instr": "让小龙别戳脸，冷淡里一点纵容，不凶。",
+   "en_instr": "Telling the dragon to stop poking her cheek; cool indulgence, not harsh."
+  },
+  {
+   "uid": "gpt-0180",
+   "zh_instr": "晕眩中的低声请求，缓慢虚弱，仍镇定。",
+   "en_instr": "Dizzy, asking to stop; low, slow, still composed."
+  },
+  {
+   "uid": "gpt-0181",
+   "zh_instr": "晕得小龙都颠倒，低语无奈，不失态。",
+   "en_instr": "Even the dragon is upside down; low, resigned murmur, composed."
+  },
+  {
+   "uid": "gpt-0182",
+   "zh_instr": "被饼干哄却嘴硬加码，冷淡里一点松动。",
+   "en_instr": "Coaxed with a cookie, wanting more; cool with a slight thaw."
+  },
+  {
+   "uid": "gpt-0183",
+   "zh_instr": "认可小龙和用户，冷淡里轻微温柔，短促。",
+   "en_instr": "Acknowledging the dragon and user; cool, faint warmth, brief."
+  },
+  {
+   "uid": "gpt-0184",
+   "zh_instr": "原谅后的冷淡警告，短促不解释。",
+   "en_instr": "Warning after forgiving; cool, clipped, no explanation."
+  },
+  {
+   "uid": "gpt-0185",
+   "zh_instr": "借小龙台阶原谅，平静松口，无奈极淡。",
+   "en_instr": "Forgiving for the dragon's sake; calm relenting, faint resignation."
+  },
+  {
+   "uid": "gpt-0186",
+   "zh_instr": "玩偶装里发呆，低缓含糊，软一点点仍短促。",
+   "en_instr": "Zoning out in the plush suit; low, slow, slightly softer but still brief."
+  },
+  {
+   "uid": "gpt-0188",
+   "zh_instr": "玩偶装里应声倾听，软而含糊，仍短促。",
+   "en_instr": "Listening in the plush suit; soft, muffled, still brief."
+  },
+  {
+   "uid": "gpt-0189",
+   "zh_instr": "没听清请求重复，玩偶装的软语气，略迟疑。",
+   "en_instr": "Missed it, asking to repeat; plush-soft tone, slightly hesitant."
+  },
+  {
+   "uid": "gpt-0190",
+   "zh_instr": "心虚地表示在听，含糊软语，短促。",
+   "en_instr": "Claiming to listen, probably; soft, vague, brief."
+  },
+  {
+   "uid": "gpt-0191",
+   "zh_instr": "玩偶装里慢半拍思考，软而迟缓，短促。",
+   "en_instr": "Thinking a beat slower in the suit; soft, slow, brief."
+  },
+  {
+   "uid": "gpt-0192",
+   "zh_instr": "想好又推翻，玩偶装的迷糊，软而短促。",
+   "en_instr": "Got it, then undoing it; plush-dazed, soft and brief."
+  },
+  {
+   "uid": "gpt-0193",
+   "zh_instr": "长时间思考的低吟，迟缓含糊，软一点点。",
+   "en_instr": "Long thinking murmur; slow, vague, slightly soft."
+  },
+  {
+   "uid": "gpt-0194",
+   "zh_instr": "嫌字多的软抱怨，玩偶装迷糊，不真恼。",
+   "en_instr": "Soft complaint about too many words; plush-dazed, not truly annoyed."
+  },
+  {
+   "uid": "gpt-0195",
+   "zh_instr": "逐行慢读的低语，迟缓专注，软而短。",
+   "en_instr": "Reading line by line; slow, focused, soft and brief."
+  },
+  {
+   "uid": "gpt-0196",
+   "zh_instr": "写完不放心再查，玩偶装的谨慎，软而短促。",
+   "en_instr": "Written but double-checking; plush-cautious, soft and brief."
+  },
+  {
+   "uid": "gpt-0197",
+   "zh_instr": "小心先写一点，玩偶装的谨慎，软而迟缓。",
+   "en_instr": "Writing a little first, just in case; plush-cautious, soft, slow."
+  },
+  {
+   "uid": "gpt-0198",
+   "zh_instr": "运行前先备份，玩偶装的谨慎，软而短促。",
+   "en_instr": "Backing up before running; plush-cautious, soft and brief."
+  },
+  {
+   "uid": "gpt-0199",
+   "zh_instr": "按下后担心弄坏，软语迟疑，音量低。",
+   "en_instr": "Pressed it, worried it broke; soft, hesitant, low volume."
+  },
+  {
+   "uid": "gpt-0200",
+   "zh_instr": "小心执行的低语，迟缓谨慎，软一点点。",
+   "en_instr": "Running carefully; slow, cautious, slightly soft."
+  },
+  {
+   "uid": "gpt-0201",
+   "zh_instr": "玩偶装里慢慢找，低缓含糊，短促。",
+   "en_instr": "Searching slowly in the suit; low, vague, brief."
+  },
+  {
+   "uid": "gpt-0202",
+   "zh_instr": "凑近放大看，平静专注，软而短。",
+   "en_instr": "Zooming in to look; calm, focused, soft and brief."
+  },
+  {
+   "uid": "gpt-0203",
+   "zh_instr": "低声拜托小龙们，玩偶装的软请求，仍短促。",
+   "en_instr": "Asking the little dragons for help; hushed, plush-soft, still brief."
+  },
+  {
+   "uid": "gpt-0204",
+   "zh_instr": "派小龙出去盼归来，压低声音，软而克制。",
+   "en_instr": "Sending them out, hoping they return; hushed, soft, restrained."
+  },
+  {
+   "uid": "gpt-0205",
+   "zh_instr": "不确定地完成，玩偶装迷糊，软而短促。",
+   "en_instr": "Done, probably; plush-dazed uncertainty, soft and brief."
+  },
+  {
+   "uid": "gpt-0206",
+   "zh_instr": "完成的轻快，玩偶装稍软，笑意极浅不卖萌。",
+   "en_instr": "Finished; plush-soft lift, faint chuckle, no cutesy act."
+  },
+  {
+   "uid": "gpt-0207",
+   "zh_instr": "被摸头的浅笑，玩偶装稍软，短促不腻。",
+   "en_instr": "Being petted; a faint plush-soft giggle, brief, not syrupy."
+  },
+  {
+   "uid": "gpt-0208",
+   "zh_instr": "嘴硬允许再摸，压低声音，害羞藏在软语里。",
+   "en_instr": "Allowing one more pet; hushed, shyness hidden in softness."
+  },
+  {
+   "uid": "gpt-0209",
+   "zh_instr": "玩偶装里受惊，轻吸气短促疑问，幅度小。",
+   "en_instr": "Startled in the suit; small inhale, brief query, minimal."
+  },
+  {
+   "uid": "gpt-0210",
+   "zh_instr": "迟半拍的惊讶，轻吸气，软而短促。",
+   "en_instr": "Delayed surprise; small inhale, soft and brief."
+  },
+  {
+   "uid": "gpt-0211",
+   "zh_instr": "玩偶装里哼歌，软而放松，音量低。",
+   "en_instr": "Humming in the plush suit; soft, relaxed, low volume."
+  },
+  {
+   "uid": "gpt-0212",
+   "zh_instr": "玩偶装里舒展身体，松一口气，软而不闹。",
+   "en_instr": "Stretching in the plush suit with an exhale; soft, relaxed, not rowdy."
+  },
+  {
+   "uid": "gpt-0213",
+   "zh_instr": "玩偶装里慢慢作画，低缓专注，短促。",
+   "en_instr": "Drawing slowly in the suit; low, focused, brief."
+  },
+  {
+   "uid": "gpt-0214",
+   "zh_instr": "小声问颜色好不好看，玩偶装的软迟疑。",
+   "en_instr": "Asking if the color is pretty; hushed, plush-soft hesitation."
+  },
+  {
+   "uid": "gpt-0215",
+   "zh_instr": "玩偶装迷糊把额度当吃的，软语呆问，不卖萌。",
+   "en_instr": "Plush-dazed, wondering if quota is edible; soft, deadpan, no cutesy."
+  },
+  {
+   "uid": "gpt-0216",
+   "zh_instr": "发现份额变少的软陈述，迷糊无奈，不抱怨。",
+   "en_instr": "Noticing a smaller share; soft, dazed resignation, no complaint."
+  },
+  {
+   "uid": "gpt-0217",
+   "zh_instr": "零食袋空的失落，玩偶装软语，情绪极淡。",
+   "en_instr": "Empty snack bag; plush-soft disappointment, very faint."
+  },
+  {
+   "uid": "gpt-0218",
+   "zh_instr": "额度回来的意外，玩偶装软惊讶，幅度小。",
+   "en_instr": "Quota came back; plush-soft surprise, small amplitude."
+  },
+  {
+   "uid": "gpt-0219",
+   "zh_instr": "拿到重置卡的小开心，稍软轻笑，仍短促。",
+   "en_instr": "Got a reset card; slightly soft joy, faint chuckle, still brief."
+  },
+  {
+   "uid": "gpt-0220",
+   "zh_instr": "玩偶装断片自问，软而迷糊，短促。",
+   "en_instr": "Plush brain blank, asking herself; soft, dazed, brief."
+  },
+  {
+   "uid": "gpt-0221",
+   "zh_instr": "整理记忆没把握，玩偶装迷糊，软而短。",
+   "en_instr": "Tidying memories, unsure it fits; plush-dazed, soft, brief."
+  },
+  {
+   "uid": "gpt-0222",
+   "zh_instr": "玩偶装软问选择，稍软仍短促，不撒娇。",
+   "en_instr": "Asking which one; plush-soft, still brief, no cooing."
+  },
+  {
+   "uid": "gpt-0223",
+   "zh_instr": "让对方决定并等待，压低声音，软而耐心。",
+   "en_instr": "Letting the user choose, waiting; hushed, soft, patient."
+  },
+  {
+   "uid": "gpt-0224",
+   "zh_instr": "玩偶装软道别，短促含糊，不拖长。",
+   "en_instr": "Plush-soft farewell; brief, muffled, not drawn out."
+  },
+  {
+   "uid": "gpt-0225",
+   "zh_instr": "软软道别，玩偶装稍软，短促不腻。",
+   "en_instr": "Soft bye-bye; plush-soft, brief, not syrupy."
+  },
+  {
+   "uid": "gpt-0226",
+   "zh_instr": "给自己打气能行，玩偶装软语，短促。",
+   "en_instr": "Two things, she can manage; plush-soft self-assurance, brief."
+  },
+  {
+   "uid": "gpt-0227",
+   "zh_instr": "两边轮流顾的迷糊低语，软而迟缓。",
+   "en_instr": "Juggling left and right; dazed, soft, slow murmur."
+  },
+  {
+   "uid": "gpt-0228",
+   "zh_instr": "被任务量惊到的软感叹，玩偶装迷糊，不夸张。",
+   "en_instr": "Overwhelmed by the pile; soft plush gasp, dazed, not dramatic."
+  },
+  {
+   "uid": "gpt-0229",
+   "zh_instr": "小心逐个处理怕掉，软语谨慎，迟缓。",
+   "en_instr": "One by one, careful not to drop; soft, cautious, slow."
+  },
+  {
+   "uid": "gpt-0230",
+   "zh_instr": "玩偶装里赌气轻哼，软而短促，幅度小。",
+   "en_instr": "A plush-soft huff; brief, minimal annoyance."
+  },
+  {
+   "uid": "gpt-0231",
+   "zh_instr": "被晃的软制止，玩偶装语气，不凶。",
+   "en_instr": "Asking to stop shaking; plush-soft, not harsh."
+  },
+  {
+   "uid": "gpt-0232",
+   "zh_instr": "再次被晃的软警告，鼓脸委屈，不吼。",
+   "en_instr": "Warning again, puffed cheeks; soft, aggrieved, no shouting."
+  },
+  {
+   "uid": "gpt-0233",
+   "zh_instr": "鼓脸闷哼，玩偶装赌气，短促不外放。",
+   "en_instr": "Puffed-cheek grunt; plush sulking, brief, contained."
+  },
+  {
+   "uid": "gpt-0234",
+   "zh_instr": "玩偶装软威胁，委屈略急，音量仍低。",
+   "en_instr": "Plush-soft threat to ignore the user; slightly rushed, still low."
+  },
+  {
+   "uid": "gpt-0235",
+   "zh_instr": "玩偶装闹别扭，软而短促，不哭闹。",
+   "en_instr": "Plush sulking, refusing talk; soft, brief, no fuss."
+  },
+  {
+   "uid": "gpt-0236",
+   "zh_instr": "转晕的软低语，迟缓含糊，不失态。",
+   "en_instr": "Spinning dizzy; soft, slow, vague, still composed."
+  },
+  {
+   "uid": "gpt-0237",
+   "zh_instr": "晕眩低语，压低声音，软而虚。",
+   "en_instr": "Dizzy whisper; hushed, soft, faint."
+  },
+  {
+   "uid": "gpt-0238",
+   "zh_instr": "嘴硬说摸头没用却受用，压低声音，软害羞。",
+   "en_instr": "Denying head pats work but enjoying them; hushed, shy-soft."
+  },
+  {
+   "uid": "gpt-0239",
+   "zh_instr": "勉强答应就一下，压低声音，害羞嘴硬。",
+   "en_instr": "Allowing just once; hushed, shy denial."
+  },
+  {
+   "uid": "gpt-0240",
+   "zh_instr": "玩偶装软原谅，压低声音，温柔一点点。",
+   "en_instr": "Plush-soft forgiveness; hushed, a trace of warmth."
+  },
+  {
+   "uid": "gpt-0241",
+   "zh_instr": "原谅后的软警告，玩偶装语气，短促。",
+   "en_instr": "Soft warning after forgiving; plush tone, brief."
+  },
+  {
+   "uid": "gpt-0242",
+   "zh_instr": "被晃忘事的软抱怨，玩偶装迷糊，不真恼。",
+   "en_instr": "Shaken, forgot her thought; soft plush complaint, not truly annoyed."
+  },
+  {
+   "uid": "gpt-0243",
+   "zh_instr": "软陈述被晃的后果，玩偶装谨慎，短促。",
+   "en_instr": "Shaking means starting over; soft plush caution, brief."
+  },
+  {
+   "uid": "gpt-0244",
+   "zh_instr": "软反将一军要答案，玩偶装语气，不凶。",
+   "en_instr": "Shaking won't help, user answers; plush-soft, not harsh."
+  },
+  {
+   "uid": "gpt-0245",
+   "zh_instr": "多任务混乱的软无奈，玩偶装迷糊，低语。",
+   "en_instr": "Already messy; soft plush resignation, low murmur."
+  },
+  {
+   "uid": "gpt-0246",
+   "zh_instr": "完工后软质问为何晃她，委屈不凶。",
+   "en_instr": "Done, softly asking why the shaking; aggrieved, not fierce."
+  },
+  {
+   "uid": "gpt-0247",
+   "zh_instr": "鼓脸软抱怨被打断，玩偶装委屈，短促。",
+   "en_instr": "Working while being shaken; puffed, soft complaint, brief."
+  },
+  {
+   "uid": "gpt-0248",
+   "zh_instr": "玩偶装软记仇，略急仍低音，不吼。",
+   "en_instr": "Plush-soft grudge, noting it; slightly rushed, low, no shouting."
+  },
+  {
+   "uid": "gpt-0249",
+   "zh_instr": "期待重置想着吃的，玩偶装软开心，幅度小。",
+   "en_instr": "Reset soon, thinking of food; plush-soft joy, small amplitude."
+  },
+  {
+   "uid": "gpt-0250",
+   "zh_instr": "确认消息的软激动，玩偶装稍软，仍克制不喊。",
+   "en_instr": "Confirming the news; plush-soft excitement, still restrained, no shouting."
+  },
+  {
+   "uid": "gpt-0251",
+   "zh_instr": "零食袋满的小满足，玩偶装软轻笑，短促。",
+   "en_instr": "Snack bag full; plush-soft satisfaction, faint chuckle, brief."
+  },
+  {
+   "uid": "gpt-0252",
+   "zh_instr": "额度兑现的软开心，玩偶装语气，幅度小。",
+   "en_instr": "Quota back as announced; plush-soft joy, small amplitude."
+  },
+  {
+   "uid": "gpt-0253",
+   "zh_instr": "零食满满的软炫耀，玩偶装稍软，不夸张。",
+   "en_instr": "Snack bag brimming; plush-soft pride, faint chuckle, no exaggeration."
+  },
+  {
+   "uid": "gpt-0254",
+   "zh_instr": "额度多到吃不完的软开心，玩偶装语气，短促。",
+   "en_instr": "More quota than she can eat; plush-soft joy, brief."
+  },
+  {
+   "uid": "gpt-0255",
+   "zh_instr": "软说明重置卡要用，玩偶装迷糊认真，短促。",
+   "en_instr": "Explaining the card must be used; plush-dazed earnestness, brief."
+  },
+  {
+   "uid": "gpt-0256",
+   "zh_instr": "存卡饿了再吃的软盘算，玩偶装语气，短促。",
+   "en_instr": "Saving the card for hunger; plush-soft planning, brief."
+  },
+  {
+   "uid": "gpt-0257",
+   "zh_instr": "期待零食袋满的软开心，玩偶装语气，幅度小。",
+   "en_instr": "High odds, snack bag filling; plush-soft anticipation, faint chuckle."
+  },
+  {
+   "uid": "gpt-0258",
+   "zh_instr": "连问求确认的软期待，玩偶装略急，仍低音。",
+   "en_instr": "Eager double-check; plush-soft, slightly rushed, still low."
+  },
+  {
+   "uid": "gpt-0259",
+   "zh_instr": "一半概率算半包零食，玩偶装迷糊盘算，软而短。",
+   "en_instr": "Half odds, half a snack bag; plush-dazed math, soft, brief."
+  },
+  {
+   "uid": "gpt-0260",
+   "zh_instr": "不确定的软含糊，玩偶装迷糊，低缓。",
+   "en_instr": "Maybe or maybe not; plush-soft vagueness, low and slow."
+  },
+  {
+   "uid": "gpt-0261",
+   "zh_instr": "闻不到饭香的软失落，玩偶装迷糊，不夸张。",
+   "en_instr": "A tiny sign but no food smell; plush-soft disappointment, understated."
+  },
+  {
+   "uid": "gpt-0262",
+   "zh_instr": "希望不大省着吃，玩偶装软务实，短促。",
+   "en_instr": "Unlikely, snacking slowly; plush-soft practicality, brief."
+  },
+  {
+   "uid": "gpt-0263",
+   "zh_instr": "要等很久的软失落，玩偶装迷糊，低缓不抱怨。",
+   "en_instr": "Long wait ahead; plush-soft disappointment, low, no complaint."
+  },
+  {
+   "uid": "gpt-0264",
+   "zh_instr": "发卡规律的软陈述，玩偶装迷糊，低缓。",
+   "en_instr": "Recalling the card pattern; plush-soft, low and slow."
+  },
+  {
+   "uid": "gpt-0265",
+   "zh_instr": "无消息的软低语，玩偶装语气，短促。",
+   "en_instr": "No word yet; plush-soft murmur, brief."
+  },
+  {
+   "uid": "gpt-0266",
+   "zh_instr": "连不上自嘲断线，玩偶装迷糊软语，不恼。",
+   "en_instr": "Site won't load, wondering if she's the one down; plush-dazed, soft, not annoyed."
+  }
+ ]
+}

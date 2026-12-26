@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "folder": "egg-deepseek-star",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-deepseek-c1a360d6e9924706afb49b754a8efa96",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-deepseek-star/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "嘘——趁她不在，借望远镜瞧瞧！",
+   "tts_text": "嘘——[whispers] 趁她不在，借望远镜瞧瞧！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语压低压快，偷借望远镜瞧瞧心虚兴奋，重音借。"
+  },
+  {
+   "id": "egg-deepseek-star/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "（小声）天上的鲸鱼座肯定是本鱼！",
+   "tts_text": "[whispers]天上的鲸鱼座肯定是本鱼！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语得意语速适中，小声笃定鲸鱼座是本鱼，尾音上扬。"
+  },
+  {
+   "id": "egg-deepseek-star/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "哪一颗才是？让我找找看嘛……",
+   "tts_text": "哪一颗才是？ 让我找找看嘛……",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先问后软糯语速慢，找哪颗星撒娇，尾音拖长。"
+  },
+  {
+   "id": "egg-deepseek-star/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "（凑近目镜）唔，星星怎么全在晃？",
+   "tts_text": "唔，[gasp] 星星怎么全在晃？",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促带慌语速快，凑近目镜星星晃惊呼，好奇困惑。"
+  },
+  {
+   "id": "egg-deepseek-star/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "听说鲸鱼座超大超气派的！",
+   "tts_text": "听说鲸鱼座超大超气派的！[gasp]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文惊呼夸张语速快，兴奋说鲸鱼座超气派，重音超气派。"
+  },
+  {
+   "id": "egg-deepseek-star/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "等我找到了，就分你一口饭团哦！",
+   "tts_text": "等我找到了，就分你一口饭团哦！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文得意许诺，找到就分饭团尾音上扬，饭团眼馋，一声俏皮地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-star/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "哇！才不是胖！星图画得太蓬松了！",
+   "tts_text": "[angry]哇！[snorts] 才不是胖！星图画得太蓬松了！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文哼鼻子急辩，炸毛说星图画蓬松不是胖，重音蓬松可爱。"
+  },
+  {
+   "id": "egg-deepseek-star/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "呀！你怎么突然戳我，吓我一跳！",
+   "tts_text": "呀！[gasp] 你怎么突然戳我，吓我一跳！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促惊呼带气语速快，被突戳惊吓抱怨，重音吓一跳。"
+  },
+  {
+   "id": "egg-deepseek-star/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "饭团塞在卷轴里当谢礼啦，拜拜！",
+   "tts_text": "饭团塞在卷轴里当谢礼啦，拜拜！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文轻快大方，留饭团当谢礼道别，尾音上扬俏皮。"
+  },
+  {
+   "id": "egg-deepseek-star/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "都说了鲸鱼座那是圆润！绝不是胖！",
+   "tts_text": "[angry]都说了鲸鱼座那是圆润！绝不是胖！[snorts]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文哼鼻子急辩，坚持鲸鱼座圆润不是胖，重音圆润直白可爱。"
+  },
+  {
+   "id": "egg-deepseek-star/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "找不到啦！我自己连一个白米饭座！",
+   "tts_text": "找不到啦！[snorts] 我自己连一个白米饭座！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先赌气后得意，找不到自连白米饭座，转折俏皮，一声得意地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-star/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "看，这几颗连起来，就是白米饭座！",
+   "tts_text": "看，这几颗连起来，就是白米饭座！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-star/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文狡黠语速快，得意展示白米饭座，白米饭座重读，一声得意地轻笑。"
+  }
+ ]
+}

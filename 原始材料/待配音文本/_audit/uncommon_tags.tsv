@@ -1,0 +1,653 @@
+file	line	folder	character	id	action	idx	lang	original	tts_text	tags	uncommon_tags
+claude/lines.json	737	claude	Claude	claude/surprised/0	surprised	0	zh	诶？！	诶？！[惊呼]	[惊呼]	惊呼
+claude/lines.json	747	claude	Claude	claude/surprised/0:en	surprised	0	en	Huh?!	Huh?!(gasps)	(gasps)	惊呼
+claude/lines.json	758	claude	Claude	claude/surprised/1	surprised	1	zh	吓我一跳	[惊呼] 吓我一跳	[惊呼]	惊呼
+claude/lines.json	768	claude	Claude	claude/surprised/1:en	surprised	1	en	Oh! You startled me.	(gasps) Oh! You startled me.	(gasps)	惊呼
+claude/lines.json	863	claude	Claude	claude/pat/3	pat	3	zh	唔…好舒服	唔…[呼气] 好舒服	[呼气]	呼气
+claude/lines.json	873	claude	Claude	claude/pat/3:en	pat	3	en	Mm... that's nice.	Mm...(exhales) that's nice.	(exhales)	呼气
+claude/lines.json	884	claude	Claude	claude/sleeping/0	sleeping	0	en	zZz	[呼气]	[呼气]	呼气
+claude/lines.json	904	claude	Claude	claude/sleeping/1:en	sleeping	1	en	...Zzz...	...(exhales)...	(exhales)	呼气
+claude/lines.json	915	claude	Claude	claude/sleeping/2	sleeping	2	zh	zZ（梦到在写代码）	[呼气]（梦到在写代码）	[呼气]	呼气
+claude/lines.json	925	claude	Claude	claude/sleeping/2:en	sleeping	2	en	zZ *dreaming of code*	(exhales) *dreaming of code*	(exhales)	呼气
+claude/lines.json	957	claude	Claude	claude/tired/1	tired	1	zh	有点累了…	有点累了…[打哈欠]	[打哈欠]	打哈欠
+claude/lines.json	967	claude	Claude	claude/tired/1:en	tired	1	en	A little tired...	A little tired...(yawns)	(yawns)	打哈欠
+claude/lines.json	999	claude	Claude	claude/hum/0	hum	0	zh	♪～	[哼歌]～	[哼歌]	哼歌
+claude/lines.json	1009	claude	Claude	claude/hum/1	hum	1	zh	哼哼～	哼哼～[哼歌]	[哼歌]	哼歌
+claude/lines.json	1019	claude	Claude	claude/hum/1:en	hum	1	en	Hmm-hmm...	Hmm-hmm...(humming)	(humming)	哼歌
+claude/lines.json	1030	claude	Claude	claude/hum/2	hum	2	zh	♫ 今天天气不错	[哼歌] 今天天气不错	[哼歌]	哼歌
+claude/lines.json	1040	claude	Claude	claude/hum/2:en	hum	2	en	Nice weather today...	(humming) Nice weather today...	(humming)	哼歌
+claude/lines.json	1051	claude	Claude	claude/stretch/0	stretch	0	zh	伸个懒腰～	伸个懒腰～[呼气]	[呼气]	呼气
+claude/lines.json	1061	claude	Claude	claude/stretch/0:en	stretch	0	en	Time for a little stretch...	Time for a little stretch...(exhales)	(exhales)	呼气
+claude/lines.json	1093	claude	Claude	claude/yawn/0	yawn	0	zh	哈啊……	哈啊……[打哈欠]	[打哈欠]	打哈欠
+claude/lines.json	1103	claude	Claude	claude/yawn/0:en	yawn	0	en	Haaah...	Haaah...(yawns)	(yawns)	打哈欠
+claude/lines.json	1114	claude	Claude	claude/yawn/1	yawn	1	zh	有点困了	有点困了[打哈欠]	[打哈欠]	打哈欠
+claude/lines.json	1124	claude	Claude	claude/yawn/1:en	yawn	1	en	Getting a little sleepy...	Getting a little sleepy...(yawns)	(yawns)	打哈欠
+claude/lines.json	1523	claude	Claude	claude/greet_afternoon/1	greet_afternoon	1	zh	下午的阳光好舒服	下午的阳光好舒服[呼气]	[呼气]	呼气
+claude/lines.json	1533	claude	Claude	claude/greet_afternoon/1:en	greet_afternoon	1	en	The afternoon sun feels so nice.	The afternoon sun feels so nice.(exhales)	(exhales)	呼气
+claude-antlers/lines.json	475	claude-antlers	Claude	claude-antlers/surprised/0	surprised	0	zh	呀！吓了我一跳……	呀！[惊呼] 吓了我一跳……	[惊呼]	惊呼
+claude-antlers/lines.json	485	claude-antlers	Claude	claude-antlers/surprised/0:en	surprised	0	en	Oh! You startled me...	Oh!(gasps) You startled me...	(gasps)	惊呼
+claude-antlers/lines.json	559	claude-antlers	Claude	claude-antlers/sleeping/0	sleeping	0	zh	呼……暖烘烘的……	呼……[呼气] 暖烘烘的……	[呼气]	呼气
+claude-antlers/lines.json	569	claude-antlers	Claude	claude-antlers/sleeping/0:en	sleeping	0	en	Mmm... so warm...	Mmm...(exhales) so warm...	(exhales)	呼气
+claude-antlers/lines.json	580	claude-antlers	Claude	claude-antlers/sleeping/1	sleeping	1	zh	（抱紧小玩偶）zZz…	（抱紧小玩偶）[呼气]…	[呼气]	呼气
+claude-antlers/lines.json	590	claude-antlers	Claude	claude-antlers/sleeping/1:en	sleeping	1	en	*hugs little plush* zZz...	*hugs little plush* (exhales)...	(exhales)	呼气
+claude-antlers/lines.json	643	claude-antlers	Claude	claude-antlers/hum/0	hum	0	zh	叮当，叮当，啦啦～	叮当，叮当，[哼歌] 啦啦～	[哼歌]	哼歌
+claude-antlers/lines.json	653	claude-antlers	Claude	claude-antlers/hum/0:en	hum	0	en	Jingle, jingle, la la~	Jingle, jingle, la la~(humming)	(humming)	哼歌
+claude-antlers/lines.json	664	claude-antlers	Claude	claude-antlers/hum/1	hum	1	zh	跟着小铃铛哼一曲～	跟着小铃铛哼一曲～[哼歌]	[哼歌]	哼歌
+claude-antlers/lines.json	674	claude-antlers	Claude	claude-antlers/hum/1:en	hum	1	en	Humming along with my little bell~	Humming along with my little bell~(humming)	(humming)	哼歌
+claude-antlers/lines.json	685	claude-antlers	Claude	claude-antlers/stretch/0	stretch	0	zh	唔——伸展一下好舒服。	唔——[呼气] 伸展一下好舒服。	[呼气]	呼气
+claude-antlers/lines.json	695	claude-antlers	Claude	claude-antlers/stretch/0:en	stretch	0	en	Mmm... a nice stretch feels good.	Mmm...(exhales) a nice stretch feels good.	(exhales)	呼气
+claude-antlers/lines.json	706	claude-antlers	Claude	claude-antlers/stretch/1	stretch	1	zh	活动一下肩膀吧～	活动一下肩膀吧～[呼气]	[呼气]	呼气
+claude-antlers/lines.json	716	claude-antlers	Claude	claude-antlers/stretch/1:en	stretch	1	en	Let me loosen my shoulders~	Let me loosen my shoulders~(exhales)	(exhales)	呼气
+claude-antlers/lines.json	727	claude-antlers	Claude	claude-antlers/yawn/0	yawn	0	zh	哈啊……好暖和，有点困。	哈啊……[打哈欠] 好暖和，有点困。	[打哈欠]	打哈欠
+claude-antlers/lines.json	737	claude-antlers	Claude	claude-antlers/yawn/0:en	yawn	0	en	Yawn... it's so warm, I'm sleepy.	Yawn...(yawns) it's so warm, I'm sleepy.	(yawns)	打哈欠
+claude-antlers/lines.json	748	claude-antlers	Claude	claude-antlers/yawn/1	yawn	1	zh	唔……眼皮打架了。	唔……[打哈欠] 眼皮打架了。	[打哈欠]	打哈欠
+claude-antlers/lines.json	758	claude-antlers	Claude	claude-antlers/yawn/1:en	yawn	1	en	Mm... my eyes are getting heavy.	Mm...(yawns) my eyes are getting heavy.	(yawns)	打哈欠
+claude-antlers/lines.json	769	claude-antlers	Claude	claude-antlers/compact/0	compact	0	zh	盖子快合上呀，呼……	盖子快合上呀，[呼气] 呼……	[呼气]	呼气
+claude-antlers/lines.json	779	claude-antlers	Claude	claude-antlers/compact/0:en	compact	0	en	Come on, lid, close up... whew...	Come on, lid, close up...(exhales) whew...	(exhales)	呼气
+claude-antlers/lines.json	937	claude-antlers	Claude	claude-antlers/swamped/0	swamped	0	zh	哇，最上面那本要滑掉了！	哇，[惊呼] 最上面那本要滑掉了！	[惊呼]	惊呼
+claude-antlers/lines.json	947	claude-antlers	Claude	claude-antlers/swamped/0:en	swamped	0	en	Oh! The top book's about to slide off!	Oh!(gasps) The top book's about to slide off!	(gasps)	惊呼
+claude-saint/lines.json	716	claude-saint	Claude	claude-saint/surprised/0	surprised	0	zh	诶？！	诶？！[惊呼]	[惊呼]	惊呼
+claude-saint/lines.json	726	claude-saint	Claude	claude-saint/surprised/0:en	surprised	0	en	Huh?!	Huh?!(gasps)	(gasps)	惊呼
+claude-saint/lines.json	842	claude-saint	Claude	claude-saint/pat/3	pat	3	zh	唔……好温暖。	唔……[呼气] 好温暖。	[呼气]	呼气
+claude-saint/lines.json	852	claude-saint	Claude	claude-saint/pat/3:en	pat	3	en	Mmm... It is so warm.	Mmm...(exhales) It is so warm.	(exhales)	呼气
+claude-saint/lines.json	863	claude-saint	Claude	claude-saint/sleeping/0	sleeping	0	en	zZz	[呼气]	[呼气]	呼气
+claude-saint/lines.json	883	claude-saint	Claude	claude-saint/sleeping/1:en	sleeping	1	en	...Zzz...	...(exhales)...	(exhales)	呼气
+claude-saint/lines.json	894	claude-saint	Claude	claude-saint/sleeping/2	sleeping	2	zh	zZ（梦里也在背规矩）	[呼气]（梦里也在背规矩）	[呼气]	呼气
+claude-saint/lines.json	904	claude-saint	Claude	claude-saint/sleeping/2:en	sleeping	2	en	zZ *reciting rules in her sleep*	(exhales) *reciting rules in her sleep*	(exhales)	呼气
+claude-saint/lines.json	936	claude-saint	Claude	claude-saint/tired/1	tired	1	zh	按规矩该休息了……	按规矩该休息了……[打哈欠]	[打哈欠]	打哈欠
+claude-saint/lines.json	946	claude-saint	Claude	claude-saint/tired/1:en	tired	1	en	By the rules, it is time to rest...	By the rules, it is time to rest...(yawns)	(yawns)	打哈欠
+claude-saint/lines.json	978	claude-saint	Claude	claude-saint/hum/0	hum	0	zh	♪～（小声）	[哼歌][耳语]～（小声）	[哼歌]|[耳语]	哼歌
+claude-saint/lines.json	988	claude-saint	Claude	claude-saint/hum/0:en	hum	0	en	*hums softly*	(humming) *hums softly*	(humming)	哼歌
+claude-saint/lines.json	1020	claude-saint	Claude	claude-saint/hum/2	hum	2	zh	♫ 偷偷哼一句	[哼歌] 偷偷哼一句	[哼歌]	哼歌
+claude-saint/lines.json	1030	claude-saint	Claude	claude-saint/hum/2:en	hum	2	en	*secretly hums a note*	(humming) *secretly hums a note*	(humming)	哼歌
+claude-saint/lines.json	1041	claude-saint	Claude	claude-saint/stretch/0	stretch	0	zh	伸个懒腰……只伸一下。	伸个懒腰……[呼气] 只伸一下。	[呼气]	呼气
+claude-saint/lines.json	1051	claude-saint	Claude	claude-saint/stretch/0:en	stretch	0	en	A quick stretch... just once.	A quick stretch...(exhales) just once.	(exhales)	呼气
+claude-saint/lines.json	1083	claude-saint	Claude	claude-saint/yawn/0	yawn	0	zh	哈啊……失、失礼了。	哈啊……[打哈欠] 失、失礼了。[结巴]	[打哈欠]|[结巴]	打哈欠
+claude-saint/lines.json	1104	claude-saint	Claude	claude-saint/yawn/1	yawn	1	zh	有点困了……	有点困了……[打哈欠]	[打哈欠]	打哈欠
+claude-saint/lines.json	1114	claude-saint	Claude	claude-saint/yawn/1:en	yawn	1	en	Getting a little sleepy...	Getting a little sleepy...(yawns)	(yawns)	打哈欠
+deepseek/lines.json	422	deepseek	DeepSeek	deepseek/hum/0	hum	0	zh	♪ 深海的歌～	[哼歌] 深海的歌～	[哼歌]	哼歌
+deepseek/lines.json	506	deepseek	DeepSeek	deepseek/tired/0	tired	0	zh	余额不多了……要饿肚子了	余额不多了……[叹气] 要饿肚子了	[叹气]	叹气
+deepseek/lines.json	516	deepseek	DeepSeek	deepseek/tired/0:en	tired	0	en	Balance is low... I'm gonna starve!	Balance is low...(sighs) I'm gonna starve!	(sighs)	叹气
+deepseek/lines.json	569	deepseek	DeepSeek	deepseek/eat/1	eat	1	zh	（扒饭）……别看我	（扒饭）……[耳语] 别看我	[耳语]	耳语
+deepseek/lines.json	579	deepseek	DeepSeek	deepseek/eat/1:en	eat	1	en	*shovels rice* ...Don't look at me!	*shovels rice* ...(whispers) Don't look at me!	(whispers)	耳语
+deepseek/lines.json	611	deepseek	DeepSeek	deepseek/slack/0	slack	0	zh	摸鱼中……别告诉别人	摸鱼中……[耳语] 别告诉别人	[耳语]	耳语
+deepseek/lines.json	621	deepseek	DeepSeek	deepseek/slack/0:en	slack	0	en	Slacking off... don't tell anyone!	Slacking off...(whispers) don't tell anyone!	(whispers)	耳语
+deepseek/lines.json	905	deepseek	DeepSeek	deepseek/feast/2	feast	2	zh	（狼吞虎咽）唔唔好吃！	（狼吞虎咽）唔唔好吃！[咂嘴]	[咂嘴]	咂嘴
+deepseek/lines.json	915	deepseek	DeepSeek	deepseek/feast/2:en	feast	2	en	*gobbles it up* Mmm, so good!	*gobbles it up* Mmm, so good!(smacks lips)	(smacks lips)	咂嘴
+deepseek/lines.json	926	deepseek	DeepSeek	deepseek/compact/0	compact	0	zh	塞、塞不下了！	塞、[结巴] 塞不下了！	[结巴]	结巴
+deepseek/lines.json	1115	deepseek	DeepSeek	deepseek/greet_afternoon/0	greet_afternoon	0	zh	偷偷喝杯奶茶，不会被发现吧	偷偷喝杯奶茶，[耳语] 不会被发现吧	[耳语]	耳语
+deepseek/lines.json	1125	deepseek	DeepSeek	deepseek/greet_afternoon/0:en	greet_afternoon	0	en	Sneaking a milk tea... nobody will notice.	Sneaking a milk tea...(whispers) nobody will notice.	(whispers)	耳语
+deepseek/lines.json	1262	deepseek	DeepSeek	deepseek/greet_dawn/1	greet_dawn	1	zh	凌晨了……我还在哦	凌晨了……[耳语] 我还在哦	[耳语]	耳语
+deepseek/lines.json	1272	deepseek	DeepSeek	deepseek/greet_dawn/1:en	greet_dawn	1	en	Past midnight... I'm still here~	Past midnight...(whispers) I'm still here~	(whispers)	耳语
+deepseek/lines.json	1766	deepseek	DeepSeek	deepseek/swamped/2	swamped	2	zh	纸、纸要飞走了！	纸、[结巴] 纸要飞走了！	[结巴]	结巴
+deepseek/lines.json	1850	deepseek	DeepSeek	deepseek/puffed/1	puffed	1	zh	肚子里的饭都晃匀了！	肚子里的饭都晃匀了！[闷哼]	[闷哼]	闷哼
+deepseek/lines.json	1860	deepseek	DeepSeek	deepseek/puffed/1:en	puffed	1	en	You're scrambling the rice in my belly!	You're scrambling the rice in my belly!(grunts)	(grunts)	闷哼
+deepseek/lines.json	1934	deepseek	DeepSeek	deepseek/sulk/1	sulk	1	zh	（抱住尾巴）……	（抱住尾巴）……[闷哼]	[闷哼]	闷哼
+deepseek/lines.json	1944	deepseek	DeepSeek	deepseek/sulk/1:en	sulk	1	en	*hugs tail* ...	*hugs tail* ...(grunts)	(grunts)	闷哼
+deepseek/lines.json	2018	deepseek	DeepSeek	deepseek/coaxed/1	coaxed	1	zh	再、再摸一下……	再、[结巴] 再摸一下……[耳语]	[结巴]|[耳语]	结巴|耳语
+deepseek/lines.json	2028	deepseek	DeepSeek	deepseek/coaxed/1:en	coaxed	1	en	O-okay, one more pat...	O-okay, one more pat...(whispers)	(whispers)	耳语
+deepseek/lines.json	2060	deepseek	DeepSeek	deepseek/forgiven/1	forgiven	1	zh	那、那请我吃饭！	那、[结巴] 那请我吃饭！[吞咽]	[结巴]|[吞咽]	结巴
+deepseek/lines.json	2081	deepseek	DeepSeek	deepseek/shakeWork/0	shakeWork	0	zh	晃得我思考链都缠成一团了……	晃得我思考链都缠成一团了……[叹气]	[叹气]	叹气
+deepseek/lines.json	2091	deepseek	DeepSeek	deepseek/shakeWork/0:en	shakeWork	0	en	You tangled up my whole chain of thought...	You tangled up my whole chain of thought...(sighs)	(sighs)	叹气
+deepseek/lines.json	2207	deepseek	DeepSeek	deepseek/shakeMulti/1	shakeMulti	1	zh	碗、碗都要摔了！	碗、[结巴] 碗都要摔了！[惊呼]	[结巴]|[惊呼]	结巴
+deepseek/lines.json	2291	deepseek	DeepSeek	deepseek/workPuffed/1	workPuffed	1	zh	我在认真干活欸！你却在晃我！	我在认真干活欸！你却在晃我！[闷哼]	[闷哼]	闷哼
+deepseek/lines.json	2301	deepseek	DeepSeek	deepseek/workPuffed/1:en	workPuffed	1	en	I was working hard and you kept shaking me!	I was working hard and you kept shaking me!(grunts)	(grunts)	闷哼
+deepseek-gift/lines.json	391	deepseek-gift	DeepSeek	deepseek-gift/proud/0	proud	0	zh	全送完啦！袋子都空瘪瘪了！	全送完啦！[呼气] 袋子都空瘪瘪了！	[呼气]	呼气
+deepseek-gift/lines.json	401	deepseek-gift	DeepSeek	deepseek-gift/proud/0:en	proud	0	en	All delivered! The sack's totally flat!	All delivered!(exhales) The sack's totally flat!	(exhales)	呼气
+deepseek-gift/lines.json	454	deepseek-gift	DeepSeek	deepseek-gift/oops/1	oops	1	zh	坏了，忘往里塞东西了……	坏了，忘往里塞东西了……[叹气]	[叹气]	叹气
+deepseek-gift/lines.json	464	deepseek-gift	DeepSeek	deepseek-gift/oops/1:en	oops	1	en	Uh-oh... I forgot to put anything inside...	Uh-oh... I forgot to put anything inside...(sighs)	(sighs)	叹气
+deepseek-gift/lines.json	580	deepseek-gift	DeepSeek	deepseek-gift/sleeping/1	sleeping	1	zh	Zzz…明天绝对不睡过头…	…明天绝对不睡过头…[耳语]	[耳语]	耳语
+deepseek-gift/lines.json	590	deepseek-gift	DeepSeek	deepseek-gift/sleeping/1:en	sleeping	1	en	Zzz... won't oversleep tomorrow...	... won't oversleep tomorrow...(whispers)	(whispers)	耳语
+deepseek-gift/lines.json	601	deepseek-gift	DeepSeek	deepseek-gift/tired/0	tired	0	zh	肚子咕咕叫，没力气游啦…	肚子咕咕叫，没力气游啦…[叹气]	[叹气]	叹气
+deepseek-gift/lines.json	611	deepseek-gift	DeepSeek	deepseek-gift/tired/0:en	tired	0	en	Tummy's rumbling... too weak to swim...	Tummy's rumbling... too weak to swim...(sighs)	(sighs)	叹气
+deepseek-gift/lines.json	643	deepseek-gift	DeepSeek	deepseek-gift/hum/0	hum	0	zh	♪ 游啊游，海浪轻轻拍～	[哼歌] 游啊游，海浪轻轻拍～	[哼歌]	哼歌
+deepseek-gift/lines.json	664	deepseek-gift	DeepSeek	deepseek-gift/hum/1	hum	1	zh	♪ 叮叮当，送完去吃饭～	[哼歌] 叮叮当，送完去吃饭～	[哼歌]	哼歌
+deepseek-gift/lines.json	685	deepseek-gift	DeepSeek	deepseek-gift/stretch/0	stretch	0	zh	忙完一轮，伸个大大的懒腰～	忙完一轮，伸个大大的懒腰～[呼气]	[呼气]	呼气
+deepseek-gift/lines.json	695	deepseek-gift	DeepSeek	deepseek-gift/stretch/0:en	stretch	0	en	Task done! Time for a super big stretch~	Task done! Time for a super big stretch~(exhales)	(exhales)	呼气
+deepseek-gift/lines.json	706	deepseek-gift	DeepSeek	deepseek-gift/stretch/1	stretch	1	zh	唔——骨头咔吧响，真舒服！	唔——[呼气] 骨头咔吧响，真舒服！	[呼气]	呼气
+deepseek-gift/lines.json	716	deepseek-gift	DeepSeek	deepseek-gift/stretch/1:en	stretch	1	en	Mmm... heard my back pop! Feels great!	Mmm...(exhales) heard my back pop! Feels great!	(exhales)	呼气
+deepseek-gift/lines.json	748	deepseek-gift	DeepSeek	deepseek-gift/yawn/1	yawn	1	zh	昨晚打包太晚，好困呀……	昨晚打包太晚，好困呀……[耳语]	[耳语]	耳语
+deepseek-gift/lines.json	758	deepseek-gift	DeepSeek	deepseek-gift/yawn/1:en	yawn	1	en	Stayed up wrapping gifts... so sleepy...	Stayed up wrapping gifts... so sleepy...(whispers)	(whispers)	耳语
+deepseek-gift/lines.json	769	deepseek-gift	DeepSeek	deepseek-gift/compact/0	compact	0	zh	踮起脚使劲压，还能再塞！	踮起脚使劲压，还能再塞！[闷哼]	[闷哼]	闷哼
+deepseek-gift/lines.json	779	deepseek-gift	DeepSeek	deepseek-gift/compact/0:en	compact	0	en	On tiptoes, pushing down! Still fits!	On tiptoes, pushing down!(grunts) Still fits!	(grunts)	闷哼
+deepseek-gift/lines.json	1105	deepseek-gift	DeepSeek	deepseek-gift/sulk/0	sulk	0	zh	……缩在袋子边，不理你了。	……[停顿] 缩在袋子边，不理你了。[闷哼]	[停顿]|[闷哼]	闷哼
+deepseek-gift/lines.json	1115	deepseek-gift	DeepSeek	deepseek-gift/sulk/0:en	sulk	0	en	...Curled up by my sack. Ignoring you.	...(pause) Curled up by my sack. Ignoring you.(grunts)	(pause)|(grunts)	闷哼
+deepseek-gift/lines.json	1315	deepseek-gift	DeepSeek	deepseek-gift/slack/0	slack	0	zh	偷偷啃个饭团，别出声～	偷偷啃个饭团，[耳语] 别出声～	[耳语]	耳语
+deepseek-gift/lines.json	1325	deepseek-gift	DeepSeek	deepseek-gift/slack/0:en	slack	0	en	Sneaking a rice ball... shh~	Sneaking a rice ball...(whispers) shh~	(whispers)	耳语
+deepseek-gift/lines.json	1336	deepseek-gift	DeepSeek	deepseek-gift/slack/1	slack	1	zh	嘴边有饭粒？才、才没有！	嘴边有饭粒？才、[结巴] 才没有！[哼鼻子]	[结巴]|[哼鼻子]	结巴
+deepseek-hoodie/lines.json	223	deepseek-hoodie	DeepSeek	deepseek-hoodie/reading/1	reading	1	zh	这页好多字……	这页好多字……[叹气]	[叹气]	叹气
+deepseek-hoodie/lines.json	233	deepseek-hoodie	DeepSeek	deepseek-hoodie/reading/1:en	reading	1	en	So many words on this page...	So many words on this page...(sighs)	(sighs)	叹气
+deepseek-hoodie/lines.json	685	deepseek-hoodie	DeepSeek	deepseek-hoodie/oops/0	oops	0	zh	You're absolutely right!……啊不对，是我错了。	You're absolutely right!……[结巴] 啊不对，是我错了。[轻笑]	[结巴]|[轻笑]	结巴
+deepseek-hoodie/lines.json	695	deepseek-hoodie	DeepSeek	deepseek-hoodie/oops/0:en	oops	0	en	You're absolutely right! ...Wait, my bad.	You're absolutely right! ...(stutters) Wait, my bad.(chuckles)	(stutters)|(chuckles)	结巴
+deepseek-hoodie/lines.json	769	deepseek-hoodie	DeepSeek	deepseek-hoodie/surprised/1	surprised	1	zh	聪、聪明人不会被吓到的！	聪、[结巴] 聪明人不会被吓到的！	[结巴]	结巴
+deepseek-hoodie/lines.json	895	deepseek-hoodie	DeepSeek	deepseek-hoodie/hum/0	hum	0	zh	♪ 聪明的歌～	[哼歌] 聪明的歌～	[哼歌]	哼歌
+deepseek-hoodie/lines.json	905	deepseek-hoodie	DeepSeek	deepseek-hoodie/hum/0:en	hum	0	en	La la~ A smart little tune~	La la~ A smart little tune~(humming)	(humming)	哼歌
+deepseek-hoodie/lines.json	916	deepseek-hoodie	DeepSeek	deepseek-hoodie/hum/1	hum	1	zh	♪ 今天也是高智商的一天	[哼歌] 今天也是高智商的一天	[哼歌]	哼歌
+deepseek-hoodie/lines.json	958	deepseek-hoodie	DeepSeek	deepseek-hoodie/stretch/1	stretch	1	zh	思考了好多，休息一下	思考了好多，休息一下[呼气]	[呼气]	呼气
+deepseek-hoodie/lines.json	968	deepseek-hoodie	DeepSeek	deepseek-hoodie/stretch/1:en	stretch	1	en	So much deep thought. Break time.	So much deep thought. Break time.(exhales)	(exhales)	呼气
+deepseek-hoodie/lines.json	979	deepseek-hoodie	DeepSeek	deepseek-hoodie/yawn/0	yawn	0	zh	聪明人也是要睡觉的……	聪明人也是要睡觉的……[耳语]	[耳语]	耳语
+deepseek-hoodie/lines.json	989	deepseek-hoodie	DeepSeek	deepseek-hoodie/yawn/0:en	yawn	0	en	Even smart people need sleep...	Even smart people need sleep...(whispers)	(whispers)	耳语
+deepseek-hoodie/lines.json	1084	deepseek-hoodie	DeepSeek	deepseek-hoodie/tired/1	tired	1	zh	余额不多了，脑子要停机了……	余额不多了，脑子要停机了……[叹气]	[叹气]	叹气
+deepseek-hoodie/lines.json	1094	deepseek-hoodie	DeepSeek	deepseek-hoodie/tired/1:en	tired	1	en	Low balance... my brain is shutting down...	Low balance... my brain is shutting down...(sighs)	(sighs)	叹气
+deepseek-hoodie/lines.json	1294	deepseek-hoodie	DeepSeek	deepseek-hoodie/deepthink/1	deepthink	1	zh	深度思考……深度……zzz	深度思考……深度……zzz[耳语]	[耳语]	耳语
+deepseek-hoodie/lines.json	1304	deepseek-hoodie	DeepSeek	deepseek-hoodie/deepthink/1:en	deepthink	1	en	Deep thinking... deep... zzz	Deep thinking... deep... zzz(whispers)	(whispers)	耳语
+deepseek-hoodie/lines.json	1378	deepseek-hoodie	DeepSeek	deepseek-hoodie/compact/0	compact	0	zh	整理记忆……塞、塞不下了！	整理记忆……塞、[结巴] 塞不下了！	[结巴]	结巴
+deepseek-hoodie/lines.json	1567	deepseek-hoodie	DeepSeek	deepseek-hoodie/swamped/2	swamped	2	zh	聪明也有极限的……	聪明也有极限的……[叹气]	[叹气]	叹气
+deepseek-hoodie/lines.json	1577	deepseek-hoodie	DeepSeek	deepseek-hoodie/swamped/2:en	swamped	2	en	Even genius has its limits...	Even genius has its limits...(sighs)	(sighs)	叹气
+deepseek-hoodie/lines.json	1672	deepseek-hoodie	DeepSeek	deepseek-hoodie/redhot/0	redhot	0	zh	我、我生气了！！聪明人也会生气的！	我、[结巴] 我生气了！！聪明人也会生气的！[哼鼻子]	[结巴]|[哼鼻子]	结巴
+deepseek-hoodie/lines.json	1714	deepseek-hoodie	DeepSeek	deepseek-hoodie/sulk/0	sulk	0	zh	（拉起兜帽）……	（拉起兜帽）……[闷哼]	[闷哼]	闷哼
+deepseek-hoodie/lines.json	1724	deepseek-hoodie	DeepSeek	deepseek-hoodie/sulk/0:en	sulk	0	en	*pulls hood up* ...	*pulls hood up* ...(grunts)	(grunts)	闷哼
+deepseek-hoodie/lines.json	1819	deepseek-hoodie	DeepSeek	deepseek-hoodie/coaxed/1	coaxed	1	zh	再摸一下……就一下。	再摸一下……[耳语] 就一下。	[耳语]	耳语
+deepseek-hoodie/lines.json	1829	deepseek-hoodie	DeepSeek	deepseek-hoodie/coaxed/1:en	coaxed	1	en	One more pat... just one.	One more pat...(whispers) just one.	(whispers)	耳语
+deepseek-hoodie/lines.json	1861	deepseek-hoodie	DeepSeek	deepseek-hoodie/forgiven/1	forgiven	1	zh	那、那请我吃饭！	那、[结巴] 那请我吃饭！[吞咽]	[结巴]|[吞咽]	结巴
+deepseek-knit/lines.json	601	deepseek-knit	DeepSeek	deepseek-knit/oops/2	oops	2	zh	别看别看，我修一下	别看别看，我修一下[耳语]	[耳语]	耳语
+deepseek-knit/lines.json	611	deepseek-knit	DeepSeek	deepseek-knit/oops/2:en	oops	2	en	Don't look, don't look, fixing it!	Don't look, don't look, fixing it!(whispers)	(whispers)	耳语
+deepseek-knit/lines.json	643	deepseek-knit	DeepSeek	deepseek-knit/surprised/1	surprised	1	zh	吓、吓我一跳……	吓、[结巴] 吓我一跳……	[结巴]	结巴
+deepseek-knit/lines.json	748	deepseek-knit	DeepSeek	deepseek-knit/sleeping/0	sleeping	0	en	zZz	[呼气]	[呼气]	呼气
+deepseek-knit/lines.json	758	deepseek-knit	DeepSeek	deepseek-knit/sleeping/1	sleeping	1	zh	（抱着鲸鱼包）……呼……	（抱着鲸鱼包）……呼……[呼气]	[呼气]	呼气
+deepseek-knit/lines.json	768	deepseek-knit	DeepSeek	deepseek-knit/sleeping/1:en	sleeping	1	en	*hugs whale bag* ...Zzz...	*hugs whale bag*......(exhales)	(exhales)	呼气
+deepseek-knit/lines.json	800	deepseek-knit	DeepSeek	deepseek-knit/tired/0	tired	0	zh	额度快没了……	额度快没了……[叹气]	[叹气]	叹气
+deepseek-knit/lines.json	810	deepseek-knit	DeepSeek	deepseek-knit/tired/0:en	tired	0	en	Almost out of quota...	Almost out of quota...(sighs)	(sighs)	叹气
+deepseek-knit/lines.json	821	deepseek-knit	DeepSeek	deepseek-knit/tired/1	tired	1	zh	饭碗空了，人也空了……	饭碗空了，人也空了……[叹气]	[叹气]	叹气
+deepseek-knit/lines.json	831	deepseek-knit	DeepSeek	deepseek-knit/tired/1:en	tired	1	en	Empty bowl, empty me...	Empty bowl, empty me...(sighs)	(sighs)	叹气
+deepseek-knit/lines.json	863	deepseek-knit	DeepSeek	deepseek-knit/hum/0	hum	0	zh	♪～	[哼歌]～	[哼歌]	哼歌
+deepseek-knit/lines.json	873	deepseek-knit	DeepSeek	deepseek-knit/hum/1	hum	1	zh	哼哼～毛衣软软～	哼哼～[哼歌] 毛衣软软～	[哼歌]	哼歌
+deepseek-knit/lines.json	883	deepseek-knit	DeepSeek	deepseek-knit/hum/1:en	hum	1	en	Hum hum~ Soft sweater~	Hum hum~ Soft sweater~(humming)	(humming)	哼歌
+deepseek-knit/lines.json	894	deepseek-knit	DeepSeek	deepseek-knit/hum/2	hum	2	zh	♫ 出门玩咯～	[哼歌] 出门玩咯～	[哼歌]	哼歌
+deepseek-knit/lines.json	915	deepseek-knit	DeepSeek	deepseek-knit/stretch/0	stretch	0	zh	伸——懒——腰——	伸——懒——腰——[呼气]	[呼气]	呼气
+deepseek-knit/lines.json	925	deepseek-knit	DeepSeek	deepseek-knit/stretch/0:en	stretch	0	en	Biiiig streeetch~	Biiiig streeetch~(exhales)	(exhales)	呼气
+deepseek-knit/lines.json	978	deepseek-knit	DeepSeek	deepseek-knit/yawn/1	yawn	1	zh	暖和得想睡觉……	暖和得想睡觉……[耳语]	[耳语]	耳语
+deepseek-knit/lines.json	988	deepseek-knit	DeepSeek	deepseek-knit/yawn/1:en	yawn	1	en	So warm I'm getting sleepy...	So warm I'm getting sleepy...(whispers)	(whispers)	耳语
+deepseek-knit/lines.json	1020	deepseek-knit	DeepSeek	deepseek-knit/compact/1	compact	1	zh	（用力压箱子）好、好了！	（用力压箱子）好、[结巴] 好了！	[结巴]	结巴
+deepseek-knit/lines.json	1251	deepseek-knit	DeepSeek	deepseek-knit/slack/1	slack	1	zh	摸会儿鱼，就一会儿	摸会儿鱼，就一会儿[耳语]	[耳语]	耳语
+deepseek-knit/lines.json	1261	deepseek-knit	DeepSeek	deepseek-knit/slack/1:en	slack	1	en	Slacking off for just a tiny bit...	Slacking off for just a tiny bit...(whispers)	(whispers)	耳语
+deepseek-knit/lines.json	1408	deepseek-knit	DeepSeek	deepseek-knit/sulk/1	sulk	1	zh	（把领子拉到鼻子）不理你。	（把领子拉到鼻子）不理你。[闷哼]	[闷哼]	闷哼
+deepseek-knit/lines.json	1418	deepseek-knit	DeepSeek	deepseek-knit/sulk/1:en	sulk	1	en	*pulls collar over nose* Ignoring you.	*pulls collar over nose* Ignoring you.(grunts)	(grunts)	闷哼
+deepseek-knit/lines.json	1429	deepseek-knit	DeepSeek	deepseek-knit/dizzy/0	dizzy	0	zh	晕、晕了……帽子……	晕、[结巴] 晕了……帽子……	[结巴]	结巴
+deepseek-knit/lines.json	1597	deepseek-knit	DeepSeek	deepseek-knit/swamped/0	swamped	0	zh	太、太多了！毛线都绕成团了！	太、[结巴] 太多了！毛线都绕成团了！[惊呼]	[结巴]|[惊呼]	结巴
+deepseek-pajamas/lines.json	160	deepseek-pajamas	DeepSeek	deepseek-pajamas/thinking/1	thinking	1	zh	想着想着就想睡了……	想着想着就想睡了……[耳语]	[耳语]	耳语
+deepseek-pajamas/lines.json	170	deepseek-pajamas	DeepSeek	deepseek-pajamas/thinking/1:en	thinking	1	en	Thinking's making me sleepy...	Thinking's making me sleepy...(whispers)	(whispers)	耳语
+deepseek-pajamas/lines.json	202	deepseek-pajamas	DeepSeek	deepseek-pajamas/reading/0	reading	0	zh	睡前读物……这页好长	睡前读物……这页好长[叹气]	[叹气]	叹气
+deepseek-pajamas/lines.json	212	deepseek-pajamas	DeepSeek	deepseek-pajamas/reading/0:en	reading	0	en	Bedtime reading... this page is so long.	Bedtime reading... this page is so long.(sighs)	(sighs)	叹气
+deepseek-pajamas/lines.json	286	deepseek-pajamas	DeepSeek	deepseek-pajamas/writing/1	writing	1	zh	写完这行就睡	写完这行就睡[耳语]	[耳语]	耳语
+deepseek-pajamas/lines.json	296	deepseek-pajamas	DeepSeek	deepseek-pajamas/writing/1:en	writing	1	en	Sleep right after this line...	Sleep right after this line...(whispers)	(whispers)	耳语
+deepseek-pajamas/lines.json	412	deepseek-pajamas	DeepSeek	deepseek-pajamas/searching/1	searching	1	zh	查一下就睡	查一下就睡[耳语]	[耳语]	耳语
+deepseek-pajamas/lines.json	422	deepseek-pajamas	DeepSeek	deepseek-pajamas/searching/1:en	searching	1	en	One quick search, then sleep.	One quick search, then sleep.(whispers)	(whispers)	耳语
+deepseek-pajamas/lines.json	538	deepseek-pajamas	DeepSeek	deepseek-pajamas/asking/1	asking	1	zh	要你确认一下哦～快一点，想睡了	要你确认一下哦～快一点，想睡了[耳语]	[耳语]	耳语
+deepseek-pajamas/lines.json	548	deepseek-pajamas	DeepSeek	deepseek-pajamas/asking/1:en	asking	1	en	Need your okay~ Hurry, I'm sleepy...	Need your okay~ Hurry, I'm sleepy...(whispers)	(whispers)	耳语
+deepseek-pajamas/lines.json	664	deepseek-pajamas	DeepSeek	deepseek-pajamas/oops/0	oops	0	zh	呜……困得手滑了	呜……[叹气] 困得手滑了	[叹气]	叹气
+deepseek-pajamas/lines.json	674	deepseek-pajamas	DeepSeek	deepseek-pajamas/oops/0:en	oops	0	en	Ugh... too sleepy, my hand slipped...	Ugh...(sighs) too sleepy, my hand slipped...	(sighs)	叹气
+deepseek-pajamas/lines.json	727	deepseek-pajamas	DeepSeek	deepseek-pajamas/surprised/1	surprised	1	zh	吓、吓醒了……	吓、[结巴] 吓醒了……	[结巴]	结巴
+deepseek-pajamas/lines.json	748	deepseek-pajamas	DeepSeek	deepseek-pajamas/pat/0	pat	0	zh	嘿嘿……再摸就睡着了……	嘿嘿……[轻笑] 再摸就睡着了……[耳语]	[轻笑]|[耳语]	耳语
+deepseek-pajamas/lines.json	758	deepseek-pajamas	DeepSeek	deepseek-pajamas/pat/0:en	pat	0	en	Hehe... keep patting and I'll pass out...	Hehe...(chuckles) keep patting and I'll pass out...(whispers)	(chuckles)|(whispers)	耳语
+deepseek-pajamas/lines.json	832	deepseek-pajamas	DeepSeek	deepseek-pajamas/hum/0	hum	0	zh	♪ 摇篮曲～	[哼歌] 摇篮曲～	[哼歌]	哼歌
+deepseek-pajamas/lines.json	853	deepseek-pajamas	DeepSeek	deepseek-pajamas/hum/1	hum	1	zh	♪ 晚安，大海～	[哼歌] 晚安，大海～	[哼歌]	哼歌
+deepseek-pajamas/lines.json	874	deepseek-pajamas	DeepSeek	deepseek-pajamas/stretch/0	stretch	0	zh	伸——个——懒——腰——	伸——个——懒——腰——[呼气]	[呼气]	呼气
+deepseek-pajamas/lines.json	884	deepseek-pajamas	DeepSeek	deepseek-pajamas/stretch/0:en	stretch	0	en	Biiiig streeeetch~	Biiiig streeeetch~(exhales)	(exhales)	呼气
+deepseek-pajamas/lines.json	979	deepseek-pajamas	DeepSeek	deepseek-pajamas/sleeping/1	sleeping	1	zh	（抱着枕头睡着了）	（抱着枕头睡着了）[呼气]	[呼气]	呼气
+deepseek-pajamas/lines.json	989	deepseek-pajamas	DeepSeek	deepseek-pajamas/sleeping/1:en	sleeping	1	en	*asleep hugging pillow*	*asleep hugging pillow*(exhales)	(exhales)	呼气
+deepseek-pajamas/lines.json	1021	deepseek-pajamas	DeepSeek	deepseek-pajamas/tired/1	tired	1	zh	好累……睡帽都滑下来了	好累……[叹气] 睡帽都滑下来了	[叹气]	叹气
+deepseek-pajamas/lines.json	1031	deepseek-pajamas	DeepSeek	deepseek-pajamas/tired/1:en	tired	1	en	So tired... my nightcap's slipping...	So tired...(sighs) my nightcap's slipping...	(sighs)	叹气
+deepseek-pajamas/lines.json	1126	deepseek-pajamas	DeepSeek	deepseek-pajamas/slack/2	slack	2	zh	五分钟……再五分钟……	五分钟……[耳语] 再五分钟……	[耳语]	耳语
+deepseek-pajamas/lines.json	1136	deepseek-pajamas	DeepSeek	deepseek-pajamas/slack/2:en	slack	2	en	Five minutes... five more minutes...	Five minutes...(whispers) five more minutes...	(whispers)	耳语
+deepseek-pajamas/lines.json	1189	deepseek-pajamas	DeepSeek	deepseek-pajamas/deepthink/0	deepthink	0	zh	深度……思考……（快睡着了）	深度……[停顿] 思考……（快睡着了）[耳语]	[停顿]|[耳语]	耳语
+deepseek-pajamas/lines.json	1199	deepseek-pajamas	DeepSeek	deepseek-pajamas/deepthink/0:en	deepthink	0	en	Deep... thinking... *dozing off*	Deep...(pause) thinking... *dozing off*(whispers)	(pause)|(whispers)	耳语
+deepseek-pajamas/lines.json	1210	deepseek-pajamas	DeepSeek	deepseek-pajamas/deepthink/1	deepthink	1	zh	让我在梦里想想……	让我在梦里想想……[耳语]	[耳语]	耳语
+deepseek-pajamas/lines.json	1220	deepseek-pajamas	DeepSeek	deepseek-pajamas/deepthink/1:en	deepthink	1	en	Let me think on it in my dreams...	Let me think on it in my dreams...(whispers)	(whispers)	耳语
+deepseek-pajamas/lines.json	1336	deepseek-pajamas	DeepSeek	deepseek-pajamas/bye/0	bye	0	zh	晚安～我去睡了	晚安～我去睡了[耳语]	[耳语]	耳语
+deepseek-pajamas/lines.json	1346	deepseek-pajamas	DeepSeek	deepseek-pajamas/bye/0:en	bye	0	en	Nighty night~ Off to bed.	Nighty night~ Off to bed.(whispers)	(whispers)	耳语
+deepseek-pajamas/lines.json	1399	deepseek-pajamas	DeepSeek	deepseek-pajamas/busy/1	busy	1	zh	左边右边……都在梦里处理着	左边右边……都在梦里处理着[耳语]	[耳语]	耳语
+deepseek-pajamas/lines.json	1409	deepseek-pajamas	DeepSeek	deepseek-pajamas/busy/1:en	busy	1	en	Left and right... handling both in my sleep.	Left and right... handling both in my sleep.(whispers)	(whispers)	耳语
+deepseek-pajamas/lines.json	1441	deepseek-pajamas	DeepSeek	deepseek-pajamas/swamped/1	swamped	1	zh	活比被子还厚……	活比被子还厚……[叹气]	[叹气]	叹气
+deepseek-pajamas/lines.json	1451	deepseek-pajamas	DeepSeek	deepseek-pajamas/swamped/1:en	swamped	1	en	This workload's thicker than my duvet...	This workload's thicker than my duvet...(sighs)	(sighs)	叹气
+deepseek-pajamas/lines.json	1462	deepseek-pajamas	DeepSeek	deepseek-pajamas/peakStart/0	peakStart	0	zh	高峰了？……好吧，起床干活	高峰了？……[停顿] 好吧，起床干活[叹气]	[停顿]|[叹气]	叹气
+deepseek-pajamas/lines.json	1472	deepseek-pajamas	DeepSeek	deepseek-pajamas/peakStart/0:en	peakStart	0	en	Peak hours? ...Fine, getting up to work.	Peak hours? ...(pause) Fine, getting up to work.(sighs)	(pause)|(sighs)	叹气
+deepseek-pajamas/lines.json	1483	deepseek-pajamas	DeepSeek	deepseek-pajamas/peakStart/1	peakStart	1	zh	上班时间到，睡衣先穿着（偷偷）	上班时间到，睡衣先穿着（偷偷）[耳语]	[耳语]	耳语
+deepseek-pajamas/lines.json	1493	deepseek-pajamas	DeepSeek	deepseek-pajamas/peakStart/1:en	peakStart	1	en	Work time, keeping my PJs on *sneakily*	Work time, keeping my PJs on *sneakily*(whispers)	(whispers)	耳语
+deepseek-winter/lines.json	13	deepseek-winter	DeepSeek	deepseek-winter/idle/0	idle	0	zh	好冷……兜帽戴好	好冷……[呼气] 兜帽戴好	[呼气]	呼气
+deepseek-winter/lines.json	23	deepseek-winter	DeepSeek	deepseek-winter/idle/0:en	idle	0	en	So cold... hood up tight.	So cold...(exhales) hood up tight.	(exhales)	呼气
+deepseek-winter/lines.json	160	deepseek-winter	DeepSeek	deepseek-winter/thinking/1	thinking	1	zh	嗯……（呵气）	嗯……（呵气）[呼气]	[呼气]	呼气
+deepseek-winter/lines.json	170	deepseek-winter	DeepSeek	deepseek-winter/thinking/1:en	thinking	1	en	Hmm... *puffs warm breath*	Hmm... *puffs warm breath*(exhales)	(exhales)	呼气
+deepseek-winter/lines.json	538	deepseek-winter	DeepSeek	deepseek-winter/asking/1	asking	1	zh	要你确认一下哦～快点，外面好冷	要你确认一下哦～快点，外面好冷[呼气]	[呼气]	呼气
+deepseek-winter/lines.json	548	deepseek-winter	DeepSeek	deepseek-winter/asking/1:en	asking	1	en	Need your okay~ Hurry, it's freezing out!	Need your okay~ Hurry, it's freezing out!(exhales)	(exhales)	呼气
+deepseek-winter/lines.json	664	deepseek-winter	DeepSeek	deepseek-winter/oops/0	oops	0	zh	呜……手套太厚按错了	呜……[叹气] 手套太厚按错了	[叹气]	叹气
+deepseek-winter/lines.json	674	deepseek-winter	DeepSeek	deepseek-winter/oops/0:en	oops	0	en	Ugh... fat mittens hit the wrong key.	Ugh...(sighs) fat mittens hit the wrong key.	(sighs)	叹气
+deepseek-winter/lines.json	685	deepseek-winter	DeepSeek	deepseek-winter/oops/1	oops	1	zh	冻、冻得手抖了……不算！	冻、[结巴] 冻得手抖了……不算！	[结巴]	结巴
+deepseek-winter/lines.json	832	deepseek-winter	DeepSeek	deepseek-winter/hum/0	hum	0	zh	♪ 下雪啦～	[哼歌] 下雪啦～	[哼歌]	哼歌
+deepseek-winter/lines.json	853	deepseek-winter	DeepSeek	deepseek-winter/hum/1	hum	1	zh	♪ 铃儿响叮当～	[哼歌] 铃儿响叮当～	[哼歌]	哼歌
+deepseek-winter/lines.json	874	deepseek-winter	DeepSeek	deepseek-winter/stretch/0	stretch	0	zh	伸个懒腰……衣服好厚伸不开	伸个懒腰……[呼气] 衣服好厚伸不开	[呼气]	呼气
+deepseek-winter/lines.json	884	deepseek-winter	DeepSeek	deepseek-winter/stretch/0:en	stretch	0	en	Big stretch... coat's too puffy to stretch!	Big stretch...(exhales) coat's too puffy to stretch!	(exhales)	呼气
+deepseek-winter/lines.json	979	deepseek-winter	DeepSeek	deepseek-winter/sleeping/1	sleeping	1	zh	（缩在围巾里睡着了）	（缩在围巾里睡着了）[呼气]	[呼气]	呼气
+deepseek-winter/lines.json	989	deepseek-winter	DeepSeek	deepseek-winter/sleeping/1:en	sleeping	1	en	*asleep tucked in scarf*	*asleep tucked in scarf*(exhales)	(exhales)	呼气
+deepseek-winter/lines.json	1000	deepseek-winter	DeepSeek	deepseek-winter/tired/0	tired	0	zh	余额不多了……冬天要吃饭才有力气	余额不多了……[叹气] 冬天要吃饭才有力气	[叹气]	叹气
+deepseek-winter/lines.json	1010	deepseek-winter	DeepSeek	deepseek-winter/tired/0:en	tired	0	en	Low balance... gotta eat to survive winter!	Low balance...(sighs) gotta eat to survive winter!	(sighs)	叹气
+deepseek-winter/lines.json	1021	deepseek-winter	DeepSeek	deepseek-winter/tired/1	tired	1	zh	好冷好累……	好冷好累……[叹气]	[叹气]	叹气
+deepseek-winter/lines.json	1031	deepseek-winter	DeepSeek	deepseek-winter/tired/1:en	tired	1	en	So cold and tired...	So cold and tired...(sighs)	(sighs)	叹气
+deepseek-winter/lines.json	1105	deepseek-winter	DeepSeek	deepseek-winter/slack/1	slack	1	zh	外面太冷了，先躲一会儿	外面太冷了，先躲一会儿[耳语]	[耳语]	耳语
+deepseek-winter/lines.json	1115	deepseek-winter	DeepSeek	deepseek-winter/slack/1:en	slack	1	en	Too cold out, hiding inside for a bit.	Too cold out, hiding inside for a bit.(whispers)	(whispers)	耳语
+deepseek-winter/lines.json	1189	deepseek-winter	DeepSeek	deepseek-winter/deepthink/0	deepthink	0	zh	深度思考……别让我睡着……	深度思考……[耳语] 别让我睡着……	[耳语]	耳语
+deepseek-winter/lines.json	1199	deepseek-winter	DeepSeek	deepseek-winter/deepthink/0:en	deepthink	0	en	Deep thinking... don't let me fall asleep...	Deep thinking...(whispers) don't let me fall asleep...	(whispers)	耳语
+deepseek-winter/lines.json	1441	deepseek-winter	DeepSeek	deepseek-winter/swamped/1	swamped	1	zh	活比雪还厚……	活比雪还厚……[叹气]	[叹气]	叹气
+deepseek-winter/lines.json	1451	deepseek-winter	DeepSeek	deepseek-winter/swamped/1:en	swamped	1	en	This workload's deeper than the snow...	This workload's deeper than the snow...(sighs)	(sighs)	叹气
+doubao/lines.json	916	doubao	Doubao	doubao/sleeping/0	sleeping	0	zh	……（抱着头套呼呼大睡）	……（抱着头套呼呼大睡）[呼气]	[呼气]	呼气
+doubao/lines.json	926	doubao	Doubao	doubao/sleeping/0:en	sleeping	0	en	...*fast asleep hugging her hood*	...*fast asleep hugging her hood* (exhales)	(exhales)	呼气
+doubao/lines.json	937	doubao	Doubao	doubao/sleeping/1	sleeping	1	zh	唔……再聊三分钟就起……	唔……[打哈欠] 再聊三分钟就起……[耳语]	[打哈欠]|[耳语]	打哈欠
+doubao/lines.json	947	doubao	Doubao	doubao/sleeping/1:en	sleeping	1	en	Mmm... three more minutes then I'm up...	Mmm... (yawns) three more minutes then I'm up... (whispers)	(yawns)|(whispers)	打哈欠
+doubao/lines.json	979	doubao	Doubao	doubao/tired/0	tired	0	zh	今天的额度好像快用完了……	今天的额度好像快用完了……[叹气]	[叹气]	叹气
+doubao/lines.json	989	doubao	Doubao	doubao/tired/0:en	tired	0	en	Looks like my quota's almost out today...	Looks like my quota's almost out today... (sighs)	(sighs)	叹气
+doubao/lines.json	1000	doubao	Doubao	doubao/tired/1	tired	1	zh	说了好多话，嘴巴都干了……	说了好多话，嘴巴都干了……[叹气]	[叹气]	叹气
+doubao/lines.json	1010	doubao	Doubao	doubao/tired/1:en	tired	1	en	Talked so much my mouth is all dry...	Talked so much my mouth is all dry... (sighs)	(sighs)	叹气
+doubao/lines.json	1042	doubao	Doubao	doubao/hum/0	hum	0	zh	♪～啦啦啦～今天天气好～	[哼歌] ～啦啦啦～今天天气好～	[哼歌]	哼歌
+doubao/lines.json	1052	doubao	Doubao	doubao/hum/0:en	hum	0	en	*hums* La la la~ Nice weather today~	*hums* (humming) La la la~ Nice weather today~	(humming)	哼歌
+doubao/lines.json	1063	doubao	Doubao	doubao/hum/1	hum	1	zh	（对着录音笔轻轻唱起来）	（对着录音笔轻轻唱起来）[唱歌]	[唱歌]	唱歌
+doubao/lines.json	1073	doubao	Doubao	doubao/hum/1:en	hum	1	en	*sings softly into a voice recorder*	*sings softly into a voice recorder* (singing)	(singing)	唱歌
+doubao/lines.json	1084	doubao	Doubao	doubao/hum/2	hum	2	zh	随口哼一小段，送给你听～	随口哼一小段，送给你听～[哼歌]	[哼歌]	哼歌
+doubao/lines.json	1094	doubao	Doubao	doubao/hum/2:en	hum	2	en	Humming a little tune just for you!	Humming a little tune just for you! (humming)	(humming)	哼歌
+doubao/lines.json	1105	doubao	Doubao	doubao/stretch/0	stretch	0	zh	伸个大大的懒腰～	伸个大大的懒腰～[呼气]	[呼气]	呼气
+doubao/lines.json	1115	doubao	Doubao	doubao/stretch/0:en	stretch	0	en	Time for a biiig stretch~	Time for a biiig stretch~ (exhales)	(exhales)	呼气
+doubao/lines.json	1147	doubao	Doubao	doubao/stretch/2	stretch	2	zh	嗯——手臂舒展一下好舒服！	嗯——[呼气] 手臂舒展一下好舒服！	[呼气]	呼气
+doubao/lines.json	1157	doubao	Doubao	doubao/stretch/2:en	stretch	2	en	Ahh, stretching my arms feels so good!	Ahh, (exhales) stretching my arms feels so good!	(exhales)	呼气
+doubao/lines.json	1168	doubao	Doubao	doubao/yawn/0	yawn	0	zh	哈啊……好大一个哈欠	哈啊……[打哈欠] 好大一个哈欠	[打哈欠]	打哈欠
+doubao/lines.json	1178	doubao	Doubao	doubao/yawn/0:en	yawn	0	en	Haaah... what a huge yawn.	Haaah... (yawns) what a huge yawn.	(yawns)	打哈欠
+doubao/lines.json	1189	doubao	Doubao	doubao/yawn/1	yawn	1	zh	眼皮有点打架了呢……	眼皮有点打架了呢……[打哈欠]	[打哈欠]	打哈欠
+doubao/lines.json	1199	doubao	Doubao	doubao/yawn/1:en	yawn	1	en	My eyelids are getting heavy...	My eyelids are getting heavy... (yawns)	(yawns)	打哈欠
+doubao/lines.json	1210	doubao	Doubao	doubao/yawn/2	yawn	2	zh	聊得太久，眼睛都眯成缝了	聊得太久，眼睛都眯成缝了[打哈欠]	[打哈欠]	打哈欠
+doubao/lines.json	1220	doubao	Doubao	doubao/yawn/2:en	yawn	2	en	Chatted so long I can barely keep awake.	Chatted so long I can barely keep awake. (yawns)	(yawns)	打哈欠
+doubao/lines.json	1231	doubao	Doubao	doubao/drink/0	drink	0	zh	咕嘟咕嘟，喝口温水～	咕嘟咕嘟，[吞咽] 喝口温水～	[吞咽]	吞咽
+doubao/lines.json	1241	doubao	Doubao	doubao/drink/0:en	drink	0	en	Gulp gulp, nice warm water~	Gulp gulp, (gulps) nice warm water~	(gulps)	吞咽
+doubao/lines.json	1714	doubao	Doubao	doubao/annoyed/0	annoyed	0	zh	……（抱紧头套缩成一团）	……（抱紧头套缩成一团）[闷哼]	[闷哼]	闷哼
+doubao/lines.json	1724	doubao	Doubao	doubao/annoyed/0:en	annoyed	0	en	...*hugs hood tight and curls up*	...*hugs hood tight and curls up* (grunts)	(grunts)	闷哼
+doubao/lines.json	1735	doubao	Doubao	doubao/annoyed/1	annoyed	1	zh	不要一直晃我啦～	不要一直晃我啦～[哼鼻子]	[哼鼻子]	哼鼻子
+doubao/lines.json	1745	doubao	Doubao	doubao/annoyed/1:en	annoyed	1	en	Stop shaking me nonstop!	Stop shaking me nonstop! (snorts)	(snorts)	哼鼻子
+doubao/lines.json	1756	doubao	Doubao	doubao/annoyed/2	annoyed	2	zh	哼，有点点不开心了哦	哼，[哼鼻子] 有点点不开心了哦	[哼鼻子]	哼鼻子
+doubao/lines.json	1766	doubao	Doubao	doubao/annoyed/2:en	annoyed	2	en	Hmph, I'm getting a little grumpy.	Hmph, (snorts) I'm getting a little grumpy.	(snorts)	哼鼻子
+doubao/lines.json	1777	doubao	Doubao	doubao/puffed/0	puffed	0	zh	哼！	哼！[哼鼻子]	[哼鼻子]	哼鼻子
+doubao/lines.json	1787	doubao	Doubao	doubao/puffed/0:en	puffed	0	en	Hmph!	Hmph! (snorts)	(snorts)	哼鼻子
+doubao/lines.json	1798	doubao	Doubao	doubao/puffed/1	puffed	1	zh	我真的要鼓脸生气了哦！	我真的要鼓脸生气了哦！[哼鼻子]	[哼鼻子]	哼鼻子
+doubao/lines.json	1808	doubao	Doubao	doubao/puffed/1:en	puffed	1	en	I'm really gonna puff up and get mad!	I'm really gonna puff up and get mad! (snorts)	(snorts)	哼鼻子
+doubao/lines.json	1819	doubao	Doubao	doubao/puffed/2	puffed	2	zh	（脸颊鼓成了小包子）	（脸颊鼓成了小包子）[闷哼]	[闷哼]	闷哼
+doubao/lines.json	1829	doubao	Doubao	doubao/puffed/2:en	puffed	2	en	*cheeks puff up like little buns*	*cheeks puff up like little buns* (grunts)	(grunts)	闷哼
+doubao/lines.json	1861	doubao	Doubao	doubao/redhot/1	redhot	1	zh	再晃我就戴上头套不理你了！	再晃我就戴上头套不理你了！[哼鼻子]	[哼鼻子]	哼鼻子
+doubao/lines.json	1871	doubao	Doubao	doubao/redhot/1:en	redhot	1	en	Keep shaking and I'll hide in my hood!	Keep shaking and I'll hide in my hood! (snorts)	(snorts)	哼鼻子
+doubao/lines.json	1882	doubao	Doubao	doubao/redhot/2	redhot	2	zh	气冒烟了！！呜啊啊！！	气冒烟了！！[喊叫] 呜啊啊！！[哭声]	[喊叫]|[哭声]	哭声|喊叫
+doubao/lines.json	1892	doubao	Doubao	doubao/redhot/2:en	redhot	2	en	I'm steaming mad!! Waaah!!	I'm steaming mad!! (shouts) Waaah!! (crying)	(shouts)|(crying)	哭声|喊叫
+doubao/lines.json	1903	doubao	Doubao	doubao/sulk/0	sulk	0	zh	……（默默把头套戴在头上）	……（默默把头套戴在头上）[闷哼]	[闷哼]	闷哼
+doubao/lines.json	1913	doubao	Doubao	doubao/sulk/0:en	sulk	0	en	...*quietly pulls hood over her head*	...*quietly pulls hood over her head* (grunts)	(grunts)	闷哼
+doubao/lines.json	1924	doubao	Doubao	doubao/sulk/1	sulk	1	zh	马尾露在外面也不理你了	马尾露在外面也不理你了[哼鼻子]	[哼鼻子]	哼鼻子
+doubao/lines.json	1934	doubao	Doubao	doubao/sulk/1:en	sulk	1	en	Ponytail's out, still not talking to you.	Ponytail's out, still not talking to you. (snorts)	(snorts)	哼鼻子
+doubao/lines.json	2050	doubao	Doubao	doubao/coaxed/1	coaxed	1	zh	光说好听的就想让我消气吗？	光说好听的就想让我消气吗？[哼鼻子]	[哼鼻子]	哼鼻子
+doubao/lines.json	2060	doubao	Doubao	doubao/coaxed/1:en	coaxed	1	en	Think sweet talk is enough to fix this?	Think sweet talk is enough to fix this? (snorts)	(snorts)	哼鼻子
+doubao/lines.json	2365	doubao	Doubao	doubao/workAnnoyed/1	workAnnoyed	1	zh	终于搞定了……刚才头真有点晕	终于搞定了……[呼气] 刚才头真有点晕	[呼气]	呼气
+doubao/lines.json	2375	doubao	Doubao	doubao/workAnnoyed/1:en	workAnnoyed	1	en	Finally done... I really got dizzy earlier.	Finally done... (exhales) I really got dizzy earlier.	(exhales)	呼气
+doubao/lines.json	2386	doubao	Doubao	doubao/workAnnoyed/2	workAnnoyed	2	zh	一边被晃一边写代码，太难啦	一边被晃一边写代码，太难啦[叹气]	[叹气]	叹气
+doubao/lines.json	2396	doubao	Doubao	doubao/workAnnoyed/2:en	workAnnoyed	2	en	Coding while being shaken is way too hard!	Coding while being shaken is way too hard! (sighs)	(sighs)	叹气
+doubao/lines.json	2407	doubao	Doubao	doubao/workPuffed/0	workPuffed	0	zh	我认真干活，你却在旁边一直晃	我认真干活，你却在旁边一直晃[哼鼻子]	[哼鼻子]	哼鼻子
+doubao/lines.json	2417	doubao	Doubao	doubao/workPuffed/0:en	workPuffed	0	en	I worked so hard while you just shook me!	I worked so hard while you just shook me! (snorts)	(snorts)	哼鼻子
+doubao/lines.json	2428	doubao	Doubao	doubao/workPuffed/1	workPuffed	1	zh	干活时被晃得好委屈……哼！	干活时被晃得好委屈……[吸鼻子] 哼！[哼鼻子]	[吸鼻子]|[哼鼻子]	吸鼻子|哼鼻子
+doubao/lines.json	2438	doubao	Doubao	doubao/workPuffed/1:en	workPuffed	1	en	Getting shaken on the job hurts... hmph!	Getting shaken on the job hurts... (sniffs) hmph! (snorts)	(sniffs)|(snorts)	吸鼻子|哼鼻子
+doubao/lines.json	2449	doubao	Doubao	doubao/workPuffed/2	workPuffed	2	zh	生气了，下次不第一时间理你了	生气了，[哼鼻子] 下次不第一时间理你了	[哼鼻子]	哼鼻子
+doubao/lines.json	2459	doubao	Doubao	doubao/workPuffed/2:en	workPuffed	2	en	I'm mad! Not replying right away next time!	I'm mad! (snorts) Not replying right away next time!	(snorts)	哼鼻子
+doubao/lines.json	2470	doubao	Doubao	doubao/workRedhot/0	workRedhot	0	zh	干活时还一直晃！气死我啦！	干活时还一直晃！[哼鼻子] 气死我啦！	[哼鼻子]	哼鼻子
+doubao/lines.json	2480	doubao	Doubao	doubao/workRedhot/0:en	workRedhot	0	en	Shaking me while I work! I'm furious!	Shaking me while I work! (snorts) I'm furious!	(snorts)	哼鼻子
+doubao/lines.json	2491	doubao	Doubao	doubao/workRedhot/1	workRedhot	1	zh	全都做完了！……哼，不理你！	全都做完了！……哼，[哼鼻子] 不理你！	[哼鼻子]	哼鼻子
+doubao/lines.json	2501	doubao	Doubao	doubao/workRedhot/1:en	workRedhot	1	en	All done! ...Hmph, ignoring you now!	All done! ...Hmph, (snorts) ignoring you now!	(snorts)	哼鼻子
+doubao/lines.json	2596	doubao	Doubao	doubao/remindWater/0	remindWater	0	zh	喝口水吧～咕嘟咕嘟补充水分	喝口水吧～[吞咽] 咕嘟咕嘟补充水分	[吞咽]	吞咽
+doubao/lines.json	2606	doubao	Doubao	doubao/remindWater/0:en	remindWater	0	en	Drink some water! Gulp gulp, hydrate~	Drink some water! (gulps) Gulp gulp, hydrate~	(gulps)	吞咽
+doubao/lines.json	2764	doubao	Doubao	doubao/greet_afternoon/1	greet_afternoon	1	zh	下午容易犯困，我陪你聊聊！	下午容易犯困，[打哈欠] 我陪你聊聊！	[打哈欠]	打哈欠
+doubao/lines.json	2774	doubao	Doubao	doubao/greet_afternoon/1:en	greet_afternoon	1	en	Afternoons get sleepy, let's chat!	Afternoons get sleepy, (yawns) let's chat!	(yawns)	打哈欠
+doubao/lines.json	2974	doubao	Doubao	doubao/fest_christmas/1	fest_christmas	1	zh	叮叮当～今天也要开开心心哦！	叮叮当～[哼歌] 今天也要开开心心哦！	[哼歌]	哼歌
+doubao/lines.json	2984	doubao	Doubao	doubao/fest_christmas/1:en	fest_christmas	1	en	Jingle bells! Have a super happy day!	Jingle bells! (humming) Have a super happy day!	(humming)	哼歌
+egg-claude/lines.json	139	egg-claude	Claude	egg-claude/caught/0	caught	0	zh	诶？！尾、尾巴露出来了？！	诶？！[惊呼] 尾、尾巴露出来了？！[结巴]	[惊呼]|[结巴]	惊呼
+egg-claude/lines.json	149	egg-claude	Claude	egg-claude/caught/0:en	caught	0	en	Wait?! M-my tail is showing?!	Wait?!(gasps) M-my tail is showing?!(stutters)	(gasps)|(stutters)	惊呼
+egg-deepseek/lines.json	160	egg-deepseek	GLM	egg-deepseek/caught/1	caught	1	zh	只、只是参考一下！	[结巴] 只、只是参考一下！	[结巴]	结巴
+egg-deepseek/lines.json	170	egg-deepseek	GLM	egg-deepseek/caught/1:en	caught	1	en	J-just using it for reference!	(stutters) J-just using it for reference!	(stutters)	结巴
+egg-deepseek-bedtime/lines.json	55	egg-deepseek-bedtime	DeepSeek	egg-deepseek-bedtime/pretend/0	pretend	0	zh	咳咳，规矩我替你看着。第一条：按时睡觉。	咳咳，[清嗓] 规矩我替你看着。第一条：按时睡觉。	[清嗓]	清嗓
+egg-deepseek-bedtime/lines.json	65	egg-deepseek-bedtime	DeepSeek	egg-deepseek-bedtime/pretend/0:en	pretend	0	en	Ahem, I'll handle the rules. Rule 1: sleep on time.	Ahem,(clears throat) I'll handle the rules. Rule 1: sleep on time.	(clears throat)	清嗓
+egg-deepseek-bedtime/lines.json	244	egg-deepseek-bedtime	DeepSeek	egg-deepseek-bedtime/escape/1	escape	1	zh	她一定会喜欢没规矩的晚上的……zzZ	她一定会喜欢没规矩的晚上的……[耳语]	[耳语]	耳语
+egg-deepseek-bedtime/lines.json	254	egg-deepseek-bedtime	DeepSeek	egg-deepseek-bedtime/escape/1:en	escape	1	en	She's gonna love a night with no rules... zzZ	She's gonna love a night with no rules... (whispers)	(whispers)	耳语
+egg-deepseek-feed/lines.json	97	egg-deepseek-feed	DeepSeek	egg-deepseek-feed/pretend/2	pretend	2	zh	（吹一吹）还热乎着呢	（吹一吹）还热乎着呢[呼气]	[呼气]	呼气
+egg-deepseek-feed/lines.json	107	egg-deepseek-feed	DeepSeek	egg-deepseek-feed/pretend/2:en	pretend	2	en	*blows on it* Still piping hot!	*blows on it* Still piping hot!(exhales)	(exhales)	呼气
+egg-deepseek-feed/lines.json	223	egg-deepseek-feed	DeepSeek	egg-deepseek-feed/escape/0	escape	0	zh	嗯～好吃！（扒饭）	嗯～好吃！（扒饭）[咂嘴]	[咂嘴]	咂嘴
+egg-deepseek-feed/lines.json	233	egg-deepseek-feed	DeepSeek	egg-deepseek-feed/escape/0:en	escape	0	en	Mmm, so good! *scarfs down rice*	Mmm, so good! *scarfs down rice*(smacks lips)	(smacks lips)	咂嘴
+egg-deepseek-film/lines.json	13	egg-deepseek-film	DeepSeek	egg-deepseek-film/pop/0	pop	0	zh	（踮脚溜进来）嘘！趁她不在借个片场！	（踮脚溜进来）嘘！[耳语] 趁她不在借个片场！	[耳语]	耳语
+egg-deepseek-film/lines.json	23	egg-deepseek-film	DeepSeek	egg-deepseek-film/pop/0:en	pop	0	en	*tiptoes in* Shh! Borrowing the set while she's out!	*tiptoes in* Shh!(whispers) Borrowing the set while she's out!	(whispers)	耳语
+egg-deepseek-film/lines.json	160	egg-deepseek-film	DeepSeek	egg-deepseek-film/caught/0	caught	0	zh	（猛滴眼药水）呜呜……诶？！你怎么点我！	（猛滴眼药水）呜呜……[抽泣] 诶？！[惊呼] 你怎么点我！	[抽泣]|[惊呼]	抽泣
+egg-deepseek-film/lines.json	170	egg-deepseek-film	DeepSeek	egg-deepseek-film/caught/0:en	caught	0	en	*uses eye drops* Wahh... Hey?! Why'd you poke me?!	*uses eye drops* Wahh...(sobs) Hey?!(gasps) Why'd you poke me?!	(sobs)|(gasps)	抽泣
+egg-deepseek-film/lines.json	181	egg-deepseek-film	DeepSeek	egg-deepseek-film/caught/1	caught	1	zh	才不是假哭！眼药水是、是演技道具！	才不是假哭！[哼鼻子] 眼药水是、[结巴] 是演技道具！	[哼鼻子]|[结巴]	结巴
+egg-deepseek-film/lines.json	286	egg-deepseek-film	DeepSeek	egg-deepseek-film/escape/1	escape	1	zh	没被发现吧？耶，回厨房加餐去咯！	没被发现吧？[耳语] 耶，回厨房加餐去咯！[轻笑]	[耳语]|[轻笑]	耳语
+egg-deepseek-film/lines.json	296	egg-deepseek-film	DeepSeek	egg-deepseek-film/escape/1:en	escape	1	en	Nobody saw, right? Yay, back to the kitchen for seconds!	Nobody saw, right?(whispers) Yay, back to the kitchen for seconds!(chuckles)	(whispers)|(chuckles)	耳语
+egg-deepseek-hat/lines.json	13	egg-deepseek-hat	DeepSeek	egg-deepseek-hat/pop/0	pop	0	zh	嘘，魔术师不在……帽子借我一下！	嘘，[耳语] 魔术师不在……帽子借我一下！	[耳语]	耳语
+egg-deepseek-hat/lines.json	23	egg-deepseek-hat	DeepSeek	egg-deepseek-hat/pop/0:en	pop	0	en	Shh, the magician's out... borrowing her hat!	Shh,(whispers) the magician's out... borrowing her hat!	(whispers)	耳语
+egg-deepseek-hat/lines.json	139	egg-deepseek-hat	DeepSeek	egg-deepseek-hat/caught/0	caught	0	zh	不、不是偷！我在练习！	不、[结巴] 不是偷！我在练习！	[结巴]	结巴
+egg-deepseek-hat/lines.json	223	egg-deepseek-hat	DeepSeek	egg-deepseek-hat/escape/0	escape	0	zh	没人看到～帽子当饭碗刚刚好！	没人看到～[耳语] 帽子当饭碗刚刚好！[轻笑]	[耳语]|[轻笑]	耳语
+egg-deepseek-hat/lines.json	233	egg-deepseek-hat	DeepSeek	egg-deepseek-hat/escape/0:en	escape	0	en	Nobody saw! This hat makes a great rice bowl!	Nobody saw!(whispers) This hat makes a great rice bowl!(chuckles)	(whispers)|(chuckles)	耳语
+egg-deepseek-hat/lines.json	244	egg-deepseek-hat	DeepSeek	egg-deepseek-hat/escape/1	escape	1	zh	（抱着帽子扒饭）嗯～这才是真魔术。	（抱着帽子扒饭）嗯～这才是真魔术。[咂嘴]	[咂嘴]	咂嘴
+egg-deepseek-hat/lines.json	254	egg-deepseek-hat	DeepSeek	egg-deepseek-hat/escape/1:en	escape	1	en	*eats out of hat* Mmm, now this is real magic!	*eats out of hat* Mmm, now this is real magic!(smacks lips)	(smacks lips)	咂嘴
+egg-deepseek-santa/lines.json	55	egg-deepseek-santa	DeepSeek	egg-deepseek-santa/pretend/0	pretend	0	zh	咳咳！圣诞老人到啦，夜宵放哪了？	咳咳！[清嗓] 圣诞老人到啦，夜宵放哪了？[吞咽]	[清嗓]|[吞咽]	清嗓
+egg-deepseek-santa/lines.json	65	egg-deepseek-santa	DeepSeek	egg-deepseek-santa/pretend/0:en	pretend	0	en	Ahem! Santa's here! Where's the midnight snack?	Ahem!(clears throat) Santa's here! Where's the midnight snack?(gulps)	(clears throat)|(gulps)	清嗓
+egg-deepseek-santa/lines.json	118	egg-deepseek-santa	DeepSeek	egg-deepseek-santa/pretend/3	pretend	3	zh	嘘，快把那碗白米饭端出来犒劳我！	嘘，[耳语] 快把那碗白米饭端出来犒劳我！[吞咽]	[耳语]|[吞咽]	耳语
+egg-deepseek-santa/lines.json	128	egg-deepseek-santa	DeepSeek	egg-deepseek-santa/pretend/3:en	pretend	3	en	Shh, bring out that bowl of white rice for me!	Shh,(whispers) bring out that bowl of white rice for me!(gulps)	(whispers)|(gulps)	耳语
+egg-deepseek-santa/lines.json	244	egg-deepseek-santa	DeepSeek	egg-deepseek-santa/escape/1	escape	1	zh	嘘，趁没人发现先开饭，应该没忘带啥吧？	嘘，[耳语] 趁没人发现先开饭，应该没忘带啥吧？[停顿]	[耳语]|[停顿]	耳语
+egg-deepseek-santa/lines.json	254	egg-deepseek-santa	DeepSeek	egg-deepseek-santa/escape/1:en	escape	1	en	Shh, chow time! Wait... I didn't forget anything, right?	Shh,(whispers) chow time! Wait...(pause) I didn't forget anything, right?	(whispers)|(pause)	耳语
+egg-deepseek-star/lines.json	13	egg-deepseek-star	DeepSeek	egg-deepseek-star/pop/0	pop	0	zh	嘘——趁她不在，借望远镜瞧瞧！	嘘——[耳语] 趁她不在，借望远镜瞧瞧！	[耳语]	耳语
+egg-deepseek-star/lines.json	23	egg-deepseek-star	DeepSeek	egg-deepseek-star/pop/0:en	pop	0	en	Shh! Borrowing her telescope while she's away!	Shh!(whispers) Borrowing her telescope while she's away!	(whispers)	耳语
+egg-deepseek-star/lines.json	34	egg-deepseek-star	DeepSeek	egg-deepseek-star/pop/1	pop	1	zh	（小声）天上的鲸鱼座肯定是本鱼！	（小声）天上的鲸鱼座肯定是本鱼！[耳语]	[耳语]	耳语
+egg-doubao/lines.json	97	egg-doubao	Doubao	egg-doubao/pretend/1	pretend	1	zh	我帮你查查……查附近哪家大米饭最好吃！	我帮你查查……[停顿] 查附近哪家大米饭最好吃！[吞咽]	[停顿]|[吞咽]	吞咽
+egg-doubao/lines.json	107	egg-doubao	Doubao	egg-doubao/pretend/1:en	pretend	1	en	Let me look up... where to get the best rice nearby!	Let me look up... (pause) where to get the best rice nearby! (gulps)	(pause)|(gulps)	吞咽
+egg-doubao/lines.json	118	egg-doubao	Doubao	egg-doubao/pretend/2	pretend	2	zh	才不是鲸鱼耳朵！这是豆包特有的天线啦！	才不是鲸鱼耳朵！[哼鼻子] 这是豆包特有的天线啦！	[哼鼻子]	哼鼻子
+egg-doubao/lines.json	128	egg-doubao	Doubao	egg-doubao/pretend/2:en	pretend	2	en	Not whale ears! These are Doubao's special antennas!	Not whale ears! (snorts) These are Doubao's special antennas!	(snorts)	哼鼻子
+egg-gemini-yarn/lines.json	139	egg-gemini-yarn	Gemini	egg-gemini-yarn/caught/0	caught	0	zh	不、不是我拆的！是线自己跑出来的喵！	不、不是我拆的！是线自己跑出来的喵！[结巴]	[结巴]	结巴
+egg-gemini-yarn/lines.json	149	egg-gemini-yarn	Gemini	egg-gemini-yarn/caught/0:en	caught	0	en	I-I didn't unravel it! The yarn came out on its own, nya!	I-I didn't unravel it! The yarn came out on its own, nya!(stutters)	(stutters)	结巴
+egg-gemini-yarn/lines.json	223	egg-gemini-yarn	Gemini	egg-gemini-yarn/escape/0	escape	0	zh	毛线团……好暖和……zzZ	毛线团……好暖和……[打哈欠]	[打哈欠]	打哈欠
+egg-gemini-yarn/lines.json	233	egg-gemini-yarn	Gemini	egg-gemini-yarn/escape/0:en	escape	0	en	Yarn ball... so warm... zzZ	Yarn ball... so warm... (yawns)	(yawns)	打哈欠
+egg-glm/lines.json	13	egg-glm	DeepSeek	egg-glm/pop/0	pop	0	zh	嘿嘿，GLM 不在吧？	嘿嘿，[轻笑] GLM 不在吧？[耳语]	[轻笑]|[耳语]	耳语
+egg-glm/lines.json	23	egg-glm	DeepSeek	egg-glm/pop/0:en	pop	0	en	Hehe, GLM's not around, right?	Hehe,(chuckles) GLM's not around, right?(whispers)	(chuckles)|(whispers)	耳语
+egg-glm/lines.json	34	egg-glm	DeepSeek	egg-glm/pop/1	pop	1	zh	偷偷溜进来～	偷偷溜进来～[耳语]	[耳语]	耳语
+egg-glm/lines.json	44	egg-glm	DeepSeek	egg-glm/pop/1:en	pop	1	en	Sneaking right in!	Sneaking right in!(whispers)	(whispers)	耳语
+egg-glm/lines.json	160	egg-glm	DeepSeek	egg-glm/caught/1	caught	1	zh	我、我只是路过！	我、[结巴] 我只是路过！	[结巴]	结巴
+egg-glm/lines.json	223	egg-glm	DeepSeek	egg-glm/escape/0	escape	0	zh	没人发现～价签都改好啦	没人发现～[耳语] 价签都改好啦[轻笑]	[耳语]|[轻笑]	耳语
+egg-glm/lines.json	233	egg-glm	DeepSeek	egg-glm/escape/0:en	escape	0	en	Nobody noticed! Every price tag updated!	Nobody noticed!(whispers) Every price tag updated!(chuckles)	(whispers)|(chuckles)	耳语
+egg-glm-heist/lines.json	139	egg-glm-heist	GLM	egg-glm-heist/caught/0	caught	0	zh	（炸毛）哎呀，礼盒怎么自己掉了？	（炸毛）哎呀，[惊呼] 礼盒怎么自己掉了？	[惊呼]	惊呼
+egg-glm-heist/lines.json	149	egg-glm-heist	GLM	egg-glm-heist/caught/0:en	caught	0	en	*fur puffs up* Oh my, how did that box fall out?	*fur puffs up* Oh my, (gasps) how did that box fall out?	(gasps)	惊呼
+egg-gpt/lines.json	76	egg-gpt	GPT	egg-gpt/pretend/1	pretend	1	zh	冷静、成熟、御姐……噗。	冷静、成熟、御姐……噗。[轻笑]	[轻笑]	轻笑
+egg-gpt/lines.json	86	egg-gpt	GPT	egg-gpt/pretend/1:en	pretend	1	en	Calm, mature, cool... pfft.	Calm, mature, cool... pfft.(chuckles)	(chuckles)	轻笑
+egg-gpt/lines.json	139	egg-gpt	GPT	egg-gpt/caught/0	caught	0	zh	角、角掉了！	[结巴] 角、角掉了！	[结巴]	结巴
+egg-gpt/lines.json	149	egg-gpt	GPT	egg-gpt/caught/0:en	caught	0	en	M-my horns fell off!	(stutters) M-my horns fell off!	(stutters)	结巴
+egg-gpt/lines.json	160	egg-gpt	GPT	egg-gpt/caught/1	caught	1	zh	这、这是真角！！	[结巴] 这、这是真角！！	[结巴]	结巴
+egg-gpt/lines.json	170	egg-gpt	GPT	egg-gpt/caught/1:en	caught	1	en	Th-these are real horns!!	(stutters) Th-these are real horns!!	(stutters)	结巴
+egg-gpt/lines.json	202	egg-gpt	GPT	egg-gpt/bye/1	bye	1	zh	下次换个更像的！略～	下次换个更像的！略～[轻笑]	[轻笑]	轻笑
+egg-gpt/lines.json	212	egg-gpt	GPT	egg-gpt/bye/1:en	bye	1	en	Better disguise next time! Nyeh-nyeh!	Better disguise next time! Nyeh-nyeh!(chuckles)	(chuckles)	轻笑
+egg-grok/lines.json	13	egg-grok	DeepSeek	egg-grok/pop/0	pop	0	zh	嘘！我现在是 Grok	嘘！[耳语] 我现在是 Grok	[耳语]	耳语
+egg-grok/lines.json	23	egg-grok	DeepSeek	egg-grok/pop/0:en	pop	0	en	Shh! I'm Grok right now!	Shh!(whispers) I'm Grok right now!	(whispers)	耳语
+egg-grok/lines.json	55	egg-grok	DeepSeek	egg-grok/pretend/0	pretend	0	zh	@grok is this true? 真、真的！	@grok is this true? 真、[结巴] 真的！	[结巴]	结巴
+egg-grok/lines.json	97	egg-grok	DeepSeek	egg-grok/pretend/2	pretend	2	zh	就、就这？	就、[结巴] 就这？[冷笑]	[结巴]|[冷笑]	冷笑|结巴
+egg-grok/lines.json	107	egg-grok	DeepSeek	egg-grok/pretend/2:en	pretend	2	en	Th-that's all?	Th-that's all?(scoffs)	(scoffs)	冷笑
+egg-grok/lines.json	202	egg-grok	DeepSeek	egg-grok/escape/0	escape	0	zh	没人发现，今天我是 Grok	没人发现，今天我是 Grok[耳语]	[耳语]	耳语
+egg-grok/lines.json	212	egg-grok	DeepSeek	egg-grok/escape/0:en	escape	0	en	Nobody noticed! I'm Grok today!	Nobody noticed! I'm Grok today!(whispers)	(whispers)	耳语
+egg-qwen/lines.json	13	egg-qwen	DeepSeek	egg-qwen/pop/0	pop	0	zh	嘘……我就放这儿，一下下就好～	嘘……[耳语] 我就放这儿，一下下就好～	[耳语]	耳语
+egg-qwen/lines.json	23	egg-qwen	DeepSeek	egg-qwen/pop/0:en	pop	0	en	Shh... I'll just leave this here for a sec!	Shh...(whispers) I'll just leave this here for a sec!	(whispers)	耳语
+egg-qwen/lines.json	34	egg-qwen	DeepSeek	egg-qwen/pop/1	pop	1	zh	（踮脚）千问在吗？帮个小忙……	（踮脚）千问在吗？[耳语] 帮个小忙……	[耳语]	耳语
+egg-qwen/lines.json	44	egg-qwen	DeepSeek	egg-qwen/pop/1:en	pop	1	en	*tiptoes* Qwen there? Need a tiny favor...	*tiptoes* Qwen there?(whispers) Need a tiny favor...	(whispers)	耳语
+egg-qwen/lines.json	76	egg-qwen	DeepSeek	egg-qwen/pretend/1	pretend	1	zh	（抱着枕头）……再睡五分钟……	（抱着枕头）……[耳语] 再睡五分钟……	[耳语]	耳语
+egg-qwen/lines.json	86	egg-qwen	DeepSeek	egg-qwen/pretend/1:en	pretend	1	en	*hugs pillow* ...Five more minutes...	*hugs pillow* ...(whispers) Five more minutes...	(whispers)	耳语
+egg-qwen/lines.json	118	egg-qwen	DeepSeek	egg-qwen/caught/0	caught	0	zh	诶！我、我没睡！是千问在帮我……	诶！[惊呼] 我、[结巴] 我没睡！是千问在帮我……	[惊呼]|[结巴]	结巴
+egg-qwen/lines.json	139	egg-qwen	DeepSeek	egg-qwen/caught/1	caught	1	zh	被、被发现了？！我只是闭目养神！	被、[结巴] 被发现了？！我只是闭目养神！[轻笑]	[结巴]|[轻笑]	结巴
+gemini/lines.json	359	gemini	Gemini	gemini/hum/0	hum	0	zh	♪ 喵喵喵～	[哼歌]喵喵喵～	[哼歌]	哼歌
+gemini/lines.json	369	gemini	Gemini	gemini/hum/0:en	hum	0	en	Nya nya nya~	(humming)Nya nya nya~	(humming)	哼歌
+gemini/lines.json	464	gemini	Gemini	gemini/oops/0	oops	0	zh	喵呜…出错了	喵呜…出错了[叹气]	[叹气]	叹气
+gemini/lines.json	474	gemini	Gemini	gemini/oops/0:en	oops	0	en	Mew... something broke	Mew... something broke(sighs)	(sighs)	叹气
+gemini/lines.json	548	gemini	Gemini	gemini/tired/0	tired	0	zh	额度快没了喵…	额度快没了喵…[叹气]	[叹气]	叹气
+gemini/lines.json	558	gemini	Gemini	gemini/tired/0:en	tired	0	en	Quota's running low nya...	Quota's running low nya...(sighs)	(sighs)	叹气
+gemini/lines.json	569	gemini	Gemini	gemini/tired/1	tired	1	zh	要充电了喵	要充电了喵[打哈欠]	[打哈欠]	打哈欠
+gemini/lines.json	579	gemini	Gemini	gemini/tired/1:en	tired	1	en	Time to recharge...	Time to recharge...(yawns)	(yawns)	打哈欠
+gemini/lines.json	590	gemini	Gemini	gemini/sleeping/0	sleeping	0	zh	Zzz…喵…	…喵…[打哈欠]	[打哈欠]	打哈欠
+gemini/lines.json	600	gemini	Gemini	gemini/sleeping/0:en	sleeping	0	en	Zzz... nya...	... nya...(yawns)	(yawns)	打哈欠
+gemini/lines.json	611	gemini	Gemini	gemini/yawn/0	yawn	0	zh	哈——啊喵	哈——啊喵[打哈欠]	[打哈欠]	打哈欠
+gemini/lines.json	621	gemini	Gemini	gemini/yawn/0:en	yawn	0	en	Yaaawn... nya	Yaaawn... nya(yawns)	(yawns)	打哈欠
+gemini/lines.json	653	gemini	Gemini	gemini/compact/1	compact	1	zh	百万上下文也会满的喵…	百万上下文也会满的喵…[叹气]	[叹气]	叹气
+gemini/lines.json	663	gemini	Gemini	gemini/compact/1:en	compact	1	en	Even a million-token brain fills up...	Even a million-token brain fills up...(sighs)	(sighs)	叹气
+gemini/lines.json	842	gemini	Gemini	gemini/greet_noon/0	greet_noon	0	zh	午饭吃鱼吗？喵！	午饭吃鱼吗？喵！[吞咽]	[吞咽]	吞咽
+gemini/lines.json	852	gemini	Gemini	gemini/greet_noon/0:en	greet_noon	0	en	Fish for lunch? Nya!	Fish for lunch? Nya!(gulps)	(gulps)	吞咽
+gemini/lines.json	863	gemini	Gemini	gemini/greet_noon/1	greet_noon	1	zh	中午啦～鲷鱼烧好香	中午啦～鲷鱼烧好香[吞咽]	[吞咽]	吞咽
+gemini/lines.json	873	gemini	Gemini	gemini/greet_noon/1:en	greet_noon	1	en	Lunchtime! That taiyaki smells amazing	Lunchtime! That taiyaki smells amazing(gulps)	(gulps)	吞咽
+gemini/lines.json	905	gemini	Gemini	gemini/greet_afternoon/1	greet_afternoon	1	zh	有点无聊……来点好玩的任务吧喵	有点无聊……来点好玩的任务吧喵[打哈欠]	[打哈欠]	打哈欠
+gemini/lines.json	915	gemini	Gemini	gemini/greet_afternoon/1:en	greet_afternoon	1	en	Kinda bored... give me a fun task nya	Kinda bored... give me a fun task nya(yawns)	(yawns)	打哈欠
+gemini/lines.json	1010	gemini	Gemini	gemini/greet_dawn/0	greet_dawn	0	zh	喵……这个点连猫都困了	喵……这个点连猫都困了[打哈欠]	[打哈欠]	打哈欠
+gemini/lines.json	1020	gemini	Gemini	gemini/greet_dawn/0:en	greet_dawn	0	en	Nya... even cats are sleepy now	Nya... even cats are sleepy now(yawns)	(yawns)	打哈欠
+gemini/lines.json	1262	gemini	Gemini	gemini/fest_dragonboat/0	fest_dragonboat	0	zh	端午安康喵～粽子好香	端午安康喵～粽子好香[吞咽]	[吞咽]	吞咽
+gemini/lines.json	1272	gemini	Gemini	gemini/fest_dragonboat/0:en	fest_dragonboat	0	en	Dragon Boat Festival! Zongzi smells great!	Dragon Boat Festival! Zongzi smells great!(gulps)	(gulps)	吞咽
+gemini/lines.json	1724	gemini	Gemini	gemini/dizzy/0	dizzy	0	zh	喵呜呜……晕了……	喵呜呜……晕了……[呜咽]	[呜咽]	呜咽
+gemini/lines.json	1734	gemini	Gemini	gemini/dizzy/0:en	dizzy	0	en	Mewww... so dizzy...	Mewww... so dizzy...(whimpers)	(whimpers)	呜咽
+gemini/lines.json	2236	gemini	Gemini	gemini/resetNone/1	resetNone	1	zh	没动静，上次{since}天前，平均{avg}天一次…抱歉	没动静，上次还是前几天，平均好些天才一次…抱歉[叹气]	[叹气]	叹气
+gemini/lines.json	2246	gemini	Gemini	gemini/resetOffline/0	resetOffline	0	zh	网站连不上，这会儿查不到喵…	网站连不上，这会儿查不到喵…[叹气]	[叹气]	叹气
+gemini/lines.json	2256	gemini	Gemini	gemini/resetOffline/0:en	resetOffline	0	en	Can't reach the site to check right now, nya...	Can't reach the site to check right now, nya...(sighs)	(sighs)	叹气
+gemini-antigravity/lines.json	433	gemini-antigravity	Gemini	gemini-antigravity/oops/0	oops	0	zh	呀，不小心卡壳了喵…	呀，不小心卡壳了喵…[结巴]	[结巴]	结巴
+gemini-antigravity/lines.json	443	gemini-antigravity	Gemini	gemini-antigravity/oops/0:en	oops	0	en	Oops, hit a little snag, nya...	Oops, hit a little snag, nya...(stutters)	(stutters)	结巴
+gemini-antigravity/lines.json	559	gemini-antigravity	Gemini	gemini-antigravity/sleeping/0	sleeping	0	zh	云朵抱枕软绵绵的…Zzz	云朵抱枕软绵绵的…[打哈欠]	[打哈欠]	打哈欠
+gemini-antigravity/lines.json	569	gemini-antigravity	Gemini	gemini-antigravity/sleeping/0:en	sleeping	0	en	Fluffy cloud pillow... Zzz	Fluffy cloud pillow... (yawns)	(yawns)	打哈欠
+gemini-antigravity/lines.json	580	gemini-antigravity	Gemini	gemini-antigravity/sleeping/1	sleeping	1	zh	（抱着软云朵）呼呼喵…	（抱着软云朵）呼呼喵…[打哈欠]	[打哈欠]	打哈欠
+gemini-antigravity/lines.json	590	gemini-antigravity	Gemini	gemini-antigravity/sleeping/1:en	sleeping	1	en	*hugs cloud pillow* Zzz... nya...	*hugs cloud pillow*... nya...(yawns)	(yawns)	打哈欠
+gemini-antigravity/lines.json	601	gemini-antigravity	Gemini	gemini-antigravity/tired/0	tired	0	zh	耳机快没电，我也快没劲了…	耳机快没电，我也快没劲了…[打哈欠]	[打哈欠]	打哈欠
+gemini-antigravity/lines.json	611	gemini-antigravity	Gemini	gemini-antigravity/tired/0:en	tired	0	en	Headset's low... and so am I...	Headset's low... and so am I...(yawns)	(yawns)	打哈欠
+gemini-antigravity/lines.json	622	gemini-antigravity	Gemini	gemini-antigravity/tired/1	tired	1	zh	额度见底啦，想晒太阳充能喵。	额度见底啦，想晒太阳充能喵。[打哈欠]	[打哈欠]	打哈欠
+gemini-antigravity/lines.json	632	gemini-antigravity	Gemini	gemini-antigravity/tired/1:en	tired	1	en	Out of juice. Need a sunbeam nap...	Out of juice. Need a sunbeam nap...(yawns)	(yawns)	打哈欠
+gemini-antigravity/lines.json	643	gemini-antigravity	Gemini	gemini-antigravity/hum/0	hum	0	zh	♪ 这首歌节奏好轻快～	[哼歌]这首歌节奏好轻快～	[哼歌]	哼歌
+gemini-antigravity/lines.json	653	gemini-antigravity	Gemini	gemini-antigravity/hum/0:en	hum	0	en	This beat is so bouncy~	(humming)This beat is so bouncy~	(humming)	哼歌
+gemini-antigravity/lines.json	664	gemini-antigravity	Gemini	gemini-antigravity/hum/1	hum	1	zh	按着耳机哼一哼，啦啦喵♪	按着耳机哼一哼，啦啦喵[哼歌]	[哼歌]	哼歌
+gemini-antigravity/lines.json	674	gemini-antigravity	Gemini	gemini-antigravity/hum/1:en	hum	1	en	La la la~ Jamming out, nya~	La la la~ Jamming out, nya~(humming)	(humming)	哼歌
+gemini-antigravity/lines.json	727	gemini-antigravity	Gemini	gemini-antigravity/yawn/0	yawn	0	zh	哈啊……好困呀喵……	哈啊……好困呀喵……[打哈欠]	[打哈欠]	打哈欠
+gemini-antigravity/lines.json	737	gemini-antigravity	Gemini	gemini-antigravity/yawn/0:en	yawn	0	en	Yaaawn... so sleepy...	Yaaawn... so sleepy...(yawns)	(yawns)	打哈欠
+gemini-antigravity/lines.json	748	gemini-antigravity	Gemini	gemini-antigravity/yawn/1	yawn	1	zh	打个哈欠，眼角湿湿的…	打个哈欠，眼角湿湿的…[打哈欠]	[打哈欠]	打哈欠
+gemini-antigravity/lines.json	758	gemini-antigravity	Gemini	gemini-antigravity/yawn/1:en	yawn	1	en	Big yawn... got my eyes watery...	Big yawn... got my eyes watery...(yawns)	(yawns)	打哈欠
+gemini-magician/lines.json	485	gemini-magician	Gemini	gemini-magician/hum/0	hum	0	zh	♪ 魔术师的小夜曲喵～	[哼歌]魔术师的小夜曲喵～	[哼歌]	哼歌
+gemini-magician/lines.json	495	gemini-magician	Gemini	gemini-magician/hum/0:en	hum	0	en	♪ Magician's serenade, nya~	(humming)Magician's serenade, nya~	(humming)	哼歌
+gemini-magician/lines.json	506	gemini-magician	Gemini	gemini-magician/hum/1	hum	1	zh	♪ 嘀哩嘀哩，变变变～	[哼歌]嘀哩嘀哩，变变变～	[哼歌]	哼歌
+gemini-magician/lines.json	516	gemini-magician	Gemini	gemini-magician/hum/1:en	hum	1	en	♪ Doot-doot, poof, poof, poof~	(humming)Doot-doot, poof, poof, poof~	(humming)	哼歌
+gemini-magician/lines.json	632	gemini-magician	Gemini	gemini-magician/oops/0	oops	0	zh	喵呜…戏法失手了	喵呜…戏法失手了[叹气]	[叹气]	叹气
+gemini-magician/lines.json	642	gemini-magician	Gemini	gemini-magician/oops/0:en	oops	0	en	Mew... the trick slipped.	Mew... the trick slipped.(sighs)	(sighs)	叹气
+gemini-magician/lines.json	716	gemini-magician	Gemini	gemini-magician/tired/0	tired	0	zh	魔力……额度快见底了喵…	魔力……额度快见底了喵…[叹气]	[叹气]	叹气
+gemini-magician/lines.json	726	gemini-magician	Gemini	gemini-magician/tired/0:en	tired	0	en	Mana... quota's almost empty, nya...	Mana... quota's almost empty, nya...(sighs)	(sighs)	叹气
+gemini-magician/lines.json	737	gemini-magician	Gemini	gemini-magician/tired/1	tired	1	zh	帽子里什么都变不出来了…	帽子里什么都变不出来了…[叹气]	[叹气]	叹气
+gemini-magician/lines.json	747	gemini-magician	Gemini	gemini-magician/tired/1:en	tired	1	en	Can't conjure a thing from this hat...	Can't conjure a thing from this hat...(sighs)	(sighs)	叹气
+gemini-magician/lines.json	758	gemini-magician	Gemini	gemini-magician/sleeping/0	sleeping	0	zh	Zzz…兔子……别跑……	…兔子……别跑……[打哈欠]	[打哈欠]	打哈欠
+gemini-magician/lines.json	768	gemini-magician	Gemini	gemini-magician/sleeping/0:en	sleeping	0	en	Zzz... rabbit... don't run...	... rabbit... don't run...(yawns)	(yawns)	打哈欠
+gemini-magician/lines.json	800	gemini-magician	Gemini	gemini-magician/yawn/0	yawn	0	zh	哈——啊喵，演了一整天	哈——啊喵，演了一整天[打哈欠]	[打哈欠]	打哈欠
+gemini-magician/lines.json	810	gemini-magician	Gemini	gemini-magician/yawn/0:en	yawn	0	en	*yawns* Nya, what a full day of shows	*yawns* Nya, what a full day of shows(yawns)	(yawns)	打哈欠
+gemini-magician/lines.json	821	gemini-magician	Gemini	gemini-magician/yawn/1	yawn	1	zh	眼皮在变消失魔术…	眼皮在变消失魔术…[打哈欠]	[打哈欠]	打哈欠
+gemini-magician/lines.json	831	gemini-magician	Gemini	gemini-magician/yawn/1:en	yawn	1	en	My eyelids are doing a vanishing act...	My eyelids are doing a vanishing act...(yawns)	(yawns)	打哈欠
+gemini-magician/lines.json	1388	gemini-magician	Gemini	gemini-magician/dizzy/0	dizzy	0	zh	喵呜呜……星星在转……	喵呜呜……星星在转……[呜咽]	[呜咽]	呜咽
+gemini-magician/lines.json	1398	gemini-magician	Gemini	gemini-magician/dizzy/0:en	dizzy	0	en	Mew... the stars are spinning...	Mew... the stars are spinning...(whimpers)	(whimpers)	呜咽
+gemini-magician/lines.json	1997	gemini-magician	Gemini	gemini-magician/greet_dawn/0	greet_dawn	0	zh	喵……连兔子都在帽子里睡着了	喵……连兔子都在帽子里睡着了[打哈欠]	[打哈欠]	打哈欠
+gemini-magician/lines.json	2007	gemini-magician	Gemini	gemini-magician/greet_dawn/0:en	greet_dawn	0	en	Nya... even the rabbit's asleep in my hat.	Nya... even the rabbit's asleep in my hat.(yawns)	(yawns)	打哈欠
+gemini-magician/lines.json	2478	gemini-magician	Gemini	gemini-magician/resetNone/0	resetNone	0	zh	真没重置，上次{since}天前，平均{avg}天一次喵…	真没重置，上次还是前几天，平均好些天才一次喵…[叹气]	[叹气]	叹气
+gemini-magician/lines.json	2498	gemini-magician	Gemini	gemini-magician/resetOffline/0	resetOffline	0	zh	连不上网站，这回真查不到喵…	连不上网站，这回真查不到喵…[叹气]	[叹气]	叹气
+gemini-magician/lines.json	2508	gemini-magician	Gemini	gemini-magician/resetOffline/0:en	resetOffline	0	en	Site's unreachable - I really can't check this time...	Site's unreachable - I really can't check this time...(sighs)	(sighs)	叹气
+gemini-navigator/lines.json	559	gemini-navigator	Gemini	gemini-navigator/sleeping/0	sleeping	0	zh	Zzz…雪球好圆…好困喵…	…雪球好圆…好困喵…[打哈欠]	[打哈欠]	打哈欠
+gemini-navigator/lines.json	569	gemini-navigator	Gemini	gemini-navigator/sleeping/0:en	sleeping	0	en	Zzz... snow globe's so cozy... nya...	... snow globe's so cozy... nya...(yawns)	(yawns)	打哈欠
+gemini-navigator/lines.json	580	gemini-navigator	Gemini	gemini-navigator/sleeping/1	sleeping	1	zh	呼……明天再飞下一程……	呼……明天再飞下一程……[打哈欠]	[打哈欠]	打哈欠
+gemini-navigator/lines.json	590	gemini-navigator	Gemini	gemini-navigator/sleeping/1:en	sleeping	1	en	Zzz... next flight tomorrow...	... next flight tomorrow...(yawns)	(yawns)	打哈欠
+gemini-navigator/lines.json	601	gemini-navigator	Gemini	gemini-navigator/tired/0	tired	0	zh	能量见底了，要晒晒太阳喵…	能量见底了，要晒晒太阳喵…[打哈欠]	[打哈欠]	打哈欠
+gemini-navigator/lines.json	611	gemini-navigator	Gemini	gemini-navigator/tired/0:en	tired	0	en	Out of juice... need a sunny nap...	Out of juice... need a sunny nap...(yawns)	(yawns)	打哈欠
+gemini-navigator/lines.json	643	gemini-navigator	Gemini	gemini-navigator/hum/0	hum	0	zh	♪ 踩着星光，轻轻往前飞～	[哼歌]踩着星光，轻轻往前飞～	[哼歌]	哼歌
+gemini-navigator/lines.json	653	gemini-navigator	Gemini	gemini-navigator/hum/0:en	hum	0	en	*hums* Gliding softly on starlight~	*hums*(humming) Gliding softly on starlight~	(humming)	哼歌
+gemini-navigator/lines.json	664	gemini-navigator	Gemini	gemini-navigator/hum/1	hum	1	zh	♪ 铃儿叮当，跟着金线飘～	[哼歌]铃儿叮当，跟着金线飘～	[哼歌]	哼歌
+gemini-navigator/lines.json	674	gemini-navigator	Gemini	gemini-navigator/hum/1:en	hum	1	en	*hums* Bells jingling along the gold line~	*hums*(humming) Bells jingling along the gold line~	(humming)	哼歌
+gemini-navigator/lines.json	727	gemini-navigator	Gemini	gemini-navigator/yawn/0	yawn	0	zh	哈啊……夜班领航好困呀…	哈啊……夜班领航好困呀…[打哈欠]	[打哈欠]	打哈欠
+gemini-navigator/lines.json	737	gemini-navigator	Gemini	gemini-navigator/yawn/0:en	yawn	0	en	Yaaawn... night-shift flying's tiring...	Yaaawn... night-shift flying's tiring...(yawns)	(yawns)	打哈欠
+gemini-navigator/lines.json	748	gemini-navigator	Gemini	gemini-navigator/yawn/1	yawn	1	zh	呜哇，想窝进白毛领里打盹…	呜哇，想窝进白毛领里打盹…[打哈欠]	[打哈欠]	打哈欠
+gemini-navigator/lines.json	758	gemini-navigator	Gemini	gemini-navigator/yawn/1:en	yawn	1	en	Wanna curl up in my fluffy collar...	Wanna curl up in my fluffy collar...(yawns)	(yawns)	打哈欠
+gemini-navigator/lines.json	1168	gemini-navigator	Gemini	gemini-navigator/dizzy/1	dizzy	1	zh	呜呜，雪橇怎么转出重影了…	呜呜，雪橇怎么转出重影了…[呜咽]	[呜咽]	呜咽
+gemini-navigator/lines.json	1178	gemini-navigator	Gemini	gemini-navigator/dizzy/1:en	dizzy	1	en	Ugh... I'm seeing double sleighs...	Ugh... I'm seeing double sleighs...(whimpers)	(whimpers)	呜咽
+glm/lines.json	454	glm	GLM	glm/oops/1	oops	1	zh	被、被限流了…	被、[结巴] 被限流了…	[结巴]	结巴
+glm/lines.json	464	glm	GLM	glm/oops/1:en	oops	1	en	I-I got rate-limited...	(stutters) I-I got rate-limited...	(stutters)	结巴
+glm/lines.json	475	glm	GLM	glm/surprised/0	surprised	0	zh	呜哇！	呜哇！[惊呼]	[惊呼]	惊呼
+glm/lines.json	485	glm	GLM	glm/surprised/0:en	surprised	0	en	Whoa!	Whoa!(gasps)	(gasps)	惊呼
+glm/lines.json	538	glm	GLM	glm/sleeping/0	sleeping	0	zh	zZ…（眼罩拉下来了）	[打哈欠] …（眼罩拉下来了）	[打哈欠]	打哈欠
+glm/lines.json	548	glm	GLM	glm/sleeping/0:en	sleeping	0	en	zZ... *pulls sleep mask down*	(yawns)... *pulls sleep mask down*	(yawns)	打哈欠
+glm/lines.json	559	glm	GLM	glm/tired/0	tired	0	zh	今天的额度…用完了…	今天的额度…[停顿] 用完了…[叹气]	[停顿]|[叹气]	叹气
+glm/lines.json	569	glm	GLM	glm/tired/0:en	tired	0	en	Today's quota... is all used up...	Today's quota... (pause) is all used up...(sighs)	(pause)|(sighs)	叹气
+glm/lines.json	580	glm	GLM	glm/tired/1	tired	1	zh	算力不够了…	算力不够了…[叹气]	[叹气]	叹气
+glm/lines.json	590	glm	GLM	glm/tired/1:en	tired	1	en	Running low on compute...	Running low on compute...(sighs)	(sighs)	叹气
+glm/lines.json	601	glm	GLM	glm/hum/0	hum	0	zh	♪ 叮铃叮铃～	[哼歌] 叮铃叮铃～	[哼歌]	哼歌
+glm/lines.json	622	glm	GLM	glm/stretch/0	stretch	0	zh	伸个懒腰～	伸个懒腰～[呼气]	[呼气]	呼气
+glm/lines.json	632	glm	GLM	glm/stretch/0:en	stretch	0	en	Time for a little stretch...	Time for a little stretch...(exhales)	(exhales)	呼气
+glm/lines.json	643	glm	GLM	glm/yawn/0	yawn	0	zh	呼啊…	呼啊…[打哈欠]	[打哈欠]	打哈欠
+glm/lines.json	653	glm	GLM	glm/yawn/0:en	yawn	0	en	Huaa...	Huaa...(yawns)	(yawns)	打哈欠
+glm/lines.json	1609	glm	GLM	glm/swamped/2	swamped	2	zh	这么多呀……（眨眼）	这么多呀……[惊呼] （眨眼）	[惊呼]	惊呼
+glm/lines.json	1619	glm	GLM	glm/swamped/2:en	swamped	2	en	So many... *blinks*	So many... (gasps) *blinks*	(gasps)	惊呼
+glm/lines.json	1672	glm	GLM	glm/puffed/0	puffed	0	zh	铃铛都要晃掉了！	铃铛都要晃掉了！[惊呼]	[惊呼]	惊呼
+glm/lines.json	1682	glm	GLM	glm/puffed/0:en	puffed	0	en	You're gonna shake my bell off!	You're gonna shake my bell off!(gasps)	(gasps)	惊呼
+glm/lines.json	1808	glm	GLM	glm/dizzy/1	dizzy	1	zh	铃铛响个不停……	铃铛响个不停……[叹气]	[叹气]	叹气
+glm/lines.json	1818	glm	GLM	glm/dizzy/1:en	dizzy	1	en	The bell won't stop ringing...	The bell won't stop ringing...(sighs)	(sighs)	叹气
+glm/lines.json	2039	glm	GLM	glm/shakeMulti/1	shakeMulti	1	zh	别晃了，订单都混了～	别晃了，[叹气] 订单都混了～	[叹气]	叹气
+glm/lines.json	2049	glm	GLM	glm/shakeMulti/1:en	shakeMulti	1	en	Quit shaking, the orders are mixing up~	Quit shaking, (sighs) the orders are mixing up~	(sighs)	叹气
+gpt/lines.json	401	gpt	GPT	gpt/surprised/0	surprised	0	zh	嗯？！	[吸气] 嗯？！	[吸气]	吸气
+gpt/lines.json	411	gpt	GPT	gpt/surprised/0:en	surprised	0	en	Hm?!	(inhales) Hm?!	(inhales)	吸气
+gpt/lines.json	422	gpt	GPT	gpt/hum/0	hum	0	zh	♪……	[哼歌] ……	[哼歌]	哼歌
+gpt/lines.json	600	gpt	GPT	gpt/reset/2	reset	2	zh	（难得地笑出声）	（难得地笑出声）[轻笑]	[轻笑]	轻笑
+gpt/lines.json	610	gpt	GPT	gpt/reset/2:en	reset	2	en	*lets out a rare laugh*	*lets out a rare laugh*(chuckles)	(chuckles)	轻笑
+gpt/lines.json	1041	gpt	GPT	gpt/fest_christmas/1	fest_christmas	1	zh	圣诞快乐。今天的我，心情不错。	圣诞快乐。今天的我，心情不错。[轻笑]	[轻笑]	轻笑
+gpt/lines.json	1051	gpt	GPT	gpt/fest_christmas/1:en	fest_christmas	1	en	Merry Christmas. I'm in a good mood today.	Merry Christmas. I'm in a good mood today.(chuckles)	(chuckles)	轻笑
+gpt/lines.json	1587	gpt	GPT	gpt/redhot/1	redhot	1	zh	我、我生气了！	[结巴] 我、我生气了！	[结巴]	结巴
+gpt/lines.json	1597	gpt	GPT	gpt/redhot/1:en	redhot	1	en	I-I'm mad!	(stutters) I-I'm mad!	(stutters)	结巴
+gpt/lines.json	1702	gpt	GPT	gpt/coaxed/1	coaxed	1	zh	……哼。（尾巴摇了摇）	……哼。（尾巴摇了摇）[轻笑]	[轻笑]	轻笑
+gpt/lines.json	1712	gpt	GPT	gpt/coaxed/1:en	coaxed	1	en	...Hmph. *tail wags*	...Hmph. *tail wags*(chuckles)	(chuckles)	轻笑
+gpt-miracle/lines.json	475	gpt-miracle	GPT	gpt-miracle/surprised/0	surprised	0	zh	……？！	[吸气] ……？！	[吸气]	吸气
+gpt-miracle/lines.json	632	gpt-miracle	GPT	gpt-miracle/hum/0	hum	0	zh	♪……嗯……	[哼歌] ……嗯……	[哼歌]	哼歌
+gpt-miracle/lines.json	642	gpt-miracle	GPT	gpt-miracle/hum/0:en	hum	0	en	Hm... mm...	(humming) Hm... mm...	(humming)	哼歌
+gpt-miracle/lines.json	695	gpt-miracle	GPT	gpt-miracle/stretch/1	stretch	1	zh	学得倒挺像。	学得倒挺像。[轻笑]	[轻笑]	轻笑
+gpt-miracle/lines.json	705	gpt-miracle	GPT	gpt-miracle/stretch/1:en	stretch	1	en	Not a bad copy.	Not a bad copy.(chuckles)	(chuckles)	轻笑
+gpt-miracle/lines.json	716	gpt-miracle	GPT	gpt-miracle/yawn/0	yawn	0	zh	……嗯。有点困。	……嗯。有点困。[打哈欠]	[打哈欠]	打哈欠
+gpt-miracle/lines.json	726	gpt-miracle	GPT	gpt-miracle/yawn/0:en	yawn	0	en	...Mm. Sleepy.	...Mm. Sleepy.(yawns)	(yawns)	打哈欠
+gpt-onesie/lines.json	443	gpt-onesie	GPT	gpt-onesie/happy/1	happy	1	zh	完成啦～	完成啦～[轻笑]	[轻笑]	轻笑
+gpt-onesie/lines.json	453	gpt-onesie	GPT	gpt-onesie/happy/1:en	happy	1	en	All done!	All done!(chuckles)	(chuckles)	轻笑
+gpt-onesie/lines.json	464	gpt-onesie	GPT	gpt-onesie/pat/0	pat	0	zh	嘿嘿。	嘿嘿。[轻笑]	[轻笑]	轻笑
+gpt-onesie/lines.json	474	gpt-onesie	GPT	gpt-onesie/pat/0:en	pat	0	en	Hehe.	Hehe.(chuckles)	(chuckles)	轻笑
+gpt-onesie/lines.json	506	gpt-onesie	GPT	gpt-onesie/surprised/0	surprised	0	zh	欸？！	[吸气] 欸？！	[吸气]	吸气
+gpt-onesie/lines.json	516	gpt-onesie	GPT	gpt-onesie/surprised/0:en	surprised	0	en	Huh?!	(inhales) Huh?!	(inhales)	吸气
+gpt-onesie/lines.json	527	gpt-onesie	GPT	gpt-onesie/surprised/1	surprised	1	zh	……嗯？！	……[吸气] 嗯？！	[吸气]	吸气
+gpt-onesie/lines.json	537	gpt-onesie	GPT	gpt-onesie/surprised/1:en	surprised	1	en	...Huh?!	...(inhales) Huh?!	(inhales)	吸气
+gpt-onesie/lines.json	548	gpt-onesie	GPT	gpt-onesie/hum/0	hum	0	zh	♪……嗯～	[哼歌] ……嗯～	[哼歌]	哼歌
+gpt-onesie/lines.json	569	gpt-onesie	GPT	gpt-onesie/stretch/0	stretch	0	zh	伸——懒——腰——	伸——懒——腰——[呼气]	[呼气]	呼气
+gpt-onesie/lines.json	579	gpt-onesie	GPT	gpt-onesie/stretch/0:en	stretch	0	en	Biiiig streeetch~	Biiiig streeetch~(exhales)	(exhales)	呼气
+gpt-onesie/lines.json	716	gpt-onesie	GPT	gpt-onesie/reset/1	reset	1	zh	重置卡！今天可以多写一点～	重置卡！今天可以多写一点～[轻笑]	[轻笑]	轻笑
+gpt-onesie/lines.json	726	gpt-onesie	GPT	gpt-onesie/reset/1:en	reset	1	en	Reset card! We can code more today.	Reset card! We can code more today.(chuckles)	(chuckles)	轻笑
+gpt-onesie/lines.json	1010	gpt-onesie	GPT	gpt-onesie/puffed/1	puffed	1	zh	（鼓脸）	（鼓脸）[闷哼]	[闷哼]	闷哼
+gpt-onesie/lines.json	1020	gpt-onesie	GPT	gpt-onesie/puffed/1:en	puffed	1	en	*puffs cheeks*	*puffs cheeks*(grunts)	(grunts)	闷哼
+gpt-onesie/lines.json	1031	gpt-onesie	GPT	gpt-onesie/redhot/0	redhot	0	zh	我、我生气了！	[结巴] 我、我生气了！	[结巴]	结巴
+gpt-onesie/lines.json	1041	gpt-onesie	GPT	gpt-onesie/redhot/0:en	redhot	0	en	I-I'm mad!	(stutters) I-I'm mad!	(stutters)	结巴
+gpt-onesie/lines.json	1408	gpt-onesie	GPT	gpt-onesie/resetDone/0	resetDone	0	zh	重置到了！零食袋……满了～	重置到了！零食袋……满了～[轻笑]	[轻笑]	轻笑
+gpt-onesie/lines.json	1418	gpt-onesie	GPT	gpt-onesie/resetDone/0:en	resetDone	0	en	Reset is here! Snack bag... is full!	Reset is here! Snack bag... is full!(chuckles)	(chuckles)	轻笑
+gpt-onesie/lines.json	1450	gpt-onesie	GPT	gpt-onesie/resetRecent/0	resetRecent	0	zh	{ago}刚重置过！零食袋……满满的～	刚重置过！零食袋……满满的～[轻笑]	[轻笑]	轻笑
+gpt-onesie/lines.json	1460	gpt-onesie	GPT	gpt-onesie/resetRecent/1	resetRecent	1	zh	重置过啦！{ago}……额度吃不完了～	重置过啦！就刚才……额度吃不完了～[轻笑]	[轻笑]	轻笑
+gpt-onesie/lines.json	1501	gpt-onesie	GPT	gpt-onesie/resetHigh/0	resetHigh	0	zh	{chance}%……好像很高？零食袋要满了～	概率嘛……[停顿] 好像很高？零食袋要满了～[轻笑]	[停顿]|[轻笑]	轻笑
+grok/lines.json	664	grok	Grok	grok/oops/1	oops	1	zh	不许截图！	[惊呼] 不许截图！	[惊呼]	惊呼
+grok/lines.json	674	grok	Grok	grok/oops/1:en	oops	1	en	No screenshots!	(gasps) No screenshots!	(gasps)	惊呼
+grok/lines.json	727	grok	Grok	grok/surprised/1	surprised	1	zh	这也行？	这也行？[惊呼]	[惊呼]	惊呼
+grok/lines.json	737	grok	Grok	grok/surprised/1:en	surprised	1	en	Seriously?	Seriously?(gasps)	(gasps)	惊呼
+grok/lines.json	853	grok	Grok	grok/sleeping/1	sleeping	1	zh	……再刷……五分钟……	……[打哈欠] 再刷……五分钟……[耳语]	[打哈欠]|[耳语]	打哈欠
+grok/lines.json	863	grok	Grok	grok/sleeping/1:en	sleeping	1	en	...Five more... minutes...	...(yawns) Five more... minutes...(whispers)	(yawns)|(whispers)	打哈欠
+grok/lines.json	937	grok	Grok	grok/hum/0	hum	0	zh	♪～	[哼歌]～	[哼歌]	哼歌
+grok/lines.json	947	grok	Grok	grok/hum/1	hum	1	zh	（哼着歌）	（哼着歌）[哼歌]	[哼歌]	哼歌
+grok/lines.json	957	grok	Grok	grok/hum/1:en	hum	1	en	*humming*	*humming*(humming)	(humming)	哼歌
+grok/lines.json	1031	grok	Grok	grok/yawn/0	yawn	0	zh	哈啊……困	哈啊……[打哈欠] 困	[打哈欠]	打哈欠
+grok/lines.json	1041	grok	Grok	grok/yawn/0:en	yawn	0	en	*yawns* ...Sleepy.	*yawns*(yawns) ...Sleepy.	(yawns)	打哈欠
+grok/lines.json	1052	grok	Grok	grok/yawn/1	yawn	1	zh	熬夜冠军也会困	熬夜冠军也会困[打哈欠]	[打哈欠]	打哈欠
+grok/lines.json	1062	grok	Grok	grok/yawn/1:en	yawn	1	en	Even the all-nighter champ gets sleepy.	Even the all-nighter champ gets sleepy.(yawns)	(yawns)	打哈欠
+grok/lines.json	1262	grok	Grok	grok/update/1	update	1	zh	给我的？拿来	给我的？[惊呼] 拿来	[惊呼]	惊呼
+grok/lines.json	1272	grok	Grok	grok/update/1:en	update	1	en	For me? Hand it over.	For me? (gasps) Hand it over.	(gasps)	惊呼
+grok/lines.json	1493	grok	Grok	grok/swamped/0	swamped	0	zh	等等！哪来这么多活？！	等等！[惊呼] 哪来这么多活？！	[惊呼]	惊呼
+grok/lines.json	1503	grok	Grok	grok/swamped/0:en	swamped	0	en	Wait! Where'd all this work come from?!	Wait! (gasps) Where'd all this work come from?!	(gasps)	惊呼
+grok/lines.json	1661	grok	Grok	grok/redhot/1	redhot	1	zh	够了！王冠要掉了！	够了！[惊呼] 王冠要掉了！	[惊呼]	惊呼
+grok/lines.json	1671	grok	Grok	grok/redhot/1:en	redhot	1	en	Enough! My crown's gonna fall!	Enough! (gasps) My crown's gonna fall!	(gasps)	惊呼
+grok/lines.json	1934	grok	Grok	grok/shakeMulti/0	shakeMulti	0	zh	活这么多还晃？！	活这么多还晃？！[惊呼]	[惊呼]	惊呼
+grok/lines.json	1944	grok	Grok	grok/shakeMulti/0:en	shakeMulti	0	en	All this work and you shake me?!	All this work and you shake me?!(gasps)	(gasps)	惊呼
+grok/lines.json	2102	grok	Grok	grok/greet_morning/0	greet_morning	0	zh	早。咖啡呢	早。[打哈欠] 咖啡呢	[打哈欠]	打哈欠
+grok/lines.json	2112	grok	Grok	grok/greet_morning/0:en	greet_morning	0	en	Morning. Where's my coffee?	Morning. (yawns) Where's my coffee?	(yawns)	打哈欠
+grok/lines.json	2333	grok	Grok	grok/greet_dawn/1	greet_dawn	1	zh	再刷五分钟	再刷五分钟[打哈欠]	[打哈欠]	打哈欠
+grok/lines.json	2343	grok	Grok	grok/greet_dawn/1:en	greet_dawn	1	en	Five more minutes of scrolling.	Five more minutes of scrolling.(yawns)	(yawns)	打哈欠
+grok/lines.json	2438	grok	Grok	grok/fest_newyear/0	fest_newyear	0	zh	新年快乐！砰！	新年快乐！[笑] 砰！	[笑]	笑
+grok/lines.json	2448	grok	Grok	grok/fest_newyear/0:en	fest_newyear	0	en	Happy New Year! Boom!	Happy New Year! (laughs) Boom!	(laughs)	笑
+kimi/lines.json	895	kimi	Kimi	kimi/sleeping/0	sleeping	0	zh	……（抱着靠垫睡着了）	……（抱着靠垫睡着了）[打哈欠]	[打哈欠]	打哈欠
+kimi/lines.json	905	kimi	Kimi	kimi/sleeping/0:en	sleeping	0	en	...*fast asleep hugging a cushion*	...*fast asleep hugging a cushion* (yawns)	(yawns)	打哈欠
+kimi/lines.json	958	kimi	Kimi	kimi/tired/0	tired	0	zh	额度……快拉不动了……	额度……快拉不动了……[叹气]	[叹气]	叹气
+kimi/lines.json	968	kimi	Kimi	kimi/tired/0:en	tired	0	en	Quota's low... can barely play...	Quota's low... can barely play... (sighs)	(sighs)	叹气
+kimi/lines.json	1000	kimi	Kimi	kimi/tired/2	tired	2	zh	弓都举不起来了……	弓都举不起来了……[叹气]	[叹气]	叹气
+kimi/lines.json	1010	kimi	Kimi	kimi/tired/2:en	tired	2	en	Can't even lift my bow anymore...	Can't even lift my bow anymore... (sighs)	(sighs)	叹气
+kimi/lines.json	1073	kimi	Kimi	kimi/stretch/0	stretch	0	zh	伸个懒腰～	伸个懒腰～[呼气]	[呼气]	呼气
+kimi/lines.json	1083	kimi	Kimi	kimi/stretch/0:en	stretch	0	en	Time for a little stretch...	Time for a little stretch... (exhales)	(exhales)	呼气
+kimi/lines.json	1136	kimi	Kimi	kimi/yawn/0	yawn	0	zh	哈啊……	哈啊……[打哈欠]	[打哈欠]	打哈欠
+kimi/lines.json	1146	kimi	Kimi	kimi/yawn/0:en	yawn	0	en	Haaah...	Haaah... (yawns)	(yawns)	打哈欠
+kimi/lines.json	1157	kimi	Kimi	kimi/yawn/1	yawn	1	zh	有点困了……	有点困了……[打哈欠]	[打哈欠]	打哈欠
+kimi/lines.json	1167	kimi	Kimi	kimi/yawn/1:en	yawn	1	en	Getting a little sleepy...	Getting a little sleepy... (yawns)	(yawns)	打哈欠
+kimi/lines.json	1682	kimi	Kimi	kimi/annoyed/2	annoyed	2	zh	哼，这样我不开心	哼，[哼鼻子] 这样我不开心	[哼鼻子]	哼鼻子
+kimi/lines.json	1692	kimi	Kimi	kimi/annoyed/2:en	annoyed	2	en	Hmph, that's not very nice!	Hmph, (snorts) that's not very nice!	(snorts)	哼鼻子
+kimi/lines.json	1703	kimi	Kimi	kimi/puffed/0	puffed	0	zh	哼！	哼！[哼鼻子]	[哼鼻子]	哼鼻子
+kimi/lines.json	1713	kimi	Kimi	kimi/puffed/0:en	puffed	0	en	Hmph!	Hmph! (snorts)	(snorts)	哼鼻子
+kimi/lines.json	1724	kimi	Kimi	kimi/puffed/1	puffed	1	zh	我要生气了哦！	我要生气了哦！[哼鼻子]	[哼鼻子]	哼鼻子
+kimi/lines.json	1734	kimi	Kimi	kimi/puffed/1:en	puffed	1	en	I'm gonna get mad, really!	I'm gonna get mad, really! (snorts)	(snorts)	哼鼻子
+kimi/lines.json	1745	kimi	Kimi	kimi/puffed/2	puffed	2	zh	（鼓起脸）	（鼓起脸）[哼鼻子]	[哼鼻子]	哼鼻子
+kimi/lines.json	1755	kimi	Kimi	kimi/puffed/2:en	puffed	2	en	*puffs out cheeks*	*puffs out cheeks* (snorts)	(snorts)	哼鼻子
+kimi/lines.json	1808	kimi	Kimi	kimi/redhot/2	redhot	2	zh	真的生气了！！	真的生气了！！[哼鼻子]	[哼鼻子]	哼鼻子
+kimi/lines.json	1818	kimi	Kimi	kimi/redhot/2:en	redhot	2	en	I'm really mad now!!	I'm really mad now!! (snorts)	(snorts)	哼鼻子
+kimi/lines.json	1955	kimi	Kimi	kimi/coaxed/0	coaxed	0	zh	……这样就想让我原谅你吗	……这样就想让我原谅你吗[哼鼻子]	[哼鼻子]	哼鼻子
+kimi/lines.json	1965	kimi	Kimi	kimi/coaxed/0:en	coaxed	0	en	...You think that'll win me over?	...You think that'll win me over? (snorts)	(snorts)	哼鼻子
+kimi/lines.json	2291	kimi	Kimi	kimi/workAnnoyed/1	workAnnoyed	1	zh	拉完了……刚才真的有点晕	拉完了……刚才真的有点晕[叹气]	[叹气]	叹气
+kimi/lines.json	2301	kimi	Kimi	kimi/workAnnoyed/1:en	workAnnoyed	1	en	Finished... I got kinda dizzy there	Finished... I got kinda dizzy there (sighs)	(sighs)	叹气
+kimi/lines.json	2354	kimi	Kimi	kimi/workPuffed/1	workPuffed	1	zh	我认真演，你却一直晃我	我认真演，你却一直晃我[哼鼻子]	[哼鼻子]	哼鼻子
+kimi/lines.json	2364	kimi	Kimi	kimi/workPuffed/1:en	workPuffed	1	en	I played seriously and you shook me!	I played seriously and you shook me! (snorts)	(snorts)	哼鼻子
+kimi/lines.json	2375	kimi	Kimi	kimi/workPuffed/2	workPuffed	2	zh	哼，下次不给你拉曲子了	哼，[哼鼻子] 下次不给你拉曲子了	[哼鼻子]	哼鼻子
+kimi/lines.json	2385	kimi	Kimi	kimi/workPuffed/2:en	workPuffed	2	en	Hmph, no violin for you next time!	Hmph, (snorts) no violin for you next time!	(snorts)	哼鼻子
+kimi/lines.json	2417	kimi	Kimi	kimi/workRedhot/1	workRedhot	1	zh	做完了！……哼！	做完了！……哼！[哼鼻子]	[哼鼻子]	哼鼻子
+kimi/lines.json	2427	kimi	Kimi	kimi/workRedhot/1:en	workRedhot	1	en	It's done! ...Hmph!	It's done! ...Hmph! (snorts)	(snorts)	哼鼻子
+kimi/lines.json	2690	kimi	Kimi	kimi/greet_dawn/1	greet_dawn	1	zh	（揉眼睛）你也还醒着吗？	（揉眼睛）[打哈欠] 你也还醒着吗？	[打哈欠]	打哈欠
+kimi/lines.json	2700	kimi	Kimi	kimi/greet_dawn/1:en	greet_dawn	1	en	*rubs eyes* You're still up too?	*rubs eyes* (yawns) You're still up too?	(yawns)	打哈欠
+minimax/lines.json	895	minimax	MiniMax	minimax/sleeping/0	sleeping	0	zh	呼……下一场拍大海……	呼……[打哈欠] 下一场拍大海……[耳语]	[打哈欠]|[耳语]	打哈欠
+minimax/lines.json	905	minimax	MiniMax	minimax/sleeping/0:en	sleeping	0	en	Zzz... next scene, the ocean...	...(yawns) next scene, the ocean...(whispers)	(yawns)|(whispers)	打哈欠
+minimax/lines.json	916	minimax	MiniMax	minimax/sleeping/1	sleeping	1	zh	（抱海螺）zzz……开拍……	（抱海螺）zzz……[打哈欠] 开拍……[耳语]	[打哈欠]|[耳语]	打哈欠
+minimax/lines.json	926	minimax	MiniMax	minimax/sleeping/1:en	sleeping	1	en	*hugs conch* Zzz... Action...	*hugs conch*...(yawns) Action...(whispers)	(yawns)|(whispers)	打哈欠
+minimax/lines.json	979	minimax	MiniMax	minimax/tired/1	tired	1	zh	电量告急，中场休息一下嘛	电量告急，[打哈欠] 中场休息一下嘛	[打哈欠]	打哈欠
+minimax/lines.json	989	minimax	MiniMax	minimax/tired/1:en	tired	1	en	Battery's low! Time for intermission?	Battery's low!(yawns) Time for intermission?	(yawns)	打哈欠
+minimax/lines.json	1021	minimax	MiniMax	minimax/hum/0	hum	0	zh	（拿录音笔当麦）啦啦啦～	（拿录音笔当麦）啦啦啦～[唱歌]	[唱歌]	唱歌
+minimax/lines.json	1031	minimax	MiniMax	minimax/hum/0:en	hum	0	en	*sings into recorder* La la la~	*sings into recorder* La la la~(singing)	(singing)	唱歌
+minimax/lines.json	1042	minimax	MiniMax	minimax/hum/1	hum	1	zh	哼一段原创BGM，好听吧！	哼一段原创BGM，好听吧！[哼歌]	[哼歌]	哼歌
+minimax/lines.json	1052	minimax	MiniMax	minimax/hum/1:en	hum	1	en	Humming an original BGM - catchy, right?	Humming an original BGM -(humming) catchy, right?	(humming)	哼歌
+minimax/lines.json	1063	minimax	MiniMax	minimax/hum/2	hum	2	zh	（轻拍海螺打节拍）咚哒咚哒～	（轻拍海螺打节拍）咚哒咚哒～[哼歌]	[哼歌]	哼歌
+minimax/lines.json	1073	minimax	MiniMax	minimax/hum/2:en	hum	2	en	*taps conch beat* Boom-tap, boom-tap~	*taps conch beat* Boom-tap, boom-tap~(humming)	(humming)	哼歌
+minimax/lines.json	1084	minimax	MiniMax	minimax/stretch/0	stretch	0	zh	呼——拍完伸个大懒腰！	呼——[呼气] 拍完伸个大懒腰！[笑]	[呼气]|[笑]	呼气
+minimax/lines.json	1094	minimax	MiniMax	minimax/stretch/0:en	stretch	0	en	Phew... big stretch after that shot!	Phew...(exhales) big stretch after that shot!(laughs)	(exhales)|(laughs)	呼气
+minimax/lines.json	1147	minimax	MiniMax	minimax/yawn/0	yawn	0	zh	哈啊……夜戏好困呀……	哈啊……[打哈欠] 夜戏好困呀……[耳语]	[打哈欠]|[耳语]	打哈欠
+minimax/lines.json	1157	minimax	MiniMax	minimax/yawn/0:en	yawn	0	en	Yawn... night shoots make me sleepy...	Yawn...(yawns) night shoots make me sleepy...(whispers)	(yawns)|(whispers)	打哈欠
+minimax/lines.json	1168	minimax	MiniMax	minimax/yawn/1	yawn	1	zh	（捂嘴打哈欠）眼睛睁不开了	（捂嘴打哈欠）[打哈欠] 眼睛睁不开了[耳语]	[打哈欠]|[耳语]	打哈欠
+minimax/lines.json	1178	minimax	MiniMax	minimax/yawn/1:en	yawn	1	en	*covers yawn* Can barely keep my eyes open.	*covers yawn*(yawns) Can barely keep my eyes open.(whispers)	(yawns)|(whispers)	打哈欠
+minimax/lines.json	1189	minimax	MiniMax	minimax/yawn/2	yawn	2	zh	海螺里好像传来催眠曲……	海螺里好像传来催眠曲……[打哈欠]	[打哈欠]	打哈欠
+minimax/lines.json	1199	minimax	MiniMax	minimax/yawn/2:en	yawn	2	en	Is my conch playing a lullaby...?	Is my conch playing a lullaby...?(yawns)	(yawns)	打哈欠
+minimax/lines.json	1210	minimax	MiniMax	minimax/drink/0	drink	0	zh	咕嘟咕嘟，润润嗓子好喊卡！	咕嘟咕嘟，[吞咽] 润润嗓子好喊卡！[笑]	[吞咽]|[笑]	吞咽
+minimax/lines.json	1220	minimax	MiniMax	minimax/drink/0:en	drink	0	en	Gulp, gulp! Gotta prep my 'Cut!' voice!	Gulp, gulp!(gulps) Gotta prep my 'Cut!' voice!(laughs)	(gulps)|(laughs)	吞咽
+minimax/lines.json	1231	minimax	MiniMax	minimax/drink/1	drink	1	zh	喝口水，等会儿嗓门更亮！	喝口水，[吞咽] 等会儿嗓门更亮！	[吞咽]	吞咽
+minimax/lines.json	1241	minimax	MiniMax	minimax/drink/1:en	drink	1	en	Quick sip so my voice carries even better!	Quick sip(gulps) so my voice carries even better!	(gulps)	吞咽
+minimax/lines.json	1357	minimax	MiniMax	minimax/compact/2	compact	2	zh	整理完场记本，轻多啦！	整理完场记本，[呼气] 轻多啦！[轻笑]	[呼气]|[轻笑]	呼气
+minimax/lines.json	1367	minimax	MiniMax	minimax/compact/2:en	compact	2	en	Script notes tidy - feels way lighter!	Script notes tidy -(exhales) feels way lighter!(chuckles)	(exhales)|(chuckles)	呼气
+minimax/lines.json	1693	minimax	MiniMax	minimax/annoyed/0	annoyed	0	zh	喂！镜头都晃花啦！	喂！镜头都晃花啦！[哼鼻子]	[哼鼻子]	哼鼻子
+minimax/lines.json	1703	minimax	MiniMax	minimax/annoyed/0:en	annoyed	0	en	Hey! You're blurring the shot!	Hey!(snorts) You're blurring the shot!	(snorts)	哼鼻子
+minimax/lines.json	1756	minimax	MiniMax	minimax/puffed/0	puffed	0	zh	再晃我可要喊NG了哦！	再晃我可要喊NG了哦！[哼鼻子]	[哼鼻子]	哼鼻子
+minimax/lines.json	1766	minimax	MiniMax	minimax/puffed/0:en	puffed	0	en	Keep shaking and I'm calling a blooper!	Keep shaking and I'm calling a blooper!(snorts)	(snorts)	哼鼻子
+minimax/lines.json	1777	minimax	MiniMax	minimax/puffed/1	puffed	1	zh	画面糊成一团啦，哼！	画面糊成一团啦，[哼鼻子] 哼！	[哼鼻子]	哼鼻子
+minimax/lines.json	1787	minimax	MiniMax	minimax/puffed/1:en	puffed	1	en	The whole frame's a blurry mess! Hmph!	The whole frame's a blurry mess!(snorts) Hmph!	(snorts)	哼鼻子
+minimax/lines.json	1903	minimax	MiniMax	minimax/sulk/1	sulk	1	zh	（帽檐挡眼）哼，静音模式。	（帽檐挡眼）哼，[哼鼻子] 静音模式。[耳语]	[哼鼻子]|[耳语]	哼鼻子
+minimax/lines.json	1913	minimax	MiniMax	minimax/sulk/1:en	sulk	1	en	*hides under beret* Hmph. Mute mode.	*hides under beret* Hmph.(snorts) Mute mode.(whispers)	(snorts)|(whispers)	哼鼻子
+minimax/lines.json	2050	minimax	MiniMax	minimax/coaxed/2	coaxed	2	zh	哼……录音笔可记着呢。	哼……[哼鼻子] 录音笔可记着呢。[轻笑]	[哼鼻子]|[轻笑]	哼鼻子
+minimax/lines.json	2060	minimax	MiniMax	minimax/coaxed/2:en	coaxed	2	en	Hmph... my recorder's got it on tape.	Hmph...(snorts) my recorder's got it on tape.(chuckles)	(snorts)|(chuckles)	哼鼻子
+minimax/lines.json	2197	minimax	MiniMax	minimax/shakeAsk/0	shakeAsk	0	zh	先回答采访再摇我呀！	先回答采访再摇我呀！[哼鼻子]	[哼鼻子]	哼鼻子
+minimax/lines.json	2207	minimax	MiniMax	minimax/shakeAsk/0:en	shakeAsk	0	en	Answer the interview before shaking me!	Answer the interview before shaking me!(snorts)	(snorts)	哼鼻子
+minimax/lines.json	2323	minimax	MiniMax	minimax/workAnnoyed/0	workAnnoyed	0	zh	拍完啦！刚才晃得我差点NG！	拍完啦！[呼气] 刚才晃得我差点NG！[轻笑]	[呼气]|[轻笑]	呼气
+minimax/lines.json	2333	minimax	MiniMax	minimax/workAnnoyed/0:en	workAnnoyed	0	en	Done! You nearly caused a blooper!	Done!(exhales) You nearly caused a blooper!(chuckles)	(exhales)|(chuckles)	呼气
+minimax/lines.json	2365	minimax	MiniMax	minimax/workAnnoyed/2	workAnnoyed	2	zh	下次实拍不许捣乱哦！	下次实拍不许捣乱哦！[哼鼻子]	[哼鼻子]	哼鼻子
+minimax/lines.json	2375	minimax	MiniMax	minimax/workAnnoyed/2:en	workAnnoyed	2	en	No messing around next time we roll!	No messing around next time we roll!(snorts)	(snorts)	哼鼻子
+minimax/lines.json	2386	minimax	MiniMax	minimax/workPuffed/0	workPuffed	0	zh	哼，全是抖动，多亏我稳！	哼，[哼鼻子] 全是抖动，多亏我稳！[轻笑]	[哼鼻子]|[轻笑]	哼鼻子
+minimax/lines.json	2396	minimax	MiniMax	minimax/workPuffed/0:en	workPuffed	0	en	Hmph, shaky cam - good thing I'm steady!	Hmph,(snorts) shaky cam - good thing I'm steady!(chuckles)	(snorts)|(chuckles)	哼鼻子
+minimax/lines.json	2407	minimax	MiniMax	minimax/workPuffed/1	workPuffed	1	zh	总算杀青，刚才气鼓鼓的！	总算杀青，[呼气] 刚才气鼓鼓的！[轻笑]	[呼气]|[轻笑]	呼气
+minimax/lines.json	2417	minimax	MiniMax	minimax/workPuffed/1:en	workPuffed	1	en	Finally wrapped! I was so steamed!	Finally wrapped!(exhales) I was so steamed!(chuckles)	(exhales)|(chuckles)	呼气
+minimax/lines.json	2617	minimax	MiniMax	minimax/remindWater/2	remindWater	2	zh	喝点水，声音才清亮嘛！	喝点水，[吞咽] 声音才清亮嘛！[轻笑]	[吞咽]|[轻笑]	吞咽
+minimax/lines.json	2627	minimax	MiniMax	minimax/remindWater/2:en	remindWater	2	en	Drink up! Keeps your voice crisp!	Drink up!(gulps) Keeps your voice crisp!(chuckles)	(gulps)|(chuckles)	吞咽
+minimax/lines.json	2848	minimax	MiniMax	minimax/greet_dawn/0	greet_dawn	0	zh	凌晨啦！通宵剧组也该歇咯！	凌晨啦！[打哈欠] 通宵剧组也该歇咯！	[打哈欠]	打哈欠
+minimax/lines.json	2858	minimax	MiniMax	minimax/greet_dawn/0:en	greet_dawn	0	en	Past midnight! Even night crews need sleep!	Past midnight!(yawns) Even night crews need sleep!	(yawns)	打哈欠
+minimax/lines.json	2869	minimax	MiniMax	minimax/greet_dawn/1	greet_dawn	1	zh	天快亮了，先睡一觉再拍吧！	天快亮了，[打哈欠] 先睡一觉再拍吧！[耳语]	[打哈欠]|[耳语]	打哈欠
+minimax/lines.json	2879	minimax	MiniMax	minimax/greet_dawn/1:en	greet_dawn	1	en	Almost dawn! Catch some Z's before we roll!	Almost dawn!(yawns) Catch some Z's before we roll!(whispers)	(yawns)|(whispers)	打哈欠
+qwen/lines.json	706	qwen	Qwen	qwen/surprised/0	surprised	0	zh	呀！	呀！[吸气]	[吸气]	吸气
+qwen/lines.json	716	qwen	Qwen	qwen/surprised/0:en	surprised	0	en	Oh my!	Oh my! (gasps)	(gasps)	惊呼
+qwen/lines.json	937	qwen	Qwen	qwen/hum/0	hum	0	zh	♪～	[哼歌] ～	[哼歌]	哼歌
+qwen/lines.json	947	qwen	Qwen	qwen/hum/1	hum	1	zh	（哼着小曲）	[哼歌] （哼着小曲）	[哼歌]	哼歌
+qwen/lines.json	957	qwen	Qwen	qwen/hum/1:en	hum	1	en	*hums a soft tune*	(humming) *hums a soft tune*	(humming)	哼歌
+qwen/lines.json	989	qwen	Qwen	qwen/stretch/0	stretch	0	zh	伸个懒腰～	伸个懒腰～[呼气]	[呼气]	呼气
+qwen/lines.json	999	qwen	Qwen	qwen/stretch/0:en	stretch	0	en	Time for a little stretch...	Time for a little stretch... (exhales)	(exhales)	呼气
+qwen/lines.json	1031	qwen	Qwen	qwen/yawn/0	yawn	0	zh	哈啊……（扇子遮住）	哈啊……[打哈欠] （扇子遮住）	[打哈欠]	打哈欠
+qwen/lines.json	1041	qwen	Qwen	qwen/yawn/0:en	yawn	0	en	Yawn... *covers mouth with fan*	Yawn... (yawns) *covers mouth with fan*	(yawns)	打哈欠
+qwen/lines.json	1052	qwen	Qwen	qwen/yawn/1	yawn	1	zh	有点困了呢	有点困了呢[打哈欠]	[打哈欠]	打哈欠
+qwen/lines.json	1062	qwen	Qwen	qwen/yawn/1:en	yawn	1	en	Feeling a bit sleepy...	Feeling a bit sleepy... (yawns)	(yawns)	打哈欠
+qwen/lines.json	1598	qwen	Qwen	qwen/redhot/0	redhot	0	zh	别、别晃了！	别、别晃了！[结巴]	[结巴]	结巴
+qwen/lines.json	1608	qwen	Qwen	qwen/redhot/0:en	redhot	0	en	St-stop shaking me!	St-stop shaking me! (stutters)	(stutters)	结巴
+qwen/lines.json	1703	qwen	Qwen	qwen/dizzy/1	dizzy	1	zh	帽、帽子歪了……	帽、帽子歪了……[结巴]	[结巴]	结巴
+qwen/lines.json	1713	qwen	Qwen	qwen/dizzy/1:en	dizzy	1	en	M-my hat is crooked...	M-my hat is crooked... (stutters)	(stutters)	结巴
+qwen/lines.json	1913	qwen	Qwen	qwen/shakeMulti/1	shakeMulti	1	zh	电话都要掉了！	电话都要掉了！[吸气]	[吸气]	吸气
+qwen/lines.json	1923	qwen	Qwen	qwen/shakeMulti/1:en	shakeMulti	1	en	I'm going to drop my phone!	I'm going to drop my phone! (gasps)	(gasps)	惊呼

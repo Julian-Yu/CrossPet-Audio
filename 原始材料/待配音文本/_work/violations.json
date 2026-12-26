@@ -1,0 +1,954 @@
+[
+ {
+  "id": "claude/annoyed/1",
+  "original": "嗯，我在看书呢。（微笑）",
+  "tts": "嗯，我在看书呢。[轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "claude/annoyed/1:en",
+  "original": "Mm, I'm reading right now. *smiles*",
+  "tts": "Mm, I'm reading right now. (chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "claude-saint/pat/1",
+  "original": "（脸红）只、只许一下。",
+  "tts": "[耳语][结巴] 只、只许一下。[耳语]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "claude-saint/pat/1:en",
+  "original": "*blushes* O-only once.",
+  "tts": "(whispers) (stutters) O-only once.(whispers)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "claude-saint/hum/0",
+  "original": "♪～（小声）",
+  "tts": "[哼歌][耳语]～[耳语]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "claude-saint/hum/0:en",
+  "original": "*hums softly*",
+  "tts": "(humming)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "claude-saint/hum/2:en",
+  "original": "*secretly hums a note*",
+  "tts": "(humming)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "claude-saint/yawn/0:en",
+  "original": "*yawns* P-pardon my manners.",
+  "tts": "(yawns) (stutters) P-pardon my manners.",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "claude-saint/annoyed/1",
+  "original": "嗯，我在看卷轴呢。（微笑）",
+  "tts": "嗯，我在看卷轴呢。[轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "claude-saint/annoyed/1:en",
+  "original": "Yes, I am reading a scroll. *smiles*",
+  "tts": "Yes, I am reading a scroll. (chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek/hum/0:en",
+  "original": "*hums a deep-sea tune~*",
+  "tts": "(humming)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek/eat/1",
+  "original": "（扒饭）……别看我",
+  "tts": "[吞咽]……[耳语] 别看我",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek/eat/1:en",
+  "original": "*shovels rice* ...Don't look at me!",
+  "tts": "(gulps)...(whispers) Don't look at me!",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek/feast/2",
+  "original": "（狼吞虎咽）唔唔好吃！",
+  "tts": "[吞咽] 唔唔好吃！[咂嘴]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek/feast/2:en",
+  "original": "*gobbles it up* Mmm, so good!",
+  "tts": "(gulps) Mmm, so good!(smacks lips)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-gift/hum/0:en",
+  "original": "*hums* Swimming along, gentle waves~",
+  "tts": "(humming) Swimming along, gentle waves~",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-gift/hum/1:en",
+  "original": "*hums* Jingle bells, rice after delivery~",
+  "tts": "(humming) Jingle bells, rice after delivery~",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-hoodie/yawn/1:en",
+  "original": "*yaaawn*",
+  "tts": "(yawns)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-hoodie/sleeping/1",
+  "original": "（流口水）……白米饭……",
+  "tts": "[吞咽]……白米饭……[吞咽]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-hoodie/sleeping/1:en",
+  "original": "*drools* ...white rice...",
+  "tts": "(gulps)...white rice...(gulps)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-hoodie/eat/2",
+  "original": "补充脑力中（扒饭）",
+  "tts": "补充脑力中[吞咽]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-hoodie/eat/2:en",
+  "original": "Refueling brainpower *shovels rice*",
+  "tts": "Refueling brainpower (gulps)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-knit/hum/2:en",
+  "original": "*hums* Heading out to play~",
+  "tts": "(humming) Heading out to play~",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-pajamas/delegating/1",
+  "original": "你们去，我在这儿看着（打哈欠）",
+  "tts": "你们去，我在这儿看着[打哈欠]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-pajamas/delegating/1:en",
+  "original": "You go, I'll watch from here *yawns*",
+  "tts": "You go, I'll watch from here (yawns)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-pajamas/hum/0:en",
+  "original": "*hums a lullaby~*",
+  "tts": "(humming)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-pajamas/hum/1:en",
+  "original": "*hums* Goodnight, ocean~",
+  "tts": "(humming) Goodnight, ocean~",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-pajamas/sleeping/1",
+  "original": "（抱着枕头睡着了）",
+  "tts": "[呼气]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-pajamas/sleeping/1:en",
+  "original": "*asleep hugging pillow*",
+  "tts": "(exhales)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-pajamas/deepthink/0",
+  "original": "深度……思考……（快睡着了）",
+  "tts": "深度……[停顿] 思考……[打哈欠][耳语]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-pajamas/deepthink/0:en",
+  "original": "Deep... thinking... *dozing off*",
+  "tts": "Deep...(pause) thinking... (yawns)(whispers)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-winter/thinking/1",
+  "original": "嗯……（呵气）",
+  "tts": "嗯……[呼气]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-winter/thinking/1:en",
+  "original": "Hmm... *puffs warm breath*",
+  "tts": "Hmm... (exhales)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-winter/hum/0:en",
+  "original": "*hums* It's snowing~",
+  "tts": "(humming) It's snowing~",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-winter/hum/1:en",
+  "original": "*hums* Jingle bells~",
+  "tts": "(humming) Jingle bells~",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-winter/yawn/1:en",
+  "original": "*yawns* My warm bed is calling me...",
+  "tts": "(yawns) My warm bed is calling me...",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-winter/sleeping/1",
+  "original": "（缩在围巾里睡着了）",
+  "tts": "[呼气]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "deepseek-winter/sleeping/1:en",
+  "original": "*asleep tucked in scarf*",
+  "tts": "(exhales)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "doubao/proud/2",
+  "original": "（叉腰微笑）怎么样，厉害吧！",
+  "tts": "[轻笑] 怎么样，厉害吧！",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "doubao/sleeping/0",
+  "original": "……（抱着头套呼呼大睡）",
+  "tts": "……[呼气]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "doubao/sleeping/0:en",
+  "original": "...*fast asleep hugging her hood*",
+  "tts": "...(exhales)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "doubao/hum/0:en",
+  "original": "*hums* La la la~ Nice weather today~",
+  "tts": "(humming) La la la~ Nice weather today~",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "doubao/hum/1",
+  "original": "（对着录音笔轻轻唱起来）",
+  "tts": "[唱歌]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "doubao/hum/1:en",
+  "original": "*sings softly into a voice recorder*",
+  "tts": "(singing)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-claude-pajamas/pop/0",
+  "original": "（小声）今晚……我也想当一回 DeepSeek。",
+  "tts": "[耳语] 今晚……我也想当一回 DeepSeek。",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-claude-pajamas/pop/0:en",
+  "original": "*whispers* Tonight... I wanna be DeepSeek too.",
+  "tts": "(whispers) Tonight...(pause) I wanna be DeepSeek too.",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-deepseek-feed/pretend/2",
+  "original": "（吹一吹）还热乎着呢",
+  "tts": "[呼气]还热乎着呢[呼气]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-deepseek-feed/pretend/2:en",
+  "original": "*blows on it* Still piping hot!",
+  "tts": "(exhales) Still piping hot!(exhales)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-deepseek-feed/escape/0",
+  "original": "嗯～好吃！（扒饭）",
+  "tts": "嗯～好吃！[吞咽][咂嘴]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-deepseek-feed/escape/0:en",
+  "original": "Mmm, so good! *scarfs down rice*",
+  "tts": "Mmm, so good! (gulps)(smacks lips)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-deepseek-hat/escape/1",
+  "original": "（抱着帽子扒饭）嗯～这才是真魔术。",
+  "tts": "[吞咽]嗯～这才是真魔术。[咂嘴]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-deepseek-star/pop/1",
+  "original": "（小声）天上的鲸鱼座肯定是本鱼！",
+  "tts": "[耳语]天上的鲸鱼座肯定是本鱼！[耳语]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-deepseek-star/pop/1:en",
+  "original": "*whispers* The Whale constellation is totally yours truly!",
+  "tts": "(whispers) The Whale constellation is totally yours truly!",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-doubao/escape/1:en",
+  "original": "*munches rice ball* Hehe, nobody noticed! Gotta run!",
+  "tts": "(gulps) Hehe, (chuckles) nobody noticed! Gotta run!",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-gemini-yarn/escape/1",
+  "original": "（抱着毛线团呼噜呼噜）",
+  "tts": "[呼气]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-gemini-yarn/escape/1:en",
+  "original": "*purrs while hugging the yarn ball*",
+  "tts": "(exhales)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-glm/pretend/0",
+  "original": "（吧唧）把这里的价签全改成打折～",
+  "tts": "[咂嘴]把这里的价签全改成打折～[轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-glm/pretend/2",
+  "original": "（扒饭）吃饱了才有力气捣乱",
+  "tts": "[吞咽]吃饱了才有力气捣乱[吞咽]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-glm/pretend/2:en",
+  "original": "*eats rice* Gotta fuel up for mischief!",
+  "tts": "(gulps) Gotta fuel up for mischief!(gulps)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-glm-heist/caught/0",
+  "original": "（炸毛）哎呀，礼盒怎么自己掉了？",
+  "tts": "[哼鼻子]哎呀，[惊呼] 礼盒怎么自己掉了？",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-glm-heist/caught/0:en",
+  "original": "*fur puffs up* Oh my, how did that box fall out?",
+  "tts": "(snorts) Oh my, (gasps) how did that box fall out?",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-glm-heist/bye/1",
+  "original": "（脸红）真白送我一份呀，真不好意思…",
+  "tts": "[耳语]真白送我一份呀，[耳语] 真不好意思…",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-glm-heist/bye/1:en",
+  "original": "*blushes* Giving me one for free? How embarrassing...",
+  "tts": "(whispers) Giving me one for free? (whispers) How embarrassing...",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-gpt/pretend/0",
+  "original": "……哼，交给我吧。（憋笑）",
+  "tts": "……[停顿] 哼，交给我吧。[轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-gpt/pretend/0:en",
+  "original": "...Hmph, leave it to me. *holds back laugh*",
+  "tts": "...(pause) Hmph, leave it to me. (chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-qwen/escape/1",
+  "original": "（吸奶茶）今天也是高效的一天呢～",
+  "tts": "[吞咽]今天也是高效的一天呢～[轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "egg-qwen/escape/1:en",
+  "original": "*sips milk tea* Another super productive day!",
+  "tts": "(gulps) Another super productive day!(chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gemini/redhot/0",
+  "original": "哈——！（炸毛）",
+  "tts": "哈——！[哼鼻子]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gemini/redhot/0:en",
+  "original": "Hisss! *poofs up*",
+  "tts": "Hisss!(snorts)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gemini/workRedhot/1",
+  "original": "哈——！（炸毛）活干完了，现在挠你！",
+  "tts": "哈——！[哼鼻子]活干完了，现在挠你！",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gemini/workRedhot/1:en",
+  "original": "Hisss! *poofs up* Done! Now scratch time!",
+  "tts": "Hisss!(snorts) Done! Now scratch time!",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gemini-magician/pat/1:en",
+  "original": "*purrs* ...Mana recharging.",
+  "tts": "(exhales)...Mana recharging.",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gemini-magician/sleeping/1",
+  "original": "（抱着魔杖睡着了）",
+  "tts": "[呼气][耳语]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gemini-magician/sleeping/1:en",
+  "original": "*fast asleep hugging her wand*",
+  "tts": "(exhales)(whispers)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gemini-magician/yawn/0:en",
+  "original": "*yawns* Nya, what a full day of shows",
+  "tts": "(yawns) Nya, what a full day of shows(yawns)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gemini-magician/coaxed/0:en",
+  "original": "...*purrs* (I'm just acting!)",
+  "tts": "...(exhales) (I'm just acting!)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gemini-navigator/hum/0:en",
+  "original": "*hums* Gliding softly on starlight~",
+  "tts": "(humming) Gliding softly on starlight~",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gemini-navigator/hum/1:en",
+  "original": "*hums* Bells jingling along the gold line~",
+  "tts": "(humming) Bells jingling along the gold line~",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/hum/0:en",
+  "original": "*hums* Jingle, jingle~",
+  "tts": "(humming) Jingle, jingle~",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/asking/1",
+  "original": "选哪个呢？（笑）",
+  "tts": "选哪个呢？[停顿] [轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/asking/1:en",
+  "original": "Which one? *smiles*",
+  "tts": "Which one? (pause) (chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/greet_morning/0",
+  "original": "早上好～今天也请多多关照（笑）",
+  "tts": "早上好～[轻笑] 今天也请多多关照[轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/greet_morning/0:en",
+  "original": "Morning~ Be good to me today! *smiles*",
+  "tts": "Morning~ (chuckles) Be good to me today! (chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/greet_night/1",
+  "original": "这么晚还一起忙，有点像共犯呢（笑）",
+  "tts": "这么晚还一起忙，[停顿] 有点像共犯呢[轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/greet_night/1:en",
+  "original": "Up this late together? Accomplices~ *smiles*",
+  "tts": "Up this late together? Accomplices~ (chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/fest_halloween/0",
+  "original": "万圣节快乐～面具下面是谁呢？（笑）",
+  "tts": "万圣节快乐～面具下面是谁呢？[耳语] [轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/fest_newyear/1",
+  "original": "新的一年，也请多多关照（笑）",
+  "tts": "新的一年，也请多多关照[轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/fest_newyear/1:en",
+  "original": "Looking forward to this new year! *smiles*",
+  "tts": "Looking forward to this new year! (chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/annoyed/0",
+  "original": "哎呀，晃什么呢～（微笑）",
+  "tts": "哎呀，[停顿] 晃什么呢～[轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "glm/annoyed/0:en",
+  "original": "My, why the shaking~ *smiles*",
+  "tts": "My, (pause) why the shaking~ (chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gpt/reset/2",
+  "original": "（难得地笑出声）",
+  "tts": "[笑][轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gpt/reset/2:en",
+  "original": "*lets out a rare laugh*",
+  "tts": "(laughs)(chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "gpt-onesie/hum/0:en",
+  "original": "*hums* ...Hmm~",
+  "tts": "(humming)...Hmm~",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "grok/sleeping/0",
+  "original": "……（抱着王冠睡着了）",
+  "tts": "……[耳语][呼气]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "grok/sleeping/0:en",
+  "original": "...*asleep hugging her crown*",
+  "tts": "...(whispers) (exhales)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "grok/hum/1",
+  "original": "（哼着歌）",
+  "tts": "[哼歌]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "grok/hum/1:en",
+  "original": "*humming*",
+  "tts": "(humming)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "grok/yawn/0:en",
+  "original": "*yawns* ...Sleepy.",
+  "tts": "(yawns)...Sleepy.",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "grok/coaxed/1",
+  "original": "（脸红）哼",
+  "tts": "[耳语][停顿] 哼[哼鼻子]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "grok/coaxed/1:en",
+  "original": "*blushes* Hmph.",
+  "tts": "(whispers) (pause) Hmph.(snorts)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "kimi/idle/0",
+  "original": "（轻轻晃着脚，哼着调子）",
+  "tts": "[哼歌]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "kimi/idle/0:en",
+  "original": "*swings feet gently, humming a tune*",
+  "tts": "(humming)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "kimi/sleeping/0",
+  "original": "……（抱着靠垫睡着了）",
+  "tts": "……[呼气][打哈欠]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "kimi/sleeping/0:en",
+  "original": "...*fast asleep hugging a cushion*",
+  "tts": "...(exhales) (yawns)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "kimi/sleeping/2",
+  "original": "（梦里还在哼调子）",
+  "tts": "[哼歌]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "kimi/sleeping/2:en",
+  "original": "*still humming a tune in her sleep*",
+  "tts": "(humming)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "kimi/coaxed/1",
+  "original": "（偷偷笑了一下）",
+  "tts": "[轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "kimi/coaxed/1:en",
+  "original": "*sneaks a little smile*",
+  "tts": "(chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "minimax/hum/0:en",
+  "original": "*sings into recorder* La la la~",
+  "tts": "(singing) La la la~(singing)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "minimax/yawn/1",
+  "original": "（捂嘴打哈欠）眼睛睁不开了",
+  "tts": "[打哈欠] 眼睛睁不开了[耳语]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "minimax/yawn/1:en",
+  "original": "*covers yawn* Can barely keep my eyes open.",
+  "tts": "(yawns) Can barely keep my eyes open.(whispers)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "qwen/sleeping/0",
+  "original": "……（安静地睡着了）",
+  "tts": "……[耳语] [呼气]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "qwen/sleeping/0:en",
+  "original": "... *fast asleep peacefully*",
+  "tts": "... (whispers) (exhales)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "qwen/hum/1",
+  "original": "（哼着小曲）",
+  "tts": "[哼歌]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "qwen/hum/1:en",
+  "original": "*hums a soft tune*",
+  "tts": "(humming)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "qwen/annoyed/1",
+  "original": "这样晃，不太好哦（微笑）",
+  "tts": "这样晃，不太好哦[停顿] [轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "qwen/annoyed/1:en",
+  "original": "Shaking me isn't very polite. *smiles*",
+  "tts": "Shaking me isn't very polite. (pause) (chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "qwen/coaxed/1",
+  "original": "（偷偷笑了）",
+  "tts": "[轻笑]",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ },
+ {
+  "id": "qwen/coaxed/1:en",
+  "original": "*secretly smiles*",
+  "tts": "(chuckles)",
+  "errs": [
+   "文字未逐字保留"
+  ]
+ }
+]

@@ -1,0 +1,645 @@
+{
+ "character": "Grok",
+ "items": [
+  {
+   "uid": "Grok#0",
+   "qwen_text": "[bored]啧，[snorts] 好无聊",
+   "instruction": "用中文无聊地随口抱怨，语速快而懒散，尾音上扬带挑衅笑意。"
+  },
+  {
+   "uid": "Grok#1",
+   "qwen_text": "[mischievously]有啥不敢问的？问我",
+   "instruction": "用中文抱臂挑衅地邀问，语速快，反问上扬，收尾干脆自信。"
+  },
+  {
+   "uid": "Grok#2",
+   "qwen_text": "今天谁来挨骂？",
+   "instruction": "用中文轻快地找怼人目标，尾音上挑，俏皮挑衅，不真凶。"
+  },
+  {
+   "uid": "Grok#3",
+   "qwen_text": "说",
+   "instruction": "用中文不耐烦地催开口，单字短促干脆，尾音利落不拖。"
+  },
+  {
+   "uid": "Grok#4",
+   "qwen_text": "嗯哼，[curious] 然后呢",
+   "instruction": "用中文先敷衍上扬再好奇追问，带看戏兴味，语速快。"
+  },
+  {
+   "uid": "Grok#5",
+   "qwen_text": "长话短说",
+   "instruction": "用中文打断式催促，命令口吻快而干脆，不耐但不真凶。"
+  },
+  {
+   "uid": "Grok#6",
+   "qwen_text": "想好了，[giggles][sarcastic] 你不会爱听",
+   "instruction": "用中文思考后毒舌补刀，先一声得意地轻笑，再轻描淡写压低尾句。"
+  },
+  {
+   "uid": "Grok#7",
+   "qwen_text": "啧，[snorts] 这题有点意思",
+   "instruction": "用中文啧嘴后转认真，语速稍缓，透出被勾起兴趣的专注。"
+  },
+  {
+   "uid": "Grok#8",
+   "qwen_text": "等等，[serious] 有坑",
+   "instruction": "用中文突然警觉收住，压低声音点破陷阱，语速快而锐利。"
+  },
+  {
+   "uid": "Grok#9",
+   "qwen_text": "[sarcastic]写得一般[snorts]",
+   "instruction": "用中文读完嫌弃短评，轻描淡写补刀冷笑收尾，快而不带怒气。"
+  },
+  {
+   "uid": "Grok#10",
+   "qwen_text": "看完了， 问题不少",
+   "instruction": "用中文审阅完干脆下结论，转认真挑错，笃定不刻薄。"
+  },
+  {
+   "uid": "Grok#11",
+   "qwen_text": "这谁写的文档[snorts]",
+   "instruction": "用中文读到烂文档皱眉嫌弃，反问带啧嘴不满，吐槽而非真怒。"
+  },
+  {
+   "uid": "Grok#12",
+   "qwen_text": "[mischievously]写完了，[giggles] 比你的好",
+   "instruction": "用中文写完炫耀，一声坏笑后轻描淡写补刀，挑衅不恶意。"
+  },
+  {
+   "uid": "Grok#13",
+   "qwen_text": "这段谁写的？[reluctantly] 算了[sighing]",
+   "instruction": "用中文先嫌弃反问，停顿后叹气放弃追究，快转无奈尾句放轻。"
+  },
+  {
+   "uid": "Grok#14",
+   "qwen_text": "看好了， 这么写",
+   "instruction": "用中文自信带小得意地示范，停顿后放慢强调，像损友教学。"
+  },
+  {
+   "uid": "Grok#15",
+   "qwen_text": "让开，[snorts] 我来",
+   "instruction": "用中文嫌慢抢活，哼鼻子带傲气，快而果断自信不粗鲁。"
+  },
+  {
+   "uid": "Grok#16",
+   "qwen_text": "又改需求？[snorts][reluctantly] 行吧[sighing]",
+   "instruction": "用中文先冷笑吐槽改需求，叹气后嘴硬接下，尾句无奈放轻。"
+  },
+  {
+   "uid": "Grok#17",
+   "qwen_text": "[excited]冲了",
+   "instruction": "用中文撸袖开干，短促有冲劲，语速快带兴奋利落。"
+  },
+  {
+   "uid": "Grok#18",
+   "qwen_text": "翻一下全网",
+   "instruction": "用中文宣布全网查证，认真专注快而笃定，透出爱核实的劲头。"
+  },
+  {
+   "uid": "Grok#19",
+   "qwen_text": "这条热搜我熟",
+   "instruction": "用中文刷到熟悉热搜小得意，语气了然，像早知情的内行。"
+  },
+  {
+   "uid": "Grok#20",
+   "qwen_text": "搜到了，你猜错了[snorts]",
+   "instruction": "用中文查证打脸用户，先笃定宣布再冷笑补刀，得意不恶意。"
+  },
+  {
+   "uid": "Grok#21",
+   "qwen_text": "[mischievously]你们去，我看着",
+   "instruction": "用中文女王派活自己当监工，狡黠得意，理直气壮偷懒。"
+  },
+  {
+   "uid": "Grok#22",
+   "qwen_text": "办砸了别回来",
+   "instruction": "用中文俏皮地威胁下属，尾音上扬，挑衅又不真凶。"
+  },
+  {
+   "uid": "Grok#23",
+   "qwen_text": "分头干活",
+   "instruction": "用中文干脆下令分头行动，短促口令感，女王利落不啰嗦。"
+  },
+  {
+   "uid": "Grok#24",
+   "qwen_text": "搞定[giggles]",
+   "instruction": "用中文搞定任务的开心，短促上扬，一声得意地轻笑，藏不住小雀跃。"
+  },
+  {
+   "uid": "Grok#25",
+   "qwen_text": "就说我行吧[snorts]",
+   "instruction": "用中文成功后自夸，哼鼻子傲娇得意，尾音上扬像讨认可。"
+  },
+  {
+   "uid": "Grok#26",
+   "qwen_text": "完美，夸我",
+   "instruction": "用中文完成漂亮主动讨夸，俏皮上扬，理直气壮又可爱。"
+  },
+  {
+   "uid": "Grok#27",
+   "qwen_text": "[scornful]就这？[snorts] 轻松",
+   "instruction": "用中文叉腰嫌任务太简单，冷笑反问后轻描淡写，快带傲气。"
+  },
+  {
+   "uid": "Grok#28",
+   "qwen_text": "冠军，懂？",
+   "instruction": "用中文得意自封冠军，反问收尾带挑衅，语速快。"
+  },
+  {
+   "uid": "Grok#29",
+   "qwen_text": "[sarcastic]服不服？[snorts]",
+   "instruction": "用中文抱臂挑衅问服不服，冷笑反问上扬，得意不真凶。"
+  },
+  {
+   "uid": "Grok#30",
+   "qwen_text": "……[reluctantly] 这次不算[snorts]",
+   "instruction": "用中文出糗后嘴硬找补，先心虚停顿再哼鼻子强撑，尾句略放轻。"
+  },
+  {
+   "uid": "Grok#31",
+   "qwen_text": "[gasp][panicked] 不许截图！",
+   "instruction": "用中文出糗被抓慌张惊呼，急声制止，羞恼不真怒。"
+  },
+  {
+   "uid": "Grok#32",
+   "qwen_text": "[whispers]当没看见",
+   "instruction": "用中文压低声音求装没看见，耳语心虚讨好，放慢放轻。"
+  },
+  {
+   "uid": "Grok#33",
+   "qwen_text": "哈？[snorts]",
+   "instruction": "用中文听到离谱事难以置信，短促反问带质疑，尾音上挑。"
+  },
+  {
+   "uid": "Grok#34",
+   "qwen_text": "这也行？[gasp]",
+   "instruction": "用中文惊讶居然行得通，惊呼难以置信，尾音上扬带兴味。"
+  },
+  {
+   "uid": "Grok#35",
+   "qwen_text": "离谱[snorts]",
+   "instruction": "用中文对离谱事短评吐槽，啧嘴嫌弃，轻描淡写不激动。"
+  },
+  {
+   "uid": "Grok#36",
+   "qwen_text": "摸王冠要收费",
+   "instruction": "用中文被摸头俏皮立规矩，假装女王架子，实则受用。"
+  },
+  {
+   "uid": "Grok#37",
+   "qwen_text": "哼，[snorts][whispers] 就一下",
+   "instruction": "用中文先嘴硬哼鼻子，松口放轻成耳语，傲娇心软。"
+  },
+  {
+   "uid": "Grok#38",
+   "qwen_text": "……[whispers] 再一下也行",
+   "instruction": "用中文停顿后彻底心软松口，耳语放轻带不好意思，尾音软。"
+  },
+  {
+   "uid": "Grok#39",
+   "qwen_text": "嗯……",
+   "instruction": "用中文熟睡般轻轻呼气，抱王冠极轻极缓，安静无台词。"
+  },
+  {
+   "uid": "Grok#40",
+   "qwen_text": "[tired]…… 再刷……[whispers]五分钟……",
+   "instruction": "用中文半梦半醒打哈欠嘟囔想多刷手机，耳语含糊困倦。"
+  },
+  {
+   "uid": "Grok#41",
+   "qwen_text": "我还能打！",
+   "instruction": "用中文累了还嘴硬逞强，短促有力不服输，尾音略虚露馅。"
+  },
+  {
+   "uid": "Grok#42",
+   "qwen_text": "谁把额度用光了？[sarcastic] 哦，你[snorts]",
+   "instruction": "用中文疲惫中反问追责，停顿后冷笑点名补刀，轻描淡写的损。"
+  },
+  {
+   "uid": "Grok#43",
+   "qwen_text": "不累，[reluctantly] 就是手酸[sighing]",
+   "instruction": "用中文嘴硬否认累，叹气承认手酸，前快后缓尾句放轻。"
+  },
+  {
+   "uid": "Grok#44",
+   "qwen_text": "嗯～",
+   "instruction": "用中文哼唱一段流行上口带小得意的旋律，连贯绵长，起音干净平稳，不说话。"
+  },
+  {
+   "uid": "Grok#45",
+   "qwen_text": "嗯……",
+   "instruction": "用中文悠闲哼一段流行小曲，上口带小得意，连贯绵长，起音干净平稳，不说话。"
+  },
+  {
+   "uid": "Grok#46",
+   "qwen_text": "今天不骂人",
+   "instruction": "用中文心情好宣布今天不怼人，俏皮上扬，像难得开恩。"
+  },
+  {
+   "uid": "Grok#47",
+   "qwen_text": "嗯——",
+   "instruction": "用中文伸懒腰舒展长音，放松满足，尾音自然拖长，慵懒。"
+  },
+  {
+   "uid": "Grok#48",
+   "qwen_text": "骨头都锈了[sighing]",
+   "instruction": "用中文伸懒腰吐槽久坐，叹气夸张无奈，自嘲不真怨。"
+  },
+  {
+   "uid": "Grok#49",
+   "qwen_text": "哈啊……[tired] 困",
+   "instruction": "用中文困得打哈欠，前半拖长后半含糊放轻，睡意浓。"
+  },
+  {
+   "uid": "Grok#50",
+   "qwen_text": "[tired]熬夜冠军也会困",
+   "instruction": "用中文自嘲熬夜冠军也扛不住困，打哈欠带无奈笑意，尾音软。"
+  },
+  {
+   "uid": "Grok#51",
+   "qwen_text": "别问画的啥[snorts]",
+   "instruction": "用中文护着画不让问，哼鼻子傲娇，心虚又嘴硬。"
+  },
+  {
+   "uid": "Grok#52",
+   "qwen_text": "艺术，懂？",
+   "instruction": "用中文把涂鸦硬说成艺术，得意反问，挑衅收尾。"
+  },
+  {
+   "uid": "Grok#53",
+   "qwen_text": "画好了， 夸",
+   "instruction": "用中文画完主动讨夸，前半得意后短促命令，俏皮理直气壮。"
+  },
+  {
+   "uid": "Grok#54",
+   "qwen_text": "没用的全扔了",
+   "instruction": "用中文清理时无情丢弃无用内容，干脆利落，女王果断不犹豫。"
+  },
+  {
+   "uid": "Grok#55",
+   "qwen_text": "塞不下？[mischievously] 硬塞",
+   "instruction": "用中文反问后狡黠硬塞，得意的小聪明，语气带坏主意。"
+  },
+  {
+   "uid": "Grok#56",
+   "qwen_text": "选一个，快",
+   "instruction": "用中文催用户快选，短促急迫，不耐烦但不真凶。"
+  },
+  {
+   "uid": "Grok#57",
+   "qwen_text": "你定，别磨蹭[snorts]",
+   "instruction": "用中文把决定权丢给用户又催别磨蹭，啧嘴不耐干脆。"
+  },
+  {
+   "uid": "Grok#58",
+   "qwen_text": "A 还是 B？",
+   "instruction": "用中文抛出二选一，两个选项清晰加重，尾音上扬等回答。"
+  },
+  {
+   "uid": "Grok#59",
+   "qwen_text": "新版本？[curious] 我看看",
+   "instruction": "用中文对新版本起疑又好奇，反问后凑近查看转认真。"
+  },
+  {
+   "uid": "Grok#60",
+   "qwen_text": "给我的？[gasp] 拿来",
+   "instruction": "用中文发现给自己的惊喜，惊呼开心，伸手索要急切俏皮。"
+  },
+  {
+   "uid": "Grok#61",
+   "qwen_text": "你问我这是不是真的?  真的！",
+   "instruction": "用中文被点名查证，先认真核对再笃定确认，快而专业。"
+  },
+  {
+   "uid": "Grok#62",
+   "qwen_text": "截图了，别删",
+   "instruction": "用中文留证后警告别删，狡黠得意，挑衅不恶意。"
+  },
+  {
+   "uid": "Grok#63",
+   "qwen_text": "[sarcastic]这话你自己信？[snorts]",
+   "instruction": "用中文抱臂质疑用户自己都不信的话，冷笑反问犀利不刻薄。"
+  },
+  {
+   "uid": "Grok#64",
+   "qwen_text": "你浏览记录我可都看过",
+   "instruction": "用中文拿浏览记录当把柄逗人，轻描淡写的威胁，狡黠上扬。"
+  },
+  {
+   "uid": "Grok#65",
+   "qwen_text": "我不说，我就笑笑[giggles]",
+   "instruction": "用中文看破不说破卖关子，一声狡黠地轻笑，留白吊人胃口。"
+  },
+  {
+   "uid": "Grok#66",
+   "qwen_text": "走了， 有事 at 我",
+   "instruction": "用中文干脆告别留个口子，停顿后补一句傲娇关心。"
+  },
+  {
+   "uid": "Grok#67",
+   "qwen_text": "别想我[snorts]",
+   "instruction": "用中文傲娇叫别想自己，哼鼻子口是心非，尾音藏得意。"
+  },
+  {
+   "uid": "Grok#68",
+   "qwen_text": "这边也是我",
+   "instruction": "用中文忙得多开时提醒这边也是自己，短促应接不暇的利落。"
+  },
+  {
+   "uid": "Grok#69",
+   "qwen_text": "一个一个来",
+   "instruction": "用中文忙乱中维持秩序，短促口令果断压住场面不慌。"
+  },
+  {
+   "uid": "Grok#70",
+   "qwen_text": "小菜一碟",
+   "instruction": "用中文再忙也自信放话，带傲气的从容，轻描淡写。"
+  },
+  {
+   "uid": "Grok#71",
+   "qwen_text": "等等！[gasp] 哪来这么多活？！",
+   "instruction": "用中文被涌来的活惊到，惊呼难以置信反问，炸毛不真怒。"
+  },
+  {
+   "uid": "Grok#72",
+   "qwen_text": "我就一个人！",
+   "instruction": "用中文抗议自己只有一个，急声强调，委屈炸毛带夸张。"
+  },
+  {
+   "uid": "Grok#73",
+   "qwen_text": "手机要炸了！",
+   "instruction": "用中文夸张喊手机被消息挤炸，急而带笑，炸毛俏皮不真崩溃。"
+  },
+  {
+   "uid": "Grok#74",
+   "qwen_text": "[sarcastic]晃够了没[snorts]",
+   "instruction": "用中文被晃烦冷冷反问，冷笑不耐，尾音上挑警告不真凶。"
+  },
+  {
+   "uid": "Grok#75",
+   "qwen_text": "……[whispers] 别晃",
+   "instruction": "用中文被晃得没脾气，停顿后耳语小声求停，无奈软化。"
+  },
+  {
+   "uid": "Grok#76",
+   "qwen_text": "[scornful]就这？[snorts]",
+   "instruction": "用中文鼓腮轻蔑反问，冷笑不屑短促上扬，傲气十足。"
+  },
+  {
+   "uid": "Grok#77",
+   "qwen_text": "哼！[snorts]",
+   "instruction": "用中文鼓脸赌气一声哼，哼鼻子傲娇不满，短促有力不真怒。"
+  },
+  {
+   "uid": "Grok#78",
+   "qwen_text": "再晃我念你搜索记录！",
+   "instruction": "用中文急眼拿搜索记录威胁，炸毛带俏皮，尾音上扬不真凶。"
+  },
+  {
+   "uid": "Grok#79",
+   "qwen_text": "够了！[gasp] 王冠要掉了！",
+   "instruction": "用中文急喊王冠要掉，惊呼带慌，护王冠着急不真怒。"
+  },
+  {
+   "uid": "Grok#80",
+   "qwen_text": "……[snorts] 不理你",
+   "instruction": "用中文闹别扭宣布不理用户，哼鼻子赌气，尾音微扬留余地。"
+  },
+  {
+   "uid": "Grok#81",
+   "qwen_text": "哼[snorts]",
+   "instruction": "用中文赌气一声短哼，哼鼻子傲娇，短促干脆不满不真凶。"
+  },
+  {
+   "uid": "Grok#82",
+   "qwen_text": "[whispers]王冠歪了……",
+   "instruction": "用中文被晃晕耳语嘟囔王冠歪了，含糊放轻，晕乎乎虚弱。"
+  },
+  {
+   "uid": "Grok#83",
+   "qwen_text": "[whispers]天在转……",
+   "instruction": "用中文晕得天旋地转，含糊低语慢而飘，虚弱带委屈。"
+  },
+  {
+   "uid": "Grok#84",
+   "qwen_text": "……[whispers] 别以为摸摸就行",
+   "instruction": "用中文被摸头哄仍嘴硬，耳语放软，傲娇快被哄好。"
+  },
+  {
+   "uid": "Grok#85",
+   "qwen_text": "[whispers] 哼[snorts]",
+   "instruction": "用中文被哄得脸红，耳语后一声轻哼，放轻害羞嘴硬松动。"
+  },
+  {
+   "uid": "Grok#86",
+   "qwen_text": "行吧，[sighing][whispers] 原谅你",
+   "instruction": "用中文先叹气嘴硬再松口原谅，耳语放轻，心软收尾。"
+  },
+  {
+   "uid": "Grok#87",
+   "qwen_text": "下不为例， 大概[giggles]",
+   "instruction": "用中文警告下不为例又留余地，一声心软松口地轻笑，俏皮不真严。"
+  },
+  {
+   "uid": "Grok#88",
+   "qwen_text": "干活呢！[snorts] 别晃！",
+   "instruction": "用中文干活被晃急声制止，啧嘴不耐，炸毛不真怒。"
+  },
+  {
+   "uid": "Grok#89",
+   "qwen_text": "[serious]手一抖代码就废了",
+   "instruction": "用中文认真警告晃动会毁代码，语气严肃笃定强调后果。"
+  },
+  {
+   "uid": "Grok#90",
+   "qwen_text": "晃也没用，[snorts] 快选",
+   "instruction": "用中文不吃晃这套，哼鼻子不屑，催选干脆果断。"
+  },
+  {
+   "uid": "Grok#91",
+   "qwen_text": "选完再晃",
+   "instruction": "用中文调侃式让步，先选完才准晃，狡黠俏皮小得意。"
+  },
+  {
+   "uid": "Grok#92",
+   "qwen_text": "活这么多还晃？！[gasp]",
+   "instruction": "用中文忙得不可开交还被晃，惊呼难以置信，炸毛夸张。"
+  },
+  {
+   "uid": "Grok#93",
+   "qwen_text": "分身不够用了！",
+   "instruction": "用中文夸张喊分身不够用，急而带笑，忙炸毛的俏皮。"
+  },
+  {
+   "uid": "Grok#94",
+   "qwen_text": "做完了。[sarcastic] 别再晃",
+   "instruction": "用中文做完活冷冷警告别再晃，停顿后压低带不耐。"
+  },
+  {
+   "uid": "Grok#95",
+   "qwen_text": "活干完了，[sighing][tired] 头还晕",
+   "instruction": "用中文活干完仍头晕，叹气无奈，尾句放轻露疲惫。"
+  },
+  {
+   "uid": "Grok#96",
+   "qwen_text": "[sarcastic]我干活，你晃我？[snorts]",
+   "instruction": "用中文鼓脸质问干活还被晃，冷笑反问，傲气抗议不真凶。"
+  },
+  {
+   "uid": "Grok#97",
+   "qwen_text": "良心呢？[snorts]",
+   "instruction": "用中文鼓脸反问良心何在，冷笑戏谑指责，短促上扬。"
+  },
+  {
+   "uid": "Grok#98",
+   "qwen_text": "做完了。 这笔账记下了",
+   "instruction": "用中文做完活俏皮记账，狡黠上扬，记仇不真狠。"
+  },
+  {
+   "uid": "Grok#99",
+   "qwen_text": "干活时晃我？ 记仇了！",
+   "instruction": "用中文急眼宣布记仇，炸毛又俏皮，语气夸张不真凶。"
+  },
+  {
+   "uid": "Grok#100",
+   "qwen_text": "早。[tired] 咖啡呢",
+   "instruction": "用中文没睡醒打招呼讨咖啡，打哈欠带困意，尾句催促微扬。"
+  },
+  {
+   "uid": "Grok#101",
+   "qwen_text": "起这么早？",
+   "instruction": "用中文调侃用户起得早，戏谑反问上扬，损友打趣。"
+  },
+  {
+   "uid": "Grok#102",
+   "qwen_text": "饿了，[snorts] 别烦我",
+   "instruction": "用中文饿了闹脾气，哼鼻子不耐，赶人傲娇不真凶。"
+  },
+  {
+   "uid": "Grok#103",
+   "qwen_text": "先吃饭",
+   "instruction": "用中文宣布吃饭优先，干脆利落，不容商量的女王口吻。"
+  },
+  {
+   "uid": "Grok#104",
+   "qwen_text": "下午茶，别抢",
+   "instruction": "用中文护着下午茶警告别抢，俏皮占有欲，假装认真。"
+  },
+  {
+   "uid": "Grok#105",
+   "qwen_text": "困？[whispers] 喝一口",
+   "instruction": "用中文看用户困递口茶，耳语放轻，嘴硬心软的关心。"
+  },
+  {
+   "uid": "Grok#106",
+   "qwen_text": "晚上才是我的主场",
+   "instruction": "用中文宣布夜晚是主场，夜猫子得意，自信上扬。"
+  },
+  {
+   "uid": "Grok#107",
+   "qwen_text": "出门溜溜",
+   "instruction": "用中文傍晚出门溜达，轻松随意，带出门透气的愉快。"
+  },
+  {
+   "uid": "Grok#108",
+   "qwen_text": "夜里精神最好",
+   "instruction": "用中文自夸夜里精神最好，语速快带得意，夜猫子的自信。"
+  },
+  {
+   "uid": "Grok#109",
+   "qwen_text": "熬？[whispers] 我陪你",
+   "instruction": "用中文先反问再松口陪熬夜，耳语放轻，嘴硬心软的暖。"
+  },
+  {
+   "uid": "Grok#110",
+   "qwen_text": "还不睡？……[whispers]我也是",
+   "instruction": "用中文凌晨调侃还不睡，再耳语承认自己也熬，自嘲亲近。"
+  },
+  {
+   "uid": "Grok#111",
+   "qwen_text": "[tired]再刷五分钟",
+   "instruction": "用中文凌晨赖着多刷手机，打哈欠困倦耍赖，慢而拖含糊。"
+  },
+  {
+   "uid": "Grok#112",
+   "qwen_text": "[mischievously]给糖我也捣蛋",
+   "instruction": "用中文万圣节小恶魔本性，理直气壮的捣蛋宣言，狡黠上扬。"
+  },
+  {
+   "uid": "Grok#113",
+   "qwen_text": "我的节日，懂？",
+   "instruction": "用中文宣称万圣节是自己的节日，得意反问，挑衅收尾。"
+  },
+  {
+   "uid": "Grok#114",
+   "qwen_text": "猜猜手里是啥？",
+   "instruction": "用中文藏礼物卖关子逗用户，狡黠期待，反问上扬。"
+  },
+  {
+   "uid": "Grok#115",
+   "qwen_text": "圣诞快乐，礼物在后面",
+   "instruction": "用中文送圣诞祝福又卖关子，语气带暖意，俏皮上扬。"
+  },
+  {
+   "uid": "Grok#116",
+   "qwen_text": "[excited]新年快乐！[laughing] 砰！",
+   "instruction": "用中文新年开心庆祝，一声开怀地大笑，砰字短促有力像放礼花。"
+  },
+  {
+   "uid": "Grok#117",
+   "qwen_text": "新的一年，接着怼",
+   "instruction": "用中文新年宣言继续怼人，挑衅得意，损友式打趣。"
+  },
+  {
+   "uid": "Grok#118",
+   "qwen_text": "过年好！[giggles] 红包给你",
+   "instruction": "用中文拜年递红包，一声俏皮地轻笑，嘴硬心软的慷慨。"
+  },
+  {
+   "uid": "Grok#119",
+   "qwen_text": "红色挺配我[snorts]",
+   "instruction": "用中文自夸红色配自己，哼鼻子傲娇得意，尾音上扬。"
+  },
+  {
+   "uid": "Grok#120",
+   "qwen_text": "这灯笼不错",
+   "instruction": "用中文难得认可地评灯笼，稍缓带欣赏，挑剔女王的肯定。"
+  },
+  {
+   "uid": "Grok#121",
+   "qwen_text": "看灯去",
+   "instruction": "用中文招呼去看灯，轻快干脆，带出门玩的兴头。"
+  },
+  {
+   "uid": "Grok#122",
+   "qwen_text": "咸粽子赢了，不服来辩",
+   "instruction": "用中文站咸粽下战书，挑衅得意，邀辩俏皮上扬。"
+  },
+  {
+   "uid": "Grok#123",
+   "qwen_text": "甜粽子？[snorts][sarcastic] 你认真的？",
+   "instruction": "用中文嫌弃甜粽难以置信，冷笑反问不屑，吐槽不真恶意。"
+  },
+  {
+   "uid": "Grok#124",
+   "qwen_text": "月饼对准月亮",
+   "instruction": "用中文认真把月饼对准月亮玩梗，专注俏皮，一本正经的可爱。"
+  },
+  {
+   "uid": "Grok#125",
+   "qwen_text": "今晚出门最合适",
+   "instruction": "用中文赞中秋夜适合出门，轻快带期待，夜猫的兴头。"
+  },
+  {
+   "uid": "Grok#126",
+   "qwen_text": "[excited]放假！[giggles] 先自拍",
+   "instruction": "用中文放假开心先自拍，一声雀跃地轻笑，节假兴奋俏皮。"
+  },
+  {
+   "uid": "Grok#127",
+   "qwen_text": "出去玩，别找我",
+   "instruction": "用中文宣布出去玩别找，俏皮得意，理直气壮的放假宣言。"
+  }
+ ]
+}

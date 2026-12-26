@@ -1,0 +1,135 @@
+{
+ "character": "GPT",
+ "items": [
+  {
+   "uid": "GPT#2",
+   "original": "……哼，交给我吧。（憋笑）",
+   "tts_text": "…… 哼，交给我吧。[giggles]",
+   "instruction": "用中文克制接下任务，憋笑装正经，笑意只极轻漏出。",
+   "laugh": true,
+   "scenes": [
+    "egg-gpt/pretend"
+   ]
+  },
+  {
+   "uid": "GPT#3",
+   "original": "冷静、成熟、御姐……噗。",
+   "tts_text": "冷静、成熟、御姐……噗。[giggles]",
+   "instruction": "用中文平静数自己的设定，末尾忍不住破功轻笑，幅度小。",
+   "laugh": true,
+   "scenes": [
+    "egg-gpt/pretend"
+   ]
+  },
+  {
+   "uid": "GPT#9",
+   "original": "下次换个更像的！略～",
+   "tts_text": "下次换个更像的！略～[giggles]",
+   "instruction": "用中文撂话又调皮吐舌，轻快克制，笑意极浅。",
+   "laugh": true,
+   "scenes": [
+    "egg-gpt/bye"
+   ]
+  },
+  {
+   "uid": "GPT#62",
+   "original": "圣诞快乐。今天的我，心情不错。",
+   "tts_text": "圣诞快乐。今天的我，心情不错。[giggles]",
+   "instruction": "用中文圣诞心情好，轻笑极浅，喜悦克制。",
+   "laugh": true,
+   "scenes": [
+    "gpt/fest_christmas"
+   ]
+  },
+  {
+   "uid": "GPT#93",
+   "original": "……哼。（尾巴摇了摇）",
+   "tts_text": "……哼。[giggles]",
+   "instruction": "用中文被哄开心却嘴硬，轻哼带极浅笑意。",
+   "laugh": true,
+   "scenes": [
+    "gpt/coaxed"
+   ]
+  },
+  {
+   "uid": "GPT#159",
+   "original": "学得倒挺像。",
+   "tts_text": "学得倒挺像。[giggles]",
+   "instruction": "用中文小龙模仿伸展，轻笑极浅，冷淡里一点欣赏。",
+   "laugh": true,
+   "scenes": [
+    "gpt-miracle/stretch"
+   ]
+  },
+  {
+   "uid": "GPT#206",
+   "original": "完成啦～",
+   "tts_text": "完成啦～[giggles]",
+   "instruction": "用中文完成的轻快，玩偶装稍软，笑意极浅不卖萌。",
+   "laugh": true,
+   "scenes": [
+    "gpt-onesie/happy"
+   ]
+  },
+  {
+   "uid": "GPT#207",
+   "original": "嘿嘿。",
+   "tts_text": "嘿嘿。[giggles]",
+   "instruction": "用中文被摸头浅笑，玩偶装稍软，短促不腻。",
+   "laugh": true,
+   "scenes": [
+    "gpt-onesie/pat"
+   ]
+  },
+  {
+   "uid": "GPT#219",
+   "original": "重置卡！今天可以多写一点～",
+   "tts_text": "重置卡！今天可以多写一点～[giggles]",
+   "instruction": "用中文拿到重置卡小开心，稍软轻笑，仍短促。",
+   "laugh": true,
+   "scenes": [
+    "gpt-onesie/reset"
+   ]
+  },
+  {
+   "uid": "GPT#251",
+   "original": "重置到了！零食袋……满了～",
+   "tts_text": "重置到了！零食袋……满了～[giggles]",
+   "instruction": "用中文零食袋满小满足，玩偶装软轻笑，短促。",
+   "laugh": true,
+   "scenes": [
+    "gpt-onesie/resetDone"
+   ]
+  },
+  {
+   "uid": "GPT#253",
+   "original": "{ago}刚重置过！零食袋……满满的～",
+   "tts_text": "刚重置过！零食袋……满满的～[giggles]",
+   "instruction": "用中文零食满满软炫耀，玩偶装稍软，不夸张。",
+   "laugh": true,
+   "scenes": [
+    "gpt-onesie/resetRecent"
+   ]
+  },
+  {
+   "uid": "GPT#254",
+   "original": "重置过啦！{ago}……额度吃不完了～",
+   "tts_text": "重置过啦！就刚才……额度吃不完了～[giggles]",
+   "instruction": "用中文额度多到吃不完软开心，玩偶装语气，短促。",
+   "laugh": true,
+   "scenes": [
+    "gpt-onesie/resetRecent"
+   ]
+  },
+  {
+   "uid": "GPT#257",
+   "original": "{chance}%……好像很高？零食袋要满了～",
+   "tts_text": "概率嘛…… 好像很高？零食袋要满了～[giggles]",
+   "instruction": "用中文期待零食袋满软开心，玩偶装语气，幅度小。",
+   "laugh": true,
+   "scenes": [
+    "gpt-onesie/resetHigh"
+   ]
+  }
+ ]
+}

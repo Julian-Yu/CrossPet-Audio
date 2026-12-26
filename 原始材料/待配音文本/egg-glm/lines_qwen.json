@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "folder": "egg-glm",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-deepseek-c1a360d6e9924706afb49b754a8efa96",
+  "source": "lines_breeze.json",
+  "theme_role": "GLM"
+ },
+ "entries": [
+  {
+   "id": "egg-glm/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "嘿嘿，GLM 不在吧？",
+   "tts_text": "[whispers]嘿嘿，[giggles] GLM 不在吧？",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语压低窃喜语速慢，试探GLM不在吧，尾音轻，一声窃喜地轻笑。"
+  },
+  {
+   "id": "egg-glm/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "偷偷溜进来～",
+   "tts_text": "[whispers]偷偷溜进来～",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语压低压快，偷偷溜进来心虚兴奋，尾音轻。"
+  },
+  {
+   "id": "egg-glm/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "（吧唧）把这里的价签全改成打折～",
+   "tts_text": "把这里的价签全改成打折～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文狡黠语速快，得意把价签全改打折，打折重读咂嘴，一声狡黠地轻笑。"
+  },
+  {
+   "id": "egg-glm/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "全场一折！（擅自）",
+   "tts_text": "全场一折！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文夸张得意语速快，擅自宣布全场一折，重音一折心虚，一声得意地轻笑。"
+  },
+  {
+   "id": "egg-glm/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "（扒饭）吃饱了才有力气捣乱",
+   "tts_text": "吃饱了才有力气捣乱",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文含饭狡黠语速适中，扒饭说要有力气捣乱，咽口水带笑。"
+  },
+  {
+   "id": "egg-glm/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "GLM 回来会不会生气呀…",
+   "tts_text": "GLM 回来会不会生气呀…",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先停顿后试探语速慢，心虚怕GLM生气，尾音弱。"
+  },
+  {
+   "id": "egg-glm/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "哇！尾巴！别拽尾巴！",
+   "tts_text": "哇！[gasp] 尾巴！别拽尾巴！",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促音调拔高语速快，被拽尾巴惊呼，重音别拽。"
+  },
+  {
+   "id": "egg-glm/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "我、我只是路过！",
+   "tts_text": "我、我只是路过！",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促带慌语速快，被抓结巴辩路过，重音路过心虚。"
+  },
+  {
+   "id": "egg-glm/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "略略略～打折券留给你啦！",
+   "tts_text": "略略略～[giggles] 打折券留给你啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文俏皮得意语速快，吐舌留打折券，尾音上扬，一声俏皮地轻笑。"
+  },
+  {
+   "id": "egg-glm/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "饭碗带走，溜了溜了～",
+   "tts_text": "饭碗带走，溜了溜了～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文轻快急切语速快，带饭碗开溜，尾音上扬，一声窃喜地轻笑。"
+  },
+  {
+   "id": "egg-glm/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "没人发现～价签都改好啦",
+   "tts_text": "没人发现～[whispers] 价签都改好啦[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先耳语后得意，庆幸没人见价签改好，转折狡黠，一声窃喜地轻笑。"
+  },
+  {
+   "id": "egg-glm/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "嘿嘿，深藏功与名～",
+   "tts_text": "嘿嘿，[giggles] 深藏功与名～",
+   "lang": "zh",
+   "file": "../../音频/egg-glm/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文得意窃喜，自夸深藏功与名尾音上扬拖长，一声得意地轻笑。"
+  }
+ ]
+}

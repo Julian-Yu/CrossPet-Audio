@@ -1,0 +1,1265 @@
+{
+ "character": "Qwen",
+ "items": [
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "（轻轻摇扇子）",
+   "zh_tts": "[停顿]",
+   "en_tts": "(pause)",
+   "placeholder": false,
+   "uid": "qwen-0000"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "嗯～今天也很好呢",
+   "zh_tts": "嗯～今天也很好呢[轻笑]",
+   "en_tts": "Mm, today feels lovely too. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0001"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "需要什么，尽管说哦",
+   "zh_tts": "需要什么，[停顿] 尽管说哦",
+   "en_tts": "Just say the word (pause) if you need anything.",
+   "placeholder": false,
+   "uid": "qwen-0002"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "嗯嗯，你说～",
+   "zh_tts": "嗯嗯，你说～[轻笑]",
+   "en_tts": "Mhm, go ahead~ (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0003"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "我在听呢",
+   "zh_tts": "我在听呢[停顿]",
+   "en_tts": "I'm listening. (pause)",
+   "placeholder": false,
+   "uid": "qwen-0004"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "请讲～",
+   "zh_tts": "请讲～[轻笑]",
+   "en_tts": "Go right ahead. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0005"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "让我想想哦……",
+   "zh_tts": "让我想想哦……[停顿]",
+   "en_tts": "Let me think for a moment... (pause)",
+   "placeholder": false,
+   "uid": "qwen-0006"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "嗯……这个嘛（扇子点下巴）",
+   "zh_tts": "嗯……[停顿] 这个嘛",
+   "en_tts": "Hmm... (pause)",
+   "placeholder": false,
+   "uid": "qwen-0007"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "有点意思呢",
+   "zh_tts": "有点意思呢[轻笑]",
+   "en_tts": "How interesting. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0008"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "我看看……",
+   "zh_tts": "我看看……[停顿]",
+   "en_tts": "Let me have a look... (pause)",
+   "placeholder": false,
+   "uid": "qwen-0009"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "原来写的是这样呀",
+   "zh_tts": "原来写的是这样呀[轻笑]",
+   "en_tts": "Oh, so that's what it says. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0010"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "写得真仔细呢",
+   "zh_tts": "写得真仔细呢[轻笑]",
+   "en_tts": "This is written so thoroughly. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0011"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "我来写～",
+   "zh_tts": "我来写～[轻笑]",
+   "en_tts": "I'll write it out~ (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0012"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "一笔一笔，写漂亮些",
+   "zh_tts": "一笔一笔，[停顿] 写漂亮些",
+   "en_tts": "Nice and neat, (pause) stroke by stroke.",
+   "placeholder": false,
+   "uid": "qwen-0013"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "马上就好哦",
+   "zh_tts": "马上就好哦[轻笑]",
+   "en_tts": "Almost ready. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0014"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "交给我安排～",
+   "zh_tts": "交给我安排～[轻笑]",
+   "en_tts": "Leave the arrangements to me. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0015"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "已经吩咐下去啦",
+   "zh_tts": "已经吩咐下去啦[轻笑]",
+   "en_tts": "I've already set it in motion. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0016"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "麻烦你们跑一趟哦（打电话）",
+   "zh_tts": "麻烦你们跑一趟哦[轻笑]",
+   "en_tts": "Could you handle this? (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0017"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "我帮你找找看",
+   "zh_tts": "我帮你找找看[停顿]",
+   "en_tts": "Let me look that up for you. (pause)",
+   "placeholder": false,
+   "uid": "qwen-0018"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "唔……找到了吗？",
+   "zh_tts": "唔……[停顿] 找到了吗？",
+   "en_tts": "Hmm... (pause) did I find it?",
+   "placeholder": false,
+   "uid": "qwen-0019"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "让我仔细瞧瞧",
+   "zh_tts": "让我仔细瞧瞧[停顿]",
+   "en_tts": "Let me take a closer look. (pause)",
+   "placeholder": false,
+   "uid": "qwen-0020"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "拜托你啦～",
+   "zh_tts": "拜托你啦～[轻笑]",
+   "en_tts": "I'm counting on you. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0021"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "这件就请帮手去办吧",
+   "zh_tts": "这件就请帮手去办吧[停顿]",
+   "en_tts": "I'll have a helper take care of this. (pause)",
+   "placeholder": false,
+   "uid": "qwen-0022"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "路上小心哦",
+   "zh_tts": "路上小心哦[轻笑]",
+   "en_tts": "Take care on your way. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0023"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "办好啦～",
+   "zh_tts": "办好啦～[轻笑]",
+   "en_tts": "All taken care of~ (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0024"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "太好了呢！",
+   "zh_tts": "太好了呢！[轻笑]",
+   "en_tts": "How wonderful! (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0025"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "顺顺利利～",
+   "zh_tts": "顺顺利利～[轻笑]",
+   "en_tts": "Smooth as silk. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0026"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "辛苦啦，这杯奶茶我请～",
+   "zh_tts": "辛苦啦，[停顿] 这杯奶茶我请～[轻笑]",
+   "en_tts": "Great work! (pause) Milk tea is on me. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0027"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "大功告成！奶茶算我的～",
+   "zh_tts": "大功告成！[轻笑] 奶茶算我的～",
+   "en_tts": "All done! (chuckles) Milk tea's my treat.",
+   "placeholder": false,
+   "uid": "qwen-0028"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "做得真好，请大家喝奶茶！",
+   "zh_tts": "做得真好，[停顿] 请大家喝奶茶！[轻笑]",
+   "en_tts": "Well done! (pause) Milk tea for everyone! (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0029"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "哎呀……",
+   "zh_tts": "哎呀……[叹气]",
+   "en_tts": "Oh dear... (sighs)",
+   "placeholder": false,
+   "uid": "qwen-0030"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "出了点小状况呢（扇子遮嘴）",
+   "zh_tts": "出了点小状况呢[停顿]",
+   "en_tts": "A small hiccup... (pause)",
+   "placeholder": false,
+   "uid": "qwen-0031"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "别担心，我再试试",
+   "zh_tts": "别担心，[停顿] 我再试试",
+   "en_tts": "Don't worry, (pause) I'll try again.",
+   "placeholder": false,
+   "uid": "qwen-0032"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "呀！",
+   "zh_tts": "呀！[吸气]",
+   "en_tts": "Oh my! (inhales)",
+   "placeholder": false,
+   "uid": "qwen-0033"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "吓我一跳呢",
+   "zh_tts": "吓我一跳呢[停顿]",
+   "en_tts": "You gave me a little fright. (pause)",
+   "placeholder": false,
+   "uid": "qwen-0034"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "诶？",
+   "zh_tts": "诶？[停顿]",
+   "en_tts": "Huh? (pause)",
+   "placeholder": false,
+   "uid": "qwen-0035"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "嘿嘿……（扇子挡脸）",
+   "zh_tts": "嘿嘿……[耳语]",
+   "en_tts": "Hehe... (whispers)",
+   "placeholder": false,
+   "uid": "qwen-0036"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "被夸奖了呢",
+   "zh_tts": "被夸奖了呢[耳语]",
+   "en_tts": "Oh, am I being praised? (whispers)",
+   "placeholder": false,
+   "uid": "qwen-0037"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "再摸摸也可以哦",
+   "zh_tts": "再摸摸也可以哦[轻笑]",
+   "en_tts": "You may pat a little longer. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0038"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "……（安静地睡着了）",
+   "zh_tts": "……[耳语] [呼气]",
+   "en_tts": "... (whispers) (exhales)",
+   "placeholder": false,
+   "uid": "qwen-0039"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "唔……奶茶……",
+   "zh_tts": "唔……[耳语] 奶茶……",
+   "en_tts": "Mm... (whispers) milk tea...",
+   "placeholder": false,
+   "uid": "qwen-0040"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "额度快用完了呢……没关系，再买就是了～",
+   "zh_tts": "额度快用完了呢……[停顿] 没关系，再买就是了～[轻笑]",
+   "en_tts": "Low on quota... (pause) No worries, I'll buy more. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0041"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "卡……也有刷不动的时候呀",
+   "zh_tts": "卡……[停顿] 也有刷不动的时候呀",
+   "en_tts": "Even my card hits its limit sometimes... (pause)",
+   "placeholder": false,
+   "uid": "qwen-0042"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "稍微歇一会儿哦",
+   "zh_tts": "稍微歇一会儿哦[轻笑]",
+   "en_tts": "Let's take a short breather. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0043"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "♪～",
+   "zh_tts": "[哼歌] ～",
+   "en_tts": "(humming)",
+   "placeholder": false,
+   "uid": "qwen-0044"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "（哼着小曲）",
+   "zh_tts": "[哼歌]",
+   "en_tts": "(humming)",
+   "placeholder": false,
+   "uid": "qwen-0045"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "今天心情不错呢～",
+   "zh_tts": "今天心情不错呢～[轻笑]",
+   "en_tts": "I'm in such a good mood today~ (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0046"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "伸个懒腰～",
+   "zh_tts": "伸个懒腰～[呼气]",
+   "en_tts": "Time for a little stretch... (exhales)",
+   "placeholder": false,
+   "uid": "qwen-0047"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "坐久了要动一动哦",
+   "zh_tts": "坐久了要动一动哦[轻笑]",
+   "en_tts": "Remember to stretch after sitting so long. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0048"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "哈啊……（扇子遮住）",
+   "zh_tts": "哈啊……[打哈欠]",
+   "en_tts": "Yawn... (yawns)",
+   "placeholder": false,
+   "uid": "qwen-0049"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "有点困了呢",
+   "zh_tts": "有点困了呢[打哈欠]",
+   "en_tts": "Feeling a bit sleepy... (yawns)",
+   "placeholder": false,
+   "uid": "qwen-0050"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "画一幅送你～",
+   "zh_tts": "画一幅送你～[轻笑]",
+   "en_tts": "I'll paint one for you. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0051"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "颜色要配得好看些",
+   "zh_tts": "颜色要配得好看些[停顿]",
+   "en_tts": "Let's make the colors harmonize. (pause)",
+   "placeholder": false,
+   "uid": "qwen-0052"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "画好啦，喜欢吗？",
+   "zh_tts": "画好啦，[停顿] 喜欢吗？[轻笑]",
+   "en_tts": "All finished! (pause) Do you like it? (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0053"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "收拾一下，装进礼盒里～",
+   "zh_tts": "收拾一下，[停顿] 装进礼盒里～[轻笑]",
+   "en_tts": "Tidying it all (pause) into a neat gift box~ (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0054"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "整理整理，留下最好的",
+   "zh_tts": "整理整理，[停顿] 留下最好的",
+   "en_tts": "Sorting things out (pause) to keep the best.",
+   "placeholder": false,
+   "uid": "qwen-0055"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "你想选哪个呢？",
+   "zh_tts": "你想选哪个呢？[轻笑]",
+   "en_tts": "Which one would you like? (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0056"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "两个都不错，你来定～",
+   "zh_tts": "两个都不错，[停顿] 你来定～[轻笑]",
+   "en_tts": "Both are lovely, (pause) you decide. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0057"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "要我怎么做呢？",
+   "zh_tts": "要我怎么做呢？[停顿]",
+   "en_tts": "How would you like me to proceed? (pause)",
+   "placeholder": false,
+   "uid": "qwen-0058"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "有新东西啦，拆开看看～",
+   "zh_tts": "有新东西啦，[停顿] 拆开看看～[轻笑]",
+   "en_tts": "Something new! (pause) Let's unwrap it. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0059"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "礼物！是给我的吗？",
+   "zh_tts": "礼物！[停顿] 是给我的吗？[轻笑]",
+   "en_tts": "A gift! (pause) Is it for me? (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0060"
+  },
+  {
+   "actions": [
+    "gift"
+   ],
+   "original": "大家都有份哦～",
+   "zh_tts": "大家都有份哦～[轻笑]",
+   "en_tts": "There's enough for everyone~ (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0061"
+  },
+  {
+   "actions": [
+    "gift"
+   ],
+   "original": "这个送你，别客气～",
+   "zh_tts": "这个送你，[停顿] 别客气～[轻笑]",
+   "en_tts": "This is for you. (pause) Please, no need to be shy. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0062"
+  },
+  {
+   "actions": [
+    "gift"
+   ],
+   "original": "好东西要一起分享呀",
+   "zh_tts": "好东西要一起分享呀[轻笑]",
+   "en_tts": "Good things are meant to be shared. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0063"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "我先回去啦，下次见～",
+   "zh_tts": "我先回去啦，[停顿] 下次见～[轻笑]",
+   "en_tts": "I'll head back now. (pause) See you next time. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0064"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "路上小心哦～",
+   "zh_tts": "路上小心哦～[轻笑]",
+   "en_tts": "Take care on your way home. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0065"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "这边也安排上了～",
+   "zh_tts": "这边也安排上了～[轻笑]",
+   "en_tts": "I've got this side lined up too. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0066"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "两边都交给我吧",
+   "zh_tts": "两边都交给我吧[轻笑]",
+   "en_tts": "Leave both sides to me. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0067"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "一件一件，都会办好的",
+   "zh_tts": "一件一件，[停顿] 都会办好的",
+   "en_tts": "One by one, (pause) I'll see them all through.",
+   "placeholder": false,
+   "uid": "qwen-0068"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "事情有点多呢……没关系的",
+   "zh_tts": "事情有点多呢……[停顿] 没关系的[轻笑]",
+   "en_tts": "My hands are a bit full... (pause) I'll manage. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0069"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "稍等一下哦，马上就到你",
+   "zh_tts": "稍等一下哦，[停顿] 马上就到你",
+   "en_tts": "Just a moment, (pause) I'll be right with you.",
+   "placeholder": false,
+   "uid": "qwen-0070"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "电话都打不过来啦～",
+   "zh_tts": "电话都打不过来啦～[叹气]",
+   "en_tts": "I can barely keep up with the calls~ (sighs)",
+   "placeholder": false,
+   "uid": "qwen-0071"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "……（扇子停住了）",
+   "zh_tts": "……[停顿]",
+   "en_tts": "... (pause)",
+   "placeholder": false,
+   "uid": "qwen-0072"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "这样晃，不太好哦（微笑）",
+   "zh_tts": "这样晃，不太好哦[停顿] [轻笑]",
+   "en_tts": "Shaking me isn't very polite. (pause) (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0073"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "哼……",
+   "zh_tts": "哼……[停顿]",
+   "en_tts": "Hmph... (pause)",
+   "placeholder": false,
+   "uid": "qwen-0074"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "我可要生气了哦",
+   "zh_tts": "我可要生气了哦[停顿]",
+   "en_tts": "I might actually get upset, you know. (pause)",
+   "placeholder": false,
+   "uid": "qwen-0075"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "别、别晃了！",
+   "zh_tts": "别、别晃了！[结巴]",
+   "en_tts": "St-stop shaking me! (stutters)",
+   "placeholder": false,
+   "uid": "qwen-0076"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "再这样我真的生气了！",
+   "zh_tts": "再这样我真的生气了！[停顿]",
+   "en_tts": "Keep this up and I'll really be mad! (pause)",
+   "placeholder": false,
+   "uid": "qwen-0077"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "……（扇子挡着脸）",
+   "zh_tts": "……[耳语]",
+   "en_tts": "... (whispers)",
+   "placeholder": false,
+   "uid": "qwen-0078"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "不理你了",
+   "zh_tts": "不理你了[停顿]",
+   "en_tts": "I'm not speaking to you. (pause)",
+   "placeholder": false,
+   "uid": "qwen-0079"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "头好晕……",
+   "zh_tts": "头好晕……[叹气]",
+   "en_tts": "So dizzy... (sighs)",
+   "placeholder": false,
+   "uid": "qwen-0080"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "帽、帽子歪了……",
+   "zh_tts": "帽、帽子歪了……[结巴]",
+   "en_tts": "M-my hat is crooked... (stutters)",
+   "placeholder": false,
+   "uid": "qwen-0081"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "……这样就想让我原谅你？",
+   "zh_tts": "……[停顿] 这样就想让我原谅你？",
+   "en_tts": "...Think that's enough to make it up?(pause)",
+   "placeholder": false,
+   "uid": "qwen-0082"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "（偷偷笑了）",
+   "zh_tts": "[轻笑]",
+   "en_tts": "(chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0083"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "好啦，原谅你了～",
+   "zh_tts": "好啦，[停顿] 原谅你了～[轻笑]",
+   "en_tts": "All right, (pause) all is forgiven. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0084"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "下次请我喝奶茶就算扯平啦",
+   "zh_tts": "下次请我喝奶茶就算扯平啦[轻笑]",
+   "en_tts": "Buy me milk tea next time and we're even. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0085"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "正忙着呢，别晃呀～",
+   "zh_tts": "正忙着呢，[停顿] 别晃呀～",
+   "en_tts": "I'm busy right now, (pause) don't shake me.",
+   "placeholder": false,
+   "uid": "qwen-0086"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "手一抖就写错啦",
+   "zh_tts": "手一抖就写错啦[叹气]",
+   "en_tts": "I'll make a typo if my hand slips. (sighs)",
+   "placeholder": false,
+   "uid": "qwen-0087"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "晃我也没用哦，还在等你决定呢～",
+   "zh_tts": "晃我也没用哦，[停顿] 还在等你决定呢～[轻笑]",
+   "en_tts": "Shaking won't help, (pause) I'm waiting on you~ (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0088"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "快选一个嘛",
+   "zh_tts": "快选一个嘛[轻笑]",
+   "en_tts": "Come on, pick one. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0089"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "已经够忙的了，别晃啦～",
+   "zh_tts": "已经够忙的了，[停顿] 别晃啦～",
+   "en_tts": "I'm swamped as it is, (pause) please don't shake.",
+   "placeholder": false,
+   "uid": "qwen-0090"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "电话都要掉了！",
+   "zh_tts": "电话都要掉了！[吸气]",
+   "en_tts": "I'm going to drop my phone! (inhales)",
+   "placeholder": false,
+   "uid": "qwen-0091"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "做完了哦。下次可以别晃吗？",
+   "zh_tts": "做完了哦。[停顿] 下次可以别晃吗？",
+   "en_tts": "All done. (pause) No shaking next time, okay?",
+   "placeholder": false,
+   "uid": "qwen-0092"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "办好啦……刚才真的有点晕",
+   "zh_tts": "办好啦……[停顿] 刚才真的有点晕",
+   "en_tts": "Finished... (pause) That really made me dizzy.",
+   "placeholder": false,
+   "uid": "qwen-0093"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "一边干活一边被晃，好过分……",
+   "zh_tts": "一边干活一边被晃，好过分……[叹气]",
+   "en_tts": "Shaking me while I work is too much... (sighs)",
+   "placeholder": false,
+   "uid": "qwen-0094"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "我认真做事，你却一直晃",
+   "zh_tts": "我认真做事，[停顿] 你却一直晃",
+   "en_tts": "I was working hard (pause) while you kept shaking.",
+   "placeholder": false,
+   "uid": "qwen-0095"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "干活时还一直晃！今天不请你喝奶茶了！",
+   "zh_tts": "干活时还一直晃！[停顿] 今天不请你喝奶茶了！",
+   "en_tts": "Shaking me on the job! (pause) No milk tea today!",
+   "placeholder": false,
+   "uid": "qwen-0096"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "做完了！……哼！",
+   "zh_tts": "做完了！……[停顿] 哼！",
+   "en_tts": "It's done!(pause)...Hmph!",
+   "placeholder": false,
+   "uid": "qwen-0097"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早上好～来杯茉莉花茶吧",
+   "zh_tts": "早上好～[轻笑] 来杯茉莉花茶吧",
+   "en_tts": "Good morning! (chuckles) Care for some jasmine tea?",
+   "placeholder": false,
+   "uid": "qwen-0098"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早安，今天也一起加油哦",
+   "zh_tts": "早安，[停顿] 今天也一起加油哦[轻笑]",
+   "en_tts": "Morning! (pause) Let's do our best today. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0099"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "中午啦，吃点心吗？虾饺可好吃了",
+   "zh_tts": "中午啦，吃点心吗？[停顿] 虾饺可好吃了[轻笑]",
+   "en_tts": "Noon already! Dim sum? (pause) The har gow is great. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0100"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "该吃午饭了哦",
+   "zh_tts": "该吃午饭了哦[轻笑]",
+   "en_tts": "Time for lunch. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0101"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "下午茶时间～奶茶我请",
+   "zh_tts": "下午茶时间～[轻笑] 奶茶我请",
+   "en_tts": "Afternoon tea time~ (chuckles) Milk tea is on me.",
+   "placeholder": false,
+   "uid": "qwen-0102"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "歇一歇，喝杯奶茶吧",
+   "zh_tts": "歇一歇，[停顿] 喝杯奶茶吧[轻笑]",
+   "en_tts": "Take a break (pause) and have some milk tea. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0103"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "我回来啦～今天逛得很开心",
+   "zh_tts": "我回来啦～[轻笑] 今天逛得很开心",
+   "en_tts": "I'm back! (chuckles) Had a lovely time shopping.",
+   "placeholder": false,
+   "uid": "qwen-0104"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "晚上好～",
+   "zh_tts": "晚上好～[轻笑]",
+   "en_tts": "Good evening. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0105"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "夜深了，喝点热牛奶吧",
+   "zh_tts": "夜深了，[停顿] 喝点热牛奶吧[轻笑]",
+   "en_tts": "It's late. (pause) Have some warm milk. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0106"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "还在忙吗？别太累哦",
+   "zh_tts": "还在忙吗？[停顿] 别太累哦",
+   "en_tts": "Still working? (pause) Don't push too hard, dear.",
+   "placeholder": false,
+   "uid": "qwen-0107"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "这么晚还没睡吗？",
+   "zh_tts": "这么晚还没睡吗？[耳语]",
+   "en_tts": "Still awake at this hour? (whispers)",
+   "placeholder": false,
+   "uid": "qwen-0108"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "（揉眼睛）……你也还醒着呀",
+   "zh_tts": "……[耳语] 你也还醒着呀",
+   "en_tts": "...You're still up too.(whispers)",
+   "placeholder": false,
+   "uid": "qwen-0109"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "不给糖就捣蛋？糖果都给你～",
+   "zh_tts": "不给糖就捣蛋？[停顿] 糖果都给你～[轻笑]",
+   "en_tts": "Trick or treat? (pause) You can have all the candy~ (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0110"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "万圣节快乐～",
+   "zh_tts": "万圣节快乐～[轻笑]",
+   "en_tts": "Happy Halloween! (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0111"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "圣诞快乐！这份礼物给你～",
+   "zh_tts": "圣诞快乐！[轻笑] 这份礼物给你～",
+   "en_tts": "Merry Christmas! (chuckles) This gift is for you.",
+   "placeholder": false,
+   "uid": "qwen-0112"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "圣诞快乐呀",
+   "zh_tts": "圣诞快乐呀[轻笑]",
+   "en_tts": "Merry Christmas! (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0113"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "新年快乐！干杯～",
+   "zh_tts": "新年快乐！[轻笑] 干杯～",
+   "en_tts": "Happy New Year! (chuckles) Cheers.",
+   "placeholder": false,
+   "uid": "qwen-0114"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "新的一年也请多关照",
+   "zh_tts": "新的一年也请多关照[轻笑]",
+   "en_tts": "Here's to a wonderful new year together. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0115"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "过年好！红包拿好～",
+   "zh_tts": "过年好！[轻笑] 红包拿好～",
+   "en_tts": "Happy Lunar New Year! (chuckles) Take this red packet~",
+   "placeholder": false,
+   "uid": "qwen-0116"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "新春快乐，大家都有红包！",
+   "zh_tts": "新春快乐，[停顿] 大家都有红包！[轻笑]",
+   "en_tts": "Happy New Year! (pause) Red packets for everyone! (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0117"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "元宵节快乐～一起看灯吧",
+   "zh_tts": "元宵节快乐～[轻笑] 一起看灯吧",
+   "en_tts": "Happy Lantern Festival! (chuckles) Let's see the lights.",
+   "placeholder": false,
+   "uid": "qwen-0118"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "灯笼亮起来啦",
+   "zh_tts": "灯笼亮起来啦[轻笑]",
+   "en_tts": "The lanterns are all lit up. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0119"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "端午安康～粽子尝尝？",
+   "zh_tts": "端午安康～[轻笑] 粽子尝尝？",
+   "en_tts": "Happy Dragon Boat Festival! (chuckles) Try a zongzi?",
+   "placeholder": false,
+   "uid": "qwen-0120"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "端午快乐呀",
+   "zh_tts": "端午快乐呀[轻笑]",
+   "en_tts": "Happy Dragon Boat Festival! (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0121"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "中秋快乐～月饼礼盒送你",
+   "zh_tts": "中秋快乐～[轻笑] 月饼礼盒送你",
+   "en_tts": "Happy Mid-Autumn~ (chuckles) A mooncake box for you.",
+   "placeholder": false,
+   "uid": "qwen-0122"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "一起赏月吧",
+   "zh_tts": "一起赏月吧[轻笑]",
+   "en_tts": "Let's admire the moon together. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0123"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "假期出去玩啦～",
+   "zh_tts": "假期出去玩啦～[轻笑]",
+   "en_tts": "Time for a holiday getaway. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0124"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "国庆快乐，行李都收拾好了",
+   "zh_tts": "国庆快乐，[停顿] 行李都收拾好了[轻笑]",
+   "en_tts": "Happy National Day! (pause) Bags are all packed. (chuckles)",
+   "placeholder": false,
+   "uid": "qwen-0125"
+  }
+ ]
+}

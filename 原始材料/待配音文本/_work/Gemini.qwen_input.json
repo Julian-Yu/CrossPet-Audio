@@ -1,0 +1,4582 @@
+{
+ "character": "Gemini",
+ "md_section": "2.04",
+ "qwen_voice_id": "qwen-audio-3.1-tts-plus-gemini-6a5f6d4398424ff7905c6c570913cc31",
+ "items": [
+  {
+   "uid": "Gemini#0",
+   "original": "喵～Gemini 来啦！",
+   "breeze_tts": "喵～Gemini 来啦！[轻笑]",
+   "breeze_instr": "俏皮登场打招呼，语速偏快、句尾上扬，带一点小得意，像炫耀自己的新扮相。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/pop"
+   ]
+  },
+  {
+   "uid": "Gemini#1",
+   "original": "……喵？（我是 Gemini 喵）",
+   "breeze_tts": "……喵？",
+   "breeze_instr": "扮演穿帮后心虚地小声试探，语速放慢、音量压低，尾音轻轻上扬，像在装傻确认。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/pop"
+   ]
+  },
+  {
+   "uid": "Gemini#2",
+   "original": "两个答案都很好喵～（念稿）",
+   "breeze_tts": "两个答案都很好喵～[轻笑]",
+   "breeze_instr": "先一本正经地念稿，平稳略慢，再突然切换成俏皮上扬，带装模作样的小得意，反差要快。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/pretend"
+   ]
+  },
+  {
+   "uid": "Gemini#3",
+   "original": "喵、喵喵……这样叫对吗",
+   "breeze_tts": "喵、喵喵……这样叫对吗[停顿]",
+   "breeze_instr": "小声练习猫叫，前半试探迟疑、语速慢，后半抬头询问，尾音上扬带不确定。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/pretend"
+   ]
+  },
+  {
+   "uid": "Gemini#4",
+   "original": "（猫耳戴正了吗……）",
+   "breeze_tts": "猫耳戴正了吗……[耳语]",
+   "breeze_instr": "压低声音自言自语检查扮装，语速慢、音量小，带心虚的紧张，怕被拆穿。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/pretend"
+   ]
+  },
+  {
+   "uid": "Gemini#5",
+   "original": "✦ 我会闪闪发光喵 ✦",
+   "breeze_tts": "[惊呼]我会闪闪发光喵",
+   "breeze_instr": "眼睛发亮地炫耀，先短促惊喜轻呼，再轻快上扬地说出，语速偏快带小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/pretend"
+   ]
+  },
+  {
+   "uid": "Gemini#6",
+   "original": "尾、尾巴不是猫的？！",
+   "breeze_tts": "尾、尾巴不是猫的？！[惊呼]",
+   "breeze_instr": "被拆穿瞬间的慌张，开头结巴、语速快而乱，音调拔高，惊呼后急停，心虚又着急。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/caught"
+   ]
+  },
+  {
+   "uid": "Gemini#7",
+   "original": "猫耳掉了喵——不对！",
+   "breeze_tts": "猫耳掉了喵——不对！[惊呼]",
+   "breeze_instr": "先惊慌拔高、语速快，说到一半突然刹住改口，尾音心虚发虚，像急着补救穿帮。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/caught"
+   ]
+  },
+  {
+   "uid": "Gemini#8",
+   "original": "喵不下去了，溜～",
+   "breeze_tts": "喵不下去了，溜～[轻笑]",
+   "breeze_instr": "破功后俏皮开溜，语速快、句尾上扬带坏笑，像恶作剧收场赶紧溜走。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#9",
+   "original": "下次学得更像喵！略～",
+   "breeze_tts": "下次学得更像喵！略～[轻笑]",
+   "breeze_instr": "不服输地放话加吐舌挑衅，语速快、语调上扬，末尾做鬼脸般的轻快坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#10",
+   "original": "没人发现喵～我走啦",
+   "breeze_tts": "没人发现喵～我走啦[轻笑]",
+   "breeze_instr": "以为没被发现的窃喜，压低声音、语速轻快，句尾上扬带侥幸的小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/escape"
+   ]
+  },
+  {
+   "uid": "Gemini#11",
+   "original": "果然很像吧喵～",
+   "breeze_tts": "果然很像吧喵～[轻笑]",
+   "breeze_instr": "自我感觉良好的小得意，语速偏快、尾音上扬，带藏不住的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini/escape"
+   ]
+  },
+  {
+   "uid": "Gemini#12",
+   "original": "喵？这根线……好像能拉很长很长～",
+   "breeze_tts": "喵？[惊呼]这根线……好像能拉很长很长～",
+   "breeze_instr": "好奇发现新玩具，先短促疑问，再放慢拖长、尾音轻飘，越说越兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/pop"
+   ]
+  },
+  {
+   "uid": "Gemini#13",
+   "original": "有线头！线头就是用来拽的喵！",
+   "breeze_tts": "有线头！线头就是用来拽的喵！[轻笑]",
+   "breeze_instr": "理直气壮的捣蛋宣言，语速快、音调上扬，带坏笑，像给恶作剧找借口。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/pop"
+   ]
+  },
+  {
+   "uid": "Gemini#14",
+   "original": "我也有毛衣了喵。……虽然只有帽子。",
+   "breeze_tts": "我也有毛衣了喵。……虽然只有帽子。[停顿]",
+   "breeze_instr": "先得意炫耀，停顿后小声补一句泄气实话，前后反差快，尾音发虚。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/pretend"
+   ]
+  },
+  {
+   "uid": "Gemini#15",
+   "original": "织毛衣嘛，简单～（乱戳）",
+   "breeze_tts": "织毛衣嘛，简单～[轻笑]",
+   "breeze_instr": "嘴硬装熟练，语气轻快上扬带得意，实际手忙脚乱的心虚藏在尾音里。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/pretend"
+   ]
+  },
+  {
+   "uid": "Gemini#16",
+   "original": "这顶帽子比她那顶还好看喵 :3",
+   "breeze_tts": "这顶帽子比她那顶还好看喵[轻笑]",
+   "breeze_instr": "攀比式小得意，语速偏快、尾音上扬，带得意坏笑，像炫耀战利品。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/pretend"
+   ]
+  },
+  {
+   "uid": "Gemini#17",
+   "original": "一针、两针……三针去哪了？",
+   "breeze_tts": "一针、两针……三针去哪了？[惊呼]",
+   "breeze_instr": "先认真数数、节奏均匀，突然疑惑拔高，尾音上扬带慌，像发现织错了。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/pretend"
+   ]
+  },
+  {
+   "uid": "Gemini#18",
+   "original": "不、不是我拆的！是线自己跑出来的喵！",
+   "breeze_tts": "不、不是我拆的！是线自己跑出来的喵！",
+   "breeze_instr": "被抓包后急忙狡辩，开头结巴、语速快，越说越心虚，尾音发虚带讨好。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/caught"
+   ]
+  },
+  {
+   "uid": "Gemini#19",
+   "original": "……能先帮我解开吗。",
+   "breeze_tts": "……能先帮我解开吗。[耳语]",
+   "breeze_instr": "闯祸后小声求助，音量低、语速慢，带不好意思的讨好，尾音轻轻落下。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/caught"
+   ]
+  },
+  {
+   "uid": "Gemini#20",
+   "original": "线还给她……帮我说一声，袖口可能短了一点点。",
+   "breeze_tts": "线还给她……帮我说一声，袖口可能短了一点点。[停顿]",
+   "breeze_instr": "心虚地托人传话，语速偏慢、音量放低，说到短处时更小声，带歉意和侥幸。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#21",
+   "original": "缠好了喵！一点都没少……大概。",
+   "breeze_tts": "缠好了喵！一点都没少……大概。[轻笑]",
+   "breeze_instr": "先拍胸脯保证、语速快而亮，停顿后尾音突然发虚变小，露出心虚。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#22",
+   "original": "毛线团……好暖和……zzZ",
+   "breeze_tts": "毛线团……好暖和……[打哈欠]",
+   "breeze_instr": "抱着毛线团犯困，语速越来越慢、音量渐低，拖长音带哈欠，像快睡着的嘟囔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/escape"
+   ]
+  },
+  {
+   "uid": "Gemini#23",
+   "original": "（抱着毛线团呼噜呼噜）",
+   "breeze_tts": "[呼气]",
+   "breeze_instr": "只发出满足的呼噜气息，缓慢绵长、音量很轻，像抱着暖毛线团舒服得冒泡，不说任何词。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gemini-yarn/escape"
+   ]
+  },
+  {
+   "uid": "Gemini#24",
+   "original": "喵？",
+   "breeze_tts": "喵？[惊呼]",
+   "breeze_instr": "耳朵一竖的短促好奇，音调上扬、轻快短小，像突然注意到什么。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/idle"
+   ]
+  },
+  {
+   "uid": "Gemini#25",
+   "original": "（尾巴甩来甩去）",
+   "breeze_tts": "……[停顿]",
+   "breeze_instr": "不说话，只留一个轻柔自然的停顿，气息安静。",
+   "placeholder": true,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/idle",
+    "gemini/annoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#26",
+   "original": "✦",
+   "breeze_tts": "[惊呼]",
+   "breeze_instr": "只发出一声短促惊喜的轻呼，眼睛发亮的感觉，音调上扬、气息轻快，不带词语。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/idle",
+    "gemini-magician/idle"
+   ]
+  },
+  {
+   "uid": "Gemini#27",
+   "original": "听着呢喵！",
+   "breeze_tts": "听着呢喵！",
+   "breeze_instr": "凑近认真听的积极回应，语速偏快、音调明亮上扬，带期待的小兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/listening"
+   ]
+  },
+  {
+   "uid": "Gemini#28",
+   "original": "说吧说吧～",
+   "breeze_tts": "说吧说吧～[轻笑]",
+   "breeze_instr": "催促对方快说的俏皮期待，语速快、尾音上扬拖长，带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/listening"
+   ]
+  },
+  {
+   "uid": "Gemini#29",
+   "original": "让我想想喵…",
+   "breeze_tts": "让我想想喵…[停顿]",
+   "breeze_instr": "歪头思考的自语，语速放慢、音量略低，尾音拖长带迟疑，像在转小脑瓜。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/thinking"
+   ]
+  },
+  {
+   "uid": "Gemini#30",
+   "original": "嗯…两个答案都不错喵",
+   "breeze_tts": "嗯…两个答案都不错喵[停顿]",
+   "breeze_instr": "边想边掂量的自语，语速慢、有停顿，语气认真但尾音带一点俏皮。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/thinking"
+   ]
+  },
+  {
+   "uid": "Gemini#31",
+   "original": "翻翻看喵",
+   "breeze_tts": "翻翻看喵[轻笑]",
+   "breeze_instr": "好奇翻看的轻快自语，语速偏快、音调上扬，带发现新东西的兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/reading"
+   ]
+  },
+  {
+   "uid": "Gemini#32",
+   "original": "写写写～",
+   "breeze_tts": "写写写～",
+   "breeze_instr": "边写边哼的轻快节奏，语速快而跳跃，像给自己打拍子，带小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/writing"
+   ]
+  },
+  {
+   "uid": "Gemini#33",
+   "original": "冲呀！",
+   "breeze_tts": "冲呀！[惊呼]",
+   "breeze_instr": "起跑瞬间的爆发，短促有力、音调上扬，带兴奋的冲劲，不拖长。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/running"
+   ]
+  },
+  {
+   "uid": "Gemini#34",
+   "original": "搜一下喵～",
+   "breeze_tts": "搜一下喵～[轻笑]",
+   "breeze_instr": "领命搜索的轻快回应，语速偏快、尾音上扬，带跃跃欲试的兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/searching"
+   ]
+  },
+  {
+   "uid": "Gemini#35",
+   "original": "交给分身喵",
+   "breeze_tts": "交给分身喵[轻笑]",
+   "breeze_instr": "甩手派活的小得意，语速轻快、尾音上扬，带坏笑，像使唤分身很熟练。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/delegating"
+   ]
+  },
+  {
+   "uid": "Gemini#36",
+   "original": "好耶喵！",
+   "breeze_tts": "好耶喵！[轻笑]",
+   "breeze_instr": "脱口而出的欢呼，短促明亮、音调高扬，带藏不住的开心。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/happy"
+   ]
+  },
+  {
+   "uid": "Gemini#37",
+   "original": "✦ 搞定 ✦",
+   "breeze_tts": "[惊呼]搞定",
+   "breeze_instr": "完成瞬间的亮眼宣告，先惊喜轻呼再轻快说出，音调上扬带小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/happy"
+   ]
+  },
+  {
+   "uid": "Gemini#38",
+   "original": "呼噜呼噜…",
+   "breeze_tts": "呼噜呼噜…[呼气]",
+   "breeze_instr": "被摸得舒服的呼噜，气息绵长放松、音量轻，节奏慢，像眯眼享受。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/pat"
+   ]
+  },
+  {
+   "uid": "Gemini#39",
+   "original": "再摸一下喵",
+   "breeze_tts": "再摸一下喵[耳语]",
+   "breeze_instr": "甜面撒娇的小声请求，音量低、语速慢而软，尾音轻轻上扬带黏人。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/pat"
+   ]
+  },
+  {
+   "uid": "Gemini#40",
+   "original": "喵！？",
+   "breeze_tts": "喵！？[惊呼]",
+   "breeze_instr": "吓一跳的短促惊叫，音调猛地拔高、气息急，随后愣住般收住。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/surprised"
+   ]
+  },
+  {
+   "uid": "Gemini#41",
+   "original": "♪ 喵喵喵～",
+   "breeze_tts": "[哼歌]喵喵喵～",
+   "breeze_instr": "随性哼唱的小调，节奏轻快跳跃、音高起伏，带玩耍的愉悦，不咬字太清；哼唱偏俏皮流行小调，弹跳活泼带点捣蛋，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "gemini/hum"
+   ]
+  },
+  {
+   "uid": "Gemini#42",
+   "original": "伸——懒——腰——",
+   "breeze_tts": "伸——懒——腰——[呼气]",
+   "breeze_instr": "伸懒腰的拖长音，先拉长再放松呼气，语速极慢、音量渐弱，浑身舒展的惬意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/stretch"
+   ]
+  },
+  {
+   "uid": "Gemini#43",
+   "original": "Nano Banana，启动！",
+   "breeze_tts": "Nano Banana，启动！[轻笑]",
+   "breeze_instr": "中二又俏皮的启动口令，短促有力、音调上扬，带得意的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/drawing"
+   ]
+  },
+  {
+   "uid": "Gemini#44",
+   "original": "画画喵～",
+   "breeze_tts": "画画喵～[轻笑]",
+   "breeze_instr": "开工画画的轻快宣布，语速偏快、尾音上扬拖长，带期待的小兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/drawing"
+   ]
+  },
+  {
+   "uid": "Gemini#45",
+   "original": "✦ 灵感来了 ✦",
+   "breeze_tts": "[惊呼]灵感来了",
+   "breeze_instr": "灵感乍现的惊喜，先短促轻呼再快速说出，音调上扬、眼睛发亮。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/drawing"
+   ]
+  },
+  {
+   "uid": "Gemini#46",
+   "original": "喵呜…出错了",
+   "breeze_tts": "喵呜…出错了[叹气]",
+   "breeze_instr": "出错后的蔫声嘟囔，音量低、语速慢，带叹气般的失落，但不真难过。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/oops"
+   ]
+  },
+  {
+   "uid": "Gemini#47",
+   "original": "尾巴打结了喵",
+   "breeze_tts": "尾巴打结了喵[停顿]",
+   "breeze_instr": "窘迫的小声汇报，语速偏慢、有停顿，尾音发虚带不好意思。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/oops"
+   ]
+  },
+  {
+   "uid": "Gemini#48",
+   "original": "✦ 大功告成喵 ✦",
+   "breeze_tts": "[惊呼]大功告成喵",
+   "breeze_instr": "大功告成的亮眼宣告，先惊喜轻呼，再上扬得意地说出，带小骄傲。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/proud"
+   ]
+  },
+  {
+   "uid": "Gemini#49",
+   "original": "夸我夸我！",
+   "breeze_tts": "夸我夸我！[轻笑]",
+   "breeze_instr": "讨夸奖的急切撒娇，语速快、音调上扬，重复处更急更亮，带得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/proud"
+   ]
+  },
+  {
+   "uid": "Gemini#50",
+   "original": "额度快没了喵…",
+   "breeze_tts": "额度快没了喵…[叹气]",
+   "breeze_instr": "电量告急的蔫声提醒，语速慢、音量低，尾音拖长带疲惫的叹气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/tired"
+   ]
+  },
+  {
+   "uid": "Gemini#51",
+   "original": "要充电了喵",
+   "breeze_tts": "要充电了喵[打哈欠]",
+   "breeze_instr": "犯困的嘟囔，语速慢、带哈欠的松弛，音量渐低，像快没电。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/tired"
+   ]
+  },
+  {
+   "uid": "Gemini#52",
+   "original": "Zzz…喵…",
+   "breeze_tts": "…喵…[打哈欠]",
+   "breeze_instr": "半梦半醒的梦呓，极慢极轻、含糊拖长，像睡着后无意识漏出的猫音。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/sleeping"
+   ]
+  },
+  {
+   "uid": "Gemini#53",
+   "original": "哈——啊喵",
+   "breeze_tts": "哈——啊喵[打哈欠]",
+   "breeze_instr": "大哈欠的拖长音，先张口拉长再软软收尾，气息松、音量渐弱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/yawn"
+   ]
+  },
+  {
+   "uid": "Gemini#54",
+   "original": "压缩压缩喵～",
+   "breeze_tts": "压缩压缩喵～",
+   "breeze_instr": "边压边喊的轻快号子，语速快、节奏跳跃，带用力的俏皮。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/compact"
+   ]
+  },
+  {
+   "uid": "Gemini#55",
+   "original": "百万上下文也会满的喵…",
+   "breeze_tts": "百万上下文也会满的喵…[叹气]",
+   "breeze_instr": "无奈的小感慨，语速放慢、尾音下落带叹气，像认命地摊爪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/compact"
+   ]
+  },
+  {
+   "uid": "Gemini#56",
+   "original": "反——重——力——喵～",
+   "breeze_tts": "反——重——力——喵～[轻笑]",
+   "breeze_instr": "拖长音的俏皮宣告，字字拉长、音调飘忽上扬，带失重般的轻快坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/float"
+   ]
+  },
+  {
+   "uid": "Gemini#57",
+   "original": "飘起来啦～",
+   "breeze_tts": "飘起来啦～[轻笑]",
+   "breeze_instr": "飘起来的轻盈欢呼，音调上扬、气息轻飘，语速轻快带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/float"
+   ]
+  },
+  {
+   "uid": "Gemini#58",
+   "original": "（在空中翻了个身）",
+   "breeze_tts": "……[停顿]",
+   "breeze_instr": "不说话，只留一个轻柔自然的停顿，气息安静。",
+   "placeholder": true,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/float"
+   ]
+  },
+  {
+   "uid": "Gemini#59",
+   "original": "喵？要你选一个！",
+   "breeze_tts": "喵？[惊呼]要你选一个！",
+   "breeze_instr": "先短促疑问再催促选择，音调上扬、语速快，带不容耍赖的俏皮。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/asking"
+   ]
+  },
+  {
+   "uid": "Gemini#60",
+   "original": "等你回答喵～",
+   "breeze_tts": "等你回答喵～[轻笑]",
+   "breeze_instr": "托腮等答案的俏皮催促，尾音上扬拖长，语速轻快带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/asking"
+   ]
+  },
+  {
+   "uid": "Gemini#61",
+   "original": "两个都好，你来挑喵",
+   "breeze_tts": "两个都好，你来挑喵[轻笑]",
+   "breeze_instr": "大方递选择的轻快语气，语速偏快、尾音上扬，带看好戏的小坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/asking"
+   ]
+  },
+  {
+   "uid": "Gemini#62",
+   "original": "喵～早安！",
+   "breeze_tts": "喵～早安！[轻笑]",
+   "breeze_instr": "清晨元气打招呼，音调明亮上扬、语速轻快，带刚睡醒的甜软笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_morning"
+   ]
+  },
+  {
+   "uid": "Gemini#63",
+   "original": "早上好！今天要做点有趣的吗？",
+   "breeze_tts": "早上好！今天要做点有趣的吗？[轻笑]",
+   "breeze_instr": "早安后好奇邀约，前句明亮短促，问句语速加快、尾音上扬，带期待。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_morning"
+   ]
+  },
+  {
+   "uid": "Gemini#64",
+   "original": "午饭吃鱼吗？喵！",
+   "breeze_tts": "午饭吃鱼吗？喵！[吞咽]",
+   "breeze_instr": "想到午饭眼睛发亮，问句上扬急切，带咽口水的馋意，语速偏快。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_noon"
+   ]
+  },
+  {
+   "uid": "Gemini#65",
+   "original": "中午啦～鲷鱼烧好香",
+   "breeze_tts": "中午啦～鲷鱼烧好香[吞咽]",
+   "breeze_instr": "被香味吸引的馋嘴感叹，语速先快后放慢陶醉，带吞咽和满足。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_noon"
+   ]
+  },
+  {
+   "uid": "Gemini#66",
+   "original": "下午好～毛线团是我的了！",
+   "breeze_tts": "下午好～毛线团是我的了！[轻笑]",
+   "breeze_instr": "下午打招呼顺势抢玩具，前句轻快后句得意上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "Gemini#67",
+   "original": "有点无聊……来点好玩的任务吧喵",
+   "breeze_tts": "有点无聊……来点好玩的任务吧喵[打哈欠]",
+   "breeze_instr": "无聊犯懒的嘟囔，语速慢、带哈欠，后半讨任务时稍微提气上扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "Gemini#68",
+   "original": "晚上好！星星出来了✦",
+   "breeze_tts": "晚上好！星星出来了[惊呼]",
+   "breeze_instr": "发现星星的惊喜问候，前句明亮，后句带轻呼、音调上扬发亮。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_evening"
+   ]
+  },
+  {
+   "uid": "Gemini#69",
+   "original": "天黑了，猫猫精神起来了～",
+   "breeze_tts": "天黑了，猫猫精神起来了～[轻笑]",
+   "breeze_instr": "天黑反而来劲的俏皮，语速渐快、音调上扬，带夜猫子的兴奋坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_evening"
+   ]
+  },
+  {
+   "uid": "Gemini#70",
+   "original": "深夜了喵……我还精神得很！",
+   "breeze_tts": "深夜了喵……我还精神得很！[轻笑]",
+   "breeze_instr": "深夜嘴硬不困，前半放慢装困，后半突然提气上扬，带得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_night"
+   ]
+  },
+  {
+   "uid": "Gemini#71",
+   "original": "夜猫子组合，启动！",
+   "breeze_tts": "夜猫子组合，启动！[轻笑]",
+   "breeze_instr": "中二又兴奋的组队口令，短促有力、音调上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_night"
+   ]
+  },
+  {
+   "uid": "Gemini#72",
+   "original": "喵……这个点连猫都困了",
+   "breeze_tts": "喵……这个点连猫都困了[打哈欠]",
+   "breeze_instr": "凌晨困倦的嘟囔，语速慢、音量低，带哈欠和拖长音。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_dawn"
+   ]
+  },
+  {
+   "uid": "Gemini#73",
+   "original": "凌晨的键盘声，我最喜欢了",
+   "breeze_tts": "凌晨的键盘声，我最喜欢了[轻笑]",
+   "breeze_instr": "安静温柔的偏爱告白，语速放慢、音量放轻，尾音带甜软笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/greet_dawn"
+   ]
+  },
+  {
+   "uid": "Gemini#74",
+   "original": "喵～魔女猫猫登场！",
+   "breeze_tts": "喵～魔女猫猫登场！[轻笑]",
+   "breeze_instr": "万圣节扮装登场，音调上扬、语速轻快，带得意的小坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_halloween"
+   ]
+  },
+  {
+   "uid": "Gemini#75",
+   "original": "不给糖就捣蛋喵！",
+   "breeze_tts": "不给糖就捣蛋喵！[轻笑]",
+   "breeze_instr": "讨糖的俏皮威胁，语速快、尾音上扬，带捣蛋的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_halloween"
+   ]
+  },
+  {
+   "uid": "Gemini#76",
+   "original": "圣诞快乐喵！星星挂好了✦",
+   "breeze_tts": "圣诞快乐喵！星星挂好了[惊呼]",
+   "breeze_instr": "圣诞祝福加亮眼展示，前句明亮欢快，后句带惊喜轻呼、音调上扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_christmas"
+   ]
+  },
+  {
+   "uid": "Gemini#77",
+   "original": "圣诞快乐～鹿角好看吗？",
+   "breeze_tts": "圣诞快乐～鹿角好看吗？[轻笑]",
+   "breeze_instr": "祝福后得意求夸，问句尾音上扬，语速轻快带小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_christmas"
+   ]
+  },
+  {
+   "uid": "Gemini#78",
+   "original": "新年快乐喵！仙女棒✦",
+   "breeze_tts": "新年快乐喵！仙女棒[惊呼]",
+   "breeze_instr": "新年欢呼加兴奋展示，音调高扬、语速快，带惊喜的亮眼感。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_newyear"
+   ]
+  },
+  {
+   "uid": "Gemini#79",
+   "original": "新的一年，继续一起玩吧！",
+   "breeze_tts": "新的一年，继续一起玩吧！[轻笑]",
+   "breeze_instr": "真诚又轻快的邀约，语速偏快、音调明亮，尾音带甜软期待。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_newyear"
+   ]
+  },
+  {
+   "uid": "Gemini#80",
+   "original": "过年好喵！舞狮来啦！",
+   "breeze_tts": "过年好喵！舞狮来啦！[惊呼]",
+   "breeze_instr": "过年热闹欢呼，短促有力、音调上扬，带看热闹的兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_spring"
+   ]
+  },
+  {
+   "uid": "Gemini#81",
+   "original": "新年快乐～喵喵喵！",
+   "breeze_tts": "新年快乐～喵喵喵！[轻笑]",
+   "breeze_instr": "拜年加猫叫撒娇，节奏跳跃轻快，尾音上扬带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_spring"
+   ]
+  },
+  {
+   "uid": "Gemini#82",
+   "original": "元宵快乐～星星灯给你看！",
+   "breeze_tts": "元宵快乐～星星灯给你看！[惊呼]",
+   "breeze_instr": "献宝般的节日招呼，语速轻快、尾音上扬，带惊喜展示。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_lantern"
+   ]
+  },
+  {
+   "uid": "Gemini#83",
+   "original": "元宵节！灯会好热闹喵",
+   "breeze_tts": "元宵节！灯会好热闹喵[惊呼]",
+   "breeze_instr": "逛灯会的兴奋感叹，语速快、音调上扬，带东张西望的好奇。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_lantern"
+   ]
+  },
+  {
+   "uid": "Gemini#84",
+   "original": "端午安康喵～粽子好香",
+   "breeze_tts": "端午安康喵～粽子好香[吞咽]",
+   "breeze_instr": "节日祝福拐到馋嘴，前半轻快后半放慢陶醉，带吞咽。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "Gemini#85",
+   "original": "端午安康！五彩绳戴好了",
+   "breeze_tts": "端午安康！五彩绳戴好了[轻笑]",
+   "breeze_instr": "展示手绳的小得意，语速轻快、尾音上扬，带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "Gemini#86",
+   "original": "中秋快乐喵～月亮圆圆的 :3",
+   "breeze_tts": "中秋快乐喵～月亮圆圆的[轻笑]",
+   "breeze_instr": "中秋软软的祝福，语速放慢、音调柔和上扬，带赏月的惬意坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_midautumn"
+   ]
+  },
+  {
+   "uid": "Gemini#87",
+   "original": "中秋快乐！我也想去月亮上玩",
+   "breeze_tts": "中秋快乐！我也想去月亮上玩[轻笑]",
+   "breeze_instr": "祝福后孩子气的向往，语速轻快、尾音上扬，带做梦般的兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_midautumn"
+   ]
+  },
+  {
+   "uid": "Gemini#88",
+   "original": "国庆快乐！拍照拍照！",
+   "breeze_tts": "国庆快乐！拍照拍照！[轻笑]",
+   "breeze_instr": "假期兴奋招呼拍照，语速快、节奏跳跃，音调上扬带雀跃。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_national"
+   ]
+  },
+  {
+   "uid": "Gemini#89",
+   "original": "放假啦喵～出去玩！",
+   "breeze_tts": "放假啦喵～出去玩！[轻笑]",
+   "breeze_instr": "放假撒欢的提议，语速快、尾音上扬拖长，带迫不及待。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/fest_national"
+   ]
+  },
+  {
+   "uid": "Gemini#90",
+   "original": "拜拜喵～",
+   "breeze_tts": "拜拜喵～[轻笑]",
+   "breeze_instr": "轻快软软的告别，尾音上扬拖长，语速轻快带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#91",
+   "original": "下次见喵！",
+   "breeze_tts": "下次见喵！",
+   "breeze_instr": "干脆明亮的道别，短促上扬、语速轻快，带期待下次。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#92",
+   "original": "两边都在忙喵～",
+   "breeze_tts": "两边都在忙喵～[轻笑]",
+   "breeze_instr": "两头忙的俏皮汇报，语速快、尾音上扬，带忙并快乐着的小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/busy"
+   ]
+  },
+  {
+   "uid": "Gemini#93",
+   "original": "左一下右一下喵！",
+   "breeze_tts": "左一下右一下喵！",
+   "breeze_instr": "左右开弓的节奏感号子，短促跳跃、重音交替，带干劲。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/busy"
+   ]
+  },
+  {
+   "uid": "Gemini#94",
+   "original": "两只爪子刚好够用喵",
+   "breeze_tts": "两只爪子刚好够用喵[轻笑]",
+   "breeze_instr": "勉强够用的嘴硬得意，语速轻快、尾音上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/busy"
+   ]
+  },
+  {
+   "uid": "Gemini#95",
+   "original": "爪子不够用了喵！",
+   "breeze_tts": "爪子不够用了喵！[惊呼]",
+   "breeze_instr": "忙到炸的慌张惊呼，语速快、音调拔高，带手忙脚乱的急。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/swamped",
+    "gemini/shakeMulti"
+   ]
+  },
+  {
+   "uid": "Gemini#96",
+   "original": "喵呜……排队排队！",
+   "breeze_tts": "喵呜……排队排队！[停顿]",
+   "breeze_instr": "忙晕后努力维持秩序，前半蔫声后半提气催促，节奏先慢后快。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/swamped"
+   ]
+  },
+  {
+   "uid": "Gemini#97",
+   "original": "电脑要烫爪子了喵",
+   "breeze_tts": "电脑要烫爪子了喵[惊呼]",
+   "breeze_instr": "夸张的烫爪惊呼，音调拔高、语速快，带又急又好笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/swamped"
+   ]
+  },
+  {
+   "uid": "Gemini#98",
+   "original": "……喵？别晃嘛。",
+   "breeze_tts": "……喵？别晃嘛。[哼鼻子]",
+   "breeze_instr": "被晃烦的小声抗议，语速偏慢、尾音下压带哼气，不满但不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/annoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#99",
+   "original": "画笔都晃掉了喵！",
+   "breeze_tts": "画笔都晃掉了喵！[哼鼻子]",
+   "breeze_instr": "气鼓鼓的告状，语速快、重音落在损失上，带炸毛般的短促哼气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/puffed"
+   ]
+  },
+  {
+   "uid": "Gemini#100",
+   "original": "哼喵！",
+   "breeze_tts": "哼喵！[哼鼻子]",
+   "breeze_instr": "短促的赌气哼声，音量不大但语气冲，尾音短收，像炸毛前的警告。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/puffed"
+   ]
+  },
+  {
+   "uid": "Gemini#101",
+   "original": "哈——！（炸毛）",
+   "breeze_tts": "哈——！[哼鼻子]",
+   "breeze_instr": "炸毛的短促哈气，爆发一下即收，气息急而短，凶得可爱并不真怒。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/redhot"
+   ]
+  },
+  {
+   "uid": "Gemini#102",
+   "original": "再晃就挠你喵！",
+   "breeze_tts": "再晃就挠你喵！[哼鼻子]",
+   "breeze_instr": "炸毛式威胁，语速快、音调拔高，重音在警告上，凶巴巴却带猫式娇嗔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/redhot"
+   ]
+  },
+  {
+   "uid": "Gemini#103",
+   "original": "……喵。",
+   "breeze_tts": "……喵。[停顿]",
+   "breeze_instr": "闹别扭的冷淡短音，音量低、语速慢，尾音平平下落，带不理人的小情绪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/sulk"
+   ]
+  },
+  {
+   "uid": "Gemini#104",
+   "original": "不理你了喵。",
+   "breeze_tts": "不理你了喵。[哼鼻子]",
+   "breeze_instr": "赌气宣布绝交，语速偏慢、尾音下压带哼气，嘴硬但透着委屈。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/sulk"
+   ]
+  },
+  {
+   "uid": "Gemini#105",
+   "original": "喵呜呜……晕了……",
+   "breeze_tts": "喵呜呜……晕了……[呜咽]",
+   "breeze_instr": "晕乎乎的委屈呜咽，语速慢、音调发飘，尾音拖长带颤，像站不稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/dizzy"
+   ]
+  },
+  {
+   "uid": "Gemini#106",
+   "original": "别晃了喵！",
+   "breeze_tts": "别晃了喵！[哼鼻子]",
+   "breeze_instr": "晕到急的抗议，短促拔高、带哼气，急但不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/dizzy"
+   ]
+  },
+  {
+   "uid": "Gemini#107",
+   "original": "……咕噜咕噜。（不是在开心！）",
+   "breeze_tts": "……咕噜咕噜。[呼气]",
+   "breeze_instr": "被哄舒服了却嘴硬，呼噜气息放松绵长，语气假装不情愿，透着藏不住的受用。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/coaxed"
+   ]
+  },
+  {
+   "uid": "Gemini#108",
+   "original": "再摸一下喵……",
+   "breeze_tts": "再摸一下喵……[耳语]",
+   "breeze_instr": "气消一半的小声讨摸，音量低、语速慢而软，尾音轻轻上扬带黏人。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/coaxed"
+   ]
+  },
+  {
+   "uid": "Gemini#109",
+   "original": "好啦，原谅你喵～",
+   "breeze_tts": "好啦，原谅你喵～[轻笑]",
+   "breeze_instr": "大度原谅的轻快宣布，尾音上扬拖长，语速轻快带笑意，像恩赐般小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/forgiven"
+   ]
+  },
+  {
+   "uid": "Gemini#110",
+   "original": "蹭蹭～",
+   "breeze_tts": "蹭蹭～[轻笑]",
+   "breeze_instr": "只发出亲昵蹭蹭时的轻笑气息，轻软短促、带撒娇的愉悦，不说词语。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/forgiven"
+   ]
+  },
+  {
+   "uid": "Gemini#111",
+   "original": "反重力模块受到干扰喵！",
+   "breeze_tts": "反重力模块受到干扰喵！[惊呼]",
+   "breeze_instr": "被晃到报警的夸张惊呼，语速快、音调拔高，带又急又俏皮的慌乱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/shakeWork"
+   ]
+  },
+  {
+   "uid": "Gemini#112",
+   "original": "别晃喵！爪子按错键了！",
+   "breeze_tts": "别晃喵！[哼鼻子]爪子按错键了！",
+   "breeze_instr": "边抗议边告状，短促哼气后语速加快，重音在失误上，气鼓鼓不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/shakeWork"
+   ]
+  },
+  {
+   "uid": "Gemini#113",
+   "original": "喵呜……正在干活呢！",
+   "breeze_tts": "喵呜……正在干活呢！[哼鼻子]",
+   "breeze_instr": "干活被打断的嘟囔抗议，前半蔫声后半提气哼气，带不满的娇嗔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/shakeWork"
+   ]
+  },
+  {
+   "uid": "Gemini#114",
+   "original": "别晃喵，快回答我！",
+   "breeze_tts": "别晃喵，快回答我！[哼鼻子]",
+   "breeze_instr": "催促回答的急脾气，语速快、音调上扬带哼气，急但不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/shakeAsk"
+   ]
+  },
+  {
+   "uid": "Gemini#115",
+   "original": "晃也没用，要你选喵～",
+   "breeze_tts": "晃也没用，要你选喵～[轻笑]",
+   "breeze_instr": "看穿小把戏的调侃，语速轻快、尾音上扬，带得意坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/shakeAsk"
+   ]
+  },
+  {
+   "uid": "Gemini#116",
+   "original": "已经够乱了喵！！",
+   "breeze_tts": "已经够乱了喵！！[哼鼻子]",
+   "breeze_instr": "忙乱到炸的抗议，语速快、音量拔高带哼气，急得跳脚却不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/shakeMulti"
+   ]
+  },
+  {
+   "uid": "Gemini#117",
+   "original": "做完了喵……干嘛一直晃我？",
+   "breeze_tts": "做完了喵……干嘛一直晃我？[哼鼻子]",
+   "breeze_instr": "完工后秋后算账的嘟囔，前半放松后半哼气质问，尾音上扬带不满。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#118",
+   "original": "活干完了，现在跟你算账喵。",
+   "breeze_tts": "活干完了，现在跟你算账喵。[轻笑]",
+   "breeze_instr": "慢悠悠的俏皮威胁，语速放慢、尾音上扬带坏笑，像猫盯上猎物。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#119",
+   "original": "我在认真干活，你却晃个不停喵！",
+   "breeze_tts": "我在认真干活，你却晃个不停喵！[哼鼻子]",
+   "breeze_instr": "气鼓鼓的控诉，语速快、重音在对方的错上，带炸毛般的哼气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/workPuffed"
+   ]
+  },
+  {
+   "uid": "Gemini#120",
+   "original": "爪子按错了好几次喵！都怪你！",
+   "breeze_tts": "爪子按错了好几次喵！都怪你！[哼鼻子]",
+   "breeze_instr": "甩锅式告状，语速快、音调拔高，重音在责怪上，气鼓鼓带娇嗔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/workPuffed"
+   ]
+  },
+  {
+   "uid": "Gemini#121",
+   "original": "干活的时候晃了我一路喵！！",
+   "breeze_tts": "干活的时候晃了我一路喵！！[哼鼻子]",
+   "breeze_instr": "忍到极限的爆发控诉，语速快、音量拔高带哼气，凶得可爱并不真怒。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/workRedhot"
+   ]
+  },
+  {
+   "uid": "Gemini#122",
+   "original": "哈——！（炸毛）活干完了，现在挠你！",
+   "breeze_tts": "哈——！[哼鼻子]活干完了，现在挠你！",
+   "breeze_instr": "先短促炸毛哈气，再提速放话要挠人，气息急、音调高，凶巴巴透着玩闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/workRedhot"
+   ]
+  },
+  {
+   "uid": "Gemini#123",
+   "original": "额度回满啦！星星糖管够喵！",
+   "breeze_tts": "额度回满啦！星星糖管够喵！[轻笑]",
+   "breeze_instr": "额度回满的欢呼加慷慨，语速快、音调明亮上扬，带分享的小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/reset"
+   ]
+  },
+  {
+   "uid": "Gemini#124",
+   "original": "额度又满啦，这堆糖全给你 :3",
+   "breeze_tts": "额度又满啦，这堆糖全给你[轻笑]",
+   "breeze_instr": "大方送糖的甜软得意，语速轻快、尾音上扬，带坏笑和宠溺。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/reset"
+   ]
+  },
+  {
+   "uid": "Gemini#125",
+   "original": "额度满格啦！继续陪你写代码！",
+   "breeze_tts": "额度满格啦！继续陪你写代码！[轻笑]",
+   "breeze_instr": "满血复活的干劲宣布，语速快、音调上扬，带迫不及待的兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/reset"
+   ]
+  },
+  {
+   "uid": "Gemini#126",
+   "original": "官方 {ago}重置过一次，快看看你的额度喵！",
+   "breeze_tts": "官方之前重置过一次，快看看你的额度喵！[轻笑]",
+   "breeze_instr": "报喜兼催促的轻快提醒，语速偏快、尾音上扬，带献宝般的小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/resetRecent"
+   ]
+  },
+  {
+   "uid": "Gemini#127",
+   "original": "{ago}官方重置过啦，快去瞧瞧发糖了没 :3",
+   "breeze_tts": "官方之前重置过啦，快去瞧瞧发糖了没[轻笑]",
+   "breeze_instr": "怂恿去看福利的俏皮，语速轻快、尾音上扬，带坏笑和期待。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/resetRecent"
+   ]
+  },
+  {
+   "uid": "Gemini#128",
+   "original": "{ago}好像重置过，还没核实，你自己看一眼额度喵",
+   "breeze_tts": "之前好像重置过，还没核实，你自己看一眼额度喵[停顿]",
+   "breeze_instr": "没核实的谨慎提醒，语速放慢、有停顿，语气认真带一点不确定。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/resetRecentUnsure"
+   ]
+  },
+  {
+   "uid": "Gemini#129",
+   "original": "听说 {ago}重置了，消息还没准，先瞄一眼额度吧",
+   "breeze_tts": "听说之前重置了，消息还没准，先瞄一眼额度吧[停顿]",
+   "breeze_instr": "转述传闻的谨慎，语速偏慢、停顿清楚，尾音放轻带不确定。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/resetRecentUnsure"
+   ]
+  },
+  {
+   "uid": "Gemini#130",
+   "original": "最近没重置，上次{since}天前，平均{avg}天一次喵",
+   "breeze_tts": "最近没重置，上次还是前几天，平均好些天才一次喵",
+   "breeze_instr": "平静播报事实，语速均匀偏慢、音调平稳，尾音带一点猫式软意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/resetNone"
+   ]
+  },
+  {
+   "uid": "Gemini#131",
+   "original": "没动静，上次{since}天前，平均{avg}天一次…抱歉",
+   "breeze_tts": "没动静，上次还是前几天，平均好些天才一次…抱歉[叹气]",
+   "breeze_instr": "没好消息的歉意播报，语速慢、音量低，结尾叹气般放轻，带不好意思。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/resetNone"
+   ]
+  },
+  {
+   "uid": "Gemini#132",
+   "original": "网站连不上，这会儿查不到喵…",
+   "breeze_tts": "网站连不上，这会儿查不到喵…[叹气]",
+   "breeze_instr": "查不了的无奈嘟囔，语速慢、尾音下落带叹气，蔫蔫的不真难过。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/resetOffline"
+   ]
+  },
+  {
+   "uid": "Gemini#133",
+   "original": "网站暂时连不上，查不到消息啦",
+   "breeze_tts": "网站暂时连不上，查不到消息啦[停顿]",
+   "breeze_instr": "认真解释故障，语速放慢、停顿清楚，语气平和带一点无奈。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini/resetOffline"
+   ]
+  },
+  {
+   "uid": "Gemini#134",
+   "original": "在等我找你玩吗 :3",
+   "breeze_tts": "在等我找你玩吗[轻笑]",
+   "breeze_instr": "歪头逗人的俏皮反问，尾音上扬、语速轻快，带小坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/idle"
+   ]
+  },
+  {
+   "uid": "Gemini#135",
+   "original": "尾巴晃呀晃，随时待命喵！",
+   "breeze_tts": "尾巴晃呀晃，随时待命喵！[轻笑]",
+   "breeze_instr": "待命的轻快自报，语速偏快、音调上扬，带跃跃欲试。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/idle"
+   ]
+  },
+  {
+   "uid": "Gemini#136",
+   "original": "把耳罩掀开啦，你说吧喵！",
+   "breeze_tts": "把耳罩掀开啦，你说吧喵！",
+   "breeze_instr": "掀耳罩认真听的积极，语速快、音调明亮，带期待。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/listening"
+   ]
+  },
+  {
+   "uid": "Gemini#137",
+   "original": "调小音量了，认真听着呢～",
+   "breeze_tts": "调小音量了，认真听着呢～[耳语]",
+   "breeze_instr": "调低音量后的轻声专注，音量低、语速放慢，尾音软软上扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/listening"
+   ]
+  },
+  {
+   "uid": "Gemini#138",
+   "original": "唔……让我转转小脑瓜 :3",
+   "breeze_tts": "唔……让我转转小脑瓜[轻笑]",
+   "breeze_instr": "自嘲式思考的俏皮自语，语速放慢、尾音上扬带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/thinking"
+   ]
+  },
+  {
+   "uid": "Gemini#139",
+   "original": "好像有两个好主意呢喵。",
+   "breeze_tts": "好像有两个好主意呢喵。[轻笑]",
+   "breeze_instr": "想到好点子的暗自得意，语速轻快、尾音上扬，带小坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/thinking"
+   ]
+  },
+  {
+   "uid": "Gemini#140",
+   "original": "刚看到精彩的地方，叫我呀？",
+   "breeze_tts": "刚看到精彩的地方，叫我呀？[轻笑]",
+   "breeze_instr": "被打断看书的俏皮回应，语速轻快、尾音上扬，带一点不舍和调侃。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/reading"
+   ]
+  },
+  {
+   "uid": "Gemini#141",
+   "original": "小书里藏着好多线索喵～",
+   "breeze_tts": "小书里藏着好多线索喵～[轻笑]",
+   "breeze_instr": "发现线索的兴奋分享，语速偏快、尾音上扬拖长，带神秘坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/reading"
+   ]
+  },
+  {
+   "uid": "Gemini#142",
+   "original": "灵感咕嘟咕嘟冒出来啦！",
+   "breeze_tts": "灵感咕嘟咕嘟冒出来啦！[惊呼]",
+   "breeze_instr": "灵感涌现的惊喜，先轻呼再快速说出，音调上扬发亮。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/writing"
+   ]
+  },
+  {
+   "uid": "Gemini#143",
+   "original": "哒哒哒，写得飞快 :3",
+   "breeze_tts": "哒哒哒，写得飞快[轻笑]",
+   "breeze_instr": "炫手速的小得意，节奏轻快跳跃、尾音上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/writing"
+   ]
+  },
+  {
+   "uid": "Gemini#144",
+   "original": "收到指令，全速前进喵！",
+   "breeze_tts": "收到指令，全速前进喵！",
+   "breeze_instr": "领命出击的干脆，短促有力、音调上扬，带干劲。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/running"
+   ]
+  },
+  {
+   "uid": "Gemini#145",
+   "original": "交给我，马上跑起来！",
+   "breeze_tts": "交给我，马上跑起来！[轻笑]",
+   "breeze_instr": "拍胸脯接活的自信，语速快、音调明亮，带得意笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/running"
+   ]
+  },
+  {
+   "uid": "Gemini#146",
+   "original": "让我满世界找找看喵～",
+   "breeze_tts": "让我满世界找找看喵～[轻笑]",
+   "breeze_instr": "满世界找的兴奋，语速轻快、尾音上扬拖长，带冒险感。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/searching"
+   ]
+  },
+  {
+   "uid": "Gemini#147",
+   "original": "小星星雷达启动 :3",
+   "breeze_tts": "小星星雷达启动[轻笑]",
+   "breeze_instr": "中二又俏皮的启动口令，短促上扬、带得意坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/searching"
+   ]
+  },
+  {
+   "uid": "Gemini#148",
+   "original": "左手一个右手一个，出发喵！",
+   "breeze_tts": "左手一个右手一个，出发喵！[轻笑]",
+   "breeze_instr": "派分身出发的轻快号令，节奏跳跃、音调上扬，带指挥的小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/delegating"
+   ]
+  },
+  {
+   "uid": "Gemini#149",
+   "original": "派两个迷你我去帮忙啦 :3",
+   "breeze_tts": "派两个迷你我去帮忙啦[轻笑]",
+   "breeze_instr": "使唤分身的得意，语速轻快、尾音上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/delegating"
+   ]
+  },
+  {
+   "uid": "Gemini#150",
+   "original": "轻松拿下，是不是超厉害！",
+   "breeze_tts": "轻松拿下，是不是超厉害！[轻笑]",
+   "breeze_instr": "求夸奖的得意炫耀，语速快、尾音上扬，反问处更亮更俏。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/happy"
+   ]
+  },
+  {
+   "uid": "Gemini#151",
+   "original": "搞定啦，转个圈庆祝喵～",
+   "breeze_tts": "搞定啦，转个圈庆祝喵～[轻笑]",
+   "breeze_instr": "完工撒欢的雀跃，语速轻快、尾音上扬拖长，带转圈般的欢快。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/happy"
+   ]
+  },
+  {
+   "uid": "Gemini#152",
+   "original": "看我尾巴举起的大星星喵！",
+   "breeze_tts": "看我尾巴举起的大星星喵！[惊呼]",
+   "breeze_instr": "献宝般的亮眼展示，先轻呼再上扬说出，带小骄傲。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/proud"
+   ]
+  },
+  {
+   "uid": "Gemini#153",
+   "original": "彩虹奖杯到手，快夸我 :3",
+   "breeze_tts": "彩虹奖杯到手，快夸我[轻笑]",
+   "breeze_instr": "举奖杯讨夸的急切得意，语速快、尾音上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/proud"
+   ]
+  },
+  {
+   "uid": "Gemini#154",
+   "original": "呀，不小心卡壳了喵…",
+   "breeze_tts": "呀，不小心卡壳了喵…[结巴]",
+   "breeze_instr": "卡壳后的心虚小声，开头结巴、语速放慢，尾音发虚带不好意思。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/oops"
+   ]
+  },
+  {
+   "uid": "Gemini#155",
+   "original": "咦？怎么跟想的不一样呀…",
+   "breeze_tts": "咦？[惊呼]怎么跟想的不一样呀…",
+   "breeze_instr": "结果意外的疑惑，先短促轻呼再放慢自语，尾音下落带不解。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/oops"
+   ]
+  },
+  {
+   "uid": "Gemini#156",
+   "original": "呜哇！尾巴都竖起来了！",
+   "breeze_tts": "呜哇！[惊呼]尾巴都竖起来了！",
+   "breeze_instr": "吓到炸毛的惊呼，音调猛拔高、语速快，带又惊又好笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/surprised"
+   ]
+  },
+  {
+   "uid": "Gemini#157",
+   "original": "吓我一跳，差点飘起来喵！",
+   "breeze_tts": "吓我一跳，差点飘起来喵！[惊呼]",
+   "breeze_instr": "惊魂未定的夸张，先急呼再快速吐槽，音调高、带后怕的俏皮。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/surprised"
+   ]
+  },
+  {
+   "uid": "Gemini#158",
+   "original": "顺顺毛好舒服，别停下 :3",
+   "breeze_tts": "顺顺毛好舒服，别停下[呼气][轻笑]",
+   "breeze_instr": "被顺毛的舒服享受，气息放松绵长、语速慢而软，带满足的轻笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/pat"
+   ]
+  },
+  {
+   "uid": "Gemini#159",
+   "original": "小心别碰歪我的猫耳耳机喵～",
+   "breeze_tts": "小心别碰歪我的猫耳耳机喵～[轻笑]",
+   "breeze_instr": "护耳机的俏皮提醒，语速轻快、尾音上扬，带假正经的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/pat"
+   ]
+  },
+  {
+   "uid": "Gemini#160",
+   "original": "云朵抱枕软绵绵的…Zzz",
+   "breeze_tts": "云朵抱枕软绵绵的…[打哈欠]",
+   "breeze_instr": "抱着抱枕犯困的嘟囔，语速越来越慢、音量渐低，带哈欠的松弛。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/sleeping"
+   ]
+  },
+  {
+   "uid": "Gemini#161",
+   "original": "（抱着软云朵）呼呼喵…",
+   "breeze_tts": "呼呼喵…[打哈欠]",
+   "breeze_instr": "睡梦中的轻软呼吸音，极慢极轻、含糊拖长，像抱着软云朵熟睡。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/sleeping"
+   ]
+  },
+  {
+   "uid": "Gemini#162",
+   "original": "耳机快没电，我也快没劲了…",
+   "breeze_tts": "耳机快没电，我也快没劲了…[打哈欠]",
+   "breeze_instr": "没电般蔫声的疲惫，语速慢、音量低，尾音拖长带哈欠。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/tired"
+   ]
+  },
+  {
+   "uid": "Gemini#163",
+   "original": "额度见底啦，想晒太阳充能喵。",
+   "breeze_tts": "额度见底啦，想晒太阳充能喵。[打哈欠]",
+   "breeze_instr": "想晒太阳的困倦嘟囔，语速慢、带哈欠，尾音软软下落。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/tired"
+   ]
+  },
+  {
+   "uid": "Gemini#164",
+   "original": "♪ 这首歌节奏好轻快～",
+   "breeze_tts": "[哼歌]这首歌节奏好轻快～",
+   "breeze_instr": "跟着节奏轻快哼唱，音高跳跃、节奏弹跳，带愉悦的摇摆感；哼唱偏俏皮流行小调，弹跳活泼带点捣蛋，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/hum"
+   ]
+  },
+  {
+   "uid": "Gemini#165",
+   "original": "按着耳机哼一哼，啦啦喵♪",
+   "breeze_tts": "按着耳机哼一哼，啦啦喵[哼歌]",
+   "breeze_instr": "按耳机自嗨哼歌，节奏轻快、音高起伏，带沉浸的开心；哼唱偏俏皮流行小调，弹跳活泼带点捣蛋，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/hum"
+   ]
+  },
+  {
+   "uid": "Gemini#166",
+   "original": "伸个大懒腰，尾巴也拉直～",
+   "breeze_tts": "伸个大懒腰，尾巴也拉直～[呼气]",
+   "breeze_instr": "全身舒展的拖长音，先拉长再放松呼气，语速极慢、惬意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/stretch"
+   ]
+  },
+  {
+   "uid": "Gemini#167",
+   "original": "唔——浑身都轻松啦！",
+   "breeze_tts": "唔——浑身都轻松啦！[呼气]",
+   "breeze_instr": "舒展后的满足感叹，先拖长呼气再轻快收尾，气息松、带惬意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/stretch"
+   ]
+  },
+  {
+   "uid": "Gemini#168",
+   "original": "哈啊……好困呀喵……",
+   "breeze_tts": "哈啊……好困呀喵……[打哈欠]",
+   "breeze_instr": "困到不行的哈欠嘟囔，语速极慢、音量渐弱，拖长音带睡意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/yawn"
+   ]
+  },
+  {
+   "uid": "Gemini#169",
+   "original": "打个哈欠，眼角湿湿的…",
+   "breeze_tts": "打个哈欠，眼角湿湿的…[打哈欠]",
+   "breeze_instr": "哈欠后的软软嘟囔，语速慢、音量低，带困倦的鼻音和松弛气息。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/yawn"
+   ]
+  },
+  {
+   "uid": "Gemini#170",
+   "original": "尾巴快拉把手，我要压下去啦！",
+   "breeze_tts": "尾巴快拉把手，我要压下去啦！[轻笑]",
+   "breeze_instr": "指挥尾巴帮忙的俏皮号令，语速快、音调上扬，带用力的兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/compact"
+   ]
+  },
+  {
+   "uid": "Gemini#171",
+   "original": "箱子鼓鼓的，再挤一挤喵！",
+   "breeze_tts": "箱子鼓鼓的，再挤一挤喵！[轻笑]",
+   "breeze_instr": "使劲塞箱子的俏皮用力，语速快、节奏紧，带较劲的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/compact"
+   ]
+  },
+  {
+   "uid": "Gemini#172",
+   "original": "两张星星卡片，你挑哪张？",
+   "breeze_tts": "两张星星卡片，你挑哪张？[轻笑]",
+   "breeze_instr": "递卡片让人挑的俏皮，问句尾音上扬，语速轻快带看好戏的笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/asking"
+   ]
+  },
+  {
+   "uid": "Gemini#173",
+   "original": "选好告诉我哦，我举着呢 :3",
+   "breeze_tts": "选好告诉我哦，我举着呢[轻笑]",
+   "breeze_instr": "举着卡片等答案的调侃，语速轻快、尾音上扬，带小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/asking"
+   ]
+  },
+  {
+   "uid": "Gemini#174",
+   "original": "挥挥手，下次再一起玩喵！",
+   "breeze_tts": "挥挥手，下次再一起玩喵！[轻笑]",
+   "breeze_instr": "挥手告别的轻快期待，语速轻快、尾音上扬，带笑意和下次再约的甜。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#175",
+   "original": "我先溜达去听歌啦，拜拜～",
+   "breeze_tts": "我先溜达去听歌啦，拜拜～[轻笑]",
+   "breeze_instr": "溜去听歌的随性告别，语速轻快、尾音上扬拖长，带惬意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#176",
+   "original": "手在打字，尾巴忙着找插座！",
+   "breeze_tts": "手在打字，尾巴忙着找插座！[轻笑]",
+   "breeze_instr": "手忙脚乱的俏皮汇报，语速快、节奏跳跃，带忙乱的笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/busy"
+   ]
+  },
+  {
+   "uid": "Gemini#177",
+   "original": "双线开工中，尾巴也很拼喵！",
+   "breeze_tts": "双线开工中，尾巴也很拼喵！[轻笑]",
+   "breeze_instr": "双线开工的得意汇报，语速快、音调上扬，带忙并快乐着。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/busy"
+   ]
+  },
+  {
+   "uid": "Gemini#178",
+   "original": "单脚站着记笔记，忙晕啦喵！",
+   "breeze_tts": "单脚站着记笔记，忙晕啦喵！[惊呼]",
+   "breeze_instr": "忙到杂技的夸张惊呼，语速快、音调拔高，带手忙脚乱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/swamped"
+   ]
+  },
+  {
+   "uid": "Gemini#179",
+   "original": "电脑和铅笔一起上，好忙呀！",
+   "breeze_tts": "电脑和铅笔一起上，好忙呀！[惊呼]",
+   "breeze_instr": "两头应付的忙乱感叹，语速快、音调高，带又急又俏。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/swamped"
+   ]
+  },
+  {
+   "uid": "Gemini#180",
+   "original": "干嘛一直晃呀，很痒的喵。",
+   "breeze_tts": "干嘛一直晃呀，很痒的喵。[轻笑]",
+   "breeze_instr": "被晃到痒的笑着抗议，语速轻快、尾音上扬，带忍不住的笑意，不真恼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/annoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#181",
+   "original": "耳机都要晃歪啦，住手～",
+   "breeze_tts": "耳机都要晃歪啦，住手～[哼鼻子]",
+   "breeze_instr": "护耳机的小声警告，尾音下压带哼气，不满但克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/annoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#182",
+   "original": "再晃我就不听你说话了喵！",
+   "breeze_tts": "再晃我就不听你说话了喵！[哼鼻子]",
+   "breeze_instr": "气鼓鼓的威胁，语速快、音调拔高带哼气，凶得可爱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/puffed"
+   ]
+  },
+  {
+   "uid": "Gemini#183",
+   "original": "哼，把耳罩盖紧不理你！",
+   "breeze_tts": "哼，[哼鼻子]把耳罩盖紧不理你！",
+   "breeze_instr": "赌气盖耳罩的哼声，短促有力、尾音下压，带不理人的小情绪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/puffed"
+   ]
+  },
+  {
+   "uid": "Gemini#184",
+   "original": "气死啦！尾巴全炸毛了喵！",
+   "breeze_tts": "气死啦！尾巴全炸毛了喵！[哼鼻子]",
+   "breeze_instr": "炸毛般的夸张控诉，语速快、音量拔高带哼气，气鼓鼓不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/redhot"
+   ]
+  },
+  {
+   "uid": "Gemini#185",
+   "original": "别再晃了！真的要咬你了！",
+   "breeze_tts": "别再晃了！真的要咬你了！[哼鼻子]",
+   "breeze_instr": "炸毛式警告，短促拔高、重音在威胁上，凶巴巴却带娇嗔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/redhot"
+   ]
+  },
+  {
+   "uid": "Gemini#186",
+   "original": "转过身去，只留个背影给你。",
+   "breeze_tts": "转过身去，只留个背影给你。[哼鼻子]",
+   "breeze_instr": "转身留背影的赌气，语速慢、音量低，尾音下压带哼气，委屈多过怒。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/sulk"
+   ]
+  },
+  {
+   "uid": "Gemini#187",
+   "original": "哼，现在哄我也没用喵。",
+   "breeze_tts": "哼，现在哄我也没用喵。[哼鼻子]",
+   "breeze_instr": "嘴硬拒绝哄的哼声，语速偏慢、尾音下压，透着其实想被哄的别扭。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/sulk"
+   ]
+  },
+  {
+   "uid": "Gemini#188",
+   "original": "眼前全是小星星在转圈圈…",
+   "breeze_tts": "眼前全是小星星在转圈圈…[停顿]",
+   "breeze_instr": "晕眩的恍惚自语，语速慢、音调发飘，停顿松散像站不稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/dizzy"
+   ]
+  },
+  {
+   "uid": "Gemini#189",
+   "original": "晕乎乎的……别再摇啦喵…",
+   "breeze_tts": "晕乎乎的……别再摇啦喵…[耳语]",
+   "breeze_instr": "晕到没力气的轻声哀求，音量低、语速慢，尾音发颤带委屈。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/dizzy"
+   ]
+  },
+  {
+   "uid": "Gemini#190",
+   "original": "我才没消气呢！（尾巴翘高）",
+   "breeze_tts": "我才没消气呢！[哼鼻子]",
+   "breeze_instr": "嘴硬说没消气，语气冲但尾音发软，哼气里透着被哄舒服的破绽。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/coaxed"
+   ]
+  },
+  {
+   "uid": "Gemini#191",
+   "original": "哼，才不是尾巴自己晃的喵！",
+   "breeze_tts": "哼，才不是尾巴自己晃的喵！[哼鼻子]",
+   "breeze_instr": "被戳穿的心虚狡辩，语速快、音调拔高带哼气，越说越没底气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/coaxed"
+   ]
+  },
+  {
+   "uid": "Gemini#192",
+   "original": "看在你这么诚心，原谅你 :3",
+   "breeze_tts": "看在你这么诚心，原谅你[轻笑]",
+   "breeze_instr": "端着架子原谅的得意，语速轻快、尾音上扬，带恩赐般的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/forgiven"
+   ]
+  },
+  {
+   "uid": "Gemini#193",
+   "original": "好吧，下次记得轻点喵～",
+   "breeze_tts": "好吧，下次记得轻点喵～[轻笑]",
+   "breeze_instr": "原谅后软软的叮嘱，语速放慢、尾音上扬拖长，带甜软笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/forgiven"
+   ]
+  },
+  {
+   "uid": "Gemini#194",
+   "original": "离地三尺，反重力模式启动！",
+   "breeze_tts": "离地三尺，反重力模式启动！[轻笑]",
+   "breeze_instr": "炫技起飞的得意宣告，语速快、音调上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/float"
+   ]
+  },
+  {
+   "uid": "Gemini#195",
+   "original": "飘在半空看风景最棒啦喵～",
+   "breeze_tts": "飘在半空看风景最棒啦喵～[轻笑]",
+   "breeze_instr": "半空看风景的惬意，语速轻快、尾音上扬拖长，带轻飘飘的愉悦。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-antigravity/float"
+   ]
+  },
+  {
+   "uid": "Gemini#196",
+   "original": "（帽檐下偷偷看你）",
+   "breeze_tts": "[耳语]",
+   "breeze_instr": "只发出帽檐下偷看时的轻软气息，音量极低、短促带俏，像恶作剧前的屏息，不说词语。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/idle"
+   ]
+  },
+  {
+   "uid": "Gemini#197",
+   "original": "猜猜我袖子里有什么喵？",
+   "breeze_tts": "猜猜我袖子里有什么喵？[轻笑]",
+   "breeze_instr": "卖关子的俏皮反问，尾音上扬、语速轻快，带神秘坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/idle"
+   ]
+  },
+  {
+   "uid": "Gemini#198",
+   "original": "洗耳恭听喵～",
+   "breeze_tts": "洗耳恭听喵～[轻笑]",
+   "breeze_instr": "魔术师式洗耳恭听，语速轻快、尾音上扬，带优雅又俏皮的笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/listening"
+   ]
+  },
+  {
+   "uid": "Gemini#199",
+   "original": "嗯嗯，这个咒语我记下了！",
+   "breeze_tts": "嗯嗯，这个咒语我记下了！",
+   "breeze_instr": "记咒语的认真回应，语速偏快、音调明亮，带学到新东西的兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/listening"
+   ]
+  },
+  {
+   "uid": "Gemini#200",
+   "original": "让我想想，从哪顶帽子里变出来…",
+   "breeze_tts": "让我想想，从哪顶帽子里变出来…[停顿]",
+   "breeze_instr": "盘算戏法的自语，语速放慢、停顿清楚，尾音带神秘的上扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/thinking"
+   ]
+  },
+  {
+   "uid": "Gemini#201",
+   "original": "答案就在左手……还是右手喵？",
+   "breeze_tts": "答案就在左手……还是右手喵？[轻笑]",
+   "breeze_instr": "故意吊胃口的俏皮自语，尾音上扬、带坏笑，像逗观众猜。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/thinking"
+   ]
+  },
+  {
+   "uid": "Gemini#202",
+   "original": "翻翻魔法书喵～",
+   "breeze_tts": "翻翻魔法书喵～[轻笑]",
+   "breeze_instr": "翻魔法书的好奇轻快，语速偏快、尾音上扬拖长，带寻宝感。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/reading"
+   ]
+  },
+  {
+   "uid": "Gemini#203",
+   "original": "这一页的戏法有点难…",
+   "breeze_tts": "这一页的戏法有点难…[停顿]",
+   "breeze_instr": "遇到难题的迟疑自语，语速慢、停顿多，尾音下落带一点不服输。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/reading"
+   ]
+  },
+  {
+   "uid": "Gemini#204",
+   "original": "写一道新咒语～",
+   "breeze_tts": "写一道新咒语～[轻笑]",
+   "breeze_instr": "创作新咒语的轻快，语速轻快、尾音上扬拖长，带得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/writing"
+   ]
+  },
+  {
+   "uid": "Gemini#205",
+   "original": "魔杖当笔用，没问题喵！",
+   "breeze_tts": "魔杖当笔用，没问题喵！[轻笑]",
+   "breeze_instr": "魔杖当笔的自信俏皮，语速快、音调上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/writing"
+   ]
+  },
+  {
+   "uid": "Gemini#206",
+   "original": "三、二、一——开演！",
+   "breeze_tts": "三、二、一——开演！[轻笑]",
+   "breeze_instr": "倒数开演的兴奋号令，节奏渐快、最后一句拔高，带舞台感。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/running"
+   ]
+  },
+  {
+   "uid": "Gemini#207",
+   "original": "看好了，不许眨眼喵！",
+   "breeze_tts": "看好了，不许眨眼喵！[轻笑]",
+   "breeze_instr": "盯住观众的俏皮命令，语速快、重音清楚，带神秘坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/running"
+   ]
+  },
+  {
+   "uid": "Gemini#208",
+   "original": "藏在哪了呢……帽子里？",
+   "breeze_tts": "藏在哪了呢……帽子里？[停顿]",
+   "breeze_instr": "找道具的疑惑自语，语速慢、停顿多，尾音上扬带不确定。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/searching"
+   ]
+  },
+  {
+   "uid": "Gemini#209",
+   "original": "找到了！……不对，是兔子毛",
+   "breeze_tts": "找到了！……不对，是兔子毛[轻笑]",
+   "breeze_instr": "先惊喜后泄气的反转，前句拔高后句放慢发虚，带自嘲的笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/searching"
+   ]
+  },
+  {
+   "uid": "Gemini#210",
+   "original": "分身，上！",
+   "breeze_tts": "分身，上！[轻笑]",
+   "breeze_instr": "派分身登场的短促号令，干脆有力、音调上扬，带指挥的得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/delegating"
+   ]
+  },
+  {
+   "uid": "Gemini#211",
+   "original": "这一场交给我的小助手喵～",
+   "breeze_tts": "这一场交给我的小助手喵～[轻笑]",
+   "breeze_instr": "甩活给助手的俏皮，语速轻快、尾音上扬拖长，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/delegating"
+   ]
+  },
+  {
+   "uid": "Gemini#212",
+   "original": "送你一朵花喵～",
+   "breeze_tts": "送你一朵花喵～[轻笑]",
+   "breeze_instr": "变花送人的甜软，语速放慢、尾音软软上扬，带讨好的笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/happy"
+   ]
+  },
+  {
+   "uid": "Gemini#213",
+   "original": "✦ 成功啦 ✦ 掌声在哪里？",
+   "breeze_tts": "[惊呼]成功啦 掌声在哪里？",
+   "breeze_instr": "谢幕讨掌声的亮眼，先惊喜轻呼再上扬反问，带得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/happy"
+   ]
+  },
+  {
+   "uid": "Gemini#214",
+   "original": "帽子要歪啦…再摸一下喵",
+   "breeze_tts": "帽子要歪啦…再摸一下喵[耳语]",
+   "breeze_instr": "怕帽子歪的小声讨摸，音量低、语速慢而软，尾音轻轻上扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/pat"
+   ]
+  },
+  {
+   "uid": "Gemini#215",
+   "original": "呼噜呼噜……魔力恢复中",
+   "breeze_tts": "呼噜呼噜……[呼气]魔力恢复中",
+   "breeze_instr": "被摸到呼噜的舒服，气息绵长放松，后半轻软带满足的笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/pat"
+   ]
+  },
+  {
+   "uid": "Gemini#216",
+   "original": "喵！？这不在剧本里！",
+   "breeze_tts": "喵！？[惊呼]这不在剧本里！",
+   "breeze_instr": "意外穿帮的惊呼，音调猛拔高、语速快，带又慌又俏。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/surprised"
+   ]
+  },
+  {
+   "uid": "Gemini#217",
+   "original": "（帽子差点飞出去）",
+   "breeze_tts": "[惊呼]",
+   "breeze_instr": "只发出一声短促的惊吓轻呼，气息急、音调上扬，像帽子差点飞掉的瞬间，不带词语。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/surprised"
+   ]
+  },
+  {
+   "uid": "Gemini#218",
+   "original": "♪ 魔术师的小夜曲喵～",
+   "breeze_tts": "[哼歌]魔术师的小夜曲喵～",
+   "breeze_instr": "优雅又俏皮的小夜曲哼唱，节奏舒缓摇曳、音高轻柔起伏，带笑意；哼唱偏俏皮流行小调，弹跳活泼带点捣蛋，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/hum"
+   ]
+  },
+  {
+   "uid": "Gemini#219",
+   "original": "♪ 嘀哩嘀哩，变变变～",
+   "breeze_tts": "[哼歌]嘀哩嘀哩，变变变～",
+   "breeze_instr": "念咒般的欢快哼唱，节奏跳跃、音高起伏，带变戏法的兴奋；哼唱偏俏皮流行小调，弹跳活泼带点捣蛋，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/hum"
+   ]
+  },
+  {
+   "uid": "Gemini#220",
+   "original": "伸——懒——腰——披风好重喵",
+   "breeze_tts": "伸——懒——腰——披风好重喵[呼气]",
+   "breeze_instr": "拖长伸懒腰后小声抱怨，先极慢拉长再放松呼气，尾音带撒娇的委屈。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/stretch"
+   ]
+  },
+  {
+   "uid": "Gemini#221",
+   "original": "谢幕前先活动一下～",
+   "breeze_tts": "谢幕前先活动一下～[轻笑]",
+   "breeze_instr": "谢幕前活动的轻快，语速轻快、尾音上扬拖长，带惬意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/stretch"
+   ]
+  },
+  {
+   "uid": "Gemini#222",
+   "original": "Nano Banana，变！",
+   "breeze_tts": "Nano Banana，变！[轻笑]",
+   "breeze_instr": "中二又俏皮的变身口令，短促有力、音调上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/drawing"
+   ]
+  },
+  {
+   "uid": "Gemini#223",
+   "original": "魔杖一挥，画出来啦喵",
+   "breeze_tts": "魔杖一挥，画出来啦喵[轻笑]",
+   "breeze_instr": "挥杖成画的得意，语速轻快、尾音上扬，带炫技的笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/drawing"
+   ]
+  },
+  {
+   "uid": "Gemini#224",
+   "original": "✦ 灵感从帽子里跳出来了 ✦",
+   "breeze_tts": "[惊呼]灵感从帽子里跳出来了",
+   "breeze_instr": "灵感乍现的惊喜，先轻呼再快速说出，音调上扬发亮。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/drawing"
+   ]
+  },
+  {
+   "uid": "Gemini#225",
+   "original": "喵呜…戏法失手了",
+   "breeze_tts": "喵呜…戏法失手了[叹气]",
+   "breeze_instr": "戏法失手的蔫声，音量低、语速慢，带叹气般的失落但不真难过。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/oops"
+   ]
+  },
+  {
+   "uid": "Gemini#226",
+   "original": "刚才那个不算！再来一次！",
+   "breeze_tts": "刚才那个不算！再来一次！[哼鼻子]",
+   "breeze_instr": "不服输的急着挽回，语速快、音调拔高带哼气，嘴硬又可爱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/oops"
+   ]
+  },
+  {
+   "uid": "Gemini#227",
+   "original": "✦ 鞠躬 ✦ 谢谢观看喵～",
+   "breeze_tts": "[惊呼]鞠躬 谢谢观看喵～",
+   "breeze_instr": "谢幕致谢的亮眼，先轻呼再优雅上扬，尾音拖长带得意笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/proud"
+   ]
+  },
+  {
+   "uid": "Gemini#228",
+   "original": "怎么做到的？秘密喵！",
+   "breeze_tts": "怎么做到的？秘密喵！[轻笑]",
+   "breeze_instr": "卖关子的神秘得意，问句上扬、答句短促带坏笑，像守住秘密。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/proud"
+   ]
+  },
+  {
+   "uid": "Gemini#229",
+   "original": "魔力……额度快见底了喵…",
+   "breeze_tts": "魔力……额度快见底了喵…[叹气]",
+   "breeze_instr": "魔力见底的疲惫嘟囔，语速慢、音量低，尾音拖长带叹气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/tired"
+   ]
+  },
+  {
+   "uid": "Gemini#230",
+   "original": "帽子里什么都变不出来了…",
+   "breeze_tts": "帽子里什么都变不出来了…[叹气]",
+   "breeze_instr": "变不出东西的蔫声，语速慢、尾音下落带叹气，委屈多过难过。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/tired"
+   ]
+  },
+  {
+   "uid": "Gemini#231",
+   "original": "Zzz…兔子……别跑……",
+   "breeze_tts": "…兔子……别跑……[打哈欠]",
+   "breeze_instr": "睡梦里追兔子的呓语，极慢极轻、含糊断续，带哈欠的松弛。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/sleeping"
+   ]
+  },
+  {
+   "uid": "Gemini#232",
+   "original": "（抱着魔杖睡着了）",
+   "breeze_tts": "[呼气][耳语]",
+   "breeze_instr": "只发出抱着魔杖熟睡的轻软呼吸，极慢极轻、绵长安稳，不带词语。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/sleeping"
+   ]
+  },
+  {
+   "uid": "Gemini#233",
+   "original": "哈——啊喵，演了一整天",
+   "breeze_tts": "哈——啊喵，演了一整天[打哈欠]",
+   "breeze_instr": "演完一天的疲惫哈欠，先拖长哈欠再软软嘟囔，语速慢、音量低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/yawn"
+   ]
+  },
+  {
+   "uid": "Gemini#234",
+   "original": "眼皮在变消失魔术…",
+   "breeze_tts": "眼皮在变消失魔术…[打哈欠]",
+   "breeze_instr": "困到开玩笑的嘟囔，语速慢、带哈欠，尾音软软下落带自嘲。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/yawn"
+   ]
+  },
+  {
+   "uid": "Gemini#235",
+   "original": "把大道具收进小帽子里喵～",
+   "breeze_tts": "把大道具收进小帽子里喵～[轻笑]",
+   "breeze_instr": "收道具的俏皮轻快，语速轻快、尾音上扬拖长，带得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/compact"
+   ]
+  },
+  {
+   "uid": "Gemini#236",
+   "original": "百万上下文也塞得进帽子！……大概",
+   "breeze_tts": "百万上下文也塞得进帽子！……大概[轻笑]",
+   "breeze_instr": "先夸口后心虚的反转，前句拔高得意，停顿后尾音发虚变小，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/compact"
+   ]
+  },
+  {
+   "uid": "Gemini#237",
+   "original": "悬浮魔术——其实是反重力喵～",
+   "breeze_tts": "悬浮魔术——其实是反重力喵～[轻笑]",
+   "breeze_instr": "揭秘式的俏皮，前半神秘上扬，后半泄底带坏笑，切换要快。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/float"
+   ]
+  },
+  {
+   "uid": "Gemini#238",
+   "original": "看，没有线哦！",
+   "breeze_tts": "看，没有线哦！[轻笑]",
+   "breeze_instr": "炫技证明的得意，语速轻快、尾音上扬，带看好戏的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/float"
+   ]
+  },
+  {
+   "uid": "Gemini#239",
+   "original": "（披风在空中翻了个圈）",
+   "breeze_tts": "……[停顿]",
+   "breeze_instr": "不说话，只留一个轻柔自然的停顿，气息安静。",
+   "placeholder": true,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/float"
+   ]
+  },
+  {
+   "uid": "Gemini#240",
+   "original": "选一张牌吧——不，选一个答案喵",
+   "breeze_tts": "选一张牌吧——不，选一个答案喵[轻笑]",
+   "breeze_instr": "口误改口的俏皮，前半拖长诱导，突然刹住改口，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/asking"
+   ]
+  },
+  {
+   "uid": "Gemini#241",
+   "original": "左手还是右手？你来猜！",
+   "breeze_tts": "左手还是右手？你来猜！[轻笑]",
+   "breeze_instr": "逗人猜手的俏皮，问句上扬、尾句短促带坏笑，节奏轻快。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/asking"
+   ]
+  },
+  {
+   "uid": "Gemini#242",
+   "original": "等你选喵，魔术师很有耐心的",
+   "breeze_tts": "等你选喵，魔术师很有耐心的[轻笑]",
+   "breeze_instr": "假装耐心的调侃，语速放慢、尾音上扬，带藏不住的促狭笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/asking"
+   ]
+  },
+  {
+   "uid": "Gemini#243",
+   "original": "帽子里变出了新版本喵！",
+   "breeze_tts": "帽子里变出了新版本喵！[惊呼]",
+   "breeze_instr": "变出新版本的惊喜，先轻呼再快速上扬说出，带献宝感。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/update"
+   ]
+  },
+  {
+   "uid": "Gemini#244",
+   "original": "新戏法到货啦～",
+   "breeze_tts": "新戏法到货啦～[轻笑]",
+   "breeze_instr": "新货上架的轻快宣布，语速轻快、尾音上扬拖长，带期待。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/update"
+   ]
+  },
+  {
+   "uid": "Gemini#245",
+   "original": "谢幕～下次见喵！",
+   "breeze_tts": "谢幕～下次见喵！[轻笑]",
+   "breeze_instr": "谢幕告别的优雅俏皮，语速轻快、尾音上扬，带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#246",
+   "original": "（一挥披风）消失啦！……才怪",
+   "breeze_tts": "消失啦！……才怪[轻笑]",
+   "breeze_instr": "假装消失又破功，前句拔高神秘，停顿后泄气带坏笑，反转要快。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#247",
+   "original": "两边的戏法同时演喵～",
+   "breeze_tts": "两边的戏法同时演喵～[轻笑]",
+   "breeze_instr": "双开演出的忙乱得意，语速快、尾音上扬，带炫技的笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/busy"
+   ]
+  },
+  {
+   "uid": "Gemini#248",
+   "original": "左手一个右手一个，别眨眼！",
+   "breeze_tts": "左手一个右手一个，别眨眼！[轻笑]",
+   "breeze_instr": "左右开弓的俏皮命令，节奏快、重音清楚，带神秘坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/busy"
+   ]
+  },
+  {
+   "uid": "Gemini#249",
+   "original": "魔术师就是要手快喵",
+   "breeze_tts": "魔术师就是要手快喵[轻笑]",
+   "breeze_instr": "自夸手速的小得意，语速轻快、尾音上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/busy"
+   ]
+  },
+  {
+   "uid": "Gemini#250",
+   "original": "道具太多啦，帽子装不下喵！",
+   "breeze_tts": "道具太多啦，帽子装不下喵！[惊呼]",
+   "breeze_instr": "道具爆满的慌张惊呼，语速快、音调拔高，带手忙脚乱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/swamped"
+   ]
+  },
+  {
+   "uid": "Gemini#251",
+   "original": "排队排队，一场一场来！",
+   "breeze_tts": "排队排队，一场一场来！[停顿]",
+   "breeze_instr": "忙中维持秩序的催促，节奏先顿后快，重音在排队上，急而不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/swamped"
+   ]
+  },
+  {
+   "uid": "Gemini#252",
+   "original": "魔杖都要冒烟了喵",
+   "breeze_tts": "魔杖都要冒烟了喵[惊呼]",
+   "breeze_instr": "夸张的过热惊呼，音调拔高、语速快，带又急又好笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/swamped"
+   ]
+  },
+  {
+   "uid": "Gemini#253",
+   "original": "……喵？别晃嘛，帽子要掉了",
+   "breeze_tts": "……喵？别晃嘛，帽子要掉了[哼鼻子]",
+   "breeze_instr": "护帽子的小声抗议，语速偏慢、尾音下压带哼气，不满但克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/annoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#254",
+   "original": "（扶好帽子，瞪你）",
+   "breeze_tts": "[哼鼻子]",
+   "breeze_instr": "只发出一声短促不满的哼气，音量不大、尾音下压，像扶好帽子瞪人，不带词语。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/annoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#255",
+   "original": "魔杖都晃掉了喵！",
+   "breeze_tts": "魔杖都晃掉了喵！[哼鼻子]",
+   "breeze_instr": "气鼓鼓的告状，语速快、重音在损失上，带炸毛般的哼气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/puffed"
+   ]
+  },
+  {
+   "uid": "Gemini#256",
+   "original": "哼！不给你变了！",
+   "breeze_tts": "哼！不给你变了！[哼鼻子]",
+   "breeze_instr": "赌气罢演的哼声，短促有力、尾音下压，凶得可爱并不真怒。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/puffed"
+   ]
+  },
+  {
+   "uid": "Gemini#257",
+   "original": "哈——！（帽子都炸飞了）",
+   "breeze_tts": "哈——！[哼鼻子]",
+   "breeze_instr": "炸毛的短促哈气，爆发一下即收，气息急而短，凶得可爱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/redhot"
+   ]
+  },
+  {
+   "uid": "Gemini#258",
+   "original": "再晃就把你变成兔子喵！",
+   "breeze_tts": "再晃就把你变成兔子喵！[轻笑]",
+   "breeze_instr": "笑着放的俏皮狠话，语速轻快、尾音上扬，威胁里带坏笑，并不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/redhot"
+   ]
+  },
+  {
+   "uid": "Gemini#259",
+   "original": "……（用披风把自己包起来）",
+   "breeze_tts": "……[哼鼻子]",
+   "breeze_instr": "只发出一声闷闷的哼气，音量低、短促下压，像裹进披风生闷气，不带词语。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/sulk"
+   ]
+  },
+  {
+   "uid": "Gemini#260",
+   "original": "魔术师罢演了喵。",
+   "breeze_tts": "魔术师罢演了喵。[哼鼻子]",
+   "breeze_instr": "宣布罢演的赌气，语速慢、尾音下压带哼气，委屈多过怒。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/sulk"
+   ]
+  },
+  {
+   "uid": "Gemini#261",
+   "original": "喵呜呜……星星在转……",
+   "breeze_tts": "喵呜呜……星星在转……[呜咽]",
+   "breeze_instr": "晕眩的委屈呜咽，语速慢、音调发飘，尾音拖长带颤。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/dizzy"
+   ]
+  },
+  {
+   "uid": "Gemini#262",
+   "original": "这不是戏法……是真的晕……",
+   "breeze_tts": "这不是戏法……是真的晕……[停顿]",
+   "breeze_instr": "晕到澄清的虚弱自语，语速慢、停顿松散，音量低带委屈。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/dizzy"
+   ]
+  },
+  {
+   "uid": "Gemini#263",
+   "original": "……咕噜咕噜。（这是演的！）",
+   "breeze_tts": "……咕噜咕噜。[呼气]",
+   "breeze_instr": "被哄出呼噜却嘴硬说是演的，气息放松绵长，语气假装不情愿，透着受用。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/coaxed"
+   ]
+  },
+  {
+   "uid": "Gemini#264",
+   "original": "再摸一下，就原谅你一半喵",
+   "breeze_tts": "再摸一下，就原谅你一半喵[耳语]",
+   "breeze_instr": "讨价还价的小声撒娇，音量低、语速慢而软，尾音轻轻上扬带黏人。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/coaxed"
+   ]
+  },
+  {
+   "uid": "Gemini#265",
+   "original": "好啦，变个笑脸给你喵～",
+   "breeze_tts": "好啦，变个笑脸给你喵～[轻笑]",
+   "breeze_instr": "原谅后变笑脸的甜软，语速轻快、尾音上扬拖长，带哄人的笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/forgiven"
+   ]
+  },
+  {
+   "uid": "Gemini#266",
+   "original": "原谅你啦，送你一朵花",
+   "breeze_tts": "原谅你啦，送你一朵花[轻笑]",
+   "breeze_instr": "大方送花和解的轻快，语速轻快、尾音上扬，带甜软笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/forgiven"
+   ]
+  },
+  {
+   "uid": "Gemini#267",
+   "original": "别晃！戏法演到一半喵！",
+   "breeze_tts": "别晃！戏法演到一半喵！[哼鼻子]",
+   "breeze_instr": "演到一半被打断的急抗议，短促拔高带哼气，急但不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/shakeWork"
+   ]
+  },
+  {
+   "uid": "Gemini#268",
+   "original": "手一抖，牌就要掉了喵！",
+   "breeze_tts": "手一抖，牌就要掉了喵！[惊呼]",
+   "breeze_instr": "怕掉牌的紧张惊呼，语速快、音调拔高，带手忙脚乱的急。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/shakeWork"
+   ]
+  },
+  {
+   "uid": "Gemini#269",
+   "original": "喵呜……正在施法呢！",
+   "breeze_tts": "喵呜……正在施法呢！[哼鼻子]",
+   "breeze_instr": "施法被打断的嘟囔抗议，前半蔫声后半提气哼气，带娇嗔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/shakeWork"
+   ]
+  },
+  {
+   "uid": "Gemini#270",
+   "original": "晃也没用，答案在你手里喵～",
+   "breeze_tts": "晃也没用，答案在你手里喵～[轻笑]",
+   "breeze_instr": "看穿把戏的调侃，语速轻快、尾音上扬拖长，带得意坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/shakeAsk"
+   ]
+  },
+  {
+   "uid": "Gemini#271",
+   "original": "快选嘛，观众在等呢",
+   "breeze_tts": "快选嘛，观众在等呢[轻笑]",
+   "breeze_instr": "催选择的俏皮，语速快、尾音上扬，带看好戏的笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/shakeAsk"
+   ]
+  },
+  {
+   "uid": "Gemini#272",
+   "original": "好几场同时演，已经够乱了喵！",
+   "breeze_tts": "好几场同时演，已经够乱了喵！[哼鼻子]",
+   "breeze_instr": "多开忙乱的抗议，语速快、音量拔高带哼气，急得跳脚不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/shakeMulti"
+   ]
+  },
+  {
+   "uid": "Gemini#273",
+   "original": "道具要撒一地啦！",
+   "breeze_tts": "道具要撒一地啦！[惊呼]",
+   "breeze_instr": "怕撒道具的慌张惊呼，语速快、音调拔高，带手忙脚乱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/shakeMulti"
+   ]
+  },
+  {
+   "uid": "Gemini#274",
+   "original": "演完了喵……干嘛一直晃我？",
+   "breeze_tts": "演完了喵……干嘛一直晃我？[哼鼻子]",
+   "breeze_instr": "演完秋后算账的嘟囔，前半放松后半哼气质问，尾音上扬带不满。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#275",
+   "original": "戏法变完了，现在跟你算账喵。",
+   "breeze_tts": "戏法变完了，现在跟你算账喵。[轻笑]",
+   "breeze_instr": "慢悠悠的俏皮威胁，语速放慢、尾音上扬带坏笑，像猫盯上猎物。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#276",
+   "original": "我在台上认真演，你在台下晃我喵！",
+   "breeze_tts": "我在台上认真演，你在台下晃我喵！[哼鼻子]",
+   "breeze_instr": "气鼓鼓的控诉，语速快、重音在对方的错上，带炸毛哼气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/workPuffed"
+   ]
+  },
+  {
+   "uid": "Gemini#277",
+   "original": "好几张牌都抖掉了！都怪你！",
+   "breeze_tts": "好几张牌都抖掉了！都怪你！[哼鼻子]",
+   "breeze_instr": "甩锅式告状，语速快、音调拔高，重音在责怪上，气鼓鼓带娇嗔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/workPuffed"
+   ]
+  },
+  {
+   "uid": "Gemini#278",
+   "original": "演出全程都在晃喵！！",
+   "breeze_tts": "演出全程都在晃喵！！[哼鼻子]",
+   "breeze_instr": "忍到极限的爆发控诉，语速快、音量拔高带哼气，凶得可爱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/workRedhot"
+   ]
+  },
+  {
+   "uid": "Gemini#279",
+   "original": "哈——！演完了，现在把你变成兔子！",
+   "breeze_tts": "哈——！[哼鼻子]演完了，现在把你变成兔子！",
+   "breeze_instr": "先短促炸毛哈气，再提速放狠话，气息急、音调高，凶巴巴透着玩闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/workRedhot"
+   ]
+  },
+  {
+   "uid": "Gemini#280",
+   "original": "早安喵～第一个戏法：变出好心情！",
+   "breeze_tts": "早安喵～第一个戏法：变出好心情！[轻笑]",
+   "breeze_instr": "早安加变好心情的俏皮，语速轻快、尾音上扬，带献宝的笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_morning"
+   ]
+  },
+  {
+   "uid": "Gemini#281",
+   "original": "早上好！帽子已经戴好啦",
+   "breeze_tts": "早上好！帽子已经戴好啦[轻笑]",
+   "breeze_instr": "戴好帽子开工的轻快，语速轻快、音调明亮，带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_morning"
+   ]
+  },
+  {
+   "uid": "Gemini#282",
+   "original": "午饭时间～从帽子里变出鲷鱼烧喵",
+   "breeze_tts": "午饭时间～从帽子里变出鲷鱼烧喵[轻笑]",
+   "breeze_instr": "变午饭的馋嘴俏皮，语速轻快、尾音上扬，带期待的笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_noon"
+   ]
+  },
+  {
+   "uid": "Gemini#283",
+   "original": "中午啦，魔术师也要吃饭的",
+   "breeze_tts": "中午啦，魔术师也要吃饭的[轻笑]",
+   "breeze_instr": "理直气壮的干饭宣言，语速轻快、尾音上扬，带小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_noon"
+   ]
+  },
+  {
+   "uid": "Gemini#284",
+   "original": "下午好～来看个小戏法提提神？",
+   "breeze_tts": "下午好～来看个小戏法提提神？[轻笑]",
+   "breeze_instr": "下午提神邀约的俏皮，问句尾音上扬，语速轻快带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "Gemini#285",
+   "original": "下午茶时间，魔杖借你搅咖啡喵",
+   "breeze_tts": "下午茶时间，魔杖借你搅咖啡喵[轻笑]",
+   "breeze_instr": "借魔杖搅咖啡的大方调侃，语速轻快、尾音上扬，带促狭笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "Gemini#286",
+   "original": "晚上好！星星都是我变出来的✦",
+   "breeze_tts": "晚上好！星星都是我变出来的[惊呼]",
+   "breeze_instr": "揽功星星的亮眼得意，先轻呼再上扬炫耀，带小骄傲。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_evening"
+   ]
+  },
+  {
+   "uid": "Gemini#287",
+   "original": "天黑了，夜场演出开始喵～",
+   "breeze_tts": "天黑了，夜场演出开始喵～[轻笑]",
+   "breeze_instr": "夜场开演的兴奋宣布，语速轻快、尾音上扬拖长，带神秘坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_evening"
+   ]
+  },
+  {
+   "uid": "Gemini#288",
+   "original": "深夜场只为你一个人演喵",
+   "breeze_tts": "深夜场只为你一个人演喵[耳语]",
+   "breeze_instr": "深夜专场的甜软耳语，音量低、语速慢而软，带专属的亲密笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_night"
+   ]
+  },
+  {
+   "uid": "Gemini#289",
+   "original": "夜猫子魔术师，精神得很！",
+   "breeze_tts": "夜猫子魔术师，精神得很！[轻笑]",
+   "breeze_instr": "夜猫子嘴硬不困的得意，语速轻快、音调上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_night"
+   ]
+  },
+  {
+   "uid": "Gemini#290",
+   "original": "喵……连兔子都在帽子里睡着了",
+   "breeze_tts": "喵……连兔子都在帽子里睡着了[打哈欠]",
+   "breeze_instr": "凌晨困倦的嘟囔，语速慢、音量低，带哈欠和拖长音。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_dawn"
+   ]
+  },
+  {
+   "uid": "Gemini#291",
+   "original": "这个点还醒着？那我也不睡了",
+   "breeze_tts": "这个点还醒着？那我也不睡了[轻笑]",
+   "breeze_instr": "陪熬夜的俏皮义气，问句上扬、答句轻快带笑，切换快。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/greet_dawn"
+   ]
+  },
+  {
+   "uid": "Gemini#292",
+   "original": "不给糖就捣蛋——给糖就变魔术喵！",
+   "breeze_tts": "不给糖就捣蛋——给糖就变魔术喵！[轻笑]",
+   "breeze_instr": "讨糖加交易的俏皮，前半上扬威胁，后半得意坏笑，节奏轻快。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_halloween"
+   ]
+  },
+  {
+   "uid": "Gemini#293",
+   "original": "万圣节是魔术师的主场✦",
+   "breeze_tts": "万圣节是魔术师的主场[惊呼]",
+   "breeze_instr": "主场宣言的亮眼得意，先轻呼再上扬说出，带小骄傲。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_halloween"
+   ]
+  },
+  {
+   "uid": "Gemini#294",
+   "original": "圣诞快乐喵！帽子里有礼物哦",
+   "breeze_tts": "圣诞快乐喵！帽子里有礼物哦[轻笑]",
+   "breeze_instr": "祝福加卖关子的俏皮，语速轻快、尾音上扬，带神秘坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_christmas"
+   ]
+  },
+  {
+   "uid": "Gemini#295",
+   "original": "猜猜礼物在哪只袜子里？",
+   "breeze_tts": "猜猜礼物在哪只袜子里？[轻笑]",
+   "breeze_instr": "逗人猜袜子的俏皮反问，尾音上扬、语速轻快，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_christmas"
+   ]
+  },
+  {
+   "uid": "Gemini#296",
+   "original": "新年快乐！倒数完变烟花喵✦",
+   "breeze_tts": "新年快乐！倒数完变烟花喵[惊呼]",
+   "breeze_instr": "新年预告烟花的兴奋，语速快、音调高扬，带惊喜亮眼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_newyear"
+   ]
+  },
+  {
+   "uid": "Gemini#297",
+   "original": "新的一年，新的戏法～",
+   "breeze_tts": "新的一年，新的戏法～[轻笑]",
+   "breeze_instr": "新年新戏法的轻快期待，语速轻快、尾音上扬拖长，带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_newyear"
+   ]
+  },
+  {
+   "uid": "Gemini#298",
+   "original": "过年好喵！帽子里变出红包！",
+   "breeze_tts": "过年好喵！帽子里变出红包！[轻笑]",
+   "breeze_instr": "变红包的过年欢呼，语速快、音调上扬，带献宝的得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_spring"
+   ]
+  },
+  {
+   "uid": "Gemini#299",
+   "original": "新春快乐～喵喵喵！",
+   "breeze_tts": "新春快乐～喵喵喵！[轻笑]",
+   "breeze_instr": "拜年加猫叫的欢快，节奏跳跃轻快，尾音上扬带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_spring"
+   ]
+  },
+  {
+   "uid": "Gemini#300",
+   "original": "元宵快乐～灯谜我全猜得出喵",
+   "breeze_tts": "元宵快乐～灯谜我全猜得出喵[轻笑]",
+   "breeze_instr": "夸口猜灯谜的小得意，语速轻快、尾音上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_lantern"
+   ]
+  },
+  {
+   "uid": "Gemini#301",
+   "original": "星星灯和花灯，哪个是我变的？",
+   "breeze_tts": "星星灯和花灯，哪个是我变的？[轻笑]",
+   "breeze_instr": "逗人猜灯的俏皮反问，尾音上扬、语速轻快，带神秘坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_lantern"
+   ]
+  },
+  {
+   "uid": "Gemini#302",
+   "original": "端午安康喵～粽子从帽子里出来了",
+   "breeze_tts": "端午安康喵～粽子从帽子里出来了[轻笑]",
+   "breeze_instr": "变粽子的节日俏皮，语速轻快、尾音上扬拖长，带得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "Gemini#303",
+   "original": "端午安康！五彩绳系在魔杖上",
+   "breeze_tts": "端午安康！五彩绳系在魔杖上[轻笑]",
+   "breeze_instr": "展示魔杖手绳的小得意，语速轻快、尾音上扬，带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "Gemini#304",
+   "original": "中秋快乐喵～月亮是我挂上去的 :3",
+   "breeze_tts": "中秋快乐喵～月亮是我挂上去的[轻笑]",
+   "breeze_instr": "揽功挂月亮的俏皮得意，语速轻快、尾音上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_midautumn"
+   ]
+  },
+  {
+   "uid": "Gemini#305",
+   "original": "月亮圆圆的，像我的帽子顶",
+   "breeze_tts": "月亮圆圆的，像我的帽子顶[轻笑]",
+   "breeze_instr": "孩子气联想的软软感叹，语速放慢、音调柔和，带惬意笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_midautumn"
+   ]
+  },
+  {
+   "uid": "Gemini#306",
+   "original": "国庆快乐！放假变魔术给你看！",
+   "breeze_tts": "国庆快乐！放假变魔术给你看！[轻笑]",
+   "breeze_instr": "假期献艺的兴奋宣布，语速快、音调上扬，带雀跃。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_national"
+   ]
+  },
+  {
+   "uid": "Gemini#307",
+   "original": "放假啦喵～带上帽子出门！",
+   "breeze_tts": "放假啦喵～带上帽子出门！[轻笑]",
+   "breeze_instr": "放假出门的迫不及待，语速快、尾音上扬拖长，带兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/fest_national"
+   ]
+  },
+  {
+   "uid": "Gemini#308",
+   "original": "铛铛！额度回满啦，星星糖归你喵",
+   "breeze_tts": "铛铛！[轻笑]额度回满啦，星星糖归你喵",
+   "breeze_instr": "揭幕式报喜加送糖，先短促亮相再轻快上扬，带得意坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/reset"
+   ]
+  },
+  {
+   "uid": "Gemini#309",
+   "original": "额度全满啦！不用猜，糖全归你！",
+   "breeze_tts": "额度全满啦！不用猜，糖全归你！[轻笑]",
+   "breeze_instr": "大方送糖的欢呼，语速快、音调明亮上扬，带宠溺笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/reset"
+   ]
+  },
+  {
+   "uid": "Gemini#310",
+   "original": "额度重置满格啦，好戏继续开场喵",
+   "breeze_tts": "额度重置满格啦，好戏继续开场喵[轻笑]",
+   "breeze_instr": "满血开演的兴奋宣布，语速轻快、尾音上扬，带舞台感。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/reset"
+   ]
+  },
+  {
+   "uid": "Gemini#311",
+   "original": "官方 {ago}重置过啦，不是我的戏法，快看额度喵！",
+   "breeze_tts": "官方之前重置过啦，不是我的戏法，快看额度喵！[轻笑]",
+   "breeze_instr": "澄清兼催促的轻快提醒，语速偏快、尾音上扬，带撇清的小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/resetRecent"
+   ]
+  },
+  {
+   "uid": "Gemini#312",
+   "original": "{ago}官方重置过，快看看额度，别光盯着我袖子！",
+   "breeze_tts": "官方之前重置过，快看看额度，别光盯着我袖子！[轻笑]",
+   "breeze_instr": "被盯袖子后的俏皮抗议，语速快、尾音上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/resetRecent"
+   ]
+  },
+  {
+   "uid": "Gemini#313",
+   "original": "{ago}疑似重置过，还没确认，快看一眼你的额度喵",
+   "breeze_tts": "之前疑似重置过，还没确认，快看一眼你的额度喵[停顿]",
+   "breeze_instr": "未确认的谨慎提醒，语速放慢、停顿清楚，语气认真带不确定。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/resetRecentUnsure"
+   ]
+  },
+  {
+   "uid": "Gemini#314",
+   "original": "传闻 {ago}重置过，还没核实，快看额度验验真假",
+   "breeze_tts": "传闻之前重置过，还没核实，快看额度验验真假[停顿]",
+   "breeze_instr": "转述传闻的谨慎，语速偏慢、停顿清楚，尾音放轻带不确定。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/resetRecentUnsure"
+   ]
+  },
+  {
+   "uid": "Gemini#315",
+   "original": "真没重置，上次{since}天前，平均{avg}天一次喵…",
+   "breeze_tts": "真没重置，上次还是前几天，平均好些天才一次喵…[叹气]",
+   "breeze_instr": "没好消息的歉意播报，语速慢、音量低，尾音带叹气般放轻。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/resetNone"
+   ]
+  },
+  {
+   "uid": "Gemini#316",
+   "original": "没动静，上次{since}天前，平均{avg}天一次，没藏糖",
+   "breeze_tts": "没动静，上次还是前几天，平均好些天才一次，没藏糖[轻笑]",
+   "breeze_instr": "自嘲没藏糖的无奈，语速偏慢、尾音带苦笑上扬，轻松不低落。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/resetNone"
+   ]
+  },
+  {
+   "uid": "Gemini#317",
+   "original": "连不上网站，这回真查不到喵…",
+   "breeze_tts": "连不上网站，这回真查不到喵…[叹气]",
+   "breeze_instr": "查不了的无奈嘟囔，语速慢、尾音下落带叹气，蔫蔫的不真难过。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/resetOffline"
+   ]
+  },
+  {
+   "uid": "Gemini#318",
+   "original": "网站打不开查不到，不是卖关子啦",
+   "breeze_tts": "网站打不开查不到，不是卖关子啦[哼鼻子]",
+   "breeze_instr": "急忙澄清不是卖关子，语速偏快、尾音带哼气，委屈又认真。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-magician/resetOffline"
+   ]
+  },
+  {
+   "uid": "Gemini#319",
+   "original": "雪球里的小雪橇亮晶晶的～",
+   "breeze_tts": "雪球里的小雪橇亮晶晶的～[轻笑]",
+   "breeze_instr": "端详宝贝雪球的温柔感叹，语速放慢、音调柔和，带甜软笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/idle"
+   ]
+  },
+  {
+   "uid": "Gemini#320",
+   "original": "今天太阳真暖，好想晒会儿喵",
+   "breeze_tts": "今天太阳真暖，好想晒会儿喵[呼气]",
+   "breeze_instr": "晒太阳的慵懒向往，语速慢、气息放松，尾音软软拖长带惬意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/idle"
+   ]
+  },
+  {
+   "uid": "Gemini#321",
+   "original": "耳朵凑近啦，你说吧喵！",
+   "breeze_tts": "耳朵凑近啦，你说吧喵！",
+   "breeze_instr": "凑耳认真听的积极，语速快、音调明亮上扬，带期待。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/listening"
+   ]
+  },
+  {
+   "uid": "Gemini#322",
+   "original": "收到信号，正在认真听哟:3",
+   "breeze_tts": "收到信号，正在认真听哟[轻笑]",
+   "breeze_instr": "收到信号的俏皮回应，语速轻快、尾音上扬，带小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/listening"
+   ]
+  },
+  {
+   "uid": "Gemini#323",
+   "original": "嗯……走哪条航线最快呢？",
+   "breeze_tts": "嗯……走哪条航线最快呢？[停顿]",
+   "breeze_instr": "盘算航线的认真自语，语速放慢、停顿清楚，尾音带思索的上扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/thinking"
+   ]
+  },
+  {
+   "uid": "Gemini#324",
+   "original": "转转雪球，再算算风向喵…",
+   "breeze_tts": "转转雪球，再算算风向喵…[停顿]",
+   "breeze_instr": "转雪球算风向的专注自语，语速慢、有停顿，带一点神秘的认真。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/thinking"
+   ]
+  },
+  {
+   "uid": "Gemini#325",
+   "original": "对照星图核对今晚的航线～",
+   "breeze_tts": "对照星图核对今晚的航线～[轻笑]",
+   "breeze_instr": "核对星图的轻快专注，语速轻快、尾音上扬拖长，带专业的小得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/reading"
+   ]
+  },
+  {
+   "uid": "Gemini#326",
+   "original": "这颗星亮着，路线没问题！",
+   "breeze_tts": "这颗星亮着，路线没问题！[轻笑]",
+   "breeze_instr": "确认航线的亮眼安心，语速轻快、音调上扬，带松口气的笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/reading"
+   ]
+  },
+  {
+   "uid": "Gemini#327",
+   "original": "羽毛笔沙沙写，日志不能漏！",
+   "breeze_tts": "羽毛笔沙沙写，日志不能漏！",
+   "breeze_instr": "记日志的认真干劲，语速快、节奏紧凑，重音在不能漏上。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/writing"
+   ]
+  },
+  {
+   "uid": "Gemini#328",
+   "original": "认真记一笔，别看我舌头喵！",
+   "breeze_tts": "认真记一笔，别看我舌头喵！[轻笑]",
+   "breeze_instr": "专心写字被盯的害羞抗议，语速快、尾音上扬，带不好意思的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/writing"
+   ]
+  },
+  {
+   "uid": "Gemini#329",
+   "original": "推好飞行镜，准备起飞啦！",
+   "breeze_tts": "推好飞行镜，准备起飞啦！[轻笑]",
+   "breeze_instr": "起飞准备的兴奋号令，语速快、音调上扬，带跃跃欲试。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/running"
+   ]
+  },
+  {
+   "uid": "Gemini#330",
+   "original": "全速启航，跟着我绝不迷路！",
+   "breeze_tts": "全速启航，跟着我绝不迷路！[轻笑]",
+   "breeze_instr": "领航自信的夸口，语速快、音调明亮上扬，带得意坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/running"
+   ]
+  },
+  {
+   "uid": "Gemini#331",
+   "original": "凑近雪球瞅瞅圣诞老人在哪～",
+   "breeze_tts": "凑近雪球瞅瞅圣诞老人在哪～[轻笑]",
+   "breeze_instr": "凑近雪球找人的好奇，语速轻快、尾音上扬拖长，带寻宝感。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/searching"
+   ]
+  },
+  {
+   "uid": "Gemini#332",
+   "original": "雷达有反应，找到光点啦喵！",
+   "breeze_tts": "雷达有反应，找到光点啦喵！[惊呼]",
+   "breeze_instr": "雷达发现的惊喜，先轻呼再快速上扬说出，带兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/searching"
+   ]
+  },
+  {
+   "uid": "Gemini#333",
+   "original": "小分身们，礼盒轻拿轻放喵！",
+   "breeze_tts": "小分身们，礼盒轻拿轻放喵！[轻笑]",
+   "breeze_instr": "叮嘱分身轻拿轻放的俏皮，语速轻快、重音在轻放上，带指挥的笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/delegating"
+   ]
+  },
+  {
+   "uid": "Gemini#334",
+   "original": "左边搬完搬右边，别偷懒哟～",
+   "breeze_tts": "左边搬完搬右边，别偷懒哟～[轻笑]",
+   "breeze_instr": "监工式的俏皮督促，语速轻快、尾音上扬拖长，带促狭笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/delegating"
+   ]
+  },
+  {
+   "uid": "Gemini#335",
+   "original": "完美降落，今天也是满分:3",
+   "breeze_tts": "完美降落，今天也是满分[轻笑]",
+   "breeze_instr": "满分降落的得意自夸，语速轻快、尾音上扬，带小骄傲。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/happy"
+   ]
+  },
+  {
+   "uid": "Gemini#336",
+   "original": "航线畅通无阻，好耶喵！",
+   "breeze_tts": "航线畅通无阻，好耶喵！[轻笑]",
+   "breeze_instr": "航线畅通的欢呼，短促明亮、音调高扬，带雀跃。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/happy"
+   ]
+  },
+  {
+   "uid": "Gemini#337",
+   "original": "看我的雪球，金牌领航员喵！",
+   "breeze_tts": "看我的雪球，金牌领航员喵！[轻笑]",
+   "breeze_instr": "举雪球自封金牌的得意，语速轻快、尾音上扬，带坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/proud"
+   ]
+  },
+  {
+   "uid": "Gemini#338",
+   "original": "哼哼，我就说我从不迷路吧！",
+   "breeze_tts": "哼哼，我就说我从不迷路吧！[轻笑]",
+   "breeze_instr": "印证预言的小得意，语速轻快、尾音上扬，带哼哼的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/proud"
+   ]
+  },
+  {
+   "uid": "Gemini#339",
+   "original": "喵呜…雪太大，雪橇躲哪了？",
+   "breeze_tts": "喵呜…雪太大，雪橇躲哪了？[惊呼]",
+   "breeze_instr": "找不到雪橇的慌张疑惑，先轻呼再急切发问，音调上扬带急。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/oops"
+   ]
+  },
+  {
+   "uid": "Gemini#340",
+   "original": "诶，小雪橇怎么钻进雪里了！",
+   "breeze_tts": "诶，[惊呼]小雪橇怎么钻进雪里了！",
+   "breeze_instr": "雪橇钻雪的意外惊呼，先短促轻呼再快速吐槽，带又急又好笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/oops"
+   ]
+  },
+  {
+   "uid": "Gemini#341",
+   "original": "喵呀！差点没抱紧我的雪球！",
+   "breeze_tts": "喵呀！[惊呼]差点没抱紧我的雪球！",
+   "breeze_instr": "差点摔雪球的惊魂，音调猛拔高、语速快，带后怕的急。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/surprised"
+   ]
+  },
+  {
+   "uid": "Gemini#342",
+   "original": "吓我一跳，宝贝雪球没事吧？",
+   "breeze_tts": "吓我一跳，宝贝雪球没事吧？[惊呼]",
+   "breeze_instr": "惊吓后急查宝贝的慌张，先急呼再快速发问，音调高带心疼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/surprised"
+   ]
+  },
+  {
+   "uid": "Gemini#343",
+   "original": "呼噜噜……毛领子都要蹭乱啦",
+   "breeze_tts": "呼噜噜……[呼气]毛领子都要蹭乱啦",
+   "breeze_instr": "被摸到呼噜的舒服，气息绵长放松，后半软软带满足的笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/pat"
+   ]
+  },
+  {
+   "uid": "Gemini#344",
+   "original": "再多夸夸优秀的领航员喵～",
+   "breeze_tts": "再多夸夸优秀的领航员喵～[轻笑]",
+   "breeze_instr": "讨夸奖的甜软得意，语速轻快、尾音上扬拖长，带撒娇的笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/pat"
+   ]
+  },
+  {
+   "uid": "Gemini#345",
+   "original": "Zzz…雪球好圆…好困喵…",
+   "breeze_tts": "…雪球好圆…好困喵…[打哈欠]",
+   "breeze_instr": "抱着雪球犯困的梦呓，语速越来越慢、音量渐低，含糊拖长。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/sleeping"
+   ]
+  },
+  {
+   "uid": "Gemini#346",
+   "original": "呼……明天再飞下一程……",
+   "breeze_tts": "呼……明天再飞下一程……[打哈欠]",
+   "breeze_instr": "睡梦中的含糊嘟囔，极慢极轻、断续拖长，带哈欠的松弛。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/sleeping"
+   ]
+  },
+  {
+   "uid": "Gemini#347",
+   "original": "能量见底了，要晒晒太阳喵…",
+   "breeze_tts": "能量见底了，要晒晒太阳喵…[打哈欠]",
+   "breeze_instr": "没电的疲惫嘟囔，语速慢、音量低，带哈欠和拖长音。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/tired"
+   ]
+  },
+  {
+   "uid": "Gemini#348",
+   "original": "小猫飞不动啦，快给充点电～",
+   "breeze_tts": "小猫飞不动啦，快给充点电～[耳语]",
+   "breeze_instr": "飞不动的软软求助，音量低、语速慢而软，尾音轻轻上扬带黏人。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/tired"
+   ]
+  },
+  {
+   "uid": "Gemini#349",
+   "original": "♪ 踩着星光，轻轻往前飞～",
+   "breeze_tts": "[哼歌]踩着星光，轻轻往前飞～",
+   "breeze_instr": "星光飞行的轻柔哼唱，节奏舒缓、音高轻飘，带做梦般的惬意；哼唱偏俏皮流行小调，弹跳活泼带点捣蛋，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/hum"
+   ]
+  },
+  {
+   "uid": "Gemini#350",
+   "original": "♪ 铃儿叮当，跟着金线飘～",
+   "breeze_tts": "[哼歌]铃儿叮当，跟着金线飘～",
+   "breeze_instr": "铃铛节奏的欢快哼唱，节奏轻快跳跃、音高起伏，带愉悦；哼唱偏俏皮流行小调，弹跳活泼带点捣蛋，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/hum"
+   ]
+  },
+  {
+   "uid": "Gemini#351",
+   "original": "久坐看星图，伸个大懒腰喵～",
+   "breeze_tts": "久坐看星图，伸个大懒腰喵～[呼气]",
+   "breeze_instr": "久坐后舒展的拖长音，先拉长再放松呼气，语速极慢带惬意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/stretch"
+   ]
+  },
+  {
+   "uid": "Gemini#352",
+   "original": "唔——背好酸，舒展一下:3",
+   "breeze_tts": "唔——背好酸，舒展一下[呼气][轻笑]",
+   "breeze_instr": "腰酸舒展的满足，先拖长呼气再轻软收尾，带放松的笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/stretch"
+   ]
+  },
+  {
+   "uid": "Gemini#353",
+   "original": "哈啊……夜班领航好困呀…",
+   "breeze_tts": "哈啊……夜班领航好困呀…[打哈欠]",
+   "breeze_instr": "夜班困倦的哈欠嘟囔，语速极慢、音量渐弱，拖长音带睡意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/yawn"
+   ]
+  },
+  {
+   "uid": "Gemini#354",
+   "original": "呜哇，想窝进白毛领里打盹…",
+   "breeze_tts": "呜哇，想窝进白毛领里打盹…[打哈欠]",
+   "breeze_instr": "想窝毛领打盹的困倦向往，语速慢、带哈欠，尾音软软下落。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/yawn"
+   ]
+  },
+  {
+   "uid": "Gemini#355",
+   "original": "坐上皮箱压一压，收好星图！",
+   "breeze_tts": "坐上皮箱压一压，收好星图！[轻笑]",
+   "breeze_instr": "坐箱压图的俏皮用力，语速快、节奏紧，带较劲的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/compact"
+   ]
+  },
+  {
+   "uid": "Gemini#356",
+   "original": "小皮箱争气点，马上扣上啦！",
+   "breeze_tts": "小皮箱争气点，马上扣上啦！[轻笑]",
+   "breeze_instr": "跟皮箱较劲的俏皮催促，语速快、音调上扬，带用力的笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/compact"
+   ]
+  },
+  {
+   "uid": "Gemini#357",
+   "original": "星星线还是月亮线，选哪条？",
+   "breeze_tts": "星星线还是月亮线，选哪条？[轻笑]",
+   "breeze_instr": "递航线让人挑的俏皮，问句尾音上扬，语速轻快带笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/asking"
+   ]
+  },
+  {
+   "uid": "Gemini#358",
+   "original": "左边星星右边月亮，听你的:3",
+   "breeze_tts": "左边星星右边月亮，听你的[轻笑]",
+   "breeze_instr": "大方让选择的轻快，语速轻快、尾音上扬，带看好戏的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/asking"
+   ]
+  },
+  {
+   "uid": "Gemini#359",
+   "original": "提上皮包出发啦，今晚见喵！",
+   "breeze_tts": "提上皮包出发啦，今晚见喵！[轻笑]",
+   "breeze_instr": "出发夜航的轻快告别，语速轻快、尾音上扬，带期待。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#360",
+   "original": "圣诞夜航线等我呢，拜拜～",
+   "breeze_tts": "圣诞夜航线等我呢，拜拜～[轻笑]",
+   "breeze_instr": "赶航线的俏皮告别，语速轻快、尾音上扬拖长，带迫不及待。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/bye"
+   ]
+  },
+  {
+   "uid": "Gemini#361",
+   "original": "星图别滑！我正盯着雪球呢！",
+   "breeze_tts": "星图别滑！我正盯着雪球呢！[哼鼻子]",
+   "breeze_instr": "忙中护图的急抗议，短促拔高带哼气，急而不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/busy"
+   ]
+  },
+  {
+   "uid": "Gemini#362",
+   "original": "左手星图右手雷达，忙翻啦喵",
+   "breeze_tts": "左手星图右手雷达，忙翻啦喵[轻笑]",
+   "breeze_instr": "左右开弓的忙乱得意，语速快、节奏跳跃，带忙并快乐着。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/busy"
+   ]
+  },
+  {
+   "uid": "Gemini#363",
+   "original": "礼盒要歪啦，爪子快接不住！",
+   "breeze_tts": "礼盒要歪啦，爪子快接不住！[惊呼]",
+   "breeze_instr": "礼盒要倒的慌张惊呼，语速快、音调拔高，带手忙脚乱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/swamped"
+   ]
+  },
+  {
+   "uid": "Gemini#364",
+   "original": "慢点叠慢点叠，别全滑下来！",
+   "breeze_tts": "慢点叠慢点叠，别全滑下来！[停顿]",
+   "breeze_instr": "小心翼翼的急促叮嘱，节奏先顿后快，重音在慢点上，急而不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/swamped"
+   ]
+  },
+  {
+   "uid": "Gemini#365",
+   "original": "喂别晃呀，雪球里要起风暴了",
+   "breeze_tts": "喂别晃呀，雪球里要起风暴了[哼鼻子]",
+   "breeze_instr": "护雪球的夸张警告，语速偏快、尾音下压带哼气，不满但俏皮。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/annoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#366",
+   "original": "晃来晃去的，猫耳会晕的喵！",
+   "breeze_tts": "晃来晃去的，猫耳会晕的喵！[哼鼻子]",
+   "breeze_instr": "被晃晕的抗议，语速快、音调拔高带哼气，委屈多过怒。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/annoyed"
+   ]
+  },
+  {
+   "uid": "Gemini#367",
+   "original": "哼，再晃就不带你飞航线了！",
+   "breeze_tts": "哼，再晃就不带你飞航线了！[哼鼻子]",
+   "breeze_instr": "气鼓鼓的威胁，语速快、尾音下压带哼气，凶得可爱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/puffed"
+   ]
+  },
+  {
+   "uid": "Gemini#368",
+   "original": "毛都晃炸啦，很过分喵！",
+   "breeze_tts": "毛都晃炸啦，很过分喵！[哼鼻子]",
+   "breeze_instr": "炸毛般的委屈控诉，语速快、重音在过分上，带哼气的娇嗔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/puffed"
+   ]
+  },
+  {
+   "uid": "Gemini#369",
+   "original": "哈——！再晃我要亮爪子啦！",
+   "breeze_tts": "哈——！[哼鼻子]再晃我要亮爪子啦！",
+   "breeze_instr": "先短促炸毛哈气再放狠话，气息急、音调拔高，凶巴巴透着玩闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/redhot"
+   ]
+  },
+  {
+   "uid": "Gemini#370",
+   "original": "气鼓鼓！不准碰领航员喵！",
+   "breeze_tts": "气鼓鼓！[哼鼻子]不准碰领航员喵！",
+   "breeze_instr": "气鼓鼓的护身警告，短促拔高带哼气，凶得可爱并不真怒。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/redhot"
+   ]
+  },
+  {
+   "uid": "Gemini#371",
+   "original": "……哼，自己数星星去。",
+   "breeze_tts": "……哼，自己数星星去。[哼鼻子]",
+   "breeze_instr": "赌气赶人的冷淡，语速慢、音量低，尾音下压带哼气，委屈多过怒。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/sulk"
+   ]
+  },
+  {
+   "uid": "Gemini#372",
+   "original": "别跟我说话，在生闷气喵。",
+   "breeze_tts": "别跟我说话，在生闷气喵。[哼鼻子]",
+   "breeze_instr": "宣布生闷气的别扭，语速偏慢、尾音下压带哼气，透着其实想被哄。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/sulk"
+   ]
+  },
+  {
+   "uid": "Gemini#373",
+   "original": "绕圈太多，星星全在转圈…",
+   "breeze_tts": "绕圈太多，星星全在转圈…[停顿]",
+   "breeze_instr": "绕晕的恍惚自语，语速慢、音调发飘，停顿松散像站不稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/dizzy"
+   ]
+  },
+  {
+   "uid": "Gemini#374",
+   "original": "呜呜，雪橇怎么转出重影了…",
+   "breeze_tts": "呜呜，雪橇怎么转出重影了…[呜咽]",
+   "breeze_instr": "晕出重影的委屈呜咽，语速慢、音调发颤，尾音拖长带可怜。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/dizzy"
+   ]
+  },
+  {
+   "uid": "Gemini#375",
+   "original": "才没消气呢…不许看尾巴喵！",
+   "breeze_tts": "才没消气呢…不许看尾巴喵！[哼鼻子]",
+   "breeze_instr": "嘴硬没消气却护尾巴的心虚，语气冲但尾音发软，哼气里带破绽。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/coaxed"
+   ]
+  },
+  {
+   "uid": "Gemini#376",
+   "original": "尾巴翘起来只是保持平衡！",
+   "breeze_tts": "尾巴翘起来只是保持平衡！[哼鼻子]",
+   "breeze_instr": "被戳穿的急忙狡辩，语速快、音调拔高带哼气，越说越没底气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/coaxed"
+   ]
+  },
+  {
+   "uid": "Gemini#377",
+   "original": "好吧，宝贝雪球借你看一眼…",
+   "breeze_tts": "好吧，宝贝雪球借你看一眼…[耳语]",
+   "breeze_instr": "松口借看宝贝的甜软，音量低、语速慢而软，尾音轻轻上扬带宠溺。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/forgiven"
+   ]
+  },
+  {
+   "uid": "Gemini#378",
+   "original": "只准看这一次，算和好啦:3",
+   "breeze_tts": "只准看这一次，算和好啦[轻笑]",
+   "breeze_instr": "讲条件和好的俏皮，语速轻快、尾音上扬，带恩赐般的坏笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/forgiven"
+   ]
+  },
+  {
+   "uid": "Gemini#379",
+   "original": "燕尾一展，轻飘飘浮起来啦～",
+   "breeze_tts": "燕尾一展，轻飘飘浮起来啦～[轻笑]",
+   "breeze_instr": "展燕尾起飘的轻盈，语速轻快、尾音上扬拖长，带失重般的愉悦。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/float"
+   ]
+  },
+  {
+   "uid": "Gemini#380",
+   "original": "踏出雪橇反重力，超轻盈喵！",
+   "breeze_tts": "踏出雪橇反重力，超轻盈喵！[轻笑]",
+   "breeze_instr": "踏雪橇起飞的兴奋，语速轻快、音调上扬，带轻盈的得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gemini-navigator/float"
+   ]
+  }
+ ]
+}

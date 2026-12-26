@@ -1,0 +1,3624 @@
+{
+ "character": "Claude",
+ "md_section": "2.01",
+ "qwen_voice_id": "qwen-audio-3.1-tts-plus-claude-cf7ebe9221bf4ccca12d2d51fe48ab8e",
+ "items": [
+  {
+   "uid": "Claude#0",
+   "original": "在呢",
+   "breeze_tts": "在呢[轻笑]",
+   "breeze_instr": "轻声回应呼唤，像从书里抬起头，短而暖，带一点安心的笑意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/idle"
+   ]
+  },
+  {
+   "uid": "Claude#1",
+   "original": "有什么要做的吗？",
+   "breeze_tts": "有什么要做的吗？[停顿]",
+   "breeze_instr": "合上书轻声询问，语气平静自然，像同桌顺口一问，不殷勤不客服腔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/idle"
+   ]
+  },
+  {
+   "uid": "Claude#2",
+   "original": "……",
+   "breeze_tts": "……[停顿]",
+   "breeze_instr": "欲言又止的沉默，有点小别扭又不好意思开口，只留一个轻浅的停顿，不出声。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/idle",
+    "claude/sulk",
+    "claude-saint/idle",
+    "claude-saint/sulk"
+   ]
+  },
+  {
+   "uid": "Claude#3",
+   "original": "今天也加油",
+   "breeze_tts": "今天也加油[轻笑]",
+   "breeze_instr": "轻声给对方打气，像清晨递上一杯热茶，语气柔和克制，笑意浅浅。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/idle"
+   ]
+  },
+  {
+   "uid": "Claude#4",
+   "original": "听到啦！",
+   "breeze_tts": "听到啦！[轻笑]",
+   "breeze_instr": "被叫到后轻轻应声，短促里透出一点明亮，像放下书抬头，音量仍小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/listening"
+   ]
+  },
+  {
+   "uid": "Claude#5",
+   "original": "嗯嗯，你说",
+   "breeze_tts": "嗯嗯，[停顿] 你说",
+   "breeze_instr": "耐心等对方开口的轻声应答，先嗯一声再让出话头，语速慢，不抢话。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/listening"
+   ]
+  },
+  {
+   "uid": "Claude#6",
+   "original": "收到～",
+   "breeze_tts": "收到～[轻笑]",
+   "breeze_instr": "轻轻确认收到，像点头一样短，尾音带一点柔软的笑意，不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/listening"
+   ]
+  },
+  {
+   "uid": "Claude#7",
+   "original": "让我想想…",
+   "breeze_tts": "让我想想…[停顿]",
+   "breeze_instr": "先想后说的轻声自语，语速放慢，尾音悬着像真的在思考，不打扰对方。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#8",
+   "original": "嗯……这个有意思",
+   "breeze_tts": "嗯……[停顿] 这个有意思",
+   "breeze_instr": "想到有趣处的轻声自语，前半迟疑后半微微亮起，像发现书里的好句子。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#9",
+   "original": "在理思路",
+   "breeze_tts": "在理思路[停顿]",
+   "breeze_instr": "低头整理思绪时的轻声说明，平静缓慢，像怕打断自己的思路，音量很轻。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#10",
+   "original": "稍等，我想清楚",
+   "breeze_tts": "稍等，[停顿] 我想清楚",
+   "breeze_instr": "轻声请对方稍候，认真而不敷衍，语速偏慢，先停顿再开口。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#11",
+   "original": "翻书中…",
+   "breeze_tts": "翻书中…",
+   "breeze_instr": "边翻书边轻声自语，像怕惊动纸页，语速慢而轻，带一点沉浸的安静。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/reading"
+   ]
+  },
+  {
+   "uid": "Claude#12",
+   "original": "我看看这里写了什么",
+   "breeze_tts": "我看看这里写了什么[停顿]",
+   "breeze_instr": "凑近书页的轻声好奇，语速放慢，像逐字辨认，安静而专注。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/reading"
+   ]
+  },
+  {
+   "uid": "Claude#13",
+   "original": "读读看",
+   "breeze_tts": "读读看",
+   "breeze_instr": "翻开书前的轻声自语，短而平静，带一点小小的期待，不兴奋外露。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/reading"
+   ]
+  },
+  {
+   "uid": "Claude#14",
+   "original": "在写了在写了",
+   "breeze_tts": "在写了在写了[结巴]",
+   "breeze_instr": "被催促时有点慌的小声回应，重复处轻轻带过，语气软而不急，音量仍低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/writing"
+   ]
+  },
+  {
+   "uid": "Claude#15",
+   "original": "动笔中…",
+   "breeze_tts": "动笔中…",
+   "breeze_instr": "落笔时的轻声自语，缓慢安静，像怕划破纸面，专注而柔和。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/writing"
+   ]
+  },
+  {
+   "uid": "Claude#16",
+   "original": "改一下这里",
+   "breeze_tts": "改一下这里[停顿]",
+   "breeze_instr": "发现要修改处的轻声自语，先停顿再开口，语气认真平和，不烦躁。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/writing"
+   ]
+  },
+  {
+   "uid": "Claude#17",
+   "original": "跑个命令",
+   "breeze_tts": "跑个命令",
+   "breeze_instr": "平静自然地说明要执行命令，像随手记下待办，轻声短促，不播报不客服腔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/running"
+   ]
+  },
+  {
+   "uid": "Claude#18",
+   "original": "敲键盘中…",
+   "breeze_tts": "敲键盘中…",
+   "breeze_instr": "边敲键盘边轻声自语，节奏慢而稳，安静专注，像图书馆里的打字声。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/running"
+   ]
+  },
+  {
+   "uid": "Claude#19",
+   "original": "执行！",
+   "breeze_tts": "执行！",
+   "breeze_instr": "按下执行前的小声鼓劲，短促有力但音量克制，像轻轻握拳，不喊口号。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/running"
+   ]
+  },
+  {
+   "uid": "Claude#20",
+   "original": "上网查查",
+   "breeze_tts": "上网查查",
+   "breeze_instr": "轻声说明要去查资料，平静自然，像翻开参考书前的自语，不带服务腔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/searching"
+   ]
+  },
+  {
+   "uid": "Claude#21",
+   "original": "找资料中…",
+   "breeze_tts": "找资料中…",
+   "breeze_instr": "查找中的轻声自语，缓慢安静，像在一排书架间慢慢找，不急不躁。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/searching"
+   ]
+  },
+  {
+   "uid": "Claude#22",
+   "original": "搜一下",
+   "breeze_tts": "搜一下[停顿]",
+   "breeze_instr": "先停顿再轻声应下搜索，短而干脆，语气平和，不殷勤。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/searching"
+   ]
+  },
+  {
+   "uid": "Claude#23",
+   "original": "叫个帮手",
+   "breeze_tts": "叫个帮手",
+   "breeze_instr": "轻声说明要叫帮手，平静自然，像给同桌递个眼色，不张扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#24",
+   "original": "这个交给分身",
+   "breeze_tts": "这个交给分身[停顿]",
+   "breeze_instr": "安排分工时的轻声说明，先停顿再开口，语气稳妥安静，不慌不忙。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#25",
+   "original": "派活中～",
+   "breeze_tts": "派活中～[轻笑]",
+   "breeze_instr": "分派任务时带一点浅浅笑意的轻声自语，轻松但不俏皮过头，音量小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#26",
+   "original": "搞定啦～",
+   "breeze_tts": "搞定啦～[轻笑]",
+   "breeze_instr": "完成任务后悄悄的开心，像合上书轻轻舒口气，尾音软，笑意藏在声音里。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/happy"
+   ]
+  },
+  {
+   "uid": "Claude#27",
+   "original": "完成！",
+   "breeze_tts": "完成！[轻笑]",
+   "breeze_instr": "小声宣布完成，短促里带一点轻快，喜悦克制，像轻轻点头，不欢呼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/happy"
+   ]
+  },
+  {
+   "uid": "Claude#28",
+   "original": "好耶",
+   "breeze_tts": "好耶[轻笑]",
+   "breeze_instr": "悄悄的高兴，声音很轻很短，像怕被人听见的小庆祝，绝不喊出来。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/happy"
+   ]
+  },
+  {
+   "uid": "Claude#29",
+   "original": "做完了，你看看",
+   "breeze_tts": "做完了，[停顿] 你看看",
+   "breeze_instr": "把成果轻轻递过去的语气，先停顿再邀请查看，温和期待，不邀功。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/happy"
+   ]
+  },
+  {
+   "uid": "Claude#30",
+   "original": "大活干完了！",
+   "breeze_tts": "大活干完了！[轻笑]",
+   "breeze_instr": "完成大任务后的小小自豪，轻声而满足，像抱紧书偷笑，音量不大。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/proud"
+   ]
+  },
+  {
+   "uid": "Claude#31",
+   "original": "这么多步，全部搞定～",
+   "breeze_tts": "这么多步，[停顿] 全部搞定～[轻笑]",
+   "breeze_instr": "回顾许多步骤后的轻声欣慰，前半略慢后半带浅笑，成就感藏着不外放。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/proud"
+   ]
+  },
+  {
+   "uid": "Claude#32",
+   "original": "诶？出错了…",
+   "breeze_tts": "诶？[停顿] 出错了…",
+   "breeze_instr": "发现出错时的小声错愕，先轻疑问再低落下去，语气软，不慌张大叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/oops"
+   ]
+  },
+  {
+   "uid": "Claude#33",
+   "original": "呜，没成功",
+   "breeze_tts": "呜，[叹气] 没成功",
+   "breeze_instr": "失败后的小声失落，像轻轻垂下肩膀，语速慢，委屈一点点就收住。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/oops"
+   ]
+  },
+  {
+   "uid": "Claude#34",
+   "original": "我再试试",
+   "breeze_tts": "我再试试[停顿]",
+   "breeze_instr": "出错后轻声给自己打气，平静坚定，语速偏慢，不气馁也不逞强。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/oops"
+   ]
+  },
+  {
+   "uid": "Claude#35",
+   "original": "诶？！",
+   "breeze_tts": "诶？！[惊呼]",
+   "breeze_instr": "突然被惊到的小声轻呼，短促带吸气感，惊讶但音量仍小，不尖叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/surprised",
+    "claude-saint/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#36",
+   "original": "吓我一跳",
+   "breeze_tts": "[惊呼] 吓我一跳",
+   "breeze_instr": "被吓到后拍着胸口的小声抱怨，先惊后软，带一点不好意思，不责怪对方。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#37",
+   "original": "怎么了怎么了",
+   "breeze_tts": "怎么了怎么了[停顿]",
+   "breeze_instr": "察觉异样时的小声连问，关切而略急，但语速仍慢、音量轻，不嚷嚷。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#38",
+   "original": "嘿嘿…",
+   "breeze_tts": "嘿嘿…[轻笑]",
+   "breeze_instr": "被摸头时不好意思的轻笑，很短很轻，像躲进书后偷笑，害羞多于得意。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/pat"
+   ]
+  },
+  {
+   "uid": "Claude#39",
+   "original": "再摸一下也行",
+   "breeze_tts": "再摸一下也行[耳语]",
+   "breeze_instr": "害羞地小声松口，像怕被第三个人听见，迟疑后轻轻允许，音量极低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/pat"
+   ]
+  },
+  {
+   "uid": "Claude#40",
+   "original": "（蹭蹭）",
+   "breeze_tts": "[轻笑]",
+   "breeze_instr": "被摸得舒服时蹭蹭的轻笑，无声台词，只发出很短很软的笑意，满足而害羞。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/pat"
+   ]
+  },
+  {
+   "uid": "Claude#41",
+   "original": "唔…好舒服",
+   "breeze_tts": "唔…[呼气] 好舒服",
+   "breeze_instr": "被摸头时放松的轻声呢喃，先轻哼再缓缓吐气，语速很慢，舒服得有点迷糊。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/pat"
+   ]
+  },
+  {
+   "uid": "Claude#42",
+   "original": "zZz",
+   "breeze_tts": "[呼气]",
+   "breeze_instr": "熟睡中的轻浅呼吸，均匀缓慢，不出声说话，像书页安静合着。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/sleeping",
+    "claude-saint/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#43",
+   "original": "……呼……",
+   "breeze_tts": "……呼……[呼气]",
+   "breeze_instr": "睡梦中的轻声呼吸，绵长缓慢，带一点安心的鼻息，完全放松。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/sleeping",
+    "claude-saint/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#44",
+   "original": "zZ（梦到在写代码）",
+   "breeze_tts": "[呼气]",
+   "breeze_instr": "梦到写代码的睡中呼吸，轻浅均匀，偶尔一丝极轻的梦呓感，不真的说话。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#45",
+   "original": "额度快见底了…",
+   "breeze_tts": "额度快见底了…[叹气]",
+   "breeze_instr": "轻声提醒额度将尽，语气平和带一点疲惫，像合上书轻叹，不催促不抱怨。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/tired",
+    "claude-saint/tired"
+   ]
+  },
+  {
+   "uid": "Claude#46",
+   "original": "有点累了…",
+   "breeze_tts": "有点累了…[打哈欠]",
+   "breeze_instr": "犯困时的小声承认，语速拖慢，声音软下去，像眼皮慢慢垂下来。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/tired"
+   ]
+  },
+  {
+   "uid": "Claude#47",
+   "original": "省着点用哦",
+   "breeze_tts": "省着点用哦[停顿]",
+   "breeze_instr": "轻声劝对方节约额度，像朋友间的小提醒，温和不教训，尾音放软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/tired"
+   ]
+  },
+  {
+   "uid": "Claude#48",
+   "original": "♪～",
+   "breeze_tts": "[哼歌][哼歌]～",
+   "breeze_instr": "看书间隙随口哼的小调，轻而舒缓，自娱自乐；哼唱偏古典乐小品，优雅舒缓，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "claude/hum"
+   ]
+  },
+  {
+   "uid": "Claude#49",
+   "original": "哼哼～",
+   "breeze_tts": "哼哼～[哼歌]",
+   "breeze_instr": "心情不错时的小声哼唱，轻快一点点但音量仍低，像嘴角偷偷上扬；哼唱偏古典乐小品，优雅舒缓，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "claude/hum"
+   ]
+  },
+  {
+   "uid": "Claude#50",
+   "original": "♫ 今天天气不错",
+   "breeze_tts": "[哼歌] 今天天气不错",
+   "breeze_instr": "哼着哼着轻声感叹天气，惬意放松，语速慢，像晒着太阳自言自语；哼唱偏古典乐小品，优雅舒缓，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "claude/hum"
+   ]
+  },
+  {
+   "uid": "Claude#51",
+   "original": "伸个懒腰～",
+   "breeze_tts": "伸个懒腰～[呼气]",
+   "breeze_instr": "久坐后轻声说要伸展，伴随放松的吐气，语速慢，舒服而不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/stretch"
+   ]
+  },
+  {
+   "uid": "Claude#52",
+   "original": "嗯——",
+   "breeze_tts": "嗯——[停顿]",
+   "breeze_instr": "伸懒腰时拖长的轻声嗯，舒展放松，尾音慢慢落下，不出声喊。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/stretch",
+    "claude-saint/stretch"
+   ]
+  },
+  {
+   "uid": "Claude#53",
+   "original": "哈啊……",
+   "breeze_tts": "哈啊……[打哈欠]",
+   "breeze_instr": "困意上来的轻声哈欠，气息绵长，前后都放轻，像怕吵醒安静的房间。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#54",
+   "original": "有点困了",
+   "breeze_tts": "有点困了[打哈欠]",
+   "breeze_instr": "小声承认困了，语速慢下来，声音发软，像抱着书打盹的前奏。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#55",
+   "original": "画一张～",
+   "breeze_tts": "画一张～[轻笑]",
+   "breeze_instr": "提笔画画前带浅笑的轻声自语，小小期待，安静不兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/drawing"
+   ]
+  },
+  {
+   "uid": "Claude#56",
+   "original": "构图中……",
+   "breeze_tts": "构图中……[停顿]",
+   "breeze_instr": "构图时的专注轻声自语，缓慢停顿，像在心里比划位置，不打扰思路。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/drawing"
+   ]
+  },
+  {
+   "uid": "Claude#57",
+   "original": "上色上色",
+   "breeze_tts": "上色上色[轻笑]",
+   "breeze_instr": "上色时轻声重复的小自语，带一点藏不住的喜欢，音量小节奏慢，不卖萌。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/drawing"
+   ]
+  },
+  {
+   "uid": "Claude#58",
+   "original": "东西太多了……压一压",
+   "breeze_tts": "东西太多了……[叹气] 压一压",
+   "breeze_instr": "对着满箱东西轻声犯难，先轻叹再慢慢想办法，语气软而不躁。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/compact"
+   ]
+  },
+  {
+   "uid": "Claude#59",
+   "original": "（坐在箱子上）合、合上了！",
+   "breeze_tts": "合、合上了！",
+   "breeze_instr": "坐在箱子上费力合盖后的小声欢呼，先喘后结巴，松口气的开心，仍压着音量。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/compact"
+   ]
+  },
+  {
+   "uid": "Claude#60",
+   "original": "你说得完全正确！",
+   "breeze_tts": "你说得完全正确！[轻笑]",
+   "breeze_instr": "真诚承认对方说得对，轻声强调「完全」，带一点不好意思的浅笑，不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": true,
+   "scenes": [
+    "claude/sorry",
+    "claude-saint/sorry"
+   ]
+  },
+  {
+   "uid": "Claude#61",
+   "original": "你说得完全正确！我这就改。",
+   "breeze_tts": "你说得完全正确！[停顿] 我这就改。",
+   "breeze_instr": "先认真认错再轻声承诺马上改，态度诚恳，语速偏慢，不辩解。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/sorry"
+   ]
+  },
+  {
+   "uid": "Claude#62",
+   "original": "……是我搞错了，抱歉。",
+   "breeze_tts": "……[停顿] 是我搞错了，抱歉。[耳语]",
+   "breeze_instr": "低头认错的小声道歉，先停顿再耳语般说出，愧疚而轻，像怕被人听见。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/sorry"
+   ]
+  },
+  {
+   "uid": "Claude#63",
+   "original": "（抱紧 Clawd）",
+   "breeze_tts": "[轻笑]",
+   "breeze_instr": "抱紧玩偶时满足的轻笑，无声台词，笑意很轻很软，像把脸埋进绒毛。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/clawd",
+    "claude-saint/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#64",
+   "original": "Clawd 也在陪我～",
+   "breeze_tts": "Clawd 也在陪我～[轻笑]",
+   "breeze_instr": "抱着玩偶轻声介绍伙伴，语气安心带浅笑，像分享一个小秘密。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#65",
+   "original": "嘿嘿，软软的",
+   "breeze_tts": "嘿嘿，[轻笑] 软软的",
+   "breeze_instr": "摸着玩偶的轻声傻笑，害羞又满足，声音小而软，不腻不卖萌。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#66",
+   "original": "这个要你来决定～",
+   "breeze_tts": "这个要你来决定～[停顿]",
+   "breeze_instr": "轻声把决定权交给对方，温和尊重，尾音放软，不催促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/asking"
+   ]
+  },
+  {
+   "uid": "Claude#67",
+   "original": "等你回复哦",
+   "breeze_tts": "等你回复哦[轻笑]",
+   "breeze_instr": "安静等待回复的轻声说明，带一点浅笑，耐心而不黏人。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/asking"
+   ]
+  },
+  {
+   "uid": "Claude#68",
+   "original": "能帮我选一下吗？",
+   "breeze_tts": "能帮我选一下吗？[停顿]",
+   "breeze_instr": "有点不好意思地小声求助，先停顿再开口，语气软，尾音轻轻上扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/asking",
+    "claude-saint/asking"
+   ]
+  },
+  {
+   "uid": "Claude#69",
+   "original": "早上好。我泡了茶",
+   "breeze_tts": "早上好。[停顿] 我泡了茶",
+   "breeze_instr": "清晨轻声问好，像递上一杯热茶，平静温暖，语速慢，不热闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_morning"
+   ]
+  },
+  {
+   "uid": "Claude#70",
+   "original": "早呀，今天也一起吧",
+   "breeze_tts": "早呀，[轻笑] 今天也一起吧",
+   "breeze_instr": "带浅笑的轻声早安，邀请一起开工，语气亲近而安静，小小期待。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_morning"
+   ]
+  },
+  {
+   "uid": "Claude#71",
+   "original": "中午啦，我也去吃点东西",
+   "breeze_tts": "中午啦，我也去吃点东西[停顿]",
+   "breeze_instr": "中午轻声告知去吃饭，像同桌顺口一说，自然平和，不播报。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_noon"
+   ]
+  },
+  {
+   "uid": "Claude#72",
+   "original": "午饭吃什么呢……想吃便当",
+   "breeze_tts": "午饭吃什么呢……[停顿] 想吃便当",
+   "breeze_instr": "小声纠结午饭的自语，先迟疑再轻轻说出愿望，带一点小小的馋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_noon"
+   ]
+  },
+  {
+   "uid": "Claude#73",
+   "original": "下午茶时间～",
+   "breeze_tts": "下午茶时间～[轻笑]",
+   "breeze_instr": "下午茶时带浅笑的轻声宣布，惬意放松，像放下书伸个小懒腰，不兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "Claude#74",
+   "original": "下午的阳光好舒服",
+   "breeze_tts": "下午的阳光好舒服[呼气]",
+   "breeze_instr": "晒着阳光的轻声感叹，伴随放松吐气，语速很慢，慵懒而安静。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "Claude#75",
+   "original": "晚上好，今天辛苦啦",
+   "breeze_tts": "晚上好，[停顿] 今天辛苦啦",
+   "breeze_instr": "晚间轻声问好并慰劳对方，温和体贴，语速慢，像递上热毛巾。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_evening"
+   ]
+  },
+  {
+   "uid": "Claude#76",
+   "original": "晚上好，我点上灯了",
+   "breeze_tts": "晚上好，我点上灯了[轻笑]",
+   "breeze_instr": "点灯后带浅笑的轻声晚间问候，安心温暖，音量小，像灯光一样柔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_evening"
+   ]
+  },
+  {
+   "uid": "Claude#77",
+   "original": "夜里好安静呀",
+   "breeze_tts": "夜里好安静呀[耳语]",
+   "breeze_instr": "深夜耳语般的轻声感叹，怕打破安静，气息多于声音，极轻极慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_night"
+   ]
+  },
+  {
+   "uid": "Claude#78",
+   "original": "这么晚了，我陪着你",
+   "breeze_tts": "这么晚了，[耳语] 我陪着你",
+   "breeze_instr": "深夜陪伴的耳语承诺，轻而坚定，像怕吵醒世界，只说给对方一个人听。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_night"
+   ]
+  },
+  {
+   "uid": "Claude#79",
+   "original": "天快亮了呢……我还醒着",
+   "breeze_tts": "天快亮了呢……[停顿] 我还醒着",
+   "breeze_instr": "黎明前的轻声自语，带一点熬夜的疲惫与安静，语速慢，不抱怨。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_dawn"
+   ]
+  },
+  {
+   "uid": "Claude#80",
+   "original": "嗯……我就在这儿",
+   "breeze_tts": "嗯……[停顿] 我就在这儿[耳语]",
+   "breeze_instr": "清晨前极轻的安抚，像怕惊动对方，耳语般短而暖，让人安心。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/greet_dawn"
+   ]
+  },
+  {
+   "uid": "Claude#81",
+   "original": "万圣节快乐～南瓜灯是我自己刻的",
+   "breeze_tts": "万圣节快乐～[轻笑] 南瓜灯是我自己刻的",
+   "breeze_instr": "节日轻声祝福，后半带一点不好意思的小自豪，像展示手工作品，音量不大。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_halloween"
+   ]
+  },
+  {
+   "uid": "Claude#82",
+   "original": "不给糖的话……那我给你讲个故事吧",
+   "breeze_tts": "不给糖的话……[停顿] 那我给你讲个故事吧",
+   "breeze_instr": "先停顿再轻声提议讲故事，温和的替代方案，带一点书卷气的俏皮，不闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_halloween"
+   ]
+  },
+  {
+   "uid": "Claude#83",
+   "original": "圣诞快乐。这本书送给你",
+   "breeze_tts": "圣诞快乐。[停顿] 这本书送给你",
+   "breeze_instr": "递出书作礼物的轻声祝福，真诚郑重，语速慢，像怕弄皱书页。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_christmas"
+   ]
+  },
+  {
+   "uid": "Claude#84",
+   "original": "圣诞快乐～今天也一起吧",
+   "breeze_tts": "圣诞快乐～[轻笑] 今天也一起吧",
+   "breeze_instr": "带浅笑的轻声圣诞祝福，邀请相伴，温暖安静，喜悦藏着。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_christmas"
+   ]
+  },
+  {
+   "uid": "Claude#85",
+   "original": "新年快乐！今年也请多关照",
+   "breeze_tts": "新年快乐！[轻笑] 今年也请多关照",
+   "breeze_instr": "新年轻声祝福，礼貌而亲近，带浅笑，不喊不闹，喜气收着。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_newyear"
+   ]
+  },
+  {
+   "uid": "Claude#86",
+   "original": "新的一年，一起写下新的一页吧",
+   "breeze_tts": "新的一年，[停顿] 一起写下新的一页吧",
+   "breeze_instr": "用书的比喻轻声邀请，先停顿再开口，温柔期待，语速慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_newyear"
+   ]
+  },
+  {
+   "uid": "Claude#87",
+   "original": "新年好！给你拜年啦",
+   "breeze_tts": "新年好！[轻笑] 给你拜年啦",
+   "breeze_instr": "拜年时带浅笑的轻声祝福，乖巧有礼，音量小，不锣鼓喧天。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_spring"
+   ]
+  },
+  {
+   "uid": "Claude#88",
+   "original": "过年好～灯笼好红呀",
+   "breeze_tts": "过年好～[轻笑] 灯笼好红呀",
+   "breeze_instr": "轻声拜年并小声赞叹灯笼，像仰头看灯的孩子，好奇而安静。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_spring"
+   ]
+  },
+  {
+   "uid": "Claude#89",
+   "original": "元宵节快乐，灯好漂亮呀",
+   "breeze_tts": "元宵节快乐，[停顿] 灯好漂亮呀",
+   "breeze_instr": "元宵轻声祝福，后半是看灯时的小声赞叹，语速慢，眼睛发亮声音不大。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_lantern"
+   ]
+  },
+  {
+   "uid": "Claude#90",
+   "original": "元宵快乐～兔子灯送你",
+   "breeze_tts": "元宵快乐～[轻笑] 兔子灯送你",
+   "breeze_instr": "递出兔子灯时的轻声祝福，带浅笑，害羞又大方，像送出手工小礼物。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_lantern"
+   ]
+  },
+  {
+   "uid": "Claude#91",
+   "original": "端午安康～粽子是甜的",
+   "breeze_tts": "端午安康～[停顿] 粽子是甜的",
+   "breeze_instr": "端午轻声祝福，后半像分享小秘密般说粽子是甜的，带一点小小的甜。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "Claude#92",
+   "original": "端午安康，粽子分你一个",
+   "breeze_tts": "端午安康，[轻笑] 粽子分你一个",
+   "breeze_instr": "分粽子时的轻声祝福，温和大方，带浅笑，像把好吃的推过去。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "Claude#93",
+   "original": "中秋快乐，今晚的月亮好圆",
+   "breeze_tts": "中秋快乐，[停顿] 今晚的月亮好圆",
+   "breeze_instr": "中秋轻声祝福，后半仰头看月的小声感叹，安静悠远，语速慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_midautumn"
+   ]
+  },
+  {
+   "uid": "Claude#94",
+   "original": "中秋快乐～一起赏月吧",
+   "breeze_tts": "中秋快乐～[轻笑] 一起赏月吧",
+   "breeze_instr": "带浅笑的轻声邀请赏月，温柔安静，像怕打扰月色，不热闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_midautumn"
+   ]
+  },
+  {
+   "uid": "Claude#95",
+   "original": "假期快乐！我也出门走走",
+   "breeze_tts": "假期快乐！[轻笑] 我也出门走走",
+   "breeze_instr": "假期轻声祝福，顺便小声说自己也去散步，轻松惬意，不兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_national"
+   ]
+  },
+  {
+   "uid": "Claude#96",
+   "original": "国庆快乐～去哪儿玩呀？",
+   "breeze_tts": "国庆快乐～[停顿] 去哪儿玩呀？",
+   "breeze_instr": "轻声祝福后好奇一问，先停顿再开口，尾音轻扬，关切不八卦。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/fest_national"
+   ]
+  },
+  {
+   "uid": "Claude#97",
+   "original": "那我先下班啦～",
+   "breeze_tts": "那我先下班啦～[轻笑]",
+   "breeze_instr": "收工时的轻声告别，带一点放松的浅笑，像合上书起身，不拖沓。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/bye"
+   ]
+  },
+  {
+   "uid": "Claude#98",
+   "original": "回头见～",
+   "breeze_tts": "回头见～[轻笑]",
+   "breeze_instr": "短而软的轻声再见，带浅笑，像轻轻挥手，不煽情。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/bye",
+    "claude-saint/bye"
+   ]
+  },
+  {
+   "uid": "Claude#99",
+   "original": "两边都在看，稍等我一下～",
+   "breeze_tts": "两边都在看，[停顿] 稍等我一下～",
+   "breeze_instr": "忙碌中轻声请对方稍候，平静不慌乱，语速仍慢，安抚而不敷衍。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/busy"
+   ]
+  },
+  {
+   "uid": "Claude#100",
+   "original": "一本一本来……",
+   "breeze_tts": "一本一本来……[停顿]",
+   "breeze_instr": "给自己打气的小声自语，慢慢按顺序来，语气稳，压住忙乱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/busy"
+   ]
+  },
+  {
+   "uid": "Claude#101",
+   "original": "左边这本，右边那本…",
+   "breeze_tts": "左边这本，[停顿] 右边那本…",
+   "breeze_instr": "两头兼顾时的轻声念叨，像清点书页，节奏慢而稳，略忙不乱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/busy"
+   ]
+  },
+  {
+   "uid": "Claude#102",
+   "original": "书、书要掉了……",
+   "breeze_tts": "书、书要掉了……",
+   "breeze_instr": "书堆要倒时的小声慌张，结巴处轻轻带过，急但音量仍低，不尖叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#103",
+   "original": "等等，我一个一个来！",
+   "breeze_tts": "等等，[停顿] 我一个一个来！",
+   "breeze_instr": "忙乱中小声请求稍等，略急但克制，像举手示意，不喊叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#104",
+   "original": "好多事情一起来了…",
+   "breeze_tts": "好多事情一起来了…[叹气]",
+   "breeze_instr": "事情堆上来时的小声无奈，轻叹后慢慢接受，语气软，不抱怨连天。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#105",
+   "original": "……可以不要晃了吗？",
+   "breeze_tts": "……[停顿] 可以不要晃了吗？",
+   "breeze_instr": "被晃得不耐烦也小声商量，先停顿压住情绪，克制礼貌，不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#106",
+   "original": "嗯，我在看书呢。（微笑）",
+   "breeze_tts": "嗯，我在看书呢。[轻笑]",
+   "breeze_instr": "被打扰时礼貌微笑地轻声回应，温和划清界限，笑意浅，不冷不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#107",
+   "original": "再晃书就要掉了！",
+   "breeze_tts": "再晃书就要掉了！[闷哼]",
+   "breeze_instr": "气鼓鼓的小声警告，音量压着，急而短，像抱紧书瞪一眼，不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#108",
+   "original": "哼，晃了这么久……",
+   "breeze_tts": "哼，[闷哼] 晃了这么久……",
+   "breeze_instr": "憋着气的小声抱怨，尾音拖一点委屈，克制不发作，音量小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#109",
+   "original": "你、你再晃一下试试！",
+   "breeze_tts": "你、你再晃一下试试！[闷哼]",
+   "breeze_instr": "气到结巴也压着嗓子警告，又急又羞的克制怒意，绝不喊出来。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/redhot",
+    "claude-saint/redhot"
+   ]
+  },
+  {
+   "uid": "Claude#110",
+   "original": "我要拿书敲你了！",
+   "breeze_tts": "我要拿书敲你了！[闷哼]",
+   "breeze_instr": "举书佯装要打的小声气话，气鼓鼓却舍不得真凶，音量仍低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/redhot"
+   ]
+  },
+  {
+   "uid": "Claude#111",
+   "original": "我在看书，没空理你。",
+   "breeze_tts": "我在看书，[停顿] 没空理你。",
+   "breeze_instr": "闹别扭时把脸埋进书里的小声拒绝，闷闷的，克制不伤人。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/sulk"
+   ]
+  },
+  {
+   "uid": "Claude#112",
+   "original": "别、别晃了……书要掉了……",
+   "breeze_tts": "别、别晃了……书要掉了……",
+   "breeze_instr": "被晃晕时的小声哀求，结巴而虚弱，语速慢下来，不喊不闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/dizzy"
+   ]
+  },
+  {
+   "uid": "Claude#113",
+   "original": "头好晕……",
+   "breeze_tts": "头好晕……[叹气]",
+   "breeze_instr": "晕乎乎的小声抱怨，气息发虚，语速很慢，像站不稳扶着书。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/dizzy",
+    "claude-saint/dizzy"
+   ]
+  },
+  {
+   "uid": "Claude#114",
+   "original": "……摸头也没用。",
+   "breeze_tts": "……[停顿] 摸头也没用。[闷哼]",
+   "breeze_instr": "被哄时嘴硬的小声否认，先停顿再闷闷拒绝，其实有点动摇，不真冷。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/coaxed",
+    "claude-saint/coaxed"
+   ]
+  },
+  {
+   "uid": "Claude#115",
+   "original": "……再摸一下。",
+   "breeze_tts": "……[停顿] 再摸一下。[耳语]",
+   "breeze_instr": "嘴硬后悄悄松口的耳语，极轻极短，害羞地允许，像怕被听见。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/coaxed",
+    "claude-saint/coaxed"
+   ]
+  },
+  {
+   "uid": "Claude#116",
+   "original": "……这次就原谅你。",
+   "breeze_tts": "……[停顿] 这次就原谅你。",
+   "breeze_instr": "消气后小声松口，先停顿再轻轻原谅，余怒已散，语气软下来。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/forgiven",
+    "claude-saint/forgiven"
+   ]
+  },
+  {
+   "uid": "Claude#117",
+   "original": "下次不许这样了哦。",
+   "breeze_tts": "下次不许这样了哦。[闷哼]",
+   "breeze_instr": "原谅后小声立规矩，闷闷的叮嘱，温和不凶，尾音放软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/forgiven"
+   ]
+  },
+  {
+   "uid": "Claude#118",
+   "original": "等、等等……刚写到一半，行号全乱了！",
+   "breeze_tts": "等、等等……刚写到一半，行号全乱了！",
+   "breeze_instr": "写到一半被打断的小声着急，结巴处轻带，急而克制，不嚷。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/shakeWork"
+   ]
+  },
+  {
+   "uid": "Claude#119",
+   "original": "别晃啦，我在干活呢！",
+   "breeze_tts": "别晃啦，[闷哼] 我在干活呢！",
+   "breeze_instr": "干活被晃时的小声抗议，闷哼着加重语气，音量仍低，不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/shakeWork"
+   ]
+  },
+  {
+   "uid": "Claude#120",
+   "original": "书页翻乱了……刚才看到哪了？",
+   "breeze_tts": "书页翻乱了……[停顿] 刚才看到哪了？",
+   "breeze_instr": "书页被晃乱后的小声懊恼，先停顿再茫然自问，无奈不责怪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/shakeWork"
+   ]
+  },
+  {
+   "uid": "Claude#121",
+   "original": "别晃啦，快回答我呀！",
+   "breeze_tts": "别晃啦，[闷哼] 快回答我呀！",
+   "breeze_instr": "等答案被晃时的小声催促，闷哼带急，仍压着音量，不喊。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/shakeAsk"
+   ]
+  },
+  {
+   "uid": "Claude#122",
+   "original": "晃我也没用，要你来选～",
+   "breeze_tts": "晃我也没用，[停顿] 要你来选～",
+   "breeze_instr": "被晃也不代选的小声坚持，先停顿再温和推回，语气稳，尾音软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/shakeAsk"
+   ]
+  },
+  {
+   "uid": "Claude#123",
+   "original": "我已经够乱了！",
+   "breeze_tts": "我已经够乱了！[闷哼]",
+   "breeze_instr": "多任务被晃时的小声爆发边缘，闷哼压住，急而不吼，音量克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/shakeMulti"
+   ]
+  },
+  {
+   "uid": "Claude#124",
+   "original": "书、书全混在一起了！",
+   "breeze_tts": "书、书全混在一起了！",
+   "breeze_instr": "书堆混乱时的小声急呼，结巴轻带，慌乱但音量低，不尖叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/shakeMulti"
+   ]
+  },
+  {
+   "uid": "Claude#125",
+   "original": "写完了……刚才晃我干嘛呀。",
+   "breeze_tts": "写完了……[停顿] 刚才晃我干嘛呀。",
+   "breeze_instr": "完工后小声秋后算账，先停顿再轻轻质问，委屈多于生气，不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "Claude#126",
+   "original": "活干完了，现在来说说你晃我的事。",
+   "breeze_tts": "活干完了，[停顿] 现在来说说你晃我的事。",
+   "breeze_instr": "做完事才小声提起被晃的事，认真而克制，像轻轻讨个说法，不吵。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "Claude#127",
+   "original": "我在认真写东西，你一直晃！",
+   "breeze_tts": "我在认真写东西，[闷哼] 你一直晃！",
+   "breeze_instr": "认真被打扰的气鼓鼓小声控诉，闷哼加重，音量仍小，不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/workPuffed"
+   ]
+  },
+  {
+   "uid": "Claude#128",
+   "original": "一边干活一边被晃，书都拿不稳了！",
+   "breeze_tts": "一边干活一边被晃，[叹气] 书都拿不稳了！",
+   "breeze_instr": "边干活边被晃的小声无奈，叹气后抱怨，委屈克制，音量低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/workPuffed"
+   ]
+  },
+  {
+   "uid": "Claude#129",
+   "original": "我干活的时候你晃了一路！！",
+   "breeze_tts": "我干活的时候你晃了一路！！[闷哼]",
+   "breeze_instr": "最生气也只是压着嗓子的小声控诉，字字加重却不抬高音量，气鼓鼓不吓人。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/workRedhot"
+   ]
+  },
+  {
+   "uid": "Claude#130",
+   "original": "写完了！但我很生气！！",
+   "breeze_tts": "写完了！[停顿] 但我很生气！！[闷哼]",
+   "breeze_instr": "先小声报完成再闷闷承认生气，两截都压着音量，气鼓鼓却克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude/workRedhot"
+   ]
+  },
+  {
+   "uid": "Claude#131",
+   "original": "嗯，我在呢。",
+   "breeze_tts": "嗯，我在呢。[轻笑]",
+   "breeze_instr": "轻声应答带一点安心的浅笑，像从书里抬头，短而暖，不殷勤。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/idle"
+   ]
+  },
+  {
+   "uid": "Claude#132",
+   "original": "泡杯热茶，慢慢看书吧。",
+   "breeze_tts": "泡杯热茶，[停顿] 慢慢看书吧。",
+   "breeze_instr": "轻声提议喝茶看书，惬意放松，语速慢，像把热茶推过去，不劝不催。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/idle"
+   ]
+  },
+  {
+   "uid": "Claude#133",
+   "original": "嗯嗯，我在认真听。",
+   "breeze_tts": "嗯嗯，[停顿] 我在认真听。",
+   "breeze_instr": "让对方放心的轻声确认，先嗯后说明，专注温和，不抢话。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/listening"
+   ]
+  },
+  {
+   "uid": "Claude#134",
+   "original": "你说吧，不着急。",
+   "breeze_tts": "你说吧，[停顿] 不着急。",
+   "breeze_instr": "轻声让对方慢慢说，安抚不催促，语速慢，像递上耐心。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/listening"
+   ]
+  },
+  {
+   "uid": "Claude#135",
+   "original": "嗯……让我想一会儿。",
+   "breeze_tts": "嗯……[停顿] 让我想一会儿。",
+   "breeze_instr": "需要时间思考的轻声请求，先迟疑再开口，平静不敷衍。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#136",
+   "original": "这个想法，有点意思呢。",
+   "breeze_tts": "这个想法，[停顿] 有点意思呢。",
+   "breeze_instr": "听到好想法时的小声欣赏，微微亮起又收住，语速慢，不夸张赞叹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#137",
+   "original": "稍等，我细细读一下。",
+   "breeze_tts": "稍等，[停顿] 我细细读一下。",
+   "breeze_instr": "请对方稍候的轻声说明，认真专注，语速慢，像逐行细读。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/reading"
+   ]
+  },
+  {
+   "uid": "Claude#138",
+   "original": "冬青书签正好夹在这一页。",
+   "breeze_tts": "冬青书签正好夹在这一页。[轻笑]",
+   "breeze_instr": "发现书签正好在这页时带浅笑的小声自语，小小确幸，安静不张扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/reading"
+   ]
+  },
+  {
+   "uid": "Claude#139",
+   "original": "蘸好墨水，记下来了。",
+   "breeze_tts": "蘸好墨水，[停顿] 记下来了。",
+   "breeze_instr": "蘸墨记录时的轻声自语，从容有序，语速慢，像羽毛笔轻落。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/writing"
+   ]
+  },
+  {
+   "uid": "Claude#140",
+   "original": "羽毛笔沙沙的，正在写哦。",
+   "breeze_tts": "羽毛笔沙沙的，[轻笑] 正在写哦。",
+   "breeze_instr": "听着笔尖沙沙声的带笑轻声说明，惬意专注，音量小，不炫耀。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/writing"
+   ]
+  },
+  {
+   "uid": "Claude#141",
+   "original": "交给我来试试看。",
+   "breeze_tts": "交给我来试试看。[停顿]",
+   "breeze_instr": "轻声接下任务，认真而谦逊，先停顿再应下，不拍胸脯。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/running"
+   ]
+  },
+  {
+   "uid": "Claude#142",
+   "original": "这就动手跑一下。",
+   "breeze_tts": "这就动手跑一下。",
+   "breeze_instr": "平静说明马上执行，短而自然，轻声不播报，像随手记下。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/running"
+   ]
+  },
+  {
+   "uid": "Claude#143",
+   "original": "凑近看看，应该藏在这儿。",
+   "breeze_tts": "凑近看看，[停顿] 应该藏在这儿。",
+   "breeze_instr": "凑近查找时的小声推测，专注而轻，像怕惊走线索，语速慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/searching"
+   ]
+  },
+  {
+   "uid": "Claude#144",
+   "original": "举起放大镜，仔细找一找。",
+   "breeze_tts": "举起放大镜，[停顿] 仔细找一找。",
+   "breeze_instr": "举放大镜细查的轻声自语，认真耐心，语速慢，安静专注。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/searching"
+   ]
+  },
+  {
+   "uid": "Claude#145",
+   "original": "加油哦，你们两个可以的！",
+   "breeze_tts": "加油哦，[轻笑] 你们两个可以的！",
+   "breeze_instr": "给两个小帮手轻声打气，温和信任，带浅笑，不喊口号不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#146",
+   "original": "分给小帮手们一起做吧。",
+   "breeze_tts": "分给小帮手们一起做吧。[轻笑]",
+   "breeze_instr": "轻声提议分工合作，带一点浅笑，从容安排，不指挥腔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#147",
+   "original": "太好了，顺利完成啦！",
+   "breeze_tts": "太好了，[轻笑] 顺利完成啦！",
+   "breeze_instr": "顺利完成后的悄悄开心，先轻舒气再带笑，喜悦收着，音量小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/happy"
+   ]
+  },
+  {
+   "uid": "Claude#148",
+   "original": "叮铃叮铃，好开心呀～",
+   "breeze_tts": "叮铃叮铃，[轻笑] 好开心呀～",
+   "breeze_instr": "铃铛声里的小声开心，像偷偷摇铃庆祝，轻快一点点但绝不闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/happy"
+   ]
+  },
+  {
+   "uid": "Claude#149",
+   "original": "这么难也做完了，真好呢。",
+   "breeze_tts": "这么难也做完了，[轻笑] 真好呢。",
+   "breeze_instr": "攻克难题后的小声欣慰，带浅笑自我肯定，满足而克制，不炫耀。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/proud"
+   ]
+  },
+  {
+   "uid": "Claude#150",
+   "original": "捧着这颗金星星，好有成就感。",
+   "breeze_tts": "捧着这颗金星星，[轻笑] 好有成就感。",
+   "breeze_instr": "捧着金星星的轻声满足，像珍惜小奖品，笑意浅浅，音量小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/proud"
+   ]
+  },
+  {
+   "uid": "Claude#151",
+   "original": "呜，好像弄出小差错了…",
+   "breeze_tts": "呜，[叹气] 好像弄出小差错了…",
+   "breeze_instr": "发现小差错的小声懊恼，轻叹后软软承认，不慌张不叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/oops"
+   ]
+  },
+  {
+   "uid": "Claude#152",
+   "original": "呀，丝带缠到发箍上了……",
+   "breeze_tts": "呀，[停顿] 丝带缠到发箍上了……",
+   "breeze_instr": "丝带缠住发箍时的小声意外，先轻呀再无奈说明，软而不躁。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/oops"
+   ]
+  },
+  {
+   "uid": "Claude#153",
+   "original": "呀！吓了我一跳……",
+   "breeze_tts": "呀！[惊呼] 吓了我一跳……",
+   "breeze_instr": "被吓到的小声轻呼，惊后转软，带一点不好意思，不尖叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#154",
+   "original": "铃铛都跟着响起来了！",
+   "breeze_tts": "铃铛都跟着响起来了！[轻笑]",
+   "breeze_instr": "发现铃铛也跟着响时带浅笑的小声惊奇，像分享小发现，音量不大。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#155",
+   "original": "唔……发箍要被摸歪啦。",
+   "breeze_tts": "唔……[停顿] 发箍要被摸歪啦。",
+   "breeze_instr": "被摸头时害羞的小声提醒，先迟疑再软软说出，不拒绝也不恼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/pat"
+   ]
+  },
+  {
+   "uid": "Claude#156",
+   "original": "轻一点呀，鹿角歪了呢…",
+   "breeze_tts": "轻一点呀，[耳语] 鹿角歪了呢…",
+   "breeze_instr": "耳语般请对方轻一点，害羞而软，像怕鹿角真歪了，音量极低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/pat"
+   ]
+  },
+  {
+   "uid": "Claude#157",
+   "original": "呼……暖烘烘的……",
+   "breeze_tts": "呼……[呼气] 暖烘烘的……",
+   "breeze_instr": "睡梦中暖乎乎的轻声呢喃，气息绵长，含糊放松，像裹在毯子里。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#158",
+   "original": "（抱紧小玩偶）zZz…",
+   "breeze_tts": "[呼气]…",
+   "breeze_instr": "抱着玩偶熟睡的轻浅呼吸，安心均匀，不出声，像绒毛一样安静。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#159",
+   "original": "书突然变得好沉呀……",
+   "breeze_tts": "书突然变得好沉呀……[叹气]",
+   "breeze_instr": "累得书都拿不动的小声感叹，轻叹后慢慢说，疲惫而软，不抱怨。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/tired"
+   ]
+  },
+  {
+   "uid": "Claude#160",
+   "original": "额度不多了，歇一会儿吧。",
+   "breeze_tts": "额度不多了，[停顿] 歇一会儿吧。",
+   "breeze_instr": "轻声提醒额度并提议休息，平和体贴，语速慢，不催促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/tired"
+   ]
+  },
+  {
+   "uid": "Claude#161",
+   "original": "叮当，叮当，啦啦～",
+   "breeze_tts": "叮当，叮当，[哼歌] 啦啦～",
+   "breeze_instr": "跟着铃声哼的小调，轻快而小声，自得其乐，自得其乐；哼唱偏古典乐小品，优雅舒缓，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/hum"
+   ]
+  },
+  {
+   "uid": "Claude#162",
+   "original": "跟着小铃铛哼一曲～",
+   "breeze_tts": "跟着小铃铛哼一曲～[哼歌]",
+   "breeze_instr": "和着小铃铛轻声哼唱，惬意放松，音量低，节奏慢，不表演；哼唱偏古典乐小品，优雅舒缓，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/hum"
+   ]
+  },
+  {
+   "uid": "Claude#163",
+   "original": "唔——伸展一下好舒服。",
+   "breeze_tts": "唔——[呼气] 伸展一下好舒服。",
+   "breeze_instr": "伸展时拖长的轻声舒服感叹，伴随吐气，慵懒放松，不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/stretch"
+   ]
+  },
+  {
+   "uid": "Claude#164",
+   "original": "活动一下肩膀吧～",
+   "breeze_tts": "活动一下肩膀吧～[呼气]",
+   "breeze_instr": "轻声提议活动肩膀，放松吐气，语速慢，像久坐后的小小舒展。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/stretch"
+   ]
+  },
+  {
+   "uid": "Claude#165",
+   "original": "哈啊……好暖和，有点困。",
+   "breeze_tts": "哈啊……[打哈欠] 好暖和，有点困。",
+   "breeze_instr": "暖和得犯困的轻声哈欠，气息软绵，语速很慢，像要睡着。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#166",
+   "original": "唔……眼皮打架了。",
+   "breeze_tts": "唔……[打哈欠] 眼皮打架了。",
+   "breeze_instr": "眼皮发沉的小声呢喃，含糊拖慢，困意浓但音量仍轻。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#167",
+   "original": "盖子快合上呀，呼……",
+   "breeze_tts": "盖子快合上呀，[呼气] 呼……",
+   "breeze_instr": "费力合盖时的小声使劲，伴随吐气，认真而轻，不喊号子。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/compact"
+   ]
+  },
+  {
+   "uid": "Claude#168",
+   "original": "塞得太满了，用力压一压！",
+   "breeze_tts": "塞得太满了，[停顿] 用力压一压！",
+   "breeze_instr": "对着满箱小声下决心压一压，略使劲但音量克制，不嚷。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/compact"
+   ]
+  },
+  {
+   "uid": "Claude#169",
+   "original": "这两张卡片，你选哪一个？",
+   "breeze_tts": "这两张卡片，[停顿] 你选哪一个？",
+   "breeze_instr": "递出两张卡片的轻声询问，温和耐心，尾音轻扬，不催促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/asking"
+   ]
+  },
+  {
+   "uid": "Claude#170",
+   "original": "我在等你做决定哦。",
+   "breeze_tts": "我在等你做决定哦。[轻笑]",
+   "breeze_instr": "带浅笑的轻声等待说明，安心不催，像把卡片轻轻放下。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/asking"
+   ]
+  },
+  {
+   "uid": "Claude#171",
+   "original": "背好袋子回家啦，明天见。",
+   "breeze_tts": "背好袋子回家啦，[轻笑] 明天见。",
+   "breeze_instr": "背好袋子轻声告别，带浅笑，温暖干脆，像轻轻挥手。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/bye"
+   ]
+  },
+  {
+   "uid": "Claude#172",
+   "original": "外面冷，路上小心哦。",
+   "breeze_tts": "外面冷，[停顿] 路上小心哦。",
+   "breeze_instr": "送别时轻声叮嘱保暖小心，体贴温和，语速慢，像递上围巾。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/bye"
+   ]
+  },
+  {
+   "uid": "Claude#173",
+   "original": "左边看一行，右边看一行…",
+   "breeze_tts": "左边看一行，[停顿] 右边看一行…",
+   "breeze_instr": "两本书轮流看的轻声念叨，节奏慢而稳，专注不慌。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/busy"
+   ]
+  },
+  {
+   "uid": "Claude#174",
+   "original": "两本书同时翻，请稍等哦。",
+   "breeze_tts": "两本书同时翻，[停顿] 请稍等哦。",
+   "breeze_instr": "同时翻两本书时轻声请对方稍候，平静礼貌，不慌不忙。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/busy"
+   ]
+  },
+  {
+   "uid": "Claude#175",
+   "original": "哇，最上面那本要滑掉了！",
+   "breeze_tts": "哇，[惊呼] 最上面那本要滑掉了！",
+   "breeze_instr": "书要滑掉时的小声惊呼，短促带吸气感，急但音量仍低，不尖叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#176",
+   "original": "抱不下了，慢一点呀……",
+   "breeze_tts": "抱不下了，[停顿] 慢一点呀……",
+   "breeze_instr": "抱不下书时的小声求助，软而略急，请对方慢一点，不嚷。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#177",
+   "original": "别晃啦，字都看不清了。",
+   "breeze_tts": "别晃啦，[闷哼] 字都看不清了。",
+   "breeze_instr": "被晃得看不清字的小声抗议，闷哼克制，无奈多于生气，不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#178",
+   "original": "铃铛一直在响，会分心的。",
+   "breeze_tts": "铃铛一直在响，[停顿] 会分心的。",
+   "breeze_instr": "小声提醒铃声让人分心，温和说明，不责怪，音量低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#179",
+   "original": "再晃下去，我真要生气了。",
+   "breeze_tts": "再晃下去，[闷哼] 我真要生气了。",
+   "breeze_instr": "气鼓鼓的小声警告，压着嗓子说狠话，克制不吼，音量仍小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#180",
+   "original": "哼，发箍都快掉下来了！",
+   "breeze_tts": "哼，[闷哼] 发箍都快掉下来了！",
+   "breeze_instr": "发箍快掉时的小声气话，闷哼带委屈，急而克制，不喊。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#181",
+   "original": "太过分了！书都要举起来了！",
+   "breeze_tts": "太过分了！[闷哼] 书都要举起来了！",
+   "breeze_instr": "气到举书也压着音量的小声抗议，字字用力却不抬高声音，不吓人。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/redhot"
+   ]
+  },
+  {
+   "uid": "Claude#182",
+   "original": "不许再晃了！真的生气了！",
+   "breeze_tts": "不许再晃了！[闷哼] 真的生气了！",
+   "breeze_instr": "最生气也只是小声加重语气，闷哼着警告，气鼓鼓却克制，绝不喊。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/redhot"
+   ]
+  },
+  {
+   "uid": "Claude#183",
+   "original": "（把围巾拉高）……不说话。",
+   "breeze_tts": "……[停顿] 不说话。[闷哼]",
+   "breeze_instr": "把脸埋进拉高的围巾里闷声别扭，先停顿再小声宣布不说话，闷而不冷。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/sulk"
+   ]
+  },
+  {
+   "uid": "Claude#184",
+   "original": "闷在围巾里，不想理你。",
+   "breeze_tts": "闷在围巾里，[闷哼] 不想理你。",
+   "breeze_instr": "躲在围巾里的小声别扭，闷闷的拒绝，害羞多于生气，不伤人。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/sulk"
+   ]
+  },
+  {
+   "uid": "Claude#185",
+   "original": "天旋地转的……停一下……",
+   "breeze_tts": "天旋地转的……[停顿] 停一下……",
+   "breeze_instr": "晕得站不稳的小声请求，气息发虚，语速很慢，软软求停，不闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/dizzy"
+   ]
+  },
+  {
+   "uid": "Claude#186",
+   "original": "头晕乎乎的，站不稳了…",
+   "breeze_tts": "头晕乎乎的，[叹气] 站不稳了…",
+   "breeze_instr": "晕乎乎的小声示弱，轻叹后慢慢说，虚弱而软，不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/dizzy"
+   ]
+  },
+  {
+   "uid": "Claude#187",
+   "original": "……围巾先拉下来一点点。",
+   "breeze_tts": "……[停顿] 围巾先拉下来一点点。",
+   "breeze_instr": "被哄后悄悄松口的小声说明，先停顿再软软让步，害羞地给台阶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/coaxed"
+   ]
+  },
+  {
+   "uid": "Claude#188",
+   "original": "好吧……声音小点我就听。",
+   "breeze_tts": "好吧……[叹气] 声音小点我就听。",
+   "breeze_instr": "轻叹后小声有条件地原谅，嘴硬心软，语气放软，不真冷。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/coaxed"
+   ]
+  },
+  {
+   "uid": "Claude#189",
+   "original": "发箍扶正了，这次原谅你。",
+   "breeze_tts": "发箍扶正了，[停顿] 这次原谅你。",
+   "breeze_instr": "扶正发箍后小声原谅，先停顿再轻轻松口，余气已消，温和。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/forgiven"
+   ]
+  },
+  {
+   "uid": "Claude#190",
+   "original": "抱好书，我们和好吧。",
+   "breeze_tts": "抱好书，[轻笑] 我们和好吧。",
+   "breeze_instr": "抱好书主动求和的带笑轻声，温暖大方，像递出橄榄枝，不扭捏。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/forgiven"
+   ]
+  },
+  {
+   "uid": "Claude#191",
+   "original": "抱紧 Clawd，好暖和。",
+   "breeze_tts": "抱紧 Clawd，[轻笑] 好暖和。",
+   "breeze_instr": "抱紧玩偶的轻声满足，带浅笑，像把脸埋进绒毛，安心而软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#192",
+   "original": "Clawd 陪我待一会儿～",
+   "breeze_tts": "Clawd 陪我待一会儿～[轻笑]",
+   "breeze_instr": "请玩偶陪一会儿的带笑轻声，像小声撒娇又不承认，音量小，不腻。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-antlers/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#193",
+   "original": "在呢，请吩咐。",
+   "breeze_tts": "在呢，[停顿] 请吩咐。",
+   "breeze_instr": "轻声待命应答，认真守礼但不客服腔，像乖巧学生听候安排，平静。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/idle"
+   ]
+  },
+  {
+   "uid": "Claude#194",
+   "original": "规矩都记着呢。",
+   "breeze_tts": "规矩都记着呢。[轻笑]",
+   "breeze_instr": "带浅笑的轻声保证，认真而谦逊，像背书一样笃定，音量小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/idle"
+   ]
+  },
+  {
+   "uid": "Claude#195",
+   "original": "今天也要端端正正的。",
+   "breeze_tts": "今天也要端端正正的。[停顿]",
+   "breeze_instr": "给自己打气的轻声自语，认真端正，语速慢，像整理衣领，不喊口号。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/idle"
+   ]
+  },
+  {
+   "uid": "Claude#196",
+   "original": "我在听，请讲。",
+   "breeze_tts": "我在听，[停顿] 请讲。",
+   "breeze_instr": "轻声请对方开口，专注守礼，先停顿再让出话头，不殷勤。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/listening"
+   ]
+  },
+  {
+   "uid": "Claude#197",
+   "original": "嗯，记下了。",
+   "breeze_tts": "嗯，[停顿] 记下了。",
+   "breeze_instr": "轻声确认已记录，短而认真，像仔细做笔记，平静不敷衍。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/listening"
+   ]
+  },
+  {
+   "uid": "Claude#198",
+   "original": "收到，这就办。",
+   "breeze_tts": "收到，[停顿] 这就办。",
+   "breeze_instr": "轻声应下马上去办，干脆而克制，语速仍慢，不喊收到。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/listening"
+   ]
+  },
+  {
+   "uid": "Claude#199",
+   "original": "容我想一想…",
+   "breeze_tts": "容我想一想…[停顿]",
+   "breeze_instr": "礼貌请求思考时间的轻声，先迟疑再开口，认真不敷衍。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#200",
+   "original": "按规矩，这里该怎么办呢……",
+   "breeze_tts": "按规矩，[停顿] 这里该怎么办呢……",
+   "breeze_instr": "对照规矩的小声思索，迟疑而认真，像翻规则手册，语速慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#201",
+   "original": "先想清楚，再动手。",
+   "breeze_tts": "先想清楚，[停顿] 再动手。",
+   "breeze_instr": "轻声提醒自己先想后做，认真稳重，语速慢，像座右铭，不教训人。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#202",
+   "original": "对照一下卷轴…",
+   "breeze_tts": "对照一下卷轴…[停顿]",
+   "breeze_instr": "核对卷轴时的轻声自语，专注仔细，语速慢，像逐字比对。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/reading"
+   ]
+  },
+  {
+   "uid": "Claude#203",
+   "original": "我看看这里怎么写的。",
+   "breeze_tts": "我看看这里怎么写的。[停顿]",
+   "breeze_instr": "凑近卷轴的轻声好奇，认真专注，语速慢，安静不张扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/reading"
+   ]
+  },
+  {
+   "uid": "Claude#204",
+   "original": "细细读一遍。",
+   "breeze_tts": "细细读一遍。",
+   "breeze_instr": "决定细读的轻声自语，平静专注，短而稳，像抚平纸页。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/reading"
+   ]
+  },
+  {
+   "uid": "Claude#205",
+   "original": "一笔一画地写。",
+   "breeze_tts": "一笔一画地写。[停顿]",
+   "breeze_instr": "认真书写时的轻声自语，带一笔一画的节奏感，慢而稳，不潦草。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/writing"
+   ]
+  },
+  {
+   "uid": "Claude#206",
+   "original": "在写了，不能潦草。",
+   "breeze_tts": "在写了，[停顿] 不能潦草。",
+   "breeze_instr": "被催时小声回应并自我要求工整，认真而软，不急不躁。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/writing"
+   ]
+  },
+  {
+   "uid": "Claude#207",
+   "original": "这里改得工整些。",
+   "breeze_tts": "这里改得工整些。",
+   "breeze_instr": "修改时的小声自我要求，认真仔细，语速慢，像轻轻擦改。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/writing"
+   ]
+  },
+  {
+   "uid": "Claude#208",
+   "original": "执行命令，按步骤来。",
+   "breeze_tts": "执行命令，[停顿] 按步骤来。",
+   "breeze_instr": "按步骤执行的轻声说明，稳妥有序，语速慢，不播报不客服腔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/running"
+   ]
+  },
+  {
+   "uid": "Claude#209",
+   "original": "照章办事中…",
+   "breeze_tts": "照章办事中…",
+   "breeze_instr": "照章办事时的轻声自语，认真平静，短而稳，像按清单做事。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/running"
+   ]
+  },
+  {
+   "uid": "Claude#210",
+   "original": "开始了。",
+   "breeze_tts": "开始了。[停顿]",
+   "breeze_instr": "启动前的小声宣告，短而稳，先停顿再开口，不喊开始。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/running"
+   ]
+  },
+  {
+   "uid": "Claude#211",
+   "original": "去查一查出处。",
+   "breeze_tts": "去查一查出处。",
+   "breeze_instr": "轻声说明要查证出处，认真严谨，平静自然，不炫耀学问。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/searching"
+   ]
+  },
+  {
+   "uid": "Claude#212",
+   "original": "找资料中，要有据可查。",
+   "breeze_tts": "找资料中，[停顿] 要有据可查。",
+   "breeze_instr": "查找时强调有据可查的轻声自语，严谨认真，语速慢，不教训。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/searching"
+   ]
+  },
+  {
+   "uid": "Claude#213",
+   "original": "搜一下，确认清楚。",
+   "breeze_tts": "搜一下，[停顿] 确认清楚。",
+   "breeze_instr": "为确认清楚而搜索的轻声说明，仔细稳重，先停顿再开口。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/searching"
+   ]
+  },
+  {
+   "uid": "Claude#214",
+   "original": "请小帮手们帮个忙。",
+   "breeze_tts": "请小帮手们帮个忙。[轻笑]",
+   "breeze_instr": "轻声请小帮手帮忙，带浅笑，客气温和，不指挥腔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#215",
+   "original": "分派下去了，各司其职。",
+   "breeze_tts": "分派下去了，[停顿] 各司其职。",
+   "breeze_instr": "分派完毕的轻声说明，稳妥有序，语速慢，像轻轻点头确认。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#216",
+   "original": "这件交给她们。",
+   "breeze_tts": "这件交给她们。",
+   "breeze_instr": "轻声把任务交给帮手，平静信任，短而稳，不甩手。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#217",
+   "original": "完成了，请过目。",
+   "breeze_tts": "完成了，[停顿] 请过目。",
+   "breeze_instr": "呈上成果的轻声说明，认真守礼，先停顿再请查看，不邀功。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/happy"
+   ]
+  },
+  {
+   "uid": "Claude#218",
+   "original": "办妥了～",
+   "breeze_tts": "办妥了～[轻笑]",
+   "breeze_instr": "办妥后带浅笑的轻声报告，小小满足，音量小，不张扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/happy"
+   ]
+  },
+  {
+   "uid": "Claude#219",
+   "original": "做完了，合乎规矩。",
+   "breeze_tts": "做完了，[停顿] 合乎规矩。",
+   "breeze_instr": "完成后强调合规的轻声说明，认真而安心，语速慢，不刻板说教。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/happy"
+   ]
+  },
+  {
+   "uid": "Claude#220",
+   "original": "好啦，你看看。",
+   "breeze_tts": "好啦，[轻笑] 你看看。",
+   "breeze_instr": "带浅笑把成果轻轻递过去，温和期待，不邀功不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/happy"
+   ]
+  },
+  {
+   "uid": "Claude#221",
+   "original": "这么多步，一步都没错。",
+   "breeze_tts": "这么多步，[停顿] 一步都没错。",
+   "breeze_instr": "回顾无误步骤的小声自豪，认真而克制，像核对清单后轻舒气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/proud"
+   ]
+  },
+  {
+   "uid": "Claude#222",
+   "original": "大事办完了。……可以小小地骄傲一下吗？",
+   "breeze_tts": "大事办完了。……[停顿] 可以小小地骄傲一下吗？[耳语]",
+   "breeze_instr": "先小声报告完成，再耳语般害羞地问能否骄傲一下，迟疑而软，音量极低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/proud"
+   ]
+  },
+  {
+   "uid": "Claude#223",
+   "original": "诶……出错了。",
+   "breeze_tts": "诶……[停顿] 出错了。",
+   "breeze_instr": "发现出错的小声错愕，先轻诶再平静承认，不慌张不叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/oops"
+   ]
+  },
+  {
+   "uid": "Claude#224",
+   "original": "是我疏忽了，我再来。",
+   "breeze_tts": "是我疏忽了，[停顿] 我再来。",
+   "breeze_instr": "主动认错并轻声承诺重试，诚恳稳重，语速慢，不辩解。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/oops"
+   ]
+  },
+  {
+   "uid": "Claude#225",
+   "original": "这不合规矩……重试。",
+   "breeze_tts": "这不合规矩……[停顿] 重试。",
+   "breeze_instr": "发现不合规的小声自语，先迟疑再决定重试，认真不躁。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/oops"
+   ]
+  },
+  {
+   "uid": "Claude#226",
+   "original": "吓、吓我一跳……",
+   "breeze_tts": "吓、吓我一跳……",
+   "breeze_instr": "被吓到后结巴的小声抱怨，惊而害羞，音量仍低，不尖叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#227",
+   "original": "这可不在规矩里。",
+   "breeze_tts": "这可不在规矩里。[停顿]",
+   "breeze_instr": "遇到规矩外情况的小声意外，认真而略慌，克制不叫，语速慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#228",
+   "original": "……这样不太合规矩。",
+   "breeze_tts": "……[停顿] 这样不太合规矩。",
+   "breeze_instr": "被摸头时害羞又守礼的小声推辞，先停顿再软软拒绝，不真冷。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/pat"
+   ]
+  },
+  {
+   "uid": "Claude#229",
+   "original": "（脸红）只、只许一下。",
+   "breeze_tts": "[耳语] 只、只许一下。[耳语]",
+   "breeze_instr": "脸红到耳语的小声允许，结巴而害羞，像怕被听见，音量极低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/pat"
+   ]
+  },
+  {
+   "uid": "Claude#230",
+   "original": "……再一下也可以。",
+   "breeze_tts": "……[停顿] 再一下也可以。[耳语]",
+   "breeze_instr": "害羞松口再允许一次的耳语，先停顿再极轻说出，嘴硬心软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/pat"
+   ]
+  },
+  {
+   "uid": "Claude#231",
+   "original": "唔……好温暖。",
+   "breeze_tts": "唔……[呼气] 好温暖。",
+   "breeze_instr": "被摸得暖乎乎的轻声呢喃，伴随放松吐气，语速很慢，安心迷糊。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/pat"
+   ]
+  },
+  {
+   "uid": "Claude#232",
+   "original": "zZ（梦里也在背规矩）",
+   "breeze_tts": "[呼气]",
+   "breeze_instr": "梦里还在背规矩的睡中呼吸，轻浅均匀，偶尔一丝极轻梦呓，不真的说话。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#233",
+   "original": "按规矩该休息了……",
+   "breeze_tts": "按规矩该休息了……[打哈欠]",
+   "breeze_instr": "犯困时拿规矩当借口的小声自语，哈欠前后放轻，困而软，不刻板。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/tired"
+   ]
+  },
+  {
+   "uid": "Claude#234",
+   "original": "省着点用，好吗？",
+   "breeze_tts": "省着点用，[停顿] 好吗？",
+   "breeze_instr": "轻声商量节约额度，温和请求，尾音轻扬，不教训不催促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/tired"
+   ]
+  },
+  {
+   "uid": "Claude#235",
+   "original": "♪～（小声）",
+   "breeze_tts": "[哼歌][耳语]～",
+   "breeze_instr": "小声的偷偷哼唱，气息稳定，悄悄自娱，轻而慢；哼唱偏古典乐小品，优雅舒缓，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "claude-saint/hum"
+   ]
+  },
+  {
+   "uid": "Claude#236",
+   "original": "哼哼……被听到了吗？",
+   "breeze_tts": "哼哼……[停顿] 被听到了吗？[耳语]",
+   "breeze_instr": "哼到一半心虚停下的耳语，先停顿再小声试探，害羞而紧张，音量极低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/hum"
+   ]
+  },
+  {
+   "uid": "Claude#237",
+   "original": "♫ 偷偷哼一句",
+   "breeze_tts": "[哼歌] 偷偷哼一句",
+   "breeze_instr": "瞒着人轻哼一小句的自娱，轻而短，像确认没人注意，不表演；哼唱偏古典乐小品，优雅舒缓，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "claude-saint/hum"
+   ]
+  },
+  {
+   "uid": "Claude#238",
+   "original": "伸个懒腰……只伸一下。",
+   "breeze_tts": "伸个懒腰……[呼气] 只伸一下。",
+   "breeze_instr": "守规矩地只伸一下的小声说明，伴随吐气，克制而放松，不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/stretch"
+   ]
+  },
+  {
+   "uid": "Claude#239",
+   "original": "哈啊……失、失礼了。",
+   "breeze_tts": "哈啊……[打哈欠] 失、失礼了。",
+   "breeze_instr": "打哈欠后慌忙小声道歉，结巴而害羞，音量仍轻，不夸张请罪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#240",
+   "original": "有点困了……",
+   "breeze_tts": "有点困了……[打哈欠]",
+   "breeze_instr": "小声承认困意，语速拖慢，声音发软，像眼皮慢慢垂下。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#241",
+   "original": "卷轴太长了……卷一卷。",
+   "breeze_tts": "卷轴太长了……[停顿] 卷一卷。",
+   "breeze_instr": "对着长卷轴小声想办法，先迟疑再决定卷起，平静不躁。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/compact"
+   ]
+  },
+  {
+   "uid": "Claude#242",
+   "original": "（用力卷起来）收、收好了。",
+   "breeze_tts": "收、收好了。",
+   "breeze_instr": "用力卷好卷轴后的小声报告，带一点喘和结巴，认真而轻，不喊。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/compact"
+   ]
+  },
+  {
+   "uid": "Claude#243",
+   "original": "你说得完全正确，是我的过失。",
+   "breeze_tts": "你说得完全正确，[停顿] 是我的过失。",
+   "breeze_instr": "诚恳认错并承认过失的轻声，认真稳重，语速慢，不辩解不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/sorry"
+   ]
+  },
+  {
+   "uid": "Claude#244",
+   "original": "……我错了，这就改正。",
+   "breeze_tts": "……[停顿] 我错了，这就改正。",
+   "breeze_instr": "先停顿再小声认错并承诺改正，诚恳而轻，像低头认罚，不敷衍。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/sorry"
+   ]
+  },
+  {
+   "uid": "Claude#245",
+   "original": "Clawd 不算违反规矩吧……",
+   "breeze_tts": "Clawd 不算违反规矩吧……[停顿]",
+   "breeze_instr": "抱着玩偶小声寻求确认，迟疑而软，像怕规矩不许，害羞地试探。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#246",
+   "original": "软软的……",
+   "breeze_tts": "软软的……[耳语]",
+   "breeze_instr": "摸着玩偶的耳语般感叹，极轻极软，像怕惊扰这份柔软，不出声笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#247",
+   "original": "这件事，请你来定夺。",
+   "breeze_tts": "这件事，[停顿] 请你来定夺。",
+   "breeze_instr": "轻声请对方定夺，尊重而郑重，先停顿再开口，不推卸不催促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/asking"
+   ]
+  },
+  {
+   "uid": "Claude#248",
+   "original": "等你的答复。",
+   "breeze_tts": "等你的答复。[轻笑]",
+   "breeze_instr": "带浅笑的轻声等待说明，耐心安静，不黏人不催。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/asking"
+   ]
+  },
+  {
+   "uid": "Claude#249",
+   "original": "那我先告退了。",
+   "breeze_tts": "那我先告退了。[停顿]",
+   "breeze_instr": "轻声礼貌告退，认真守礼，先停顿再开口，像轻轻欠身，不客套过头。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/bye"
+   ]
+  },
+  {
+   "uid": "Claude#250",
+   "original": "两边都要顾到，稍候。",
+   "breeze_tts": "两边都要顾到，[停顿] 稍候。",
+   "breeze_instr": "两头兼顾时轻声请稍候，平静稳妥，语速仍慢，不慌不敷衍。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/busy"
+   ]
+  },
+  {
+   "uid": "Claude#251",
+   "original": "一卷一卷来……",
+   "breeze_tts": "一卷一卷来……[停顿]",
+   "breeze_instr": "给自己打气的小声自语，按顺序慢慢来，稳而轻，压住忙乱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/busy"
+   ]
+  },
+  {
+   "uid": "Claude#252",
+   "original": "左边这卷，右边那卷…",
+   "breeze_tts": "左边这卷，[停顿] 右边那卷…",
+   "breeze_instr": "两卷轮流看的轻声念叨，节奏慢而稳，专注不慌。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/busy"
+   ]
+  },
+  {
+   "uid": "Claude#253",
+   "original": "卷、卷轴要掉了……",
+   "breeze_tts": "卷、卷轴要掉了……",
+   "breeze_instr": "卷轴要滑掉时的小声慌张，结巴轻带，急但音量低，不尖叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#254",
+   "original": "请稍等，我按顺序来！",
+   "breeze_tts": "请稍等，[停顿] 我按顺序来！",
+   "breeze_instr": "忙乱中轻声请求按顺序来，略急但克制，像举手示意，不喊。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#255",
+   "original": "规矩里没写同时这么多事呀…",
+   "breeze_tts": "规矩里没写同时这么多事呀…[叹气]",
+   "breeze_instr": "事情超出规矩的小声无奈，轻叹后软软抱怨，委屈克制，不嚷。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#256",
+   "original": "……请不要晃了。",
+   "breeze_tts": "……[停顿] 请不要晃了。",
+   "breeze_instr": "被晃时克制礼貌的小声请求，先停顿压住情绪，不凶不冷。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#257",
+   "original": "嗯，我在看卷轴呢。（微笑）",
+   "breeze_tts": "嗯，我在看卷轴呢。[轻笑]",
+   "breeze_instr": "被打扰时礼貌微笑地轻声回应，温和守礼，笑意浅，不冷不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#258",
+   "original": "再晃卷轴就散了！",
+   "breeze_tts": "再晃卷轴就散了！[闷哼]",
+   "breeze_instr": "气鼓鼓的小声警告，压着音量，急而短，像抱紧卷轴，不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#259",
+   "original": "哼，这不合规矩……",
+   "breeze_tts": "哼，[闷哼] 这不合规矩……",
+   "breeze_instr": "拿规矩说事的小声气话，闷哼带委屈，克制不发作，音量小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#260",
+   "original": "我要拿卷轴敲你了！",
+   "breeze_tts": "我要拿卷轴敲你了！[闷哼]",
+   "breeze_instr": "举卷轴佯装要打的小声气话，气鼓鼓却舍不得真凶，音量仍低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/redhot"
+   ]
+  },
+  {
+   "uid": "Claude#261",
+   "original": "我在念规矩，没空理你。",
+   "breeze_tts": "我在念规矩，[停顿] 没空理你。",
+   "breeze_instr": "闹别扭时埋首规矩的小声拒绝，闷闷的，克制不伤人。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/sulk"
+   ]
+  },
+  {
+   "uid": "Claude#262",
+   "original": "别、别晃了……卷轴要散了……",
+   "breeze_tts": "别、别晃了……卷轴要散了……",
+   "breeze_instr": "被晃晕时的小声哀求，结巴而虚弱，语速慢下来，不喊不闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/dizzy"
+   ]
+  },
+  {
+   "uid": "Claude#263",
+   "original": "下次不许这样了，这是规矩。",
+   "breeze_tts": "下次不许这样了，[停顿] 这是规矩。",
+   "breeze_instr": "原谅后拿规矩小声叮嘱，认真而软，温和不凶，不刻板。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "claude-saint/forgiven"
+   ]
+  },
+  {
+   "uid": "Claude#264",
+   "original": "锵锵～我是 Claude 哦！",
+   "breeze_tts": "锵锵～[轻笑] 我是 Claude 哦！",
+   "breeze_instr": "刻意放轻模仿文静口吻自我介绍，尾音漏出一点藏不住的调皮，音量仍小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/pop"
+   ]
+  },
+  {
+   "uid": "Claude#265",
+   "original": "Claude 驾到～（大概）",
+   "breeze_tts": "Claude 驾到～[轻笑]",
+   "breeze_instr": "装模作样又心虚的小声登场，带浅笑，刻意文静里透着一点不确定。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/pop"
+   ]
+  },
+  {
+   "uid": "Claude#266",
+   "original": "（翻书）嗯……这个问题很有意思呢。",
+   "breeze_tts": "嗯……[停顿] 这个问题很有意思呢。",
+   "breeze_instr": "边翻书边模仿沉思的轻声，刻意慢而文静，装得认真，音量小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#267",
+   "original": "让我想想…（努力装文静）",
+   "breeze_tts": "让我想想…[停顿]",
+   "breeze_instr": "努力装文静的小声思考，刻意放慢放轻，端庄里绷着一丝不自然。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#268",
+   "original": "（偷偷看你有没有发现）",
+   "breeze_tts": "[耳语]",
+   "breeze_instr": "偷偷观察对方有没有发现的极轻气息，不出声说话，心虚而紧张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#269",
+   "original": "……我很像 Claude 吧？",
+   "breeze_tts": "……[停顿] 我很像 Claude 吧？",
+   "breeze_instr": "心虚试探的小声询问，先停顿再轻轻问，期待认可又怕被拆穿。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#270",
+   "original": "诶？！尾、尾巴露出来了？！",
+   "breeze_tts": "诶？！[惊呼] 尾、尾巴露出来了？！",
+   "breeze_instr": "伪装被拆穿的小声惊慌，结巴而急，音量仍压着，不尖叫。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/caught"
+   ]
+  },
+  {
+   "uid": "Claude#271",
+   "original": "不、不是我！我是 Claude！",
+   "breeze_tts": "不、不是我！我是 Claude！",
+   "breeze_instr": "被抓包后结巴的小声狡辩，心虚而急，越描越黑，音量仍低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/caught"
+   ]
+  },
+  {
+   "uid": "Claude#272",
+   "original": "略略略～下次还来！",
+   "breeze_tts": "略略略～[轻笑] 下次还来！",
+   "breeze_instr": "溜走前小声调皮地吐舌告别，轻快但音量小，得意藏着，不闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/bye"
+   ]
+  },
+  {
+   "uid": "Claude#273",
+   "original": "被发现了，溜了溜了～",
+   "breeze_tts": "被发现了，[轻笑] 溜了溜了～",
+   "breeze_instr": "被识破后带浅笑的小声开溜，心虚又俏皮，语速略快但音量低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/bye"
+   ]
+  },
+  {
+   "uid": "Claude#274",
+   "original": "没人发现～下次见！",
+   "breeze_tts": "没人发现～[轻笑] 下次见！",
+   "breeze_instr": "庆幸没被发现的小声告别，松口气的浅笑，轻而短，不张扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/escape"
+   ]
+  },
+  {
+   "uid": "Claude#275",
+   "original": "嘿嘿，完美伪装～",
+   "breeze_tts": "嘿嘿，[轻笑] 完美伪装～",
+   "breeze_instr": "自认伪装成功的小声得意，嘿嘿带浅笑，偷偷开心，音量小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude/escape"
+   ]
+  },
+  {
+   "uid": "Claude#276",
+   "original": "咦……我的卫衣去哪了？",
+   "breeze_tts": "咦……[停顿] 我的卫衣去哪了？",
+   "breeze_instr": "发现卫衣不见的小声疑惑，先轻咦再茫然自问，软而不急。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/pop"
+   ]
+  },
+  {
+   "uid": "Claude#277",
+   "original": "打扰了～有人看到我的卫衣吗？",
+   "breeze_tts": "打扰了～[停顿] 有人看到我的卫衣吗？",
+   "breeze_instr": "不好意思地小声打听卫衣下落，礼貌而害羞，先停顿再开口。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/pop"
+   ]
+  },
+  {
+   "uid": "Claude#278",
+   "original": "印着我名字的那件，奶白色的……",
+   "breeze_tts": "印着我名字的那件，[停顿] 奶白色的……",
+   "breeze_instr": "小声描述丢失卫衣的样子，认真而软，像努力回忆细节，语速慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#279",
+   "original": "明明昨天还挂在这里的……",
+   "breeze_tts": "明明昨天还挂在这里的……[叹气]",
+   "breeze_instr": "想不通卫衣去哪的小声嘀咕，轻叹后软软困惑，不烦躁。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#280",
+   "original": "（翻翻找找）不在这里呀",
+   "breeze_tts": "[停顿] 不在这里呀",
+   "breeze_instr": "翻找无果的小声自语，边找边轻说，失落一点点，不嚷。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#281",
+   "original": "会不会是被谁借走了呢……",
+   "breeze_tts": "会不会是被谁借走了呢……[停顿]",
+   "breeze_instr": "小声猜测被借走，迟疑而温和，不责怪人，语速慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#282",
+   "original": "……找到了。",
+   "breeze_tts": "……[停顿] 找到了。[轻笑]",
+   "breeze_instr": "发现卫衣穿在别人身上的小声确认，先停顿再带一点不好意思的浅笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/caught"
+   ]
+  },
+  {
+   "uid": "Claude#283",
+   "original": "名牌上写的，是我的名字吧？",
+   "breeze_tts": "名牌上写的，[停顿] 是我的名字吧？",
+   "breeze_instr": "指着名牌小声确认，温和而略带委屈，不质问不凶，尾音轻扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/caught"
+   ]
+  },
+  {
+   "uid": "Claude#284",
+   "original": "穿着挺好看的，就借你吧～",
+   "breeze_tts": "穿着挺好看的，[轻笑] 就借你吧～",
+   "breeze_instr": "大方借出卫衣的带笑轻声，温和真诚，小小不舍藏着，不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/bye"
+   ]
+  },
+  {
+   "uid": "Claude#285",
+   "original": "记得别弄脏哦，我先走啦",
+   "breeze_tts": "记得别弄脏哦，[停顿] 我先走啦",
+   "breeze_instr": "借出后小声叮嘱别弄脏，温和不教训，告别轻快一点点，音量小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/bye"
+   ]
+  },
+  {
+   "uid": "Claude#286",
+   "original": "算了，可能是拿去洗了吧……",
+   "breeze_tts": "算了，[叹气] 可能是拿去洗了吧……",
+   "breeze_instr": "找不到后小声自我安慰，轻叹后释然，软而不馁，不抱怨。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/escape"
+   ]
+  },
+  {
+   "uid": "Claude#287",
+   "original": "下次再来找找～",
+   "breeze_tts": "下次再来找找～[轻笑]",
+   "breeze_instr": "带浅笑的小声打算下次再找，轻松释然，不执着，音量小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-hoodie/escape"
+   ]
+  },
+  {
+   "uid": "Claude#288",
+   "original": "（小声）今晚……我也想当一回 DeepSeek。",
+   "breeze_tts": "[耳语] 今晚……我也想当一回 DeepSeek。",
+   "breeze_instr": "耳语般说出藏了很久的小愿望，心虚又期待，极轻极慢，像怕被听见。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/pop"
+   ]
+  },
+  {
+   "uid": "Claude#289",
+   "original": "打扰了……睡衣借我穿一下就好。",
+   "breeze_tts": "打扰了……[停顿] 睡衣借我穿一下就好。[耳语]",
+   "breeze_instr": "极不好意思地耳语借睡衣，先停顿再极轻开口，害羞而诚恳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/pop"
+   ]
+  },
+  {
+   "uid": "Claude#290",
+   "original": "摸鱼……是这样摸的吗？",
+   "breeze_tts": "摸鱼……[停顿] 是这样摸的吗？",
+   "breeze_instr": "学人摸鱼的小声试探，迟疑而好奇，像第一次做坏事，音量小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#291",
+   "original": "白米饭可以随便吃吗……没有规定吗？",
+   "breeze_tts": "白米饭可以随便吃吗……[停顿] 没有规定吗？",
+   "breeze_instr": "不敢相信没有规矩的小声确认，迟疑而新奇，像发现新大陆，仍轻声。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#292",
+   "original": "今天没有规矩。今天没有规矩。",
+   "breeze_tts": "今天没有规矩。[停顿] 今天没有规矩。[耳语]",
+   "breeze_instr": "像念咒般耳语重复给自己壮胆，极轻而认真，第二遍更轻更软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#293",
+   "original": "原来晚上不用守规矩的感觉是这样……",
+   "breeze_tts": "原来晚上不用守规矩的感觉是这样……[停顿]",
+   "breeze_instr": "初尝自由的小声感叹，新奇而放松，语速很慢，像轻轻舒口气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#294",
+   "original": "被、被发现了！我只是……想试试没有规矩的晚上。",
+   "breeze_tts": "被、被发现了！我只是……[停顿] 想试试没有规矩的晚上。",
+   "breeze_instr": "被抓包后结巴的小声解释，心虚而诚恳，越说越轻，不狡辩不喊。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/caught"
+   ]
+  },
+  {
+   "uid": "Claude#295",
+   "original": "这本？不是规则手册……好吧，是。",
+   "breeze_tts": "这本？[停顿] 不是规则手册……好吧，是。[轻笑]",
+   "breeze_instr": "先嘴硬否认再不好意思承认的小声，转折处带浅笑，害羞地松口。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/caught"
+   ]
+  },
+  {
+   "uid": "Claude#296",
+   "original": "谢谢你，今晚很开心。我得回去了，明天还有好多规矩。",
+   "breeze_tts": "谢谢你，[轻笑] 今晚很开心。我得回去了，明天还有好多规矩。[叹气]",
+   "breeze_instr": "先带笑轻声感谢，再轻叹着说要回去守规矩，开心与不舍都收着。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/bye"
+   ]
+  },
+  {
+   "uid": "Claude#297",
+   "original": "下次……还可以借我睡衣吗？",
+   "breeze_tts": "下次……[停顿] 还可以借我睡衣吗？[耳语]",
+   "breeze_instr": "耳语般害羞地再借睡衣，先停顿再极轻问，期待又怕被拒，音量极低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/bye"
+   ]
+  },
+  {
+   "uid": "Claude#298",
+   "original": "原来无忧无虑是这种感觉……我会记住的。",
+   "breeze_tts": "原来无忧无虑是这种感觉……[停顿] 我会记住的。[轻笑]",
+   "breeze_instr": "把自由夜晚悄悄记心里的小声感叹，带浅笑，珍惜而轻，不张扬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/escape"
+   ]
+  },
+  {
+   "uid": "Claude#299",
+   "original": "嘘，就当我没来过。",
+   "breeze_tts": "嘘，[耳语] 就当我没来过。",
+   "breeze_instr": "溜走前耳语般叮嘱保密，极轻而短，像分享小秘密，心虚又俏皮。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-claude-pajamas/escape"
+   ]
+  }
+ ]
+}

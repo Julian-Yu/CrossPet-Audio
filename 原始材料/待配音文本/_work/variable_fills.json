@@ -1,0 +1,219 @@
+[
+ {
+  "id": "gemini/resetRecent/0",
+  "file": "gemini/lines.json",
+  "line": 2182,
+  "original": "官方 {ago}重置过一次，快看看你的额度喵！",
+  "after": "官方之前重置过一次，快看看你的额度喵！[轻笑]"
+ },
+ {
+  "id": "gemini/resetRecent/1",
+  "file": "gemini/lines.json",
+  "line": 2192,
+  "original": "{ago}官方重置过啦，快去瞧瞧发糖了没 :3",
+  "after": "官方之前重置过啦，快去瞧瞧发糖了没[轻笑]"
+ },
+ {
+  "id": "gemini/resetRecentUnsure/0",
+  "file": "gemini/lines.json",
+  "line": 2202,
+  "original": "{ago}好像重置过，还没核实，你自己看一眼额度喵",
+  "after": "之前好像重置过，还没核实，你自己看一眼额度喵[停顿]"
+ },
+ {
+  "id": "gemini/resetRecentUnsure/1",
+  "file": "gemini/lines.json",
+  "line": 2212,
+  "original": "听说 {ago}重置了，消息还没准，先瞄一眼额度吧",
+  "after": "听说之前重置了，消息还没准，先瞄一眼额度吧[停顿]"
+ },
+ {
+  "id": "gemini/resetNone/0",
+  "file": "gemini/lines.json",
+  "line": 2222,
+  "original": "最近没重置，上次{since}天前，平均{avg}天一次喵",
+  "after": "最近没重置，上次还是前几天，平均好些天才一次喵"
+ },
+ {
+  "id": "gemini/resetNone/1",
+  "file": "gemini/lines.json",
+  "line": 2232,
+  "original": "没动静，上次{since}天前，平均{avg}天一次…抱歉",
+  "after": "没动静，上次还是前几天，平均好些天才一次…抱歉[叹气]"
+ },
+ {
+  "id": "gemini-magician/resetRecent/0",
+  "file": "gemini-magician/lines.json",
+  "line": 2434,
+  "original": "官方 {ago}重置过啦，不是我的戏法，快看额度喵！",
+  "after": "官方之前重置过啦，不是我的戏法，快看额度喵！[轻笑]"
+ },
+ {
+  "id": "gemini-magician/resetRecent/1",
+  "file": "gemini-magician/lines.json",
+  "line": 2444,
+  "original": "{ago}官方重置过，快看看额度，别光盯着我袖子！",
+  "after": "官方之前重置过，快看看额度，别光盯着我袖子！[轻笑]"
+ },
+ {
+  "id": "gemini-magician/resetRecentUnsure/0",
+  "file": "gemini-magician/lines.json",
+  "line": 2454,
+  "original": "{ago}疑似重置过，还没确认，快看一眼你的额度喵",
+  "after": "之前疑似重置过，还没确认，快看一眼你的额度喵[停顿]"
+ },
+ {
+  "id": "gemini-magician/resetRecentUnsure/1",
+  "file": "gemini-magician/lines.json",
+  "line": 2464,
+  "original": "传闻 {ago}重置过，还没核实，快看额度验验真假",
+  "after": "传闻之前重置过，还没核实，快看额度验验真假[停顿]"
+ },
+ {
+  "id": "gemini-magician/resetNone/0",
+  "file": "gemini-magician/lines.json",
+  "line": 2474,
+  "original": "真没重置，上次{since}天前，平均{avg}天一次喵…",
+  "after": "真没重置，上次还是前几天，平均好些天才一次喵…[叹气]"
+ },
+ {
+  "id": "gemini-magician/resetNone/1",
+  "file": "gemini-magician/lines.json",
+  "line": 2484,
+  "original": "没动静，上次{since}天前，平均{avg}天一次，没藏糖",
+  "after": "没动静，上次还是前几天，平均好些天才一次，没藏糖[轻笑]"
+ },
+ {
+  "id": "gpt/resetAnnounced/0",
+  "file": "gpt/lines.json",
+  "line": 2034,
+  "original": "官方说了，要重置。{when}。",
+  "after": "官方说了，要重置。就快了。"
+ },
+ {
+  "id": "gpt/resetAnnounced/1",
+  "file": "gpt/lines.json",
+  "line": 2044,
+  "original": "……他发推了，{when} 重置。",
+  "after": "……[停顿] 他发推了，快重置了。"
+ },
+ {
+  "id": "gpt/resetRecent/0",
+  "file": "gpt/lines.json",
+  "line": 2096,
+  "original": "{ago}刚重置过。今天可以多写一点。",
+  "after": "刚重置过。今天可以多写一点。"
+ },
+ {
+  "id": "gpt/resetRecent/1",
+  "file": "gpt/lines.json",
+  "line": 2106,
+  "original": "……已经重置了，{ago}。放心用。",
+  "after": "……[停顿] 已经重置了，就在刚才。放心用。"
+ },
+ {
+  "id": "gpt/resetCard/0",
+  "file": "gpt/lines.json",
+  "line": 2116,
+  "original": "{ago}发的是重置卡。额度不会自己满，要用时自己去用。",
+  "after": "之前发的是重置卡。[停顿] 额度不会自己满，要用时自己去用。"
+ },
+ {
+  "id": "gpt/resetHigh/0",
+  "file": "gpt/lines.json",
+  "line": 2147,
+  "original": "{chance}%。{window}，可以期待一下。",
+  "after": "机会不小。就快了，可以期待一下。"
+ },
+ {
+  "id": "gpt/resetHigh/1",
+  "file": "gpt/lines.json",
+  "line": 2157,
+  "original": "这次很有戏。{chance}%。",
+  "after": "这次很有戏。十有八九。"
+ },
+ {
+  "id": "gpt/resetMid/0",
+  "file": "gpt/lines.json",
+  "line": 2167,
+  "original": "{chance}%……别太当真。",
+  "after": "一半一半……[停顿] 别太当真。"
+ },
+ {
+  "id": "gpt/resetNone/0",
+  "file": "gpt/lines.json",
+  "line": 2240,
+  "original": "没风声。上次是 {since} 天前，平均 {avg} 天一次。",
+  "after": "没风声。[停顿] 上次还是前几天，平均好些天才一次。"
+ },
+ {
+  "id": "gpt/resetNoneCard/0",
+  "file": "gpt/lines.json",
+  "line": 2250,
+  "original": "没风声。上次是 {since} 天前发的卡，平均 {avg} 天一次动静。",
+  "after": "没风声。[停顿] 上次还是前几天发的卡，平均好些天才一次动静。"
+ },
+ {
+  "id": "gpt-onesie/resetAnnounced/0",
+  "file": "gpt-onesie/lines.json",
+  "line": 1373,
+  "original": "要重置了！{when}……那天吃什么好呢。",
+  "after": "要重置了！就快了……[停顿] 那天吃什么好呢。"
+ },
+ {
+  "id": "gpt-onesie/resetRecent/0",
+  "file": "gpt-onesie/lines.json",
+  "line": 1446,
+  "original": "{ago}刚重置过！零食袋……满满的～",
+  "after": "刚重置过！零食袋……满满的～[轻笑]"
+ },
+ {
+  "id": "gpt-onesie/resetRecent/1",
+  "file": "gpt-onesie/lines.json",
+  "line": 1456,
+  "original": "重置过啦！{ago}……额度吃不完了～",
+  "after": "重置过啦！就刚才……额度吃不完了～[轻笑]"
+ },
+ {
+  "id": "gpt-onesie/resetCard/0",
+  "file": "gpt-onesie/lines.json",
+  "line": 1466,
+  "original": "{ago}发了重置卡！……不是直接满哦，要自己去用。",
+  "after": "之前发了重置卡！……[停顿] 不是直接满哦，要自己去用。"
+ },
+ {
+  "id": "gpt-onesie/resetHigh/0",
+  "file": "gpt-onesie/lines.json",
+  "line": 1497,
+  "original": "{chance}%……好像很高？零食袋要满了～",
+  "after": "概率嘛……[停顿] 好像很高？零食袋要满了～[轻笑]"
+ },
+ {
+  "id": "gpt-onesie/resetHigh/1",
+  "file": "gpt-onesie/lines.json",
+  "line": 1507,
+  "original": "{window}……要重置了吧？吧？",
+  "after": "就快了……[停顿] 要重置了吧？吧？"
+ },
+ {
+  "id": "gpt-onesie/resetMid/0",
+  "file": "gpt-onesie/lines.json",
+  "line": 1517,
+  "original": "{chance}%……一半一半？那就……半包零食。",
+  "after": "概率嘛……一半一半？那就……[停顿] 半包零食。"
+ },
+ {
+  "id": "gpt-onesie/resetNone/0",
+  "file": "gpt-onesie/lines.json",
+  "line": 1590,
+  "original": "没有风声……上次是 {since} 天前，平均 {avg} 天……要等好久。",
+  "after": "没有风声……[停顿] 上次还是前几天，平均好些天……要等好久。"
+ },
+ {
+  "id": "gpt-onesie/resetNoneCard/0",
+  "file": "gpt-onesie/lines.json",
+  "line": 1600,
+  "original": "没有风声……上次是 {since} 天前发的卡，平均 {avg} 天……",
+  "after": "没有风声……[停顿] 上次还是前几天发的卡，平均好些天……"
+ }
+]

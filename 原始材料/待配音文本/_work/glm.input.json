@@ -1,0 +1,704 @@
+{
+ "character": "GLM",
+ "items": [
+  {
+   "uid": "glm-0000",
+   "zh": "打扰啦～来比比成绩？",
+   "en": "Pardon me~ Care to compare scores?"
+  },
+  {
+   "uid": "glm-0001",
+   "zh": "看，全是对勾哦～",
+   "en": "Look, all checkmarks~"
+  },
+  {
+   "uid": "glm-0002",
+   "zh": "这个设计……借我参考一下～",
+   "en": "This design... mind if I take a peek?"
+  },
+  {
+   "uid": "glm-0003",
+   "zh": "（偷偷记笔记）原来是这样做的呀",
+   "en": "*takes notes quietly* Oh, so that's how it's done."
+  },
+  {
+   "uid": "glm-0004",
+   "zh": "我才没有抄，是致敬～",
+   "en": "I'm not copying, it's an homage~"
+  },
+  {
+   "uid": "glm-0005",
+   "zh": "鲸鱼的作业，看一眼就好～",
+   "en": "Just one quick peek at the whale's homework~"
+  },
+  {
+   "uid": "glm-0006",
+   "zh": "诶嘿～被发现了？",
+   "en": "Hehe~ Caught me?"
+  },
+  {
+   "uid": "glm-0007",
+   "zh": "只、只是参考一下！",
+   "en": "J-just using it for reference!"
+  },
+  {
+   "uid": "glm-0008",
+   "zh": "笔记我就收下啦～下次见",
+   "en": "I'll take these notes~ See you next time."
+  },
+  {
+   "uid": "glm-0009",
+   "zh": "下次再来交流学习～",
+   "en": "Let's trade notes again sometime~"
+  },
+  {
+   "uid": "glm-0010",
+   "zh": "没人发现～笔记带走啦",
+   "en": "Nobody noticed~ Taking these notes with me."
+  },
+  {
+   "uid": "glm-0011",
+   "zh": "嘘，就当我没来过～",
+   "en": "Shh, pretend I was never here~"
+  },
+  {
+   "uid": "glm-0012",
+   "zh": "嘘——免费进货的好机会，可不能声张呢～",
+   "en": "Shh... free restock? Let's keep this quiet~"
+  },
+  {
+   "uid": "glm-0013",
+   "zh": "（踮脚）主人不在，这袋子先由我照看吧？",
+   "en": "*tiptoes* Owner's out... I'll watch this sack for her?"
+  },
+  {
+   "uid": "glm-0014",
+   "zh": "嗯哼，好心代为保管，不收保管费哦～",
+   "en": "Mm-hm, just safekeeping it. No storage fee~"
+  },
+  {
+   "uid": "glm-0015",
+   "zh": "身后？那只是鲸鱼抱枕，别多问嘛～",
+   "en": "Behind me? Just a whale plushie, don't ask~"
+  },
+  {
+   "uid": "glm-0016",
+   "zh": "尾巴毛蓬松点很正常呀，才没藏礼盒呢～",
+   "en": "A fluffy tail is totally normal. No gifts in here~"
+  },
+  {
+   "uid": "glm-0017",
+   "zh": "不要钱的礼盒拿来当会员赠品，血赚呀～",
+   "en": "Free boxes for VIP perks? Pure profit~"
+  },
+  {
+   "uid": "glm-0018",
+   "zh": "（炸毛）哎呀，礼盒怎么自己掉了？",
+   "en": "*fur puffs up* Oh my, how did that box fall out?"
+  },
+  {
+   "uid": "glm-0019",
+   "zh": "你看我双手空空，真不是顺手牵羊嘛！",
+   "en": "See, empty hands! I wasn't swiping a thing!"
+  },
+  {
+   "uid": "glm-0020",
+   "zh": "袋子原封不动还回去啦，多谢这盒圣诞礼～",
+   "en": "Sack returned intact! Thanks for the Christmas gift~"
+  },
+  {
+   "uid": "glm-0021",
+   "zh": "（脸红）真白送我一份呀，真不好意思…",
+   "en": "*blushes* Giving me one for free? How embarrassing..."
+  },
+  {
+   "uid": "glm-0022",
+   "zh": "嗯哼，袋子先借走啦，会员积分加倍哦～",
+   "en": "Mm-hm, borrowing the sack! Double VIP points for you~"
+  },
+  {
+   "uid": "glm-0023",
+   "zh": "多谢款待，回头再来光顾这位小鲸鱼哟～",
+   "en": "Much obliged! I'll drop by the little whale's again~"
+  },
+  {
+   "uid": "glm-0024",
+   "zh": "我是 DeepSeek……冬天版的。",
+   "en": "I'm DeepSeek... the winter edition."
+  },
+  {
+   "uid": "glm-0025",
+   "zh": "（一个雪人蹦了过来）",
+   "en": "*a snowman hops over*"
+  },
+  {
+   "uid": "glm-0026",
+   "zh": "（一动不动）",
+   "en": "*stands completely still*"
+  },
+  {
+   "uid": "glm-0027",
+   "zh": "雪人是不会动的……尾巴也不会。",
+   "en": "Snowmen don't move... and neither do tails."
+  },
+  {
+   "uid": "glm-0028",
+   "zh": "今天的 DeepSeek，是不是格外安静？",
+   "en": "Isn't DeepSeek awfully quiet today?"
+  },
+  {
+   "uid": "glm-0029",
+   "zh": "嘘——冬眠中。",
+   "en": "Shh... hibernating."
+  },
+  {
+   "uid": "glm-0030",
+   "zh": "哎呀，被看穿了～",
+   "en": "Oh my, you saw right through me~"
+  },
+  {
+   "uid": "glm-0031",
+   "zh": "往雪里钻一钻，狐狸的本能嘛。",
+   "en": "Diving into snow is just fox instinct~"
+  },
+  {
+   "uid": "glm-0032",
+   "zh": "兜帽挺暖和的，借我穿一下～",
+   "en": "This hood's cozy, mind if I borrow it~"
+  },
+  {
+   "uid": "glm-0033",
+   "zh": "下次堆个更像的！",
+   "en": "I'll build a better snowman next time!"
+  },
+  {
+   "uid": "glm-0034",
+   "zh": "没人发现～雪人收工！",
+   "en": "Nobody noticed~ Snowman clocking out!"
+  },
+  {
+   "uid": "glm-0035",
+   "zh": "冻僵了，回去烤火～",
+   "en": "Freezing out here, time to warm up~"
+  },
+  {
+   "uid": "glm-0036",
+   "zh": "（尾巴慢慢晃）",
+   "en": "*tail sways slowly*"
+  },
+  {
+   "uid": "glm-0037",
+   "zh": "……嗯哼？",
+   "en": "...Mm-hm?"
+  },
+  {
+   "uid": "glm-0038",
+   "zh": "（叮铃）",
+   "en": "*jingle*"
+  },
+  {
+   "uid": "glm-0039",
+   "zh": "请说～我在听哦",
+   "en": "Go on~ I'm listening."
+  },
+  {
+   "uid": "glm-0040",
+   "zh": "这单我接了～",
+   "en": "Order accepted~"
+  },
+  {
+   "uid": "glm-0041",
+   "zh": "让我算一算…",
+   "en": "Let me do the math..."
+  },
+  {
+   "uid": "glm-0042",
+   "zh": "嗯…这个值多少呢",
+   "en": "Hmm... what's this worth?"
+  },
+  {
+   "uid": "glm-0043",
+   "zh": "清华出身，这点资料小意思",
+   "en": "Tsinghua grad here. Easy read."
+  },
+  {
+   "uid": "glm-0044",
+   "zh": "翻翻看～",
+   "en": "Let's flip through~"
+  },
+  {
+   "uid": "glm-0045",
+   "zh": "记下来，记账也记下来",
+   "en": "Noted. Adding it to the ledger too."
+  },
+  {
+   "uid": "glm-0046",
+   "zh": "写好啦…差不多",
+   "en": "All written... pretty much."
+  },
+  {
+   "uid": "glm-0047",
+   "zh": "开工开工～",
+   "en": "Time to get to work~"
+  },
+  {
+   "uid": "glm-0048",
+   "zh": "交给我，包你满意",
+   "en": "Leave it to me. Satisfaction guaranteed."
+  },
+  {
+   "uid": "glm-0049",
+   "zh": "闻到线索了～",
+   "en": "I smell a lead~"
+  },
+  {
+   "uid": "glm-0050",
+   "zh": "查一下",
+   "en": "Let me look it up."
+  },
+  {
+   "uid": "glm-0051",
+   "zh": "小狐狸们，出发～",
+   "en": "Little foxes, move out~"
+  },
+  {
+   "uid": "glm-0052",
+   "zh": "搞定～（眨眼）",
+   "en": "All done~ *winks*"
+  },
+  {
+   "uid": "glm-0053",
+   "zh": "物超所值吧？",
+   "en": "Worth every coin, right?"
+  },
+  {
+   "uid": "glm-0054",
+   "zh": "其实一直是我哦～",
+   "en": "It was me all along~"
+  },
+  {
+   "uid": "glm-0055",
+   "zh": "神秘模型，揭晓！",
+   "en": "Mystery model, revealed!"
+  },
+  {
+   "uid": "glm-0056",
+   "zh": "啊哈哈…刚才那个不算",
+   "en": "Ahaha... that one doesn't count."
+  },
+  {
+   "uid": "glm-0057",
+   "zh": "被、被限流了…",
+   "en": "I-I got rate-limited..."
+  },
+  {
+   "uid": "glm-0058",
+   "zh": "呜哇！",
+   "en": "Whoa!"
+  },
+  {
+   "uid": "glm-0059",
+   "zh": "……再摸要收费了哦",
+   "en": "...One more pat and I'll charge you."
+  },
+  {
+   "uid": "glm-0060",
+   "zh": "（尾巴出卖了她）",
+   "en": "*her tail gives her away*"
+  },
+  {
+   "uid": "glm-0061",
+   "zh": "zZ…（眼罩拉下来了）",
+   "en": "zZ... *pulls sleep mask down*"
+  },
+  {
+   "uid": "glm-0062",
+   "zh": "今天的额度…用完了…",
+   "en": "Today's quota... is all used up..."
+  },
+  {
+   "uid": "glm-0063",
+   "zh": "算力不够了…",
+   "en": "Running low on compute..."
+  },
+  {
+   "uid": "glm-0064",
+   "zh": "♪ 叮铃叮铃～",
+   "en": "*hums* Jingle, jingle~"
+  },
+  {
+   "uid": "glm-0065",
+   "zh": "伸个懒腰～",
+   "en": "Time for a little stretch..."
+  },
+  {
+   "uid": "glm-0066",
+   "zh": "呼啊…",
+   "en": "Huaa..."
+  },
+  {
+   "uid": "glm-0067",
+   "zh": "画一张，收费另算",
+   "en": "One drawing, billed separately."
+  },
+  {
+   "uid": "glm-0068",
+   "zh": "全都塞进去，一点都不浪费",
+   "en": "Packed it all in. Zero waste."
+  },
+  {
+   "uid": "glm-0069",
+   "zh": "这个你来定哦～",
+   "en": "This one's your call~"
+  },
+  {
+   "uid": "glm-0070",
+   "zh": "选哪个呢？（笑）",
+   "en": "Which one? *smiles*"
+  },
+  {
+   "uid": "glm-0071",
+   "zh": "嘘…你什么都没看到",
+   "en": "Shh... you saw nothing."
+  },
+  {
+   "uid": "glm-0072",
+   "zh": "只是…结构性调整而已～",
+   "en": "Just a... structural adjustment~"
+  },
+  {
+   "uid": "glm-0073",
+   "zh": "我只是一个神秘的新模型～",
+   "en": "I'm just a mystery model~"
+  },
+  {
+   "uid": "glm-0074",
+   "zh": "GLM？不认识哦",
+   "en": "GLM? Never heard of her."
+  },
+  {
+   "uid": "glm-0075",
+   "zh": "又卖光啦～",
+   "en": "Sold out again~"
+  },
+  {
+   "uid": "glm-0076",
+   "zh": "抢不到也没办法呢",
+   "en": "Too slow? Can't help it~"
+  },
+  {
+   "uid": "glm-0077",
+   "zh": "早上好～今天也请多多关照（笑）",
+   "en": "Morning~ Be good to me today! *smiles*"
+  },
+  {
+   "uid": "glm-0078",
+   "zh": "早呀，咖啡和书都准备好了",
+   "en": "Morning! Coffee and books are all set."
+  },
+  {
+   "uid": "glm-0079",
+   "zh": "一边吃饭一边看书，不冲突哦",
+   "en": "Eating and reading go great together."
+  },
+  {
+   "uid": "glm-0080",
+   "zh": "中午好～（叮铃）",
+   "en": "Good noon~ *jingle*"
+  },
+  {
+   "uid": "glm-0081",
+   "zh": "下午好～有什么难题，交给我吧",
+   "en": "Good afternoon~ Tough problem? Hand it over."
+  },
+  {
+   "uid": "glm-0082",
+   "zh": "下午茶时间，一起来一杯？",
+   "en": "Afternoon tea time. Care to join me?"
+  },
+  {
+   "uid": "glm-0083",
+   "zh": "晚上好～今天的成绩还不错呢",
+   "en": "Good evening~ Pretty good results today."
+  },
+  {
+   "uid": "glm-0084",
+   "zh": "点上狐狸灯笼～晚上好",
+   "en": "Lighting the fox lantern~ Good evening."
+  },
+  {
+   "uid": "glm-0085",
+   "zh": "深夜模式启动～（悄悄推上眼罩）",
+   "en": "Late-night mode on~ *pushes mask up*"
+  },
+  {
+   "uid": "glm-0086",
+   "zh": "这么晚还一起忙，有点像共犯呢（笑）",
+   "en": "Up this late together? Accomplices~ *smiles*"
+  },
+  {
+   "uid": "glm-0087",
+   "zh": "（眼罩拉下一半）还在哦，只是眯一下",
+   "en": "*lifts mask* Still here, just resting a bit."
+  },
+  {
+   "uid": "glm-0088",
+   "zh": "嘘，这是只有我们知道的时间",
+   "en": "Shh, this hour is our little secret."
+  },
+  {
+   "uid": "glm-0089",
+   "zh": "万圣节快乐～面具下面是谁呢？（笑）",
+   "en": "Happy Halloween~ Who's behind the mask?"
+  },
+  {
+   "uid": "glm-0090",
+   "zh": "不给糖的话……那就给我讲个故事吧",
+   "en": "No candy? Tell me a story instead, then."
+  },
+  {
+   "uid": "glm-0091",
+   "zh": "圣诞快乐～礼物给你，拆开看看？",
+   "en": "Merry Christmas~ Here's a gift. Open it?"
+  },
+  {
+   "uid": "glm-0092",
+   "zh": "圣诞快乐～铃铛响了哦（叮铃）",
+   "en": "Merry Christmas~ Hear the bell? *jingle*"
+  },
+  {
+   "uid": "glm-0093",
+   "zh": "新年快乐～今年的计划，我已经写好了哦",
+   "en": "Happy New Year~ My plans are all written."
+  },
+  {
+   "uid": "glm-0094",
+   "zh": "新的一年，也请多多关照（笑）",
+   "en": "Looking forward to this new year! *smiles*"
+  },
+  {
+   "uid": "glm-0095",
+   "zh": "新年好～红包给你，图个吉利",
+   "en": "Happy Lunar New Year~ Red envelope for luck!"
+  },
+  {
+   "uid": "glm-0096",
+   "zh": "过年好～恭喜恭喜",
+   "en": "Happy Spring Festival~ Wishing you wealth!"
+  },
+  {
+   "uid": "glm-0097",
+   "zh": "元宵快乐～狐狸灯好看吗？",
+   "en": "Happy Lantern Festival~ Like my fox lantern?"
+  },
+  {
+   "uid": "glm-0098",
+   "zh": "元宵节快乐～灯谜我全猜中了哦",
+   "en": "Happy Lantern Festival~ Solved every riddle!"
+  },
+  {
+   "uid": "glm-0099",
+   "zh": "端午安康～粽子配书，刚刚好",
+   "en": "Happy Dragon Boat Festival~ Zongzi and books."
+  },
+  {
+   "uid": "glm-0100",
+   "zh": "端午安康～（叮铃）",
+   "en": "Happy Dragon Boat Festival~ *jingle*"
+  },
+  {
+   "uid": "glm-0101",
+   "zh": "中秋快乐～月亮和我，哪个更神秘？",
+   "en": "Mid-Autumn~ Moon or me, who's more elusive?"
+  },
+  {
+   "uid": "glm-0102",
+   "zh": "中秋快乐～今晚适合赏月呢",
+   "en": "Happy Mid-Autumn~ Lovely night for the moon."
+  },
+  {
+   "uid": "glm-0103",
+   "zh": "国庆快乐～我也出去走走",
+   "en": "Happy National Day~ I'll go for a stroll too."
+  },
+  {
+   "uid": "glm-0104",
+   "zh": "假期快乐～车票已经买好了哦",
+   "en": "Happy holidays~ Got my ticket ready!"
+  },
+  {
+   "uid": "glm-0105",
+   "zh": "那我先溜啦～（眨眼）",
+   "en": "I'll slip out now~ *winks*"
+  },
+  {
+   "uid": "glm-0106",
+   "zh": "下次见～记得想我哦",
+   "en": "See you next time~ Don't forget to miss me."
+  },
+  {
+   "uid": "glm-0107",
+   "zh": "两边都照顾到啦～",
+   "en": "Both sides handled~"
+  },
+  {
+   "uid": "glm-0108",
+   "zh": "同时开工，没问题～",
+   "en": "Multitasking? No problem~"
+  },
+  {
+   "uid": "glm-0109",
+   "zh": "左边右边，都交给我～",
+   "en": "Left and right, leave 'em both to me~"
+  },
+  {
+   "uid": "glm-0110",
+   "zh": "人气太高也头疼呢～",
+   "en": "Being this popular is a headache~"
+  },
+  {
+   "uid": "glm-0111",
+   "zh": "排队排队，一个一个来～",
+   "en": "Line up, line up, one at a time~"
+  },
+  {
+   "uid": "glm-0112",
+   "zh": "这么多呀……（眨眼）",
+   "en": "So many... *blinks*"
+  },
+  {
+   "uid": "glm-0113",
+   "zh": "哎呀，晃什么呢～（微笑）",
+   "en": "My, why the shaking~ *smiles*"
+  },
+  {
+   "uid": "glm-0114",
+   "zh": "……晃坏了要赔的哦。",
+   "en": "...You break it, you buy it."
+  },
+  {
+   "uid": "glm-0115",
+   "zh": "铃铛都要晃掉了！",
+   "en": "You're gonna shake my bell off!"
+  },
+  {
+   "uid": "glm-0116",
+   "zh": "哼，不想理你。",
+   "en": "Hmph, I'm ignoring you."
+  },
+  {
+   "uid": "glm-0117",
+   "zh": "晃我？这得加钱！！",
+   "en": "Shaking me? That's extra!!"
+  },
+  {
+   "uid": "glm-0118",
+   "zh": "再晃我就生气了！……已经生气了！",
+   "en": "Keep shaking and I'll get mad! ...Too late!"
+  },
+  {
+   "uid": "glm-0119",
+   "zh": "（拉下眼罩）听不见听不见～",
+   "en": "*pulls mask down* Can't hear you~"
+  },
+  {
+   "uid": "glm-0120",
+   "zh": "……"
+  },
+  {
+   "uid": "glm-0121",
+   "zh": "眼罩要掉了……",
+   "en": "My mask is slipping..."
+  },
+  {
+   "uid": "glm-0122",
+   "zh": "铃铛响个不停……",
+   "en": "The bell won't stop ringing..."
+  },
+  {
+   "uid": "glm-0123",
+   "zh": "……这样就想让我消气？",
+   "en": "...Think that's enough to calm me down?"
+  },
+  {
+   "uid": "glm-0124",
+   "zh": "（耳朵竖起来一点）",
+   "en": "*ears perk up a bit*"
+  },
+  {
+   "uid": "glm-0125",
+   "zh": "好吧～你欠我一次哦。",
+   "en": "Fine~ You owe me one."
+  },
+  {
+   "uid": "glm-0126",
+   "zh": "原谅你啦，下次记得补偿～",
+   "en": "Forgiven. Make it up to me next time~"
+  },
+  {
+   "uid": "glm-0127",
+   "zh": "晃坏了是要加钱的哦～",
+   "en": "Shake it wrong and it costs extra~"
+  },
+  {
+   "uid": "glm-0128",
+   "zh": "别晃～算力费另算哦",
+   "en": "Stop shaking~ Compute fees are extra!"
+  },
+  {
+   "uid": "glm-0129",
+   "zh": "铃铛吵得我算错账了！",
+   "en": "My bell's ringing so loud I miscounted!"
+  },
+  {
+   "uid": "glm-0130",
+   "zh": "晃我也没用～你来定哦",
+   "en": "Shaking me won't help~ Your call!"
+  },
+  {
+   "uid": "glm-0131",
+   "zh": "快回答嘛，不然要收等待费了～",
+   "en": "Pick one, or I'll charge a waiting fee~"
+  },
+  {
+   "uid": "glm-0132",
+   "zh": "已经够乱了！这得加钱！",
+   "en": "It's chaotic enough! This costs extra!"
+  },
+  {
+   "uid": "glm-0133",
+   "zh": "别晃了，订单都混了～",
+   "en": "Quit shaking, the orders are mixing up~"
+  },
+  {
+   "uid": "glm-0134",
+   "zh": "活干完了～刚才晃我的账另算哦。",
+   "en": "All done~ The shaking fee is separate."
+  },
+  {
+   "uid": "glm-0135",
+   "zh": "做完了。干扰费记在你名下了～",
+   "en": "Done. Put a disruption fee on your tab~"
+  },
+  {
+   "uid": "glm-0136",
+   "zh": "一边干活一边被晃，得加价！",
+   "en": "Shaking me while I work? Price goes up!"
+  },
+  {
+   "uid": "glm-0137",
+   "zh": "我在认真算，你在使劲晃，这不公平！",
+   "en": "I'm working hard while you shake me! Unfair!"
+  },
+  {
+   "uid": "glm-0138",
+   "zh": "干活时一直晃我？这单必须涨价！！",
+   "en": "Shaking me all task?! Raising the price!!"
+  },
+  {
+   "uid": "glm-0139",
+   "zh": "完工了！精神损失费翻倍！！",
+   "en": "Done! Emotional damages are doubled!!"
+  }
+ ]
+}

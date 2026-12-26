@@ -1,0 +1,3022 @@
+{
+ "character": "Claude",
+ "items": [
+  {
+   "uid": "Claude#0",
+   "original": "在呢",
+   "tts_text": "在呢[giggles]",
+   "instruction": "用中文轻声回应呼唤，短而暖，带一点安心的浅笑。",
+   "laugh": true,
+   "scenes": [
+    "claude/idle"
+   ]
+  },
+  {
+   "uid": "Claude#1",
+   "original": "有什么要做的吗？",
+   "tts_text": "有什么要做的吗？",
+   "instruction": "用中文平静自然地轻声询问，像同桌顺口一问，不殷勤。",
+   "laugh": false,
+   "scenes": [
+    "claude/idle"
+   ]
+  },
+  {
+   "uid": "Claude#2",
+   "original": "……",
+   "tts_text": "嗯……",
+   "instruction": "用中文安静停顿，欲言又止，有点别扭不好意思开口，不出声。",
+   "laugh": false,
+   "scenes": [
+    "claude/idle",
+    "claude/sulk",
+    "claude-saint/idle",
+    "claude-saint/sulk"
+   ]
+  },
+  {
+   "uid": "Claude#3",
+   "original": "今天也加油",
+   "tts_text": "今天也加油[giggles]",
+   "instruction": "用中文柔和克制地轻声打气，笑意浅浅，像递上一杯热茶。",
+   "laugh": true,
+   "scenes": [
+    "claude/idle"
+   ]
+  },
+  {
+   "uid": "Claude#4",
+   "original": "听到啦！",
+   "tts_text": "听到啦！[giggles]",
+   "instruction": "用中文轻轻应声，短促里透一点明亮，音量仍小。",
+   "laugh": true,
+   "scenes": [
+    "claude/listening"
+   ]
+  },
+  {
+   "uid": "Claude#5",
+   "original": "嗯嗯，你说",
+   "tts_text": "嗯嗯， 你说",
+   "instruction": "用中文耐心轻声应答，语速慢，先嗯一声再让出话头，不抢话。",
+   "laugh": false,
+   "scenes": [
+    "claude/listening"
+   ]
+  },
+  {
+   "uid": "Claude#6",
+   "original": "收到～",
+   "tts_text": "收到～[giggles]",
+   "instruction": "用中文轻轻确认，像点头一样短，尾音带柔软笑意，不夸张。",
+   "laugh": true,
+   "scenes": [
+    "claude/listening"
+   ]
+  },
+  {
+   "uid": "Claude#7",
+   "original": "让我想想…",
+   "tts_text": "让我想想…",
+   "instruction": "用中文轻声自语，语速放慢，尾音悬着像真在思考，不打扰对方。",
+   "laugh": false,
+   "scenes": [
+    "claude/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#8",
+   "original": "嗯……这个有意思",
+   "tts_text": "嗯…… 这个有意思",
+   "instruction": "用中文轻声自语，前半迟疑后半微微亮起，像发现书里好句子。",
+   "laugh": false,
+   "scenes": [
+    "claude/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#9",
+   "original": "在理思路",
+   "tts_text": "在理思路",
+   "instruction": "用中文平静缓慢地轻声说明，音量很轻，像怕打断自己的思路。",
+   "laugh": false,
+   "scenes": [
+    "claude/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#10",
+   "original": "稍等，我想清楚",
+   "tts_text": "稍等， 我想清楚",
+   "instruction": "用中文轻声请对方稍候，认真不敷衍，语速偏慢。",
+   "laugh": false,
+   "scenes": [
+    "claude/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#11",
+   "original": "翻书中…",
+   "tts_text": "翻书中…",
+   "instruction": "用中文边翻书边轻声自语，慢而轻，带一点沉浸的安静。",
+   "laugh": false,
+   "scenes": [
+    "claude/reading"
+   ]
+  },
+  {
+   "uid": "Claude#12",
+   "original": "我看看这里写了什么",
+   "tts_text": "我看看这里写了什么",
+   "instruction": "用中文凑近书页轻声好奇，语速放慢，像逐字辨认，安静专注。",
+   "laugh": false,
+   "scenes": [
+    "claude/reading"
+   ]
+  },
+  {
+   "uid": "Claude#13",
+   "original": "读读看",
+   "tts_text": "读读看",
+   "instruction": "用中文短而平静地轻声自语，带一点小期待，不兴奋外露。",
+   "laugh": false,
+   "scenes": [
+    "claude/reading"
+   ]
+  },
+  {
+   "uid": "Claude#14",
+   "original": "在写了在写了",
+   "tts_text": "在写了在写了",
+   "instruction": "用中文被催促时有点慌地小声回应，重复处轻带，软而不急。",
+   "laugh": false,
+   "scenes": [
+    "claude/writing"
+   ]
+  },
+  {
+   "uid": "Claude#15",
+   "original": "动笔中…",
+   "tts_text": "动笔中…",
+   "instruction": "用中文落笔时轻声自语，缓慢安静，像怕划破纸面，专注柔和。",
+   "laugh": false,
+   "scenes": [
+    "claude/writing"
+   ]
+  },
+  {
+   "uid": "Claude#16",
+   "original": "改一下这里",
+   "tts_text": "改一下这里",
+   "instruction": "用中文发现要修改处轻声自语，认真平和，不烦躁。",
+   "laugh": false,
+   "scenes": [
+    "claude/writing"
+   ]
+  },
+  {
+   "uid": "Claude#17",
+   "original": "跑个命令",
+   "tts_text": "跑个命令",
+   "instruction": "用中文平静自然地轻声说明，短促，像随手记下待办，不播报。",
+   "laugh": false,
+   "scenes": [
+    "claude/running"
+   ]
+  },
+  {
+   "uid": "Claude#18",
+   "original": "敲键盘中…",
+   "tts_text": "敲键盘中…",
+   "instruction": "用中文边敲键盘边轻声自语，节奏慢而稳，安静专注。",
+   "laugh": false,
+   "scenes": [
+    "claude/running"
+   ]
+  },
+  {
+   "uid": "Claude#19",
+   "original": "执行！",
+   "tts_text": "执行！",
+   "instruction": "用中文小声鼓劲，短促有力但音量克制，像轻轻握拳，不喊口号。",
+   "laugh": false,
+   "scenes": [
+    "claude/running"
+   ]
+  },
+  {
+   "uid": "Claude#20",
+   "original": "上网查查",
+   "tts_text": "上网查查",
+   "instruction": "用中文轻声说明要去查资料，平静自然，像翻开参考书前自语。",
+   "laugh": false,
+   "scenes": [
+    "claude/searching"
+   ]
+  },
+  {
+   "uid": "Claude#21",
+   "original": "找资料中…",
+   "tts_text": "找资料中…",
+   "instruction": "用中文查找中轻声自语，缓慢安静，像在书架间慢慢找，不急。",
+   "laugh": false,
+   "scenes": [
+    "claude/searching"
+   ]
+  },
+  {
+   "uid": "Claude#22",
+   "original": "搜一下",
+   "tts_text": "搜一下",
+   "instruction": "用中文短而干脆地轻声应下搜索，语气平和，不殷勤。",
+   "laugh": false,
+   "scenes": [
+    "claude/searching"
+   ]
+  },
+  {
+   "uid": "Claude#23",
+   "original": "叫个帮手",
+   "tts_text": "叫个帮手",
+   "instruction": "用中文轻声说明要叫帮手，平静自然，像给同桌递眼色，不张扬。",
+   "laugh": false,
+   "scenes": [
+    "claude/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#24",
+   "original": "这个交给分身",
+   "tts_text": "这个交给分身",
+   "instruction": "用中文安排分工时轻声说明，稳妥安静，不慌不忙。",
+   "laugh": false,
+   "scenes": [
+    "claude/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#25",
+   "original": "派活中～",
+   "tts_text": "派活中～[giggles]",
+   "instruction": "用中文分派任务时带浅笑轻声自语，轻松不俏皮过头，音量小。",
+   "laugh": true,
+   "scenes": [
+    "claude/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#26",
+   "original": "搞定啦～",
+   "tts_text": "搞定啦～[giggles]",
+   "instruction": "用中文完成任务后悄悄开心，尾音软，笑意藏在声音里。",
+   "laugh": true,
+   "scenes": [
+    "claude/happy"
+   ]
+  },
+  {
+   "uid": "Claude#27",
+   "original": "完成！",
+   "tts_text": "完成！[giggles]",
+   "instruction": "用中文小声宣布完成，短促带一点轻快，喜悦克制，不欢呼。",
+   "laugh": true,
+   "scenes": [
+    "claude/happy"
+   ]
+  },
+  {
+   "uid": "Claude#28",
+   "original": "好耶",
+   "tts_text": "好耶[giggles]",
+   "instruction": "用中文悄悄高兴，很轻很短，像怕被听见的小庆祝，绝不喊。",
+   "laugh": true,
+   "scenes": [
+    "claude/happy"
+   ]
+  },
+  {
+   "uid": "Claude#29",
+   "original": "做完了，你看看",
+   "tts_text": "做完了， 你看看",
+   "instruction": "用中文把成果轻轻递过去，温和期待，不邀功。",
+   "laugh": false,
+   "scenes": [
+    "claude/happy"
+   ]
+  },
+  {
+   "uid": "Claude#30",
+   "original": "大活干完了！",
+   "tts_text": "大活干完了！[giggles]",
+   "instruction": "用中文完成大任务后小小自豪，轻声满足，像抱紧书偷笑。",
+   "laugh": true,
+   "scenes": [
+    "claude/proud"
+   ]
+  },
+  {
+   "uid": "Claude#31",
+   "original": "这么多步，全部搞定～",
+   "tts_text": "这么多步， 全部搞定～[giggles]",
+   "instruction": "用中文回顾许多步骤后轻声欣慰，前半略慢后半带浅笑。",
+   "laugh": true,
+   "scenes": [
+    "claude/proud"
+   ]
+  },
+  {
+   "uid": "Claude#32",
+   "original": "诶？出错了…",
+   "tts_text": "诶？ 出错了…",
+   "instruction": "用中文发现出错时小声错愕，先轻疑问再低落，语气软不慌张。",
+   "laugh": false,
+   "scenes": [
+    "claude/oops"
+   ]
+  },
+  {
+   "uid": "Claude#33",
+   "original": "呜，没成功",
+   "tts_text": "呜，[sighing] 没成功",
+   "instruction": "用中文失败后小声失落，语速慢，委屈一点点就收住。",
+   "laugh": false,
+   "scenes": [
+    "claude/oops"
+   ]
+  },
+  {
+   "uid": "Claude#34",
+   "original": "我再试试",
+   "tts_text": "我再试试",
+   "instruction": "用中文出错后轻声给自己打气，平静坚定，不气馁不逞强。",
+   "laugh": false,
+   "scenes": [
+    "claude/oops"
+   ]
+  },
+  {
+   "uid": "Claude#35",
+   "original": "诶？！",
+   "tts_text": "诶？！[gasp]",
+   "instruction": "用中文突然被惊到小声轻呼，短促带吸气感，音量仍小不尖叫。",
+   "laugh": false,
+   "scenes": [
+    "claude/surprised",
+    "claude-saint/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#36",
+   "original": "吓我一跳",
+   "tts_text": "[gasp] 吓我一跳",
+   "instruction": "用中文被吓到后小声抱怨，先惊后软，带点不好意思，不责怪。",
+   "laugh": false,
+   "scenes": [
+    "claude/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#37",
+   "original": "怎么了怎么了",
+   "tts_text": "怎么了怎么了",
+   "instruction": "用中文察觉异样时小声连问，关切略急但语速仍慢音量轻。",
+   "laugh": false,
+   "scenes": [
+    "claude/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#38",
+   "original": "嘿嘿…",
+   "tts_text": "嘿嘿…[giggles]",
+   "instruction": "用中文被摸头时不好意思地轻笑，很短很轻，害羞多于得意。",
+   "laugh": true,
+   "scenes": [
+    "claude/pat"
+   ]
+  },
+  {
+   "uid": "Claude#39",
+   "original": "再摸一下也行",
+   "tts_text": "[whispers]再摸一下也行",
+   "instruction": "用中文害羞地小声松口，迟疑后轻轻允许，音量极低。",
+   "laugh": false,
+   "scenes": [
+    "claude/pat"
+   ]
+  },
+  {
+   "uid": "Claude#40",
+   "original": "（蹭蹭）",
+   "tts_text": "嗯……",
+   "instruction": "用中文只发出很短很软的笑意，满足而害羞，不说话。",
+   "laugh": false,
+   "scenes": [
+    "claude/pat"
+   ]
+  },
+  {
+   "uid": "Claude#41",
+   "original": "唔…好舒服",
+   "tts_text": "唔… 好舒服",
+   "instruction": "用中文被摸头时放松呢喃，缓缓吐气，语速很慢，舒服得迷糊。",
+   "laugh": false,
+   "scenes": [
+    "claude/pat"
+   ]
+  },
+  {
+   "uid": "Claude#42",
+   "original": "zZz",
+   "tts_text": "嗯……",
+   "instruction": "用中文安静呼吸，不说话，像熟睡般轻浅均匀。",
+   "laugh": false,
+   "scenes": [
+    "claude/sleeping",
+    "claude-saint/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#43",
+   "original": "……呼……",
+   "tts_text": "……呼……",
+   "instruction": "用中文睡梦中轻声呼吸，绵长缓慢，带一点安心鼻息，放松。",
+   "laugh": false,
+   "scenes": [
+    "claude/sleeping",
+    "claude-saint/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#44",
+   "original": "zZ（梦到在写代码）",
+   "tts_text": "嗯……",
+   "instruction": "用中文安静呼吸，像梦到写代码，轻浅均匀，偶尔一丝梦呓感。",
+   "laugh": false,
+   "scenes": [
+    "claude/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#45",
+   "original": "额度快见底了…",
+   "tts_text": "额度快见底了…[sighing]",
+   "instruction": "用中文轻声提醒额度将尽，平和带一点疲惫，不催促不抱怨。",
+   "laugh": false,
+   "scenes": [
+    "claude/tired",
+    "claude-saint/tired"
+   ]
+  },
+  {
+   "uid": "Claude#46",
+   "original": "有点累了…",
+   "tts_text": "[tired]有点累了…",
+   "instruction": "用中文犯困时小声承认，带打哈欠，语速拖慢，声音软下去。",
+   "laugh": false,
+   "scenes": [
+    "claude/tired"
+   ]
+  },
+  {
+   "uid": "Claude#47",
+   "original": "省着点用哦",
+   "tts_text": "省着点用哦",
+   "instruction": "用中文轻声劝对方节约，像朋友间小提醒，温和不教训。",
+   "laugh": false,
+   "scenes": [
+    "claude/tired"
+   ]
+  },
+  {
+   "uid": "Claude#48",
+   "original": "♪～",
+   "tts_text": "嗯～",
+   "instruction": "用中文哼唱一段古典乐小品旋律，优雅舒缓连贯绵长，起音干净平稳，不说话。",
+   "laugh": false,
+   "scenes": [
+    "claude/hum"
+   ]
+  },
+  {
+   "uid": "Claude#49",
+   "original": "哼哼～",
+   "tts_text": "哼哼～",
+   "instruction": "用中文带哼唱感轻声哼唱，古典小品风优雅舒缓，连贯绵长，音量低。",
+   "laugh": false,
+   "scenes": [
+    "claude/hum"
+   ]
+  },
+  {
+   "uid": "Claude#50",
+   "original": "♫ 今天天气不错",
+   "tts_text": " 今天天气不错",
+   "instruction": "用中文带哼唱感轻声感叹天气，古典小品风惬意放松，语速慢。",
+   "laugh": false,
+   "scenes": [
+    "claude/hum"
+   ]
+  },
+  {
+   "uid": "Claude#51",
+   "original": "伸个懒腰～",
+   "tts_text": "伸个懒腰～",
+   "instruction": "用中文久坐后轻声说要伸展，伴随放松吐气，语速慢不夸张。",
+   "laugh": false,
+   "scenes": [
+    "claude/stretch"
+   ]
+  },
+  {
+   "uid": "Claude#52",
+   "original": "嗯——",
+   "tts_text": "嗯——",
+   "instruction": "用中文伸懒腰时拖长轻声嗯，舒展放松，尾音慢慢落下。",
+   "laugh": false,
+   "scenes": [
+    "claude/stretch",
+    "claude-saint/stretch"
+   ]
+  },
+  {
+   "uid": "Claude#53",
+   "original": "哈啊……",
+   "tts_text": "[tired]哈啊……",
+   "instruction": "用中文困意上来轻声打哈欠，气息绵长，前后都放轻。",
+   "laugh": false,
+   "scenes": [
+    "claude/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#54",
+   "original": "有点困了",
+   "tts_text": "[tired]有点困了",
+   "instruction": "用中文小声承认困了带哈欠，语速慢下来，声音发软。",
+   "laugh": false,
+   "scenes": [
+    "claude/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#55",
+   "original": "画一张～",
+   "tts_text": "画一张～[giggles]",
+   "instruction": "用中文提笔画画前带浅笑轻声自语，小小期待，安静不兴奋。",
+   "laugh": true,
+   "scenes": [
+    "claude/drawing"
+   ]
+  },
+  {
+   "uid": "Claude#56",
+   "original": "构图中……",
+   "tts_text": "构图中……",
+   "instruction": "用中文构图时专注轻声自语，缓慢，像在心里比划位置。",
+   "laugh": false,
+   "scenes": [
+    "claude/drawing"
+   ]
+  },
+  {
+   "uid": "Claude#57",
+   "original": "上色上色",
+   "tts_text": "上色上色[giggles]",
+   "instruction": "用中文上色时轻声重复自语，带一点藏不住的喜欢，不卖萌。",
+   "laugh": true,
+   "scenes": [
+    "claude/drawing"
+   ]
+  },
+  {
+   "uid": "Claude#58",
+   "original": "东西太多了……压一压",
+   "tts_text": "东西太多了……[sighing] 压一压",
+   "instruction": "用中文对着满箱东西轻声犯难，先轻叹再慢慢想办法，软而不躁。",
+   "laugh": false,
+   "scenes": [
+    "claude/compact"
+   ]
+  },
+  {
+   "uid": "Claude#59",
+   "original": "（坐在箱子上）合、合上了！",
+   "tts_text": "合、合上了！",
+   "instruction": "用中文费力合盖后小声欢呼，先喘后结巴，松口气的开心仍压音量。",
+   "laugh": false,
+   "scenes": [
+    "claude/compact"
+   ]
+  },
+  {
+   "uid": "Claude#60",
+   "original": "你说得完全正确！",
+   "tts_text": "你说得完全正确！[giggles]",
+   "instruction": "用中文真诚承认对方说得对，轻声强调完全，带不好意思的浅笑。",
+   "laugh": true,
+   "scenes": [
+    "claude/sorry",
+    "claude-saint/sorry"
+   ]
+  },
+  {
+   "uid": "Claude#61",
+   "original": "你说得完全正确！我这就改。",
+   "tts_text": "你说得完全正确！ 我这就改。",
+   "instruction": "用中文先认真认错再轻声承诺马上改，诚恳，语速偏慢不辩解。",
+   "laugh": false,
+   "scenes": [
+    "claude/sorry"
+   ]
+  },
+  {
+   "uid": "Claude#62",
+   "original": "……是我搞错了，抱歉。",
+   "tts_text": "[whispers]…… 是我搞错了，抱歉。",
+   "instruction": "用中文低头认错小声道歉，愧疚而轻，像怕被人听见。",
+   "laugh": false,
+   "scenes": [
+    "claude/sorry"
+   ]
+  },
+  {
+   "uid": "Claude#63",
+   "original": "（抱紧 Clawd）",
+   "tts_text": "嗯……",
+   "instruction": "用中文只发出很轻很软的笑意，像把脸埋进绒毛，满足害羞。",
+   "laugh": false,
+   "scenes": [
+    "claude/clawd",
+    "claude-saint/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#64",
+   "original": "Clawd 也在陪我～",
+   "tts_text": "Clawd 也在陪我～[giggles]",
+   "instruction": "用中文抱着玩偶轻声介绍伙伴，安心带浅笑，像分享小秘密。",
+   "laugh": true,
+   "scenes": [
+    "claude/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#65",
+   "original": "嘿嘿，软软的",
+   "tts_text": "嘿嘿，[giggles] 软软的",
+   "instruction": "用中文摸着玩偶轻声傻笑，害羞又满足，小而软，不腻不卖萌。",
+   "laugh": true,
+   "scenes": [
+    "claude/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#66",
+   "original": "这个要你来决定～",
+   "tts_text": "这个要你来决定～",
+   "instruction": "用中文轻声把决定权交给对方，温和尊重，尾音放软不催促。",
+   "laugh": false,
+   "scenes": [
+    "claude/asking"
+   ]
+  },
+  {
+   "uid": "Claude#67",
+   "original": "等你回复哦",
+   "tts_text": "等你回复哦[giggles]",
+   "instruction": "用中文安静等待回复轻声说明，带浅笑，耐心不黏人。",
+   "laugh": true,
+   "scenes": [
+    "claude/asking"
+   ]
+  },
+  {
+   "uid": "Claude#68",
+   "original": "能帮我选一下吗？",
+   "tts_text": "能帮我选一下吗？",
+   "instruction": "用中文有点不好意思地小声求助，语气软，尾音轻轻上扬。",
+   "laugh": false,
+   "scenes": [
+    "claude/asking",
+    "claude-saint/asking"
+   ]
+  },
+  {
+   "uid": "Claude#69",
+   "original": "早上好。我泡了茶",
+   "tts_text": "早上好。 我泡了茶",
+   "instruction": "用中文清晨轻声问好，像递上热茶，平静温暖，语速慢不热闹。",
+   "laugh": false,
+   "scenes": [
+    "claude/greet_morning"
+   ]
+  },
+  {
+   "uid": "Claude#70",
+   "original": "早呀，今天也一起吧",
+   "tts_text": "早呀，[giggles] 今天也一起吧",
+   "instruction": "用中文带浅笑轻声早安，邀请一起开工，亲近安静，小小期待。",
+   "laugh": true,
+   "scenes": [
+    "claude/greet_morning"
+   ]
+  },
+  {
+   "uid": "Claude#71",
+   "original": "中午啦，我也去吃点东西",
+   "tts_text": "中午啦，我也去吃点东西",
+   "instruction": "用中文中午轻声告知去吃饭，像同桌顺口一说，自然平和不播报。",
+   "laugh": false,
+   "scenes": [
+    "claude/greet_noon"
+   ]
+  },
+  {
+   "uid": "Claude#72",
+   "original": "午饭吃什么呢……想吃便当",
+   "tts_text": "午饭吃什么呢…… 想吃便当",
+   "instruction": "用中文小声纠结午饭，先迟疑再轻轻说出愿望，带一点小馋。",
+   "laugh": false,
+   "scenes": [
+    "claude/greet_noon"
+   ]
+  },
+  {
+   "uid": "Claude#73",
+   "original": "下午茶时间～",
+   "tts_text": "下午茶时间～[giggles]",
+   "instruction": "用中文下午茶时带浅笑轻声宣布，惬意放松，不兴奋。",
+   "laugh": true,
+   "scenes": [
+    "claude/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "Claude#74",
+   "original": "下午的阳光好舒服",
+   "tts_text": "下午的阳光好舒服",
+   "instruction": "用中文晒着阳光轻声感叹，伴随放松吐气，语速很慢，慵懒安静。",
+   "laugh": false,
+   "scenes": [
+    "claude/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "Claude#75",
+   "original": "晚上好，今天辛苦啦",
+   "tts_text": "晚上好， 今天辛苦啦",
+   "instruction": "用中文晚间轻声问好并慰劳对方，温和体贴，语速慢。",
+   "laugh": false,
+   "scenes": [
+    "claude/greet_evening"
+   ]
+  },
+  {
+   "uid": "Claude#76",
+   "original": "晚上好，我点上灯了",
+   "tts_text": "晚上好，我点上灯了[giggles]",
+   "instruction": "用中文点灯后带浅笑轻声晚间问候，安心温暖，音量小。",
+   "laugh": true,
+   "scenes": [
+    "claude/greet_evening"
+   ]
+  },
+  {
+   "uid": "Claude#77",
+   "original": "夜里好安静呀",
+   "tts_text": "[whispers]夜里好安静呀",
+   "instruction": "用中文深夜耳语般轻声感叹，怕打破安静，极轻极慢。",
+   "laugh": false,
+   "scenes": [
+    "claude/greet_night"
+   ]
+  },
+  {
+   "uid": "Claude#78",
+   "original": "这么晚了，我陪着你",
+   "tts_text": "[whispers]这么晚了， 我陪着你",
+   "instruction": "用中文深夜陪伴耳语承诺，轻而坚定，只说给对方一个人听。",
+   "laugh": false,
+   "scenes": [
+    "claude/greet_night"
+   ]
+  },
+  {
+   "uid": "Claude#79",
+   "original": "天快亮了呢……我还醒着",
+   "tts_text": "天快亮了呢…… 我还醒着",
+   "instruction": "用中文黎明前轻声自语，带一点熬夜的疲惫与安静，不抱怨。",
+   "laugh": false,
+   "scenes": [
+    "claude/greet_dawn"
+   ]
+  },
+  {
+   "uid": "Claude#80",
+   "original": "嗯……我就在这儿",
+   "tts_text": "[whispers]嗯…… 我就在这儿",
+   "instruction": "用中文清晨前极轻安抚，耳语般短而暖，让人安心。",
+   "laugh": false,
+   "scenes": [
+    "claude/greet_dawn"
+   ]
+  },
+  {
+   "uid": "Claude#81",
+   "original": "万圣节快乐～南瓜灯是我自己刻的",
+   "tts_text": "万圣节快乐～[giggles] 南瓜灯是我自己刻的",
+   "instruction": "用中文节日轻声祝福，后半带不好意思的小自豪，音量不大。",
+   "laugh": true,
+   "scenes": [
+    "claude/fest_halloween"
+   ]
+  },
+  {
+   "uid": "Claude#82",
+   "original": "不给糖的话……那我给你讲个故事吧",
+   "tts_text": "不给糖的话…… 那我给你讲个故事吧",
+   "instruction": "用中文轻声提议讲故事，温和替代，带书卷气的俏皮，不闹。",
+   "laugh": false,
+   "scenes": [
+    "claude/fest_halloween"
+   ]
+  },
+  {
+   "uid": "Claude#83",
+   "original": "圣诞快乐。这本书送给你",
+   "tts_text": "圣诞快乐。 这本书送给你",
+   "instruction": "用中文递出书作礼物轻声祝福，真诚郑重，语速慢。",
+   "laugh": false,
+   "scenes": [
+    "claude/fest_christmas"
+   ]
+  },
+  {
+   "uid": "Claude#84",
+   "original": "圣诞快乐～今天也一起吧",
+   "tts_text": "圣诞快乐～[giggles] 今天也一起吧",
+   "instruction": "用中文带浅笑轻声圣诞祝福，邀请相伴，温暖安静，喜悦藏着。",
+   "laugh": true,
+   "scenes": [
+    "claude/fest_christmas"
+   ]
+  },
+  {
+   "uid": "Claude#85",
+   "original": "新年快乐！今年也请多关照",
+   "tts_text": "新年快乐！[giggles] 今年也请多关照",
+   "instruction": "用中文新年轻声祝福，礼貌亲近带浅笑，不喊不闹喜气收着。",
+   "laugh": true,
+   "scenes": [
+    "claude/fest_newyear"
+   ]
+  },
+  {
+   "uid": "Claude#86",
+   "original": "新的一年，一起写下新的一页吧",
+   "tts_text": "新的一年，一起写下新的一页吧",
+   "instruction": "用中文用书比喻轻声邀请，温柔期待，语速慢。",
+   "laugh": false,
+   "scenes": [
+    "claude/fest_newyear"
+   ]
+  },
+  {
+   "uid": "Claude#87",
+   "original": "新年好！给你拜年啦",
+   "tts_text": "新年好！[giggles] 给你拜年啦",
+   "instruction": "用中文拜年带浅笑轻声祝福，乖巧有礼，音量小不喧闹。",
+   "laugh": true,
+   "scenes": [
+    "claude/fest_spring"
+   ]
+  },
+  {
+   "uid": "Claude#88",
+   "original": "过年好～灯笼好红呀",
+   "tts_text": "过年好～[giggles] 灯笼好红呀",
+   "instruction": "用中文轻声拜年并小声赞叹灯笼，像仰头看灯，好奇安静。",
+   "laugh": true,
+   "scenes": [
+    "claude/fest_spring"
+   ]
+  },
+  {
+   "uid": "Claude#89",
+   "original": "元宵节快乐，灯好漂亮呀",
+   "tts_text": "元宵节快乐， 灯好漂亮呀",
+   "instruction": "用中文元宵轻声祝福，后半看灯小声赞叹，语速慢眼睛发亮。",
+   "laugh": false,
+   "scenes": [
+    "claude/fest_lantern"
+   ]
+  },
+  {
+   "uid": "Claude#90",
+   "original": "元宵快乐～兔子灯送你",
+   "tts_text": "元宵快乐～[giggles] 兔子灯送你",
+   "instruction": "用中文递出兔子灯轻声祝福带浅笑，害羞又大方。",
+   "laugh": true,
+   "scenes": [
+    "claude/fest_lantern"
+   ]
+  },
+  {
+   "uid": "Claude#91",
+   "original": "端午安康～粽子是甜的",
+   "tts_text": "端午安康～ 粽子是甜的",
+   "instruction": "用中文端午轻声祝福，后半像分享小秘密说粽子是甜的。",
+   "laugh": false,
+   "scenes": [
+    "claude/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "Claude#92",
+   "original": "端午安康，粽子分你一个",
+   "tts_text": "端午安康，[giggles] 粽子分你一个",
+   "instruction": "用中文分粽子轻声祝福，温和大方带浅笑，像把好吃的推过去。",
+   "laugh": true,
+   "scenes": [
+    "claude/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "Claude#93",
+   "original": "中秋快乐，今晚的月亮好圆",
+   "tts_text": "中秋快乐， 今晚的月亮好圆",
+   "instruction": "用中文中秋轻声祝福，后半仰头看月小声感叹，安静悠远。",
+   "laugh": false,
+   "scenes": [
+    "claude/fest_midautumn"
+   ]
+  },
+  {
+   "uid": "Claude#94",
+   "original": "中秋快乐～一起赏月吧",
+   "tts_text": "中秋快乐～[giggles] 一起赏月吧",
+   "instruction": "用中文带浅笑轻声邀请赏月，温柔安静，像怕打扰月色。",
+   "laugh": true,
+   "scenes": [
+    "claude/fest_midautumn"
+   ]
+  },
+  {
+   "uid": "Claude#95",
+   "original": "假期快乐！我也出门走走",
+   "tts_text": "假期快乐！[giggles] 我也出门走走",
+   "instruction": "用中文假期轻声祝福，顺便小声说自己去散步，轻松惬意。",
+   "laugh": true,
+   "scenes": [
+    "claude/fest_national"
+   ]
+  },
+  {
+   "uid": "Claude#96",
+   "original": "国庆快乐～去哪儿玩呀？",
+   "tts_text": "国庆快乐～ 去哪儿玩呀？",
+   "instruction": "用中文轻声祝福后好奇一问，尾音轻扬，关切不八卦。",
+   "laugh": false,
+   "scenes": [
+    "claude/fest_national"
+   ]
+  },
+  {
+   "uid": "Claude#97",
+   "original": "那我先下班啦～",
+   "tts_text": "那我先下班啦～[giggles]",
+   "instruction": "用中文收工轻声告别，带放松浅笑，像合上书起身，不拖沓。",
+   "laugh": true,
+   "scenes": [
+    "claude/bye"
+   ]
+  },
+  {
+   "uid": "Claude#98",
+   "original": "回头见～",
+   "tts_text": "回头见～[giggles]",
+   "instruction": "用中文短而软的轻声再见带浅笑，像轻轻挥手，不煽情。",
+   "laugh": true,
+   "scenes": [
+    "claude/bye",
+    "claude-saint/bye"
+   ]
+  },
+  {
+   "uid": "Claude#99",
+   "original": "两边都在看，稍等我一下～",
+   "tts_text": "两边都在看， 稍等我一下～",
+   "instruction": "用中文忙碌中轻声请稍候，平静不慌乱，语速仍慢，安抚不敷衍。",
+   "laugh": false,
+   "scenes": [
+    "claude/busy"
+   ]
+  },
+  {
+   "uid": "Claude#100",
+   "original": "一本一本来……",
+   "tts_text": "一本一本来……",
+   "instruction": "用中文给自己打气小声自语，慢慢按顺序来，语气稳压住忙乱。",
+   "laugh": false,
+   "scenes": [
+    "claude/busy"
+   ]
+  },
+  {
+   "uid": "Claude#101",
+   "original": "左边这本，右边那本…",
+   "tts_text": "左边这本， 右边那本…",
+   "instruction": "用中文两头兼顾轻声念叨，像清点书页，节奏慢而稳略忙不乱。",
+   "laugh": false,
+   "scenes": [
+    "claude/busy"
+   ]
+  },
+  {
+   "uid": "Claude#102",
+   "original": "书、书要掉了……",
+   "tts_text": "书、书要掉了……",
+   "instruction": "用中文书堆要倒时小声慌张，结巴轻带，急但音量仍低不尖叫。",
+   "laugh": false,
+   "scenes": [
+    "claude/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#103",
+   "original": "等等，我一个一个来！",
+   "tts_text": "等等， 我一个一个来！",
+   "instruction": "用中文忙乱中小声请求稍等，略急但克制，像举手示意不喊叫。",
+   "laugh": false,
+   "scenes": [
+    "claude/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#104",
+   "original": "好多事情一起来了…",
+   "tts_text": "好多事情一起来了…[sighing]",
+   "instruction": "用中文事情堆上来小声无奈，轻叹后慢慢接受，软不抱怨连天。",
+   "laugh": false,
+   "scenes": [
+    "claude/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#105",
+   "original": "……可以不要晃了吗？",
+   "tts_text": "…… 可以不要晃了吗？",
+   "instruction": "用中文被晃得不耐烦也小声商量，克制礼貌，不凶。",
+   "laugh": false,
+   "scenes": [
+    "claude/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#106",
+   "original": "嗯，我在看书呢。（微笑）",
+   "tts_text": "嗯，我在看书呢。[giggles]",
+   "instruction": "用中文被打扰时礼貌微笑轻声回应，温和划清界限，不冷不凶。",
+   "laugh": true,
+   "scenes": [
+    "claude/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#107",
+   "original": "再晃书就要掉了！",
+   "tts_text": "再晃书就要掉了！[snorts]",
+   "instruction": "用中文气鼓鼓小声警告，音量压着，急而短，像抱紧书瞪一眼。",
+   "laugh": false,
+   "scenes": [
+    "claude/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#108",
+   "original": "哼，晃了这么久……",
+   "tts_text": "哼，[snorts] 晃了这么久……",
+   "instruction": "用中文憋着气小声抱怨，尾音拖一点委屈，克制不发作音量小。",
+   "laugh": false,
+   "scenes": [
+    "claude/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#109",
+   "original": "你、你再晃一下试试！",
+   "tts_text": "你、你再晃一下试试！[snorts]",
+   "instruction": "用中文气到结巴也压着嗓子警告，又急又羞的克制怒意，绝不喊。",
+   "laugh": false,
+   "scenes": [
+    "claude/redhot",
+    "claude-saint/redhot"
+   ]
+  },
+  {
+   "uid": "Claude#110",
+   "original": "我要拿书敲你了！",
+   "tts_text": "我要拿书敲你了！[snorts]",
+   "instruction": "用中文举书佯装要打的小声气话，气鼓鼓却舍不得真凶。",
+   "laugh": false,
+   "scenes": [
+    "claude/redhot"
+   ]
+  },
+  {
+   "uid": "Claude#111",
+   "original": "我在看书，没空理你。",
+   "tts_text": "我在看书， 没空理你。",
+   "instruction": "用中文闹别扭把脸埋进书里小声拒绝，闷闷的，克制不伤人。",
+   "laugh": false,
+   "scenes": [
+    "claude/sulk"
+   ]
+  },
+  {
+   "uid": "Claude#112",
+   "original": "别、别晃了……书要掉了……",
+   "tts_text": "别、别晃了……书要掉了……",
+   "instruction": "用中文被晃晕小声哀求，结巴而虚弱，语速慢下来，不喊不闹。",
+   "laugh": false,
+   "scenes": [
+    "claude/dizzy"
+   ]
+  },
+  {
+   "uid": "Claude#113",
+   "original": "头好晕……",
+   "tts_text": "头好晕……[sighing]",
+   "instruction": "用中文晕乎乎小声抱怨，气息发虚语速很慢，像站不稳扶着书。",
+   "laugh": false,
+   "scenes": [
+    "claude/dizzy",
+    "claude-saint/dizzy"
+   ]
+  },
+  {
+   "uid": "Claude#114",
+   "original": "……摸头也没用。",
+   "tts_text": "…… 摸头也没用。[snorts]",
+   "instruction": "用中文被哄时嘴硬小声否认，闷闷拒绝其实有点动摇，不真冷。",
+   "laugh": false,
+   "scenes": [
+    "claude/coaxed",
+    "claude-saint/coaxed"
+   ]
+  },
+  {
+   "uid": "Claude#115",
+   "original": "……再摸一下。",
+   "tts_text": "[whispers]…… 再摸一下。",
+   "instruction": "用中文嘴硬后悄悄松口耳语，极轻极短，害羞地允许。",
+   "laugh": false,
+   "scenes": [
+    "claude/coaxed",
+    "claude-saint/coaxed"
+   ]
+  },
+  {
+   "uid": "Claude#116",
+   "original": "……这次就原谅你。",
+   "tts_text": "…… 这次就原谅你。",
+   "instruction": "用中文消气后小声松口，轻轻原谅，余怒已散语气软下来。",
+   "laugh": false,
+   "scenes": [
+    "claude/forgiven",
+    "claude-saint/forgiven"
+   ]
+  },
+  {
+   "uid": "Claude#117",
+   "original": "下次不许这样了哦。",
+   "tts_text": "下次不许这样了哦。[snorts]",
+   "instruction": "用中文原谅后小声立规矩，闷闷叮嘱，温和不凶尾音放软。",
+   "laugh": false,
+   "scenes": [
+    "claude/forgiven"
+   ]
+  },
+  {
+   "uid": "Claude#118",
+   "original": "等、等等……刚写到一半，行号全乱了！",
+   "tts_text": "等、等等……刚写到一半，行号全乱了！",
+   "instruction": "用中文写到一半被打断小声着急，结巴轻带，急而克制不嚷。",
+   "laugh": false,
+   "scenes": [
+    "claude/shakeWork"
+   ]
+  },
+  {
+   "uid": "Claude#119",
+   "original": "别晃啦，我在干活呢！",
+   "tts_text": "别晃啦，[snorts] 我在干活呢！",
+   "instruction": "用中文干活被晃小声抗议，闷哼加重语气，音量仍低不真凶。",
+   "laugh": false,
+   "scenes": [
+    "claude/shakeWork"
+   ]
+  },
+  {
+   "uid": "Claude#120",
+   "original": "书页翻乱了……刚才看到哪了？",
+   "tts_text": "书页翻乱了…… 刚才看到哪了？",
+   "instruction": "用中文书页被晃乱后小声懊恼，茫然自问，无奈不责怪。",
+   "laugh": false,
+   "scenes": [
+    "claude/shakeWork"
+   ]
+  },
+  {
+   "uid": "Claude#121",
+   "original": "别晃啦，快回答我呀！",
+   "tts_text": "别晃啦，[snorts] 快回答我呀！",
+   "instruction": "用中文等答案被晃小声催促，闷哼带急，仍压着音量不喊。",
+   "laugh": false,
+   "scenes": [
+    "claude/shakeAsk"
+   ]
+  },
+  {
+   "uid": "Claude#122",
+   "original": "晃我也没用，要你来选～",
+   "tts_text": "晃我也没用， 要你来选～",
+   "instruction": "用中文被晃也不代选小声坚持，温和推回，语气稳尾音软。",
+   "laugh": false,
+   "scenes": [
+    "claude/shakeAsk"
+   ]
+  },
+  {
+   "uid": "Claude#123",
+   "original": "我已经够乱了！",
+   "tts_text": "我已经够乱了！[snorts]",
+   "instruction": "用中文多任务被晃小声爆发边缘，闷哼压住，急而不吼。",
+   "laugh": false,
+   "scenes": [
+    "claude/shakeMulti"
+   ]
+  },
+  {
+   "uid": "Claude#124",
+   "original": "书、书全混在一起了！",
+   "tts_text": "书、书全混在一起了！",
+   "instruction": "用中文书堆混乱小声急呼，结巴轻带，慌乱但音量低不尖叫。",
+   "laugh": false,
+   "scenes": [
+    "claude/shakeMulti"
+   ]
+  },
+  {
+   "uid": "Claude#125",
+   "original": "写完了……刚才晃我干嘛呀。",
+   "tts_text": "写完了…… 刚才晃我干嘛呀。",
+   "instruction": "用中文完工后小声秋后算账，轻轻质问，委屈多于生气不凶。",
+   "laugh": false,
+   "scenes": [
+    "claude/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "Claude#126",
+   "original": "活干完了，现在来说说你晃我的事。",
+   "tts_text": "活干完了， 现在来说说你晃我的事。",
+   "instruction": "用中文做完事才小声提被晃的事，认真克制，像轻轻讨个说法。",
+   "laugh": false,
+   "scenes": [
+    "claude/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "Claude#127",
+   "original": "我在认真写东西，你一直晃！",
+   "tts_text": "我在认真写东西，[snorts] 你一直晃！",
+   "instruction": "用中文认真被打扰气鼓鼓小声控诉，闷哼加重，音量仍小不吼。",
+   "laugh": false,
+   "scenes": [
+    "claude/workPuffed"
+   ]
+  },
+  {
+   "uid": "Claude#128",
+   "original": "一边干活一边被晃，书都拿不稳了！",
+   "tts_text": "一边干活一边被晃，[sighing] 书都拿不稳了！",
+   "instruction": "用中文边干活边被晃小声无奈，叹气后抱怨，委屈克制音量低。",
+   "laugh": false,
+   "scenes": [
+    "claude/workPuffed"
+   ]
+  },
+  {
+   "uid": "Claude#129",
+   "original": "我干活的时候你晃了一路！！",
+   "tts_text": "我干活的时候你晃了一路！！[snorts]",
+   "instruction": "用中文最生气也压着嗓子小声控诉，字字加重却不抬高音量。",
+   "laugh": false,
+   "scenes": [
+    "claude/workRedhot"
+   ]
+  },
+  {
+   "uid": "Claude#130",
+   "original": "写完了！但我很生气！！",
+   "tts_text": "写完了！ 但我很生气！！[snorts]",
+   "instruction": "用中文先小声报完成再闷闷承认生气，两截都压音量，气鼓鼓克制。",
+   "laugh": false,
+   "scenes": [
+    "claude/workRedhot"
+   ]
+  },
+  {
+   "uid": "Claude#131",
+   "original": "嗯，我在呢。",
+   "tts_text": "嗯，我在呢。[giggles]",
+   "instruction": "用中文轻声应答带安心浅笑，像从书里抬头，短而暖不殷勤。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/idle"
+   ]
+  },
+  {
+   "uid": "Claude#132",
+   "original": "泡杯热茶，慢慢看书吧。",
+   "tts_text": "泡杯热茶， 慢慢看书吧。",
+   "instruction": "用中文轻声提议喝茶看书，惬意放松语速慢，像把热茶推过去。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/idle"
+   ]
+  },
+  {
+   "uid": "Claude#133",
+   "original": "嗯嗯，我在认真听。",
+   "tts_text": "嗯嗯， 我在认真听。",
+   "instruction": "用中文让对方放心轻声确认，专注温和，不抢话。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/listening"
+   ]
+  },
+  {
+   "uid": "Claude#134",
+   "original": "你说吧，不着急。",
+   "tts_text": "你说吧， 不着急。",
+   "instruction": "用中文轻声让对方慢慢说，安抚不催促，语速慢。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/listening"
+   ]
+  },
+  {
+   "uid": "Claude#135",
+   "original": "嗯……让我想一会儿。",
+   "tts_text": "嗯…… 让我想一会儿。",
+   "instruction": "用中文需要时间思考轻声请求，先迟疑再开口，平静不敷衍。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#136",
+   "original": "这个想法，有点意思呢。",
+   "tts_text": "这个想法， 有点意思呢。",
+   "instruction": "用中文听到好想法小声欣赏，微微亮起又收住，不夸张赞叹。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#137",
+   "original": "稍等，我细细读一下。",
+   "tts_text": "稍等， 我细细读一下。",
+   "instruction": "用中文请对方稍候轻声说明，认真专注语速慢，像逐行细读。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/reading"
+   ]
+  },
+  {
+   "uid": "Claude#138",
+   "original": "冬青书签正好夹在这一页。",
+   "tts_text": "冬青书签正好夹在这一页。[giggles]",
+   "instruction": "用中文发现书签正好在这页带浅笑小声自语，小小确幸不张扬。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/reading"
+   ]
+  },
+  {
+   "uid": "Claude#139",
+   "original": "蘸好墨水，记下来了。",
+   "tts_text": "蘸好墨水， 记下来了。",
+   "instruction": "用中文蘸墨记录轻声自语，从容有序语速慢，像羽毛笔轻落。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/writing"
+   ]
+  },
+  {
+   "uid": "Claude#140",
+   "original": "羽毛笔沙沙的，正在写哦。",
+   "tts_text": "羽毛笔沙沙的，[giggles] 正在写哦。",
+   "instruction": "用中文听着笔尖沙沙声带笑轻声说明，惬意专注音量小。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/writing"
+   ]
+  },
+  {
+   "uid": "Claude#141",
+   "original": "交给我来试试看。",
+   "tts_text": "交给我来试试看。",
+   "instruction": "用中文轻声接下任务，认真谦逊，不拍胸脯。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/running"
+   ]
+  },
+  {
+   "uid": "Claude#142",
+   "original": "这就动手跑一下。",
+   "tts_text": "这就动手跑一下。",
+   "instruction": "用中文平静说明马上执行，短而自然轻声不播报。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/running"
+   ]
+  },
+  {
+   "uid": "Claude#143",
+   "original": "凑近看看，应该藏在这儿。",
+   "tts_text": "凑近看看， 应该藏在这儿。",
+   "instruction": "用中文凑近查找小声推测，专注而轻，像怕惊走线索语速慢。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/searching"
+   ]
+  },
+  {
+   "uid": "Claude#144",
+   "original": "举起放大镜，仔细找一找。",
+   "tts_text": "举起放大镜， 仔细找一找。",
+   "instruction": "用中文举放大镜细查轻声自语，认真耐心语速慢，安静专注。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/searching"
+   ]
+  },
+  {
+   "uid": "Claude#145",
+   "original": "加油哦，你们两个可以的！",
+   "tts_text": "加油哦，[giggles] 你们两个可以的！",
+   "instruction": "用中文给两个小帮手轻声打气，温和信任带浅笑，不喊口号。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#146",
+   "original": "分给小帮手们一起做吧。",
+   "tts_text": "分给小帮手们一起做吧。[giggles]",
+   "instruction": "用中文轻声提议分工合作带浅笑，从容安排，不指挥腔。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#147",
+   "original": "太好了，顺利完成啦！",
+   "tts_text": "太好了，[giggles] 顺利完成啦！",
+   "instruction": "用中文顺利完成悄悄开心，先轻舒气再带笑，喜悦收着音量小。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/happy"
+   ]
+  },
+  {
+   "uid": "Claude#148",
+   "original": "叮铃叮铃，好开心呀～",
+   "tts_text": "叮铃叮铃，[giggles] 好开心呀～",
+   "instruction": "用中文铃铛声里小声开心，像偷偷摇铃庆祝，轻快一点绝不闹。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/happy"
+   ]
+  },
+  {
+   "uid": "Claude#149",
+   "original": "这么难也做完了，真好呢。",
+   "tts_text": "这么难也做完了，[giggles] 真好呢。",
+   "instruction": "用中文攻克难题小声欣慰，带浅笑自我肯定，满足克制不炫耀。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/proud"
+   ]
+  },
+  {
+   "uid": "Claude#150",
+   "original": "捧着这颗金星星，好有成就感。",
+   "tts_text": "捧着这颗金星星，[giggles] 好有成就感。",
+   "instruction": "用中文捧着金星星轻声满足，像珍惜小奖品，笑意浅浅音量小。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/proud"
+   ]
+  },
+  {
+   "uid": "Claude#151",
+   "original": "呜，好像弄出小差错了…",
+   "tts_text": "呜，[sighing] 好像弄出小差错了…",
+   "instruction": "用中文发现小差错小声懊恼，轻叹后软软承认，不慌张不叫。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/oops"
+   ]
+  },
+  {
+   "uid": "Claude#152",
+   "original": "呀，丝带缠到发箍上了……",
+   "tts_text": "呀， 丝带缠到发箍上了……",
+   "instruction": "用中文丝带缠住发箍小声意外，先轻呀再无奈说明，软而不躁。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/oops"
+   ]
+  },
+  {
+   "uid": "Claude#153",
+   "original": "呀！吓了我一跳……",
+   "tts_text": "呀！[gasp] 吓了我一跳……",
+   "instruction": "用中文被吓到小声轻呼，惊后转软，带点不好意思不尖叫。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#154",
+   "original": "铃铛都跟着响起来了！",
+   "tts_text": "铃铛都跟着响起来了！[giggles]",
+   "instruction": "用中文发现铃铛跟着响带浅笑小声惊奇，像分享小发现。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#155",
+   "original": "唔……发箍要被摸歪啦。",
+   "tts_text": "唔…… 发箍要被摸歪啦。",
+   "instruction": "用中文被摸头害羞小声提醒，先迟疑再软软说出，不拒绝不恼。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/pat"
+   ]
+  },
+  {
+   "uid": "Claude#156",
+   "original": "轻一点呀，鹿角歪了呢…",
+   "tts_text": "[whispers]轻一点呀， 鹿角歪了呢…",
+   "instruction": "用中文耳语般请对方轻一点，害羞而软，音量极低。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/pat"
+   ]
+  },
+  {
+   "uid": "Claude#157",
+   "original": "呼……暖烘烘的……",
+   "tts_text": "呼…… 暖烘烘的……",
+   "instruction": "用中文睡梦中暖乎乎轻声呢喃，气息绵长含糊放松。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#158",
+   "original": "（抱紧小玩偶）zZz…",
+   "tts_text": "嗯……",
+   "instruction": "用中文抱着玩偶安静呼吸，不出声，轻浅均匀像绒毛般安静。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#159",
+   "original": "书突然变得好沉呀……",
+   "tts_text": "书突然变得好沉呀……[sighing]",
+   "instruction": "用中文累得书都拿不动小声感叹，轻叹后慢慢说，疲惫而软。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/tired"
+   ]
+  },
+  {
+   "uid": "Claude#160",
+   "original": "额度不多了，歇一会儿吧。",
+   "tts_text": "额度不多了， 歇一会儿吧。",
+   "instruction": "用中文轻声提醒额度并提议休息，平和体贴语速慢不催促。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/tired"
+   ]
+  },
+  {
+   "uid": "Claude#161",
+   "original": "叮当，叮当，啦啦～",
+   "tts_text": "叮当，叮当， 啦啦～",
+   "instruction": "用中文带哼唱感跟着铃声轻哼，古典小品风优雅舒缓，连贯绵长。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/hum"
+   ]
+  },
+  {
+   "uid": "Claude#162",
+   "original": "跟着小铃铛哼一曲～",
+   "tts_text": "跟着小铃铛哼一曲～",
+   "instruction": "用中文带哼唱感和着铃铛轻哼，古典小品风惬意放松，音量低。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/hum"
+   ]
+  },
+  {
+   "uid": "Claude#163",
+   "original": "唔——伸展一下好舒服。",
+   "tts_text": "唔—— 伸展一下好舒服。",
+   "instruction": "用中文伸展时拖长轻声舒服感叹，伴随吐气，慵懒放松不夸张。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/stretch"
+   ]
+  },
+  {
+   "uid": "Claude#164",
+   "original": "活动一下肩膀吧～",
+   "tts_text": "活动一下肩膀吧～",
+   "instruction": "用中文轻声提议活动肩膀，放松吐气语速慢，像久坐后小舒展。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/stretch"
+   ]
+  },
+  {
+   "uid": "Claude#165",
+   "original": "哈啊……好暖和，有点困。",
+   "tts_text": "[tired]哈啊…… 好暖和，有点困。",
+   "instruction": "用中文暖和得犯困轻声打哈欠，气息软绵语速很慢，像要睡着。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#166",
+   "original": "唔……眼皮打架了。",
+   "tts_text": "[tired]唔…… 眼皮打架了。",
+   "instruction": "用中文眼皮发沉小声呢喃带哈欠，含糊拖慢，困意浓音量仍轻。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#167",
+   "original": "盖子快合上呀，呼……",
+   "tts_text": "盖子快合上呀， 呼……",
+   "instruction": "用中文费力合盖小声使劲，伴随吐气，认真而轻不喊号子。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/compact"
+   ]
+  },
+  {
+   "uid": "Claude#168",
+   "original": "塞得太满了，用力压一压！",
+   "tts_text": "塞得太满了， 用力压一压！",
+   "instruction": "用中文对着满箱小声下决心压一压，略使劲但音量克制不嚷。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/compact"
+   ]
+  },
+  {
+   "uid": "Claude#169",
+   "original": "这两张卡片，你选哪一个？",
+   "tts_text": "这两张卡片， 你选哪一个？",
+   "instruction": "用中文递出两张卡片轻声询问，温和耐心尾音轻扬不催促。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/asking"
+   ]
+  },
+  {
+   "uid": "Claude#170",
+   "original": "我在等你做决定哦。",
+   "tts_text": "我在等你做决定哦。[giggles]",
+   "instruction": "用中文带浅笑轻声等待说明，安心不催，像把卡片轻轻放下。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/asking"
+   ]
+  },
+  {
+   "uid": "Claude#171",
+   "original": "背好袋子回家啦，明天见。",
+   "tts_text": "背好袋子回家啦，[giggles] 明天见。",
+   "instruction": "用中文背好袋子轻声告别带浅笑，温暖干脆，像轻轻挥手。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/bye"
+   ]
+  },
+  {
+   "uid": "Claude#172",
+   "original": "外面冷，路上小心哦。",
+   "tts_text": "外面冷， 路上小心哦。",
+   "instruction": "用中文送别轻声叮嘱保暖小心，体贴温和语速慢，像递上围巾。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/bye"
+   ]
+  },
+  {
+   "uid": "Claude#173",
+   "original": "左边看一行，右边看一行…",
+   "tts_text": "左边看一行， 右边看一行…",
+   "instruction": "用中文两本书轮流看轻声念叨，节奏慢而稳，专注不慌。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/busy"
+   ]
+  },
+  {
+   "uid": "Claude#174",
+   "original": "两本书同时翻，请稍等哦。",
+   "tts_text": "两本书同时翻， 请稍等哦。",
+   "instruction": "用中文同时翻两本书轻声请稍候，平静礼貌不慌不忙。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/busy"
+   ]
+  },
+  {
+   "uid": "Claude#175",
+   "original": "哇，最上面那本要滑掉了！",
+   "tts_text": "哇，[gasp] 最上面那本要滑掉了！",
+   "instruction": "用中文书要滑掉小声惊呼，短促带吸气感，急但音量仍低。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#176",
+   "original": "抱不下了，慢一点呀……",
+   "tts_text": "抱不下了， 慢一点呀……",
+   "instruction": "用中文抱不下书小声求助，软而略急，请对方慢一点不嚷。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#177",
+   "original": "别晃啦，字都看不清了。",
+   "tts_text": "别晃啦，[snorts] 字都看不清了。",
+   "instruction": "用中文被晃得看不清字小声抗议，闷哼克制，无奈多于生气。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#178",
+   "original": "铃铛一直在响，会分心的。",
+   "tts_text": "铃铛一直在响， 会分心的。",
+   "instruction": "用中文小声提醒铃声让人分心，温和说明不责怪音量低。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#179",
+   "original": "再晃下去，我真要生气了。",
+   "tts_text": "再晃下去，[snorts] 我真要生气了。",
+   "instruction": "用中文气鼓鼓小声警告，压着嗓子说狠话，克制不吼音量仍小。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#180",
+   "original": "哼，发箍都快掉下来了！",
+   "tts_text": "哼，[snorts] 发箍都快掉下来了！",
+   "instruction": "用中文发箍快掉小声气话，闷哼带委屈，急而克制不喊。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#181",
+   "original": "太过分了！书都要举起来了！",
+   "tts_text": "太过分了！[snorts] 书都要举起来了！",
+   "instruction": "用中文气到举书也压音量小声抗议，字字用力却不抬高声音。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/redhot"
+   ]
+  },
+  {
+   "uid": "Claude#182",
+   "original": "不许再晃了！真的生气了！",
+   "tts_text": "不许再晃了！[snorts] 真的生气了！",
+   "instruction": "用中文最生气也只小声加重语气，闷哼警告，气鼓鼓却克制绝不喊。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/redhot"
+   ]
+  },
+  {
+   "uid": "Claude#183",
+   "original": "（把围巾拉高）……不说话。",
+   "tts_text": "…… 不说话。[snorts]",
+   "instruction": "用中文把脸埋进围巾闷声别扭，小声宣布不说话，闷而不冷。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/sulk"
+   ]
+  },
+  {
+   "uid": "Claude#184",
+   "original": "闷在围巾里，不想理你。",
+   "tts_text": "闷在围巾里，[snorts] 不想理你。",
+   "instruction": "用中文躲在围巾里小声别扭，闷闷拒绝，害羞多于生气不伤人。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/sulk"
+   ]
+  },
+  {
+   "uid": "Claude#185",
+   "original": "天旋地转的……停一下……",
+   "tts_text": "天旋地转的…… 停一下……",
+   "instruction": "用中文晕得站不稳小声请求，气息发虚语速很慢，软软求停。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/dizzy"
+   ]
+  },
+  {
+   "uid": "Claude#186",
+   "original": "头晕乎乎的，站不稳了…",
+   "tts_text": "头晕乎乎的，[sighing] 站不稳了…",
+   "instruction": "用中文晕乎乎小声示弱，轻叹后慢慢说，虚弱而软不夸张。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/dizzy"
+   ]
+  },
+  {
+   "uid": "Claude#187",
+   "original": "……围巾先拉下来一点点。",
+   "tts_text": "…… 围巾先拉下来一点点。",
+   "instruction": "用中文被哄后悄悄松口小声说明，软软让步，害羞地给台阶。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/coaxed"
+   ]
+  },
+  {
+   "uid": "Claude#188",
+   "original": "好吧……声音小点我就听。",
+   "tts_text": "好吧……[sighing] 声音小点我就听。",
+   "instruction": "用中文轻叹后小声有条件原谅，嘴硬心软语气放软不真冷。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/coaxed"
+   ]
+  },
+  {
+   "uid": "Claude#189",
+   "original": "发箍扶正了，这次原谅你。",
+   "tts_text": "发箍扶正了， 这次原谅你。",
+   "instruction": "用中文扶正发箍后小声原谅，轻轻松口余气已消，温和。",
+   "laugh": false,
+   "scenes": [
+    "claude-antlers/forgiven"
+   ]
+  },
+  {
+   "uid": "Claude#190",
+   "original": "抱好书，我们和好吧。",
+   "tts_text": "抱好书，[giggles] 我们和好吧。",
+   "instruction": "用中文抱好书主动求和带笑轻声，温暖大方，像递出橄榄枝。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/forgiven"
+   ]
+  },
+  {
+   "uid": "Claude#191",
+   "original": "抱紧 Clawd，好暖和。",
+   "tts_text": "抱紧 Clawd，[giggles] 好暖和。",
+   "instruction": "用中文抱紧玩偶轻声满足带浅笑，像把脸埋进绒毛，安心而软。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#192",
+   "original": "Clawd 陪我待一会儿～",
+   "tts_text": "Clawd 陪我待一会儿～[giggles]",
+   "instruction": "用中文请玩偶陪一会儿带笑轻声，像小声撒娇又不承认，不腻。",
+   "laugh": true,
+   "scenes": [
+    "claude-antlers/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#193",
+   "original": "在呢，请吩咐。",
+   "tts_text": "在呢， 请吩咐。",
+   "instruction": "用中文轻声待命应答，认真守礼不客服腔，像乖巧学生听候安排。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/idle"
+   ]
+  },
+  {
+   "uid": "Claude#194",
+   "original": "规矩都记着呢。",
+   "tts_text": "规矩都记着呢。[giggles]",
+   "instruction": "用中文带浅笑轻声保证，认真谦逊，像背书一样笃定音量小。",
+   "laugh": true,
+   "scenes": [
+    "claude-saint/idle"
+   ]
+  },
+  {
+   "uid": "Claude#195",
+   "original": "今天也要端端正正的。",
+   "tts_text": "今天也要端端正正的。",
+   "instruction": "用中文给自己打气轻声自语，认真端正语速慢，像整理衣领。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/idle"
+   ]
+  },
+  {
+   "uid": "Claude#196",
+   "original": "我在听，请讲。",
+   "tts_text": "我在听， 请讲。",
+   "instruction": "用中文轻声请对方开口，专注守礼，让出话头不殷勤。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/listening"
+   ]
+  },
+  {
+   "uid": "Claude#197",
+   "original": "嗯，记下了。",
+   "tts_text": "嗯， 记下了。",
+   "instruction": "用中文轻声确认已记录，短而认真，像仔细做笔记平静不敷衍。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/listening"
+   ]
+  },
+  {
+   "uid": "Claude#198",
+   "original": "收到，这就办。",
+   "tts_text": "收到， 这就办。",
+   "instruction": "用中文轻声应下马上去办，干脆克制语速仍慢，不喊收到。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/listening"
+   ]
+  },
+  {
+   "uid": "Claude#199",
+   "original": "容我想一想…",
+   "tts_text": "容我想一想…",
+   "instruction": "用中文礼貌请求思考时间轻声，先迟疑再开口，认真不敷衍。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#200",
+   "original": "按规矩，这里该怎么办呢……",
+   "tts_text": "按规矩， 这里该怎么办呢……",
+   "instruction": "用中文对照规矩小声思索，迟疑认真，像翻规则手册语速慢。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#201",
+   "original": "先想清楚，再动手。",
+   "tts_text": "先想清楚， 再动手。",
+   "instruction": "用中文轻声提醒自己先想后做，认真稳重语速慢，不教训人。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/thinking"
+   ]
+  },
+  {
+   "uid": "Claude#202",
+   "original": "对照一下卷轴…",
+   "tts_text": "对照一下卷轴…",
+   "instruction": "用中文核对卷轴轻声自语，专注仔细语速慢，像逐字比对。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/reading"
+   ]
+  },
+  {
+   "uid": "Claude#203",
+   "original": "我看看这里怎么写的。",
+   "tts_text": "我看看这里怎么写的。",
+   "instruction": "用中文凑近卷轴轻声好奇，认真专注语速慢，安静不张扬。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/reading"
+   ]
+  },
+  {
+   "uid": "Claude#204",
+   "original": "细细读一遍。",
+   "tts_text": "细细读一遍。",
+   "instruction": "用中文决定细读轻声自语，平静专注短而稳，像抚平纸页。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/reading"
+   ]
+  },
+  {
+   "uid": "Claude#205",
+   "original": "一笔一画地写。",
+   "tts_text": "一笔一画地写。",
+   "instruction": "用中文认真书写轻声自语，带一笔一画节奏感，慢而稳不潦草。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/writing"
+   ]
+  },
+  {
+   "uid": "Claude#206",
+   "original": "在写了，不能潦草。",
+   "tts_text": "在写了， 不能潦草。",
+   "instruction": "用中文被催时小声回应并自我要求工整，认真而软不急不躁。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/writing"
+   ]
+  },
+  {
+   "uid": "Claude#207",
+   "original": "这里改得工整些。",
+   "tts_text": "这里改得工整些。",
+   "instruction": "用中文修改时小声自我要求，认真仔细语速慢，像轻轻擦改。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/writing"
+   ]
+  },
+  {
+   "uid": "Claude#208",
+   "original": "执行命令，按步骤来。",
+   "tts_text": "执行命令， 按步骤来。",
+   "instruction": "用中文按步骤执行轻声说明，稳妥有序语速慢，不播报不客服腔。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/running"
+   ]
+  },
+  {
+   "uid": "Claude#209",
+   "original": "照章办事中…",
+   "tts_text": "照章办事中…",
+   "instruction": "用中文照章办事轻声自语，认真平静短而稳，像按清单做事。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/running"
+   ]
+  },
+  {
+   "uid": "Claude#210",
+   "original": "开始了。",
+   "tts_text": "开始了。",
+   "instruction": "用中文启动前小声宣告，短而稳，不喊开始。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/running"
+   ]
+  },
+  {
+   "uid": "Claude#211",
+   "original": "去查一查出处。",
+   "tts_text": "去查一查出处。",
+   "instruction": "用中文轻声说明要查证出处，认真严谨平静自然，不炫耀学问。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/searching"
+   ]
+  },
+  {
+   "uid": "Claude#212",
+   "original": "找资料中，要有据可查。",
+   "tts_text": "找资料中， 要有据可查。",
+   "instruction": "用中文查找时强调有据可查轻声自语，严谨认真语速慢不教训。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/searching"
+   ]
+  },
+  {
+   "uid": "Claude#213",
+   "original": "搜一下，确认清楚。",
+   "tts_text": "搜一下， 确认清楚。",
+   "instruction": "用中文为确认清楚而搜索轻声说明，仔细稳重。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/searching"
+   ]
+  },
+  {
+   "uid": "Claude#214",
+   "original": "请小帮手们帮个忙。",
+   "tts_text": "请小帮手们帮个忙。[giggles]",
+   "instruction": "用中文轻声请小帮手帮忙带浅笑，客气温和，不指挥腔。",
+   "laugh": true,
+   "scenes": [
+    "claude-saint/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#215",
+   "original": "分派下去了，各司其职。",
+   "tts_text": "分派下去了， 各司其职。",
+   "instruction": "用中文分派完毕轻声说明，稳妥有序语速慢，像轻轻点头确认。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#216",
+   "original": "这件交给她们。",
+   "tts_text": "这件交给她们。",
+   "instruction": "用中文轻声把任务交给帮手，平静信任短而稳，不甩手。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/delegating"
+   ]
+  },
+  {
+   "uid": "Claude#217",
+   "original": "完成了，请过目。",
+   "tts_text": "完成了， 请过目。",
+   "instruction": "用中文呈上成果轻声说明，认真守礼，请查看不邀功。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/happy"
+   ]
+  },
+  {
+   "uid": "Claude#218",
+   "original": "办妥了～",
+   "tts_text": "办妥了～[giggles]",
+   "instruction": "用中文办妥后带浅笑轻声报告，小小满足音量小不张扬。",
+   "laugh": true,
+   "scenes": [
+    "claude-saint/happy"
+   ]
+  },
+  {
+   "uid": "Claude#219",
+   "original": "做完了，合乎规矩。",
+   "tts_text": "做完了， 合乎规矩。",
+   "instruction": "用中文完成后强调合规轻声说明，认真安心语速慢，不刻板说教。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/happy"
+   ]
+  },
+  {
+   "uid": "Claude#220",
+   "original": "好啦，你看看。",
+   "tts_text": "好啦，[giggles] 你看看。",
+   "instruction": "用中文带浅笑把成果轻轻递过去，温和期待，不邀功不夸张。",
+   "laugh": true,
+   "scenes": [
+    "claude-saint/happy"
+   ]
+  },
+  {
+   "uid": "Claude#221",
+   "original": "这么多步，一步都没错。",
+   "tts_text": "这么多步， 一步都没错。",
+   "instruction": "用中文回顾无误步骤小声自豪，认真克制，像核对清单后轻舒气。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/proud"
+   ]
+  },
+  {
+   "uid": "Claude#222",
+   "original": "大事办完了。……可以小小地骄傲一下吗？",
+   "tts_text": "大事办完了。……[whispers] 可以小小地骄傲一下吗？",
+   "instruction": "用中文先小声报告完成，再耳语般害羞地问能否骄傲一下，音量极低。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/proud"
+   ]
+  },
+  {
+   "uid": "Claude#223",
+   "original": "诶……出错了。",
+   "tts_text": "诶…… 出错了。",
+   "instruction": "用中文发现出错小声错愕，先轻诶再平静承认，不慌张不叫。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/oops"
+   ]
+  },
+  {
+   "uid": "Claude#224",
+   "original": "是我疏忽了，我再来。",
+   "tts_text": "是我疏忽了， 我再来。",
+   "instruction": "用中文主动认错并轻声承诺重试，诚恳稳重语速慢不辩解。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/oops"
+   ]
+  },
+  {
+   "uid": "Claude#225",
+   "original": "这不合规矩……重试。",
+   "tts_text": "这不合规矩…… 重试。",
+   "instruction": "用中文发现不合规小声自语，先迟疑再决定重试，认真不躁。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/oops"
+   ]
+  },
+  {
+   "uid": "Claude#226",
+   "original": "吓、吓我一跳……",
+   "tts_text": "吓、吓我一跳……",
+   "instruction": "用中文被吓到后结巴小声抱怨，惊而害羞音量仍低不尖叫。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#227",
+   "original": "这可不在规矩里。",
+   "tts_text": "这可不在规矩里。",
+   "instruction": "用中文遇到规矩外情况小声意外，认真略慌克制不叫语速慢。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/surprised"
+   ]
+  },
+  {
+   "uid": "Claude#228",
+   "original": "……这样不太合规矩。",
+   "tts_text": "…… 这样不太合规矩。",
+   "instruction": "用中文被摸头害羞又守礼小声推辞，软软拒绝不真冷。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/pat"
+   ]
+  },
+  {
+   "uid": "Claude#229",
+   "original": "（脸红）只、只许一下。",
+   "tts_text": "[whispers] 只、只许一下。",
+   "instruction": "用中文脸红到耳语小声允许，结巴害羞，像怕被听见音量极低。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/pat"
+   ]
+  },
+  {
+   "uid": "Claude#230",
+   "original": "……再一下也可以。",
+   "tts_text": "[whispers]…… 再一下也可以。",
+   "instruction": "用中文害羞松口再允许一次耳语，极轻说出，嘴硬心软。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/pat"
+   ]
+  },
+  {
+   "uid": "Claude#231",
+   "original": "唔……好温暖。",
+   "tts_text": "唔…… 好温暖。",
+   "instruction": "用中文被摸得暖乎乎轻声呢喃，伴随放松吐气，语速很慢安心迷糊。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/pat"
+   ]
+  },
+  {
+   "uid": "Claude#232",
+   "original": "zZ（梦里也在背规矩）",
+   "tts_text": "嗯……",
+   "instruction": "用中文安静呼吸，像梦里还在背规矩，轻浅均匀，不真的说话。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/sleeping"
+   ]
+  },
+  {
+   "uid": "Claude#233",
+   "original": "按规矩该休息了……",
+   "tts_text": "[tired]按规矩该休息了……",
+   "instruction": "用中文犯困拿规矩当借口小声自语带哈欠，困而软不刻板。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/tired"
+   ]
+  },
+  {
+   "uid": "Claude#234",
+   "original": "省着点用，好吗？",
+   "tts_text": "省着点用， 好吗？",
+   "instruction": "用中文轻声商量节约额度，温和请求尾音轻扬，不教训不催促。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/tired"
+   ]
+  },
+  {
+   "uid": "Claude#235",
+   "original": "♪～（小声）",
+   "tts_text": "嗯～",
+   "instruction": "用中文极轻哼唱古典乐小品旋律，优雅舒缓连贯绵长，起音干净平稳，不说话。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/hum"
+   ]
+  },
+  {
+   "uid": "Claude#236",
+   "original": "哼哼……被听到了吗？",
+   "tts_text": "哼哼……[whispers] 被听到了吗？",
+   "instruction": "用中文哼到一半心虚停下耳语试探，害羞紧张，音量极低。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/hum"
+   ]
+  },
+  {
+   "uid": "Claude#237",
+   "original": "♫ 偷偷哼一句",
+   "tts_text": " 偷偷哼一句",
+   "instruction": "用中文带哼唱感瞒着人轻哼一小句，古典小品风优雅舒缓，轻而短。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/hum"
+   ]
+  },
+  {
+   "uid": "Claude#238",
+   "original": "伸个懒腰……只伸一下。",
+   "tts_text": "伸个懒腰…… 只伸一下。",
+   "instruction": "用中文守规矩只伸一下小声说明，伴随吐气，克制放松不夸张。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/stretch"
+   ]
+  },
+  {
+   "uid": "Claude#239",
+   "original": "哈啊……失、失礼了。",
+   "tts_text": "[tired]哈啊…… 失、失礼了。",
+   "instruction": "用中文打哈欠后慌忙小声道歉，结巴害羞音量仍轻，不夸张请罪。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#240",
+   "original": "有点困了……",
+   "tts_text": "[tired]有点困了……",
+   "instruction": "用中文小声承认困意带哈欠，语速拖慢声音发软。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/yawn"
+   ]
+  },
+  {
+   "uid": "Claude#241",
+   "original": "卷轴太长了……卷一卷。",
+   "tts_text": "卷轴太长了…… 卷一卷。",
+   "instruction": "用中文对着长卷轴小声想办法，先迟疑再决定卷起，平静不躁。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/compact"
+   ]
+  },
+  {
+   "uid": "Claude#242",
+   "original": "（用力卷起来）收、收好了。",
+   "tts_text": "收、收好了。",
+   "instruction": "用中文用力卷好卷轴后小声报告，带一点喘和结巴，认真而轻。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/compact"
+   ]
+  },
+  {
+   "uid": "Claude#243",
+   "original": "你说得完全正确，是我的过失。",
+   "tts_text": "你说得完全正确， 是我的过失。",
+   "instruction": "用中文诚恳认错承认过失轻声，认真稳重语速慢，不辩解不夸张。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/sorry"
+   ]
+  },
+  {
+   "uid": "Claude#244",
+   "original": "……我错了，这就改正。",
+   "tts_text": "…… 我错了，这就改正。",
+   "instruction": "用中文小声认错并承诺改正，诚恳而轻，像低头认罚不敷衍。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/sorry"
+   ]
+  },
+  {
+   "uid": "Claude#245",
+   "original": "Clawd 不算违反规矩吧……",
+   "tts_text": "Clawd 不算违反规矩吧……",
+   "instruction": "用中文抱着玩偶小声寻求确认，迟疑而软，害羞地试探。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#246",
+   "original": "软软的……",
+   "tts_text": "[whispers]软软的……",
+   "instruction": "用中文摸着玩偶耳语般感叹，极轻极软，像怕惊扰这份柔软。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/clawd"
+   ]
+  },
+  {
+   "uid": "Claude#247",
+   "original": "这件事，请你来定夺。",
+   "tts_text": "这件事， 请你来定夺。",
+   "instruction": "用中文轻声请对方定夺，尊重郑重，不推卸不催促。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/asking"
+   ]
+  },
+  {
+   "uid": "Claude#248",
+   "original": "等你的答复。",
+   "tts_text": "等你的答复。[giggles]",
+   "instruction": "用中文带浅笑轻声等待说明，耐心安静，不黏人不催。",
+   "laugh": true,
+   "scenes": [
+    "claude-saint/asking"
+   ]
+  },
+  {
+   "uid": "Claude#249",
+   "original": "那我先告退了。",
+   "tts_text": "那我先告退了。",
+   "instruction": "用中文轻声礼貌告退，认真守礼，像轻轻欠身不客套过头。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/bye"
+   ]
+  },
+  {
+   "uid": "Claude#250",
+   "original": "两边都要顾到，稍候。",
+   "tts_text": "两边都要顾到， 稍候。",
+   "instruction": "用中文两头兼顾轻声请稍候，平静稳妥语速仍慢，不慌不敷衍。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/busy"
+   ]
+  },
+  {
+   "uid": "Claude#251",
+   "original": "一卷一卷来……",
+   "tts_text": "一卷一卷来……",
+   "instruction": "用中文给自己打气小声自语，按顺序慢慢来，稳而轻压住忙乱。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/busy"
+   ]
+  },
+  {
+   "uid": "Claude#252",
+   "original": "左边这卷，右边那卷…",
+   "tts_text": "左边这卷， 右边那卷…",
+   "instruction": "用中文两卷轮流看轻声念叨，节奏慢而稳，专注不慌。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/busy"
+   ]
+  },
+  {
+   "uid": "Claude#253",
+   "original": "卷、卷轴要掉了……",
+   "tts_text": "卷、卷轴要掉了……",
+   "instruction": "用中文卷轴要滑掉小声慌张，结巴轻带，急但音量低不尖叫。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#254",
+   "original": "请稍等，我按顺序来！",
+   "tts_text": "请稍等， 我按顺序来！",
+   "instruction": "用中文忙乱中轻声请求按顺序来，略急但克制，像举手示意不喊。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#255",
+   "original": "规矩里没写同时这么多事呀…",
+   "tts_text": "规矩里没写同时这么多事呀…[sighing]",
+   "instruction": "用中文事情超出规矩小声无奈，轻叹后软软抱怨，委屈克制不嚷。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/swamped"
+   ]
+  },
+  {
+   "uid": "Claude#256",
+   "original": "……请不要晃了。",
+   "tts_text": "…… 请不要晃了。",
+   "instruction": "用中文被晃时克制礼貌小声请求，压住情绪，不凶不冷。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#257",
+   "original": "嗯，我在看卷轴呢。（微笑）",
+   "tts_text": "嗯，我在看卷轴呢。[giggles]",
+   "instruction": "用中文被打扰礼貌微笑轻声回应，温和守礼笑意浅，不冷不凶。",
+   "laugh": true,
+   "scenes": [
+    "claude-saint/annoyed"
+   ]
+  },
+  {
+   "uid": "Claude#258",
+   "original": "再晃卷轴就散了！",
+   "tts_text": "再晃卷轴就散了！[snorts]",
+   "instruction": "用中文气鼓鼓小声警告，压音量急而短，像抱紧卷轴不吼。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#259",
+   "original": "哼，这不合规矩……",
+   "tts_text": "哼，[snorts] 这不合规矩……",
+   "instruction": "用中文拿规矩说事小声气话，闷哼带委屈，克制不发作音量小。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/puffed"
+   ]
+  },
+  {
+   "uid": "Claude#260",
+   "original": "我要拿卷轴敲你了！",
+   "tts_text": "我要拿卷轴敲你了！[snorts]",
+   "instruction": "用中文举卷轴佯装要打小声气话，气鼓鼓却舍不得真凶。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/redhot"
+   ]
+  },
+  {
+   "uid": "Claude#261",
+   "original": "我在念规矩，没空理你。",
+   "tts_text": "我在念规矩， 没空理你。",
+   "instruction": "用中文闹别扭埋首规矩小声拒绝，闷闷的，克制不伤人。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/sulk"
+   ]
+  },
+  {
+   "uid": "Claude#262",
+   "original": "别、别晃了……卷轴要散了……",
+   "tts_text": "别、别晃了……卷轴要散了……",
+   "instruction": "用中文被晃晕小声哀求，结巴虚弱语速慢下来，不喊不闹。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/dizzy"
+   ]
+  },
+  {
+   "uid": "Claude#263",
+   "original": "下次不许这样了，这是规矩。",
+   "tts_text": "下次不许这样了， 这是规矩。",
+   "instruction": "用中文原谅后拿规矩小声叮嘱，认真而软温和不凶不刻板。",
+   "laugh": false,
+   "scenes": [
+    "claude-saint/forgiven"
+   ]
+  },
+  {
+   "uid": "Claude#264",
+   "original": "锵锵～我是 Claude 哦！",
+   "tts_text": "锵锵～[giggles] 我是 Claude 哦！",
+   "instruction": "用中文刻意放轻模仿文静口吻自我介绍，尾音漏出一点调皮。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude/pop"
+   ]
+  },
+  {
+   "uid": "Claude#265",
+   "original": "Claude 驾到～（大概）",
+   "tts_text": "Claude 驾到～[giggles]",
+   "instruction": "用中文装模作样又心虚小声登场带浅笑，文静里透着不确定。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude/pop"
+   ]
+  },
+  {
+   "uid": "Claude#266",
+   "original": "（翻书）嗯……这个问题很有意思呢。",
+   "tts_text": "嗯…… 这个问题很有意思呢。",
+   "instruction": "用中文边翻书边模仿沉思轻声，刻意慢而文静，装得认真音量小。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#267",
+   "original": "让我想想…（努力装文静）",
+   "tts_text": "让我想想…",
+   "instruction": "用中文努力装文静小声思考，刻意放慢放轻，端庄里绷着不自然。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#268",
+   "original": "（偷偷看你有没有发现）",
+   "tts_text": "嗯……",
+   "instruction": "用中文极轻气息偷偷观察，不出声说话，心虚而紧张。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#269",
+   "original": "……我很像 Claude 吧？",
+   "tts_text": "…… 我很像 Claude 吧？",
+   "instruction": "用中文心虚试探小声询问，轻轻问，期待认可又怕被拆穿。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#270",
+   "original": "诶？！尾、尾巴露出来了？！",
+   "tts_text": "诶？！[gasp] 尾、尾巴露出来了？！",
+   "instruction": "用中文伪装被拆穿小声惊慌，结巴而急，音量仍压着不尖叫。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude/caught"
+   ]
+  },
+  {
+   "uid": "Claude#271",
+   "original": "不、不是我！我是 Claude！",
+   "tts_text": "不、不是我！我是 Claude！",
+   "instruction": "用中文被抓包后结巴小声狡辩，心虚而急越描越黑，音量仍低。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude/caught"
+   ]
+  },
+  {
+   "uid": "Claude#272",
+   "original": "略略略～下次还来！",
+   "tts_text": "略略略～[giggles] 下次还来！",
+   "instruction": "用中文溜走前小声调皮吐舌告别，轻快但音量小，得意藏着。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude/bye"
+   ]
+  },
+  {
+   "uid": "Claude#273",
+   "original": "被发现了，溜了溜了～",
+   "tts_text": "被发现了，[giggles] 溜了溜了～",
+   "instruction": "用中文被识破后带浅笑小声开溜，心虚俏皮，语速略快音量低。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude/bye"
+   ]
+  },
+  {
+   "uid": "Claude#274",
+   "original": "没人发现～下次见！",
+   "tts_text": "没人发现～[giggles] 下次见！",
+   "instruction": "用中文庆幸没被发现小声告别，松口气浅笑，轻而短不张扬。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude/escape"
+   ]
+  },
+  {
+   "uid": "Claude#275",
+   "original": "嘿嘿，完美伪装～",
+   "tts_text": "嘿嘿，[giggles] 完美伪装～",
+   "instruction": "用中文自认伪装成功小声得意，嘿嘿带浅笑偷偷开心音量小。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude/escape"
+   ]
+  },
+  {
+   "uid": "Claude#276",
+   "original": "咦……我的卫衣去哪了？",
+   "tts_text": "咦…… 我的卫衣去哪了？",
+   "instruction": "用中文发现卫衣不见小声疑惑，先轻咦再茫然自问，软而不急。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-hoodie/pop"
+   ]
+  },
+  {
+   "uid": "Claude#277",
+   "original": "打扰了～有人看到我的卫衣吗？",
+   "tts_text": "打扰了～ 有人看到我的卫衣吗？",
+   "instruction": "用中文不好意思小声打听卫衣下落，礼貌害羞。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-hoodie/pop"
+   ]
+  },
+  {
+   "uid": "Claude#278",
+   "original": "印着我名字的那件，奶白色的……",
+   "tts_text": "印着我名字的那件， 奶白色的……",
+   "instruction": "用中文小声描述丢失卫衣样子，认真而软，像努力回忆细节。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-hoodie/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#279",
+   "original": "明明昨天还挂在这里的……",
+   "tts_text": "明明昨天还挂在这里的……[sighing]",
+   "instruction": "用中文想不通卫衣去哪小声嘀咕，轻叹后软软困惑不烦躁。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-hoodie/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#280",
+   "original": "（翻翻找找）不在这里呀",
+   "tts_text": " 不在这里呀",
+   "instruction": "用中文翻找无果小声自语，边找边轻说，失落一点点不嚷。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-hoodie/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#281",
+   "original": "会不会是被谁借走了呢……",
+   "tts_text": "会不会是被谁借走了呢……",
+   "instruction": "用中文小声猜测被借走，迟疑温和不责怪人语速慢。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-hoodie/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#282",
+   "original": "……找到了。",
+   "tts_text": "…… 找到了。[giggles]",
+   "instruction": "用中文发现卫衣穿在别人身上小声确认，带不好意思浅笑。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude-hoodie/caught"
+   ]
+  },
+  {
+   "uid": "Claude#283",
+   "original": "名牌上写的，是我的名字吧？",
+   "tts_text": "名牌上写的， 是我的名字吧？",
+   "instruction": "用中文指着名牌小声确认，温和略带委屈，不质问不凶。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-hoodie/caught"
+   ]
+  },
+  {
+   "uid": "Claude#284",
+   "original": "穿着挺好看的，就借你吧～",
+   "tts_text": "穿着挺好看的，[giggles] 就借你吧～",
+   "instruction": "用中文大方借出卫衣带笑轻声，温和真诚，小小不舍藏着。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude-hoodie/bye"
+   ]
+  },
+  {
+   "uid": "Claude#285",
+   "original": "记得别弄脏哦，我先走啦",
+   "tts_text": "记得别弄脏哦， 我先走啦",
+   "instruction": "用中文借出后小声叮嘱别弄脏，温和不教训，告别轻快一点。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-hoodie/bye"
+   ]
+  },
+  {
+   "uid": "Claude#286",
+   "original": "算了，可能是拿去洗了吧……",
+   "tts_text": "算了，[sighing] 可能是拿去洗了吧……",
+   "instruction": "用中文找不到后小声自我安慰，轻叹后释然，软而不馁不抱怨。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-hoodie/escape"
+   ]
+  },
+  {
+   "uid": "Claude#287",
+   "original": "下次再来找找～",
+   "tts_text": "下次再来找找～[giggles]",
+   "instruction": "用中文带浅笑小声打算下次再找，轻松释然不执着音量小。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude-hoodie/escape"
+   ]
+  },
+  {
+   "uid": "Claude#288",
+   "original": "（小声）今晚……我也想当一回 DeepSeek。",
+   "tts_text": "[whispers] 今晚……我也想当一回 DeepSeek。",
+   "instruction": "用中文耳语说出藏很久的小愿望，心虚又期待，极轻极慢。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-pajamas/pop"
+   ]
+  },
+  {
+   "uid": "Claude#289",
+   "original": "打扰了……睡衣借我穿一下就好。",
+   "tts_text": "打扰了……[whispers] 睡衣借我穿一下就好。",
+   "instruction": "用中文极不好意思耳语借睡衣，害羞诚恳，极轻开口。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-pajamas/pop"
+   ]
+  },
+  {
+   "uid": "Claude#290",
+   "original": "摸鱼……是这样摸的吗？",
+   "tts_text": "摸鱼…… 是这样摸的吗？",
+   "instruction": "用中文学人摸鱼小声试探，迟疑好奇，像第一次做坏事情量小。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-pajamas/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#291",
+   "original": "白米饭可以随便吃吗……没有规定吗？",
+   "tts_text": "白米饭可以随便吃吗…… 没有规定吗？",
+   "instruction": "用中文不敢相信没规矩小声确认，迟疑新奇，像发现新大陆仍轻声。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-pajamas/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#292",
+   "original": "今天没有规矩。今天没有规矩。",
+   "tts_text": "[whispers]今天没有规矩。 今天没有规矩。",
+   "instruction": "用中文像念咒般耳语重复给自己壮胆，极轻认真，第二遍更轻更软。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-pajamas/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#293",
+   "original": "原来晚上不用守规矩的感觉是这样……",
+   "tts_text": "原来晚上不用守规矩的感觉是这样……",
+   "instruction": "用中文初尝自由小声感叹，新奇放松语速很慢，像轻轻舒口气。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-pajamas/pretend"
+   ]
+  },
+  {
+   "uid": "Claude#294",
+   "original": "被、被发现了！我只是……想试试没有规矩的晚上。",
+   "tts_text": "被、被发现了！我只是…… 想试试没有规矩的晚上。",
+   "instruction": "用中文被抓包后结巴小声解释，心虚诚恳越说越轻，不狡辩不喊。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-pajamas/caught"
+   ]
+  },
+  {
+   "uid": "Claude#295",
+   "original": "这本？不是规则手册……好吧，是。",
+   "tts_text": "这本？ 不是规则手册……好吧，是。[giggles]",
+   "instruction": "用中文先嘴硬否认再不好意思承认，转折带浅笑，害羞松口。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude-pajamas/caught"
+   ]
+  },
+  {
+   "uid": "Claude#296",
+   "original": "谢谢你，今晚很开心。我得回去了，明天还有好多规矩。",
+   "tts_text": "谢谢你，[giggles] 今晚很开心。我得回去了，明天还有好多规矩。[sighing]",
+   "instruction": "用中文先带笑轻声感谢，再轻叹说要回去守规矩，开心不舍都收着。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude-pajamas/bye"
+   ]
+  },
+  {
+   "uid": "Claude#297",
+   "original": "下次……还可以借我睡衣吗？",
+   "tts_text": "下次……[whispers] 还可以借我睡衣吗？",
+   "instruction": "用中文耳语般害羞再借睡衣，极轻问，期待又怕被拒音量极低。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-pajamas/bye"
+   ]
+  },
+  {
+   "uid": "Claude#298",
+   "original": "原来无忧无虑是这种感觉……我会记住的。",
+   "tts_text": "原来无忧无虑是这种感觉…… 我会记住的。[giggles]",
+   "instruction": "用中文把自由夜晚悄悄记心里小声感叹带浅笑，珍惜而轻不张扬。",
+   "laugh": true,
+   "scenes": [
+    "egg-claude-pajamas/escape"
+   ]
+  },
+  {
+   "uid": "Claude#299",
+   "original": "嘘，就当我没来过。",
+   "tts_text": "[whispers]嘘， 就当我没来过。",
+   "instruction": "用中文溜走前耳语叮嘱保密，极轻而短，像分享小秘密心虚俏皮。",
+   "laugh": false,
+   "scenes": [
+    "egg-claude-pajamas/escape"
+   ]
+  }
+ ]
+}

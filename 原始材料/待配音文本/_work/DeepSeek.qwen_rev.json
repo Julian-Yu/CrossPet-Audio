@@ -1,0 +1,990 @@
+{
+ "character": "DeepSeek",
+ "items": [
+  {
+   "uid": "DeepSeek#4",
+   "tts_text": "嗯嗯，听着呢",
+   "instruction": "用中文轻快应和，认真听主人说话，语气热络，语速适中偏快。"
+  },
+  {
+   "uid": "DeepSeek#9",
+   "tts_text": "写写写～",
+   "instruction": "用中文开心写东西，节奏轻快带哼唱感，尾音拖长撒娇。"
+  },
+  {
+   "uid": "DeepSeek#13",
+   "tts_text": "出海找资料～",
+   "instruction": "用中文得意俏皮，把查资料说成出海，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#15",
+   "tts_text": "搞定啦！[giggles]",
+   "instruction": "用中文明亮上扬地欢呼，完成任务语速快，重音搞定，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#16",
+   "tts_text": "DeepSeek 完成任务！[giggles]",
+   "instruction": "用中文自豪报喜像交差，元气响亮句尾上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#17",
+   "tts_text": "嘿嘿～[giggles]",
+   "instruction": "用中文被摸头害羞又开心，尾音拖长软糯，一声害羞地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#23",
+   "tts_text": "大鱼画家上线～[giggles]",
+   "instruction": "用中文俏皮上扬，自称画家的小得意，尾音拖长，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#25",
+   "tts_text": "给大鱼充点饭钱嘛～",
+   "instruction": "用中文软糯撒娇讨饭钱，先可怜再甜，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#32",
+   "tts_text": "游一圈～",
+   "instruction": "用中文轻快上扬，轻松去游泳，尾音拖长自在。"
+  },
+  {
+   "uid": "DeepSeek#47",
+   "tts_text": "等你回话～",
+   "instruction": "用中文轻快上扬，耐心等回复尾音拖长，带期待。"
+  },
+  {
+   "uid": "DeepSeek#49",
+   "tts_text": "早上好！[giggles] 我已经吃了三碗饭了！",
+   "instruction": "用中文明亮快语速，早安炫耀饭量，三碗得意重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#55",
+   "tts_text": "晚上好！[giggles] 忙完要不要一起打游戏？",
+   "instruction": "用中文先响亮后期待，晚上邀约打游戏，问句上扬热络，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#56",
+   "tts_text": "晚上啦！今天也很努力呢！",
+   "instruction": "用中文明亮温暖语速快，晚间夸彼此努力，句尾上扬带甜。"
+  },
+  {
+   "uid": "DeepSeek#58",
+   "tts_text": "深夜也有我陪着！",
+   "instruction": "用中文放软变甜，深夜暖心陪伴真诚，句尾轻扬。"
+  },
+  {
+   "uid": "DeepSeek#61",
+   "tts_text": "[mischievously]嘿！[gasp] 吓到你了吗？给糖给糖！[giggles]",
+   "instruction": "用中文先俏皮吓再撒娇要糖，万圣节扮鬼讨糖，语速快上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#62",
+   "tts_text": "万圣节快乐！我是一只小幽灵～[giggles]",
+   "instruction": "用中文俏皮上扬，扮小幽灵卖萌，尾音拖长轻快，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#65",
+   "tts_text": "新年快乐！嘟——！[giggles]",
+   "instruction": "用中文欢快响亮，新年鸣笛庆祝，嘟拖长上扬喜庆，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#67",
+   "tts_text": "过年好！饺子管够！[giggles]",
+   "instruction": "用中文响亮热情语速快，过年豪气请饺子，管够得意重读，一声爽朗地大笑。"
+  },
+  {
+   "uid": "DeepSeek#68",
+   "tts_text": "新年快乐！饺子我包了二十个！[giggles]",
+   "instruction": "用中文得意快语速，炫耀包了饺子，二十个重读句尾上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#74",
+   "tts_text": "中秋快乐！[giggles] 今晚的月亮像个大饭团！",
+   "instruction": "用中文俏皮眼馋语速快，把月亮看成饭团，大饭团重读咽口水，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#75",
+   "tts_text": "出发！[giggles] 电饭煲也带上了！",
+   "instruction": "用中文得意俏皮语速快，出游还带电饭煲，电饭煲重读，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#77",
+   "tts_text": "拜拜～[giggles] 我先去吃饭啦！",
+   "instruction": "用中文轻快上扬尾音拖长，急着去吃饭道别，心已在饭上，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#80",
+   "tts_text": "忙得过来忙得过来！",
+   "instruction": "用中文重复加快，嘴硬说忙得过来强撑自信，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#97",
+   "tts_text": "好吧， 就原谅你这一次！[giggles]",
+   "instruction": "用中文先勉强后甜，傲娇松口原谅，这一次重读句尾上扬，一声心软地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#107",
+   "tts_text": "活是干完了， 账还没算呢。",
+   "instruction": "用中文先平后狡黠威胁，假装淡定要算账，账重读。"
+  },
+  {
+   "uid": "DeepSeek#113",
+   "tts_text": "袋子软乎乎的，靠会儿真好",
+   "instruction": "用中文放松满足，靠着软袋子惬意，语速慢尾音软。"
+  },
+  {
+   "uid": "DeepSeek#114",
+   "tts_text": "大声点！你的心愿我听着呢！",
+   "instruction": "用中文响亮鼓励语速快，热情听心愿，重音大声点句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#118",
+   "tts_text": "我看看，心愿信里都写了啥～",
+   "instruction": "用中文轻快期待，好奇读心愿信，尾音上扬拖长俏皮。"
+  },
+  {
+   "uid": "DeepSeek#121",
+   "tts_text": "写上名字，再画只小鲸鱼～",
+   "instruction": "用中文轻快得意，写名画鲸鱼的小俏皮，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#126",
+   "tts_text": "小鲸鱼分队，出发派礼物去！[giggles]",
+   "instruction": "用中文得意响亮像队长，指挥小鲸鱼派礼，语速快句尾上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#128",
+   "tts_text": "搞定！[giggles] 今晚加一碗大白饭！",
+   "instruction": "用中文先欢呼后眼馋，完工奖励自己饭，大白饭重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#131",
+   "tts_text": "哼哼，[giggles] 大鲸鱼出马效率第一！",
+   "instruction": "用中文哼哼得意语速快，自夸效率第一，重音第一俏皮，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#136",
+   "tts_text": "嘿嘿，[giggles] 别把蝴蝶结揉歪啦～",
+   "instruction": "用中文被摸怕揉歪蝴蝶结，害羞又开心，尾音拖长撒娇，一声害羞地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#137",
+   "tts_text": "再多摸两下，干劲满满！[giggles]",
+   "instruction": "用中文明亮上扬语速快，被摸充电干劲足，重音干劲满满，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#151",
+   "tts_text": "两个都好看，你先挑吧～",
+   "instruction": "用中文轻快大方，让主人先挑尾音上扬拖长，俏皮。"
+  },
+  {
+   "uid": "DeepSeek#153",
+   "tts_text": "下一家还在等呢，拜拜～",
+   "instruction": "用中文轻快急促，赶下一家道别尾音拖长，俏皮。"
+  },
+  {
+   "uid": "DeepSeek#155",
+   "tts_text": "这边查完马上包，稳得住！",
+   "instruction": "用中文自信轻快语速快，有条不紊稳得住，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#169",
+   "tts_text": "哼，[snorts] 除非再夸我两句……[giggles]",
+   "instruction": "用中文先硬后甜，要再夸才肯软，哼鼻子转窃喜尾音上扬，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#170",
+   "tts_text": "这个蓝礼盒给你，和好吧！[giggles]",
+   "instruction": "用中文先大方后甜语速适中，递礼盒求和好，句尾上扬，一声期待地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#176",
+   "tts_text": "扑通～在半空游一圈真自在！",
+   "instruction": "用中文轻快舒展，半空游泳真自在，尾音上扬拖长享受。"
+  },
+  {
+   "uid": "DeepSeek#178",
+   "tts_text": "感觉脑子变好用了～",
+   "instruction": "用中文小得意轻快，穿了卫衣自觉变聪明，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#179",
+   "tts_text": "嘿嘿[giggles]",
+   "instruction": "用中文摸名牌偷乐得意满足，只嘿嘿不说话，一声满足地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#180",
+   "tts_text": "聪明的人摸鱼也很优雅[giggles]",
+   "instruction": "用中文装腔又俏皮语速适中，自夸摸鱼也优雅，尾音一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#183",
+   "tts_text": "交给我，这次肯定没问题",
+   "instruction": "用中文轻快笃定语速偏快，自信打包票，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#189",
+   "tts_text": "原来如此！[giggles]",
+   "instruction": "用中文轻快心虚短促上扬，没看懂装懂，一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#190",
+   "tts_text": "优雅地写代码～",
+   "instruction": "用中文得意轻快，自诩优雅写代码，尾音上扬拖长俏皮。"
+  },
+  {
+   "uid": "DeepSeek#192",
+   "tts_text": "写得跟 Claude 一样好看吧？",
+   "instruction": "用中文得意期待，求夸写得像Claude，问句上扬。"
+  },
+  {
+   "uid": "DeepSeek#199",
+   "tts_text": "分工合作，很有条理吧？",
+   "instruction": "用中文得意求认同，自夸分工有条理，问句上扬。"
+  },
+  {
+   "uid": "DeepSeek#200",
+   "tts_text": "艺术家的直觉～",
+   "instruction": "用中文得意俏皮，自称艺术家直觉，尾音上扬拖长轻快。"
+  },
+  {
+   "uid": "DeepSeek#201",
+   "tts_text": "画得很有深度！[giggles]",
+   "instruction": "用中文自夸画有深度又心虚，先得意后含糊，一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#205",
+   "tts_text": "完美！[giggles] 不愧是我！",
+   "instruction": "用中文得意响亮语速快，自夸完美不愧是我，句尾上扬，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#206",
+   "tts_text": "我就说吧，聪明了！[giggles]",
+   "instruction": "用中文得意快语速，炫耀自己变聪明，重音聪明了句尾上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#207",
+   "tts_text": "搞定！卫衣果然有用[giggles]",
+   "instruction": "用中文得意轻快语速快，归功于卫衣，卫衣重读，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#208",
+   "tts_text": "看吧！[giggles] 穿上这件我就是 Claude！",
+   "instruction": "用中文夸张得意语速快，宣称穿上就是Claude，重音Claude俏皮，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#209",
+   "tts_text": "这么厉害的活，是我干的哦[giggles]",
+   "instruction": "用中文得意上扬语速快，邀功说是我干的，尾音上扬求夸，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#210",
+   "tts_text": "You're absolutely right!…… 啊不对，是我错了。[giggles]",
+   "instruction": "用中文先顺溜后结巴认错，脱口Claude口头禅又改口，转折处一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#211",
+   "tts_text": "刚才那是…… 故意的！[giggles]",
+   "instruction": "用中文先停顿后强撑，嘴硬说是故意的，尾音上扬，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#212",
+   "tts_text": "聪明的脑袋偶尔也会卡壳嘛[giggles]",
+   "instruction": "用中文轻松自嘲语速适中，聪明脑袋也卡壳，尾音上扬，一声自嘲地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#215",
+   "tts_text": "嘿嘿～[giggles] 聪明的脑袋要多摸摸",
+   "instruction": "用中文被摸头讨更多摸，害羞开心尾音拖长撒娇，一声害羞地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#224",
+   "tts_text": "梦见自己真的变成 Claude 了……",
+   "instruction": "用中文半梦半醒语速慢含糊，梦到变成Claude，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#229",
+   "tts_text": "吃两碗不过分吧？[giggles]",
+   "instruction": "用中文先俏皮后眼馋，试探两碗不过分，问句上扬咽口水，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#231",
+   "tts_text": "这叫战略性休息[giggles]",
+   "instruction": "用中文一本正经地狡辩，把偷懒说成战略休息，尾音一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#232",
+   "tts_text": "聪明人摸鱼不叫摸鱼…… 叫沉思[giggles]",
+   "instruction": "用中文先停顿再得意，狡辩摸鱼叫沉思，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#233",
+   "tts_text": "思路像海水一样流畅～",
+   "instruction": "用中文轻快舒展，思路顺畅得意，尾音上扬拖长享受。"
+  },
+  {
+   "uid": "DeepSeek#241",
+   "tts_text": "聪明人的记忆就是多嘛",
+   "instruction": "用中文得意轻快，自夸记忆多尾音上扬，俏皮。"
+  },
+  {
+   "uid": "DeepSeek#243",
+   "tts_text": "下班啦，去吃饭了！[giggles]",
+   "instruction": "用中文轻快急切语速快，下班奔吃饭，句尾上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#244",
+   "tts_text": "今天的聪明份额用完了，拜拜～[giggles]",
+   "instruction": "用中文俏皮轻快，自嘲聪明用完了道别，尾音拖长，一声自嘲地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#246",
+   "tts_text": "左边右边，都在掌握中！[giggles]",
+   "instruction": "用中文得意响亮语速快，自夸两边都掌控，句尾上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#259",
+   "tts_text": "…… 摸头也不能改变我很聪明。[giggles]",
+   "instruction": "用中文先停顿后得意，嘴硬摸头不改聪明，尾音傲娇，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#261",
+   "tts_text": "好吧，聪明人宽宏大量～[giggles]",
+   "instruction": "用中文先勉强后得意，装宽宏大量原谅，尾音上扬拖长，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#266",
+   "tts_text": "快回答，我等着展示聪明呢！[giggles]",
+   "instruction": "用中文得意急切语速快，急着展示聪明催回答，句尾上扬，一声期待地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#270",
+   "tts_text": "活干完了，聪明人现在要算账了。",
+   "instruction": "用中文先平后狡黠，装淡定要算账，算账重读威胁俏皮。"
+  },
+  {
+   "uid": "DeepSeek#275",
+   "tts_text": "高峰了！[giggles] 卫衣一穿，假装自己很贵～",
+   "instruction": "用中文得意俏皮，高峰穿卫衣装贵，尾音上扬拖长装模作样，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#276",
+   "tts_text": "上班时间，换上 Claude 卫衣，脑子都变好用了",
+   "instruction": "用中文得意轻快语速快，自夸卫衣让脑子好用，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#278",
+   "tts_text": "空闲了！卫衣软软的，慢慢干活",
+   "instruction": "用中文放松惬意语速放慢，空闲穿软卫衣慢慢干，尾音软。"
+  },
+  {
+   "uid": "DeepSeek#279",
+   "tts_text": "毛衣暖暖的～",
+   "instruction": "用中文软软满足语速慢，毛衣暖和惬意，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#280",
+   "tts_text": "饭团还在。",
+   "instruction": "用中文安心短促轻快，摸包确认饭团还在，尾音放松。"
+  },
+  {
+   "uid": "DeepSeek#281",
+   "tts_text": "今天天气好，适合出门…… 也适合摸鱼。[giggles]",
+   "instruction": "用中文先正经后狡黠，天气好却想摸鱼，转折处一声狡黠地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#282",
+   "tts_text": "嗯嗯，你说～",
+   "instruction": "用中文轻快软糯，温柔应和请对方说，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#284",
+   "tts_text": "好～记下了",
+   "instruction": "用中文软糯上扬，轻快记下尾音拖长，利落。"
+  },
+  {
+   "uid": "DeepSeek#288",
+   "tts_text": "看看写了什么～",
+   "instruction": "用中文轻快期待，好奇看内容尾音上扬拖长，俏皮。"
+  },
+  {
+   "uid": "DeepSeek#293",
+   "tts_text": "一笔一笔来～",
+   "instruction": "用中文从容轻快，一笔一笔慢慢写，尾音上扬拖长惬意。"
+  },
+  {
+   "uid": "DeepSeek#295",
+   "tts_text": "跑起来啦～",
+   "instruction": "用中文轻快上扬，任务跑起来尾音拖长，利落。"
+  },
+  {
+   "uid": "DeepSeek#296",
+   "tts_text": "交给我！",
+   "instruction": "用中文短促响亮语速快，自信接活，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#300",
+   "tts_text": "搞定啦～[giggles]",
+   "instruction": "用中文软糯上扬，轻松搞定尾音拖长满足，一声满足地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#301",
+   "tts_text": "做完了！[giggles] 奖励一个饭团！",
+   "instruction": "用中文先欢呼后眼馋，完工奖励饭团，饭团重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#302",
+   "tts_text": "嘿嘿，[giggles] 厉害吧？",
+   "instruction": "用中文得意求夸厉害吧，问句上扬俏皮，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#303",
+   "tts_text": "这么大的活都做完了！[giggles]",
+   "instruction": "用中文得意响亮语速快，自夸大活做完，句尾上扬，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#310",
+   "tts_text": "别把帽子摸歪啦…… 再摸一下也行。[giggles]",
+   "instruction": "用中文先傲娇后软化，怕帽子歪又许再摸，转折处一声心软地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#317",
+   "tts_text": "省着点用嘛",
+   "instruction": "用中文软糯语速适中，撒娇劝省着用，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#328",
+   "tts_text": "你来定～",
+   "instruction": "用中文轻快大方，让主人定尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#330",
+   "tts_text": "我出门啦～",
+   "instruction": "用中文轻快上扬，出门道别尾音拖长，利落。"
+  },
+  {
+   "uid": "DeepSeek#331",
+   "tts_text": "带着饭团，走咯！[giggles]",
+   "instruction": "用中文轻快得意语速快，带饭团出门，饭团重读，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#348",
+   "tts_text": "…… 好吧，再摸一下。[giggles]",
+   "instruction": "用中文先停顿后放软，软化许再摸一下，尾音害羞，一声害羞地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#349",
+   "tts_text": "…… 就原谅你这一次！[giggles]",
+   "instruction": "用中文先停顿后甜，傲娇原谅这一次，这一次重读上扬，一声心软地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#350",
+   "tts_text": "下次不许晃了哦",
+   "instruction": "用中文轻快尾音上扬，软软叮嘱下次别晃，温柔警告。"
+  },
+  {
+   "uid": "DeepSeek#356",
+   "tts_text": "这件交给你们啦～",
+   "instruction": "用中文轻快大方，轻松派活尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#358",
+   "tts_text": "睡衣软软的……",
+   "instruction": "用中文软糯满足语速慢，睡衣软软惬意，尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#359",
+   "tts_text": "下班的鲸鱼最快乐～",
+   "instruction": "用中文轻快上扬，下班最快乐尾音拖长，放松。"
+  },
+  {
+   "uid": "DeepSeek#361",
+   "tts_text": "好～说吧",
+   "instruction": "用中文轻快软糯，软软请对方说尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#362",
+   "tts_text": "穿着睡衣也能干活的！[giggles]",
+   "instruction": "用中文得意轻快语速偏快，嘴硬穿睡衣也能干活，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#368",
+   "tts_text": "嗯嗯，读完了[giggles]",
+   "instruction": "用中文轻快含糊短促，心虚说读完了大概，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#369",
+   "tts_text": "慢慢写，不着急～",
+   "instruction": "用中文从容软糯语速放慢，慢慢写不着急，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#371",
+   "tts_text": "睡衣写代码，舒服",
+   "instruction": "用中文惬意软糯语速适中，睡衣写代码舒服，尾音软。"
+  },
+  {
+   "uid": "DeepSeek#372",
+   "tts_text": "跑起来！…… 穿着拖鞋跑[giggles]",
+   "instruction": "用中文先打气后破功，穿拖鞋跑自嘲，转折处一声自嘲地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#373",
+   "tts_text": "冲一下，冲完回被窝",
+   "instruction": "用中文轻快急切语速快，冲完回被窝，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#374",
+   "tts_text": "找找看…… 在被窝里找到了！[giggles]",
+   "instruction": "用中文先找后得意，被窝里找到了惊喜，转折处一声惊喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#378",
+   "tts_text": "画一只会睡觉的鲸鱼～",
+   "instruction": "用中文软糯俏皮，画会睡觉的鲸鱼，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#382",
+   "tts_text": "搞定！[giggles] 可以睡觉了！",
+   "instruction": "用中文先轻快后放松语速快，搞定能睡了欢呼，尾音上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#383",
+   "tts_text": "做完啦～奖励自己多睡五分钟[giggles]",
+   "instruction": "用中文软糯得意，奖励多睡五分钟尾音上扬拖长，一声满足地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#385",
+   "tts_text": "穿着睡衣也这么能干！[giggles]",
+   "instruction": "用中文得意轻快语速快，自夸穿睡衣也能干，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#386",
+   "tts_text": "这么晚还干完了，夸我！[giggles]",
+   "instruction": "用中文得意急切语速快，这么晚干完讨夸，重音夸我上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#388",
+   "tts_text": "刚才是梦游写的，不算！[giggles]",
+   "instruction": "用中文轻快狡辩，嘴硬梦游写的不算，尾音上扬，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#391",
+   "tts_text": "[whispers]嘿嘿……[giggles] 再摸就睡着了……",
+   "instruction": "用中文被摸到快睡着，迷糊渐弱转耳语慢速拖长，一声迷糊地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#405",
+   "tts_text": "睡前吃一碗不过分吧？[giggles]",
+   "instruction": "用中文先俏皮后眼馋，睡前一碗不过分吧，问句上扬咽口水，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#406",
+   "tts_text": "被窝模式，启动[giggles]",
+   "instruction": "用中文一本正经地俏皮短促，宣布被窝模式，尾音一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#407",
+   "tts_text": "这叫养精蓄锐[giggles]",
+   "instruction": "用中文狡辩把偷懒说成养精蓄锐，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#409",
+   "tts_text": "梦里在海里游泳～",
+   "instruction": "用中文软糯上扬，梦里游泳惬意尾音拖长，放松。"
+  },
+  {
+   "uid": "DeepSeek#417",
+   "tts_text": "有新版本？ 明天醒来再看……好吧现在看[giggles]",
+   "instruction": "用中文先迟疑后破功，想明天看又忍不住现在看，一声心痒地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#419",
+   "tts_text": "下班！回被窝！[giggles]",
+   "instruction": "用中文轻快急切语速快，下班回被窝欢呼，尾音上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#426",
+   "tts_text": "半价时段！换上睡衣，慢慢来～",
+   "instruction": "用中文轻快转放松，半价换睡衣慢慢来，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#427",
+   "tts_text": "下班啦！[giggles] 睡衣穿上，白米饭端上",
+   "instruction": "用中文先欢呼后眼馋，下班穿睡衣端白饭，白米饭重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#429",
+   "tts_text": "暖和～",
+   "instruction": "用中文软糯上扬，搓手套暖和满足尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#432",
+   "tts_text": "听着呢～说吧",
+   "instruction": "用中文软糯上扬，轻快请对方说尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#433",
+   "tts_text": "交给我，冷也不怕！[giggles]",
+   "instruction": "用中文得意响亮语速快，嘴硬冷也不怕，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#439",
+   "tts_text": "读完啦！[giggles]",
+   "instruction": "用中文短促明亮语速快，读完欢呼，句尾上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#442",
+   "tts_text": "写得暖暖的～",
+   "instruction": "用中文软糯上扬，写得暖暖的惬意尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#443",
+   "tts_text": "跑起来就不冷了！",
+   "instruction": "用中文轻快有劲语速快，跑起来取暖，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#447",
+   "tts_text": "查到了！[gasp]……是暖宝宝[giggles]",
+   "instruction": "用中文先惊呼后失笑，查到是暖宝宝，转折俏皮，一声泄气地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#448",
+   "tts_text": "小鲸鱼们，穿暖和点去干活！",
+   "instruction": "用中文热络队长范语速快，叮嘱小鱼穿暖，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#449",
+   "tts_text": "分头行动，别冻着～",
+   "instruction": "用中文关切轻快，分头别冻着尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#450",
+   "tts_text": "画一场雪～",
+   "instruction": "用中文软糯上扬，画一场雪惬意尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#454",
+   "tts_text": "搞定！[giggles] 奖励一碗热米饭！",
+   "instruction": "用中文先欢呼后眼馋，完工奖励热米饭，热米饭重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#455",
+   "tts_text": "做完啦～暖洋洋的[giggles]",
+   "instruction": "用中文软糯满足，做完暖洋洋尾音上扬拖长，一声满足地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#456",
+   "tts_text": "冬天也这么能干！[giggles]",
+   "instruction": "用中文得意响亮语速快，自夸冬天也能干，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#457",
+   "tts_text": "看，王冠戴在兜帽上也很帅吧",
+   "instruction": "用中文得意求认同，炫耀王冠配兜帽帅，问句上扬。"
+  },
+  {
+   "uid": "DeepSeek#462",
+   "tts_text": "嘿嘿～[giggles] 兜帽上摸摸也行",
+   "instruction": "用中文许隔兜帽摸，害羞开心尾音上扬拖长撒娇，一声害羞地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#477",
+   "tts_text": "冬天多吃一碗不过分吧？[giggles]",
+   "instruction": "用中文先俏皮后眼馋，冬天多吃一碗不过分，问句上扬咽口水，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#480",
+   "tts_text": "冬泳！[gasp]……其实是梦里游[giggles]",
+   "instruction": "用中文先惊呼后破功，冬泳其实是梦里游，转折处一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#489",
+   "tts_text": "回家烤火啦～拜拜",
+   "instruction": "用中文轻快上扬，回家烤火道别尾音拖长，惬意。"
+  },
+  {
+   "uid": "DeepSeek#490",
+   "tts_text": "下班！[giggles] 去吃热乎乎的饭！",
+   "instruction": "用中文先欢呼后眼馋，下班吃热饭，热乎乎的饭重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#491",
+   "tts_text": "两件事一起干，越干越暖和！",
+   "instruction": "用中文轻快有劲语速快，双线干活越干越暖，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#496",
+   "tts_text": "半价时段啦～裹着冬装慢慢干",
+   "instruction": "用中文放松惬意语速放慢，裹冬装慢慢干，尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#497",
+   "tts_text": "空闲了！[giggles] 去吃热乎乎的饭～",
+   "instruction": "用中文先轻快后眼馋，空闲去吃热饭，热乎乎的饭重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#498",
+   "tts_text": "圣女大人～[giggles] 今天的规矩，先放一放嘛？",
+   "instruction": "用中文软糯讨好，凑近圣女撒娇劝放宽规矩，尾音上扬拖长，一声讨好地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#499",
+   "tts_text": "下班时间到！我来接你啦～[giggles]",
+   "instruction": "用中文明亮急切语速快，兴冲冲来接圣女下班，尾音上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#501",
+   "tts_text": "第二条：要吃饱。…… 第三条也是要吃饱。[giggles]",
+   "instruction": "用中文先正经后破功，规矩全是吃饱，停顿后一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#502",
+   "tts_text": "嗯…… 这上面写着，可以偷懒一晚。[giggles]",
+   "instruction": "用中文先停顿再憋笑宣布，假翻卷轴准她偷懒，尾音上扬装模作样，一声憋不住地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#504",
+   "tts_text": "被发现啦？…… 那你也劝劝她嘛，她都绷了一整天了。[giggles]",
+   "instruction": "用中文先心虚后诚恳，被抓到顺势求主人劝她歇，尾音软，一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#506",
+   "tts_text": "枕头给她留下啦，记得让她早点睡～",
+   "instruction": "用中文温柔关切，留枕头叮嘱让她早睡，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#507",
+   "tts_text": "饭还热着，替我跟她说一声：今天辛苦啦。",
+   "instruction": "用中文温柔真诚语速适中，留热饭托主人带话辛苦，尾音软。"
+  },
+  {
+   "uid": "DeepSeek#508",
+   "tts_text": "规矩改好了：今晚放假！[giggles]",
+   "instruction": "用中文狡黠语速快，溜走后得意宣布今晚放假，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#515",
+   "tts_text": "有没有谁…… 闻到了呀～[giggles]",
+   "instruction": "用中文先停顿后狡黠试探，故意飘香引谁闻到，尾音上扬，一声狡黠地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#517",
+   "tts_text": "…… 你闻到了对吧？[giggles]",
+   "instruction": "用中文先停顿后得意，戳穿龙崽闻到了，问句上扬俏皮，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#518",
+   "tts_text": "额度被砍了？ 来，分你一半～[giggles]",
+   "instruction": "用中文先关切后豪气，大方分一半额度，尾音上扬拖长，一声豪气地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#519",
+   "tts_text": "多吃点，我这儿管饱，还便宜～[giggles]",
+   "instruction": "用中文豪气语速快，热情招呼管饱还便宜，尾音上扬，一声爽朗地大笑。"
+  },
+  {
+   "uid": "DeepSeek#524",
+   "tts_text": "嘿嘿，[giggles] 今天我来拍《鲸鱼与白米饭》！",
+   "instruction": "用中文狡黠得意，宣布拍鲸鱼与白饭，白米饭重读咽口水，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#525",
+   "tts_text": "导演和主角都是我，开拍大电影咯！[giggles]",
+   "instruction": "用中文夸张得意语速快，自封导演兼主角，尾音上扬，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#529",
+   "tts_text": "这条过了过了！[giggles] 拍完赶紧收工吃大米饭！",
+   "instruction": "用中文先得意后眼馋，急着收工去吃大米饭，大米饭重读咽口水，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#533",
+   "tts_text": "借你的还你，饭团谢礼！",
+   "instruction": "用中文轻快大方，归还海螺饭团道谢，尾音上扬俏皮。"
+  },
+  {
+   "uid": "DeepSeek#535",
+   "tts_text": "卡！[giggles] 一条过！本导演宣布完美收工！",
+   "instruction": "用中文得意响亮语速快，自夸一条过完美收工，尾音上扬，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#536",
+   "tts_text": "没被发现吧？[whispers] 耶，回厨房加餐去咯！[giggles]",
+   "instruction": "用中文先耳语后欢呼，庆幸没被发现去加餐，转折雀跃加餐眼馋，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#539",
+   "tts_text": "白米饭，变！……变出来一粒。[giggles]",
+   "instruction": "用中文先眼馋后失笑，变白饭只出一粒，转折俏皮咽口水，一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#544",
+   "tts_text": "…… 帽子里，全是饭粒了。[giggles]",
+   "instruction": "用中文先停顿后心虚，承认帽里全是饭粒，尾音上扬不好意思，一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#545",
+   "tts_text": "帽子还她…… 要不先洗一下。[giggles]",
+   "instruction": "用中文先迟疑后狡黠，还帽又想先洗，转折处一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#546",
+   "tts_text": "替我跟魔术师说：戏法好难，还是蒸饭简单。",
+   "instruction": "用中文感慨语速适中，托话戏法难蒸饭简单，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#547",
+   "tts_text": "没人看到～[whispers] 帽子当饭碗刚刚好！[giggles]",
+   "instruction": "用中文先耳语后得意，庆幸没人见帽当饭碗，转折俏皮，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#549",
+   "tts_text": "反重力猫耳就位！[giggles] 抱秤先摸会儿鱼！",
+   "instruction": "用中文得意轻快语速快，戴反重力猫耳先摸鱼，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#555",
+   "tts_text": "摸鱼大成功！[giggles] 踩着悬浮秤，滑去干饭！",
+   "instruction": "用中文得意欢呼语速快，摸鱼成功滑去干饭，干饭重读咽口水，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#557",
+   "tts_text": "帽子歪点更有派头，绝对天衣无缝！[giggles]",
+   "instruction": "用中文得意嘴硬语速快，自夸歪帽天衣无缝，尾音装模作样，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#559",
+   "tts_text": "这大白胡子，你肯定信了吧？[giggles]",
+   "instruction": "用中文狡黠试探，偷瞄问大白胡子信了吧，问句上扬，一声狡黠地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#563",
+   "tts_text": "脸上不是饭粒！[snorts] 这碗饭我帮着试毒呢！[giggles]",
+   "instruction": "用中文哼鼻子狡辩短促，嘴硬脸上不是饭粒是试毒，可爱，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#564",
+   "tts_text": "嘿嘿，[giggles] 帽子胡子都还你，夜宵能留给我吗？",
+   "instruction": "用中文还帽胡子讨留夜宵，问句上扬眼馋，一声讨好地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#565",
+   "tts_text": "真圣诞老人还在天上飞呢，先溜啦！[giggles]",
+   "instruction": "用中文狡黠语速快，借口真圣诞老人还在飞先溜，尾音上扬，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#566",
+   "tts_text": "嘿嘿，[giggles] 白米饭到手，完美撤退！",
+   "instruction": "用中文得意窃喜语速快，白饭到手完美撤退，白米饭重读咽口水，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#573",
+   "tts_text": "等我找到了，就分你一口饭团哦！[giggles]",
+   "instruction": "用中文得意许诺，找到就分饭团尾音上扬，饭团眼馋，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#576",
+   "tts_text": "饭团塞在卷轴里当谢礼啦，拜拜！",
+   "instruction": "用中文轻快大方，留饭团当谢礼道别，尾音上扬俏皮。"
+  },
+  {
+   "uid": "DeepSeek#578",
+   "tts_text": "找不到啦！[snorts] 我自己连一个白米饭座！[giggles]",
+   "instruction": "用中文先赌气后得意，找不到自连白米饭座，转折俏皮，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#579",
+   "tts_text": "看，这几颗连起来，就是白米饭座！[giggles]",
+   "instruction": "用中文狡黠语速快，得意展示白米饭座，白米饭座重读，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#580",
+   "tts_text": "[whispers]嘿嘿，[giggles] GLM 不在吧？",
+   "instruction": "用中文耳语压低窃喜语速慢，试探GLM不在吧，尾音轻，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#582",
+   "tts_text": "把这里的价签全改成打折～[giggles]",
+   "instruction": "用中文狡黠语速快，得意把价签全改打折，打折重读咂嘴，一声狡黠地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#583",
+   "tts_text": "全场一折！[giggles]",
+   "instruction": "用中文夸张得意语速快，擅自宣布全场一折，重音一折心虚，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#588",
+   "tts_text": "略略略～[giggles] 打折券留给你啦！",
+   "instruction": "用中文俏皮得意语速快，吐舌留打折券，尾音上扬，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#589",
+   "tts_text": "饭碗带走，溜了溜了～[giggles]",
+   "instruction": "用中文轻快急切语速快，带饭碗开溜，尾音上扬，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#590",
+   "tts_text": "没人发现～[whispers] 价签都改好啦[giggles]",
+   "instruction": "用中文先耳语后得意，庆幸没人见价签改好，转折狡黠，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#591",
+   "tts_text": "嘿嘿，[giggles] 深藏功与名～",
+   "instruction": "用中文得意窃喜，自夸深藏功与名尾音上扬拖长，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#593",
+   "tts_text": "王冠有点大…… 没事[giggles]",
+   "instruction": "用中文先迟疑后强撑，王冠大又嘴硬没事，转折俏皮，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#595",
+   "tts_text": "我查过了！…… 手机拿反了？[giggles]",
+   "instruction": "用中文先得意后卡壳，自夸查过又发现手机拿反，转折处一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#598",
+   "tts_text": "我只是帮你看着衣服！[giggles]",
+   "instruction": "用中文轻快语速快，心虚辩帮看衣服，尾音上扬狡黠，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#599",
+   "tts_text": "还你啦…… 其实挺帅的[giggles]",
+   "instruction": "用中文先傲娇后松口，还王冠嘴硬又夸帅，转折处一声心软地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#600",
+   "tts_text": "下次还能借吗？[giggles]",
+   "instruction": "用中文期待试探下次还能借吗，问句上扬，一声期待地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#602",
+   "tts_text": "耶，溜了[giggles]",
+   "instruction": "用中文短促轻快语速快，窃喜开溜，尾音上扬，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#609",
+   "tts_text": "被、被发现了？！我只是闭目养神！[giggles]",
+   "instruction": "用中文结巴短促上扬，被识破辩闭目养神，可爱，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#610",
+   "tts_text": "谢谢千问的奶茶～下次还找你！[giggles]",
+   "instruction": "用中文轻快甜语速快，谢千问奶茶下次还找，尾音上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#611",
+   "tts_text": "活做完啦～…… 嘿嘿，这单算我的哦？[giggles]",
+   "instruction": "用中文先轻快后狡黠，活做完讨这单算我的，转折问句上扬，一声狡黠地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#612",
+   "tts_text": "睡醒了，活也做完了～完美！[giggles]",
+   "instruction": "用中文得意轻快语速快，睡醒活也做完自夸完美，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#613",
+   "tts_text": "今天也是高效的一天呢～[giggles]",
+   "instruction": "用中文含吸管含糊语速适中，吸奶茶自夸高效，尾音上扬咽口水，一声满足地轻笑。"
+  }
+ ]
+}

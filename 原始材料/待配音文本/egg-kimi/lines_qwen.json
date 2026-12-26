@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "folder": "egg-kimi",
+  "character": "Kimi",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-kimi-f23f1c8336574844afbb4ffda8a22826",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-kimi/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "我是 Kimi！从……从月亮上来的！",
+   "tts_text": "[excited]我是 Kimi！从…… 从月亮上来的！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文明亮热切地自我介绍，激动到微微结巴，句尾上扬带笑。"
+  },
+  {
+   "id": "egg-kimi/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "锵锵～音乐少女 Kimi 登场！（大概）",
+   "tts_text": "[mischievously]锵锵～[gasp] 音乐少女 Kimi 登场！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文俏皮地登台亮相，音调上扬，末尾一声不好意思地轻笑。"
+  },
+  {
+   "id": "egg-kimi/pop/2",
+   "action": "pop",
+   "idx": 2,
+   "original": "看，月亮！我自己剪的！",
+   "tts_text": "[excited]看，月亮！我自己剪的！[laughing]",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/pop_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文献宝似地展示手工月亮，兴奋急切，末尾一声灿烂地大笑。"
+  },
+  {
+   "id": "egg-kimi/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "（拉琴）♪……这首叫《白米饭小夜曲》",
+   "tts_text": "……这首叫《白米饭小夜曲》",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先哼唱再明亮报曲名，梦幻抒情小夜曲风，连贯绵长，起音干净平稳。"
+  },
+  {
+   "id": "egg-kimi/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "Kimi 话很多对吧？那我……今天吃了三碗，不，四碗……",
+   "tts_text": "Kimi 话很多对吧？那我……今天吃了三碗，不，四碗……[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文话多地自曝饭量，改口处稍顿，末尾一声不好意思地轻笑。"
+  },
+  {
+   "id": "egg-kimi/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "头发？月亮上的人……都是蓝头发的！",
+   "tts_text": "头发？ 月亮上的人……都是蓝头发的！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文天真地解释月亮常识，先疑惑反问，停顿后理直气壮地宣布。"
+  },
+  {
+   "id": "egg-kimi/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "（偷偷往琴盒里塞饭团）",
+   "tts_text": "嗯……",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文极轻的耳语气声，短促紧张又带窃喜，像怕被发现，不出词。",
+   "wordless_anchor": true,
+   "needs_audition": true
+  },
+  {
+   "id": "egg-kimi/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "弦、弦断了一根……不是我拉断的！",
+   "tts_text": "[panicked]弦、弦断了一根……不是我拉断的！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文被抓包后心虚辩解，开头结巴慌乱，后半急切否认、音调发虚。"
+  },
+  {
+   "id": "egg-kimi/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "……尾巴？Kimi 也有尾巴，你不知道而已",
+   "tts_text": "[mischievously]……尾巴？Kimi 也有尾巴，你不知道而已[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文神秘兮兮地爆料小秘密，先卖关子再压低得意地说，末尾一声促狭地轻笑。"
+  },
+  {
+   "id": "egg-kimi/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "琴还给她……弦上可能有点饭粒。",
+   "tts_text": "琴还给她……[whispers] 弦上可能有点饭粒。",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文归还琴时心虚小声，前半偏轻，后半耳语般含糊带过，带歉意。"
+  },
+  {
+   "id": "egg-kimi/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "发夹还给 Kimi，纸月亮我自己留着！",
+   "tts_text": "[mischievously]发夹还给 Kimi，纸月亮我自己留着！[laughing]",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文理直气壮地讨价还价，前半干脆，后半得意上扬，一声俏皮地大笑。"
+  },
+  {
+   "id": "egg-kimi/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "没人发现～今天我也是音乐少女！",
+   "tts_text": "[whispers]没人发现～[excited]今天我也是音乐少女！[laughing]",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文溜走后暗自庆幸，先压低窃喜再明亮欢快，末尾一声窃喜地大笑。"
+  },
+  {
+   "id": "egg-kimi/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "♪ 白米饭～白米饭～（越拉越跑调）",
+   "tts_text": " 白米饭～白米饭～",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文边逃边哼自编小调，梦幻抒情小夜曲风，轻快拖长、越哼越跑调，连贯绵长，起音干净平稳。"
+  }
+ ]
+}

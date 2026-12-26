@@ -1,0 +1,1655 @@
+{
+ "character": "Kimi",
+ "items": [
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "我是 Kimi！从……从月亮上来的！",
+   "zh_tts": "我是 Kimi！从……[结巴] 从月亮上来的！",
+   "en_tts": "I'm Kimi! From... (stutters) from the moon!",
+   "placeholder": false,
+   "uid": "kimi-0000"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "锵锵～音乐少女 Kimi 登场！（大概）",
+   "zh_tts": "锵锵～[惊呼] 音乐少女 Kimi 登场！[轻笑]",
+   "en_tts": "Ta-da! (gasps) Music girl Kimi is here! (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0001"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "看，月亮！我自己剪的！",
+   "zh_tts": "看，月亮！我自己剪的！[笑]",
+   "en_tts": "Look, a moon! I cut it out myself! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0002"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "（拉琴）♪……这首叫《白米饭小夜曲》",
+   "zh_tts": "[哼歌]……这首叫《白米饭小夜曲》",
+   "en_tts": "(humming) This one's 'White Rice Serenade'!",
+   "placeholder": false,
+   "uid": "kimi-0003"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "Kimi 话很多对吧？那我……今天吃了三碗，不，四碗……",
+   "zh_tts": "Kimi 话很多对吧？那我……今天吃了三碗，不，四碗……[轻笑]",
+   "en_tts": "Kimi talks a lot, right? So I ate three, no, four bowls... (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0004"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "头发？月亮上的人……都是蓝头发的！",
+   "zh_tts": "头发？[停顿] 月亮上的人……都是蓝头发的！",
+   "en_tts": "My hair? (pause) Everyone on the moon has blue hair!",
+   "placeholder": false,
+   "uid": "kimi-0005"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "（偷偷往琴盒里塞饭团）",
+   "zh_tts": "[耳语]",
+   "en_tts": "(whispers)",
+   "placeholder": false,
+   "uid": "kimi-0006"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "弦、弦断了一根……不是我拉断的！",
+   "zh_tts": "弦、[结巴] 弦断了一根……不是我拉断的！",
+   "en_tts": "(stutters) A-a string snapped... I didn't do it!",
+   "placeholder": false,
+   "uid": "kimi-0007"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "……尾巴？Kimi 也有尾巴，你不知道而已",
+   "zh_tts": "……尾巴？Kimi 也有尾巴，你不知道而已[轻笑]",
+   "en_tts": "...Tail? Kimi has one too, you just didn't know! (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0008"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "琴还给她……弦上可能有点饭粒。",
+   "zh_tts": "琴还给她……[耳语] 弦上可能有点饭粒。",
+   "en_tts": "Returning her violin... (whispers) might be rice on the strings.",
+   "placeholder": false,
+   "uid": "kimi-0009"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "发夹还给 Kimi，纸月亮我自己留着！",
+   "zh_tts": "发夹还给 Kimi，纸月亮我自己留着！[笑]",
+   "en_tts": "Returning Kimi's hairpin, keeping the paper moon! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0010"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "没人发现～今天我也是音乐少女！",
+   "zh_tts": "没人发现～今天我也是音乐少女！[笑]",
+   "en_tts": "Nobody noticed! I'm a music girl today too! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0011"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "♪ 白米饭～白米饭～（越拉越跑调）",
+   "zh_tts": "[哼歌] 白米饭～白米饭～",
+   "en_tts": "(humming) White rice, white rice~",
+   "placeholder": false,
+   "uid": "kimi-0012"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "红格围巾配小铃铛，一摇就是前奏呀！",
+   "zh_tts": "红格围巾配小铃铛，一摇就是前奏呀！",
+   "en_tts": "Plaid scarf and bells—instant prelude!",
+   "placeholder": false,
+   "uid": "kimi-0013"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "铃铛系在弓尖，月光和雪花都能和声！",
+   "zh_tts": "铃铛系在弓尖，[停顿] 月光和雪花都能和声！",
+   "en_tts": "Bell on my bow tip—(pause) moonlight in harmony!",
+   "placeholder": false,
+   "uid": "kimi-0014"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "悄悄开场圣诞独奏，雪夜正好当指挥！",
+   "zh_tts": "[耳语] 悄悄开场圣诞独奏，雪夜正好当指挥！",
+   "en_tts": "(whispers) Secret Christmas solo! Let snow conduct.",
+   "placeholder": false,
+   "uid": "kimi-0015"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "借颗铃铛配琴弓，连风都踩着圆舞曲！",
+   "zh_tts": "借颗铃铛配琴弓，连风都踩着圆舞曲！[笑]",
+   "en_tts": "Bow plus bell—even the wind's waltzing! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0016"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "坏了捂不住！这铃铛自己唱上高音啦！",
+   "zh_tts": "坏了捂不住！[惊呼] 这铃铛自己唱上高音啦！",
+   "en_tts": "Can't muffle it! (gasps) This bell wants a solo!",
+   "placeholder": false,
+   "uid": "kimi-0017"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "铃铛还回去啦，谢谢聆听，认真谢幕！",
+   "zh_tts": "铃铛还回去啦，谢谢聆听，认真谢幕！[笑]",
+   "en_tts": "Bell's back on the scarf! Taking my bow! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0018"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "围巾裹铃全静音，踮脚回月亮写新曲！",
+   "zh_tts": "围巾裹铃全静音，[耳语] 踮脚回月亮写新曲！",
+   "en_tts": "All muffled! (whispers) Tiptoeing back to the moon!",
+   "placeholder": false,
+   "uid": "kimi-0019"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "（轻轻晃着脚，哼着调子）",
+   "zh_tts": "[哼歌]",
+   "en_tts": "(humming)",
+   "placeholder": false,
+   "uid": "kimi-0020"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "今天想听什么曲子呀～",
+   "zh_tts": "今天想听什么曲子呀～[轻笑]",
+   "en_tts": "What piece do you wanna hear today~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0021"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "月亮今天也很亮呢～",
+   "zh_tts": "月亮今天也很亮呢～[哼歌]",
+   "en_tts": "The moon is so bright today too! (humming)",
+   "placeholder": false,
+   "uid": "kimi-0022"
+  },
+  {
+   "actions": [
+    "conduct"
+   ],
+   "original": "一、二、三，弦乐进～",
+   "zh_tts": "一、二、三，[停顿] 弦乐进～",
+   "en_tts": "One, two, three - (pause) strings, come in!",
+   "placeholder": false,
+   "uid": "kimi-0023"
+  },
+  {
+   "actions": [
+    "conduct"
+   ],
+   "original": "月亮乐团，预备——起！",
+   "zh_tts": "月亮乐团，预备——起！[笑]",
+   "en_tts": "Moon orchestra, ready... and play! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0024"
+  },
+  {
+   "actions": [
+    "conduct"
+   ],
+   "original": "这一段要轻轻的哦～",
+   "zh_tts": "这一段要轻轻的哦～[耳语]",
+   "en_tts": "Keep this part nice and soft~ (whispers)",
+   "placeholder": false,
+   "uid": "kimi-0025"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "嗯嗯，你说你说！",
+   "zh_tts": "嗯嗯，你说你说！[笑]",
+   "en_tts": "Mhmm, go on, tell me! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0026"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "我在听哦，一个字都不会漏～",
+   "zh_tts": "我在听哦，一个字都不会漏～[轻笑]",
+   "en_tts": "I'm listening! Won't miss a word~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0027"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "慢慢讲，我记得住的",
+   "zh_tts": "慢慢讲，我记得住的",
+   "en_tts": "Take your time, I'll remember it all",
+   "placeholder": false,
+   "uid": "kimi-0028"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "让我想想……旋律快出来了",
+   "zh_tts": "让我想想……[停顿] 旋律快出来了[哼歌]",
+   "en_tts": "Let me think... (pause) the melody's coming! (humming)",
+   "placeholder": false,
+   "uid": "kimi-0029"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "嗯……这里应该接哪个音呢",
+   "zh_tts": "嗯……[哼歌] 这里应该接哪个音呢",
+   "en_tts": "Hmm... (humming) which note comes next here?",
+   "placeholder": false,
+   "uid": "kimi-0030"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "（手指在脸颊上打拍子）",
+   "zh_tts": "[哼歌]",
+   "en_tts": "(humming)",
+   "placeholder": false,
+   "uid": "kimi-0031"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "我看看谱子……",
+   "zh_tts": "我看看谱子……",
+   "en_tts": "Let me check the score...",
+   "placeholder": false,
+   "uid": "kimi-0032"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "原来是这样写的呀",
+   "zh_tts": "原来是这样写的呀[轻笑]",
+   "en_tts": "Ooh, so that's how it's written! (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0033"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "这一页……好，下一页！",
+   "zh_tts": "这一页……好，下一页！",
+   "en_tts": "This page... okay, next page!",
+   "placeholder": false,
+   "uid": "kimi-0034"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "我来写～像写谱子一样",
+   "zh_tts": "我来写～像写谱子一样[轻笑]",
+   "en_tts": "I'll write it~ Just like a score (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0035"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "一个音符一个音符地落下去",
+   "zh_tts": "一个音符一个音符地落下去[哼歌]",
+   "en_tts": "Note by note, onto the page... (humming)",
+   "placeholder": false,
+   "uid": "kimi-0036"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "写得工工整整的哦",
+   "zh_tts": "写得工工整整的哦",
+   "en_tts": "Writing it nice and neat for you!",
+   "placeholder": false,
+   "uid": "kimi-0037"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "开演！",
+   "zh_tts": "开演！[笑]",
+   "en_tts": "Showtime! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0038"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "交给我，马上就好！",
+   "zh_tts": "交给我，马上就好！",
+   "en_tts": "Leave it to me, done in a flash!",
+   "placeholder": false,
+   "uid": "kimi-0039"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "节拍对上了，开始！",
+   "zh_tts": "节拍对上了，开始！",
+   "en_tts": "Tempo's locked in, let's go!",
+   "placeholder": false,
+   "uid": "kimi-0040"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "我找找看……在哪一页呢",
+   "zh_tts": "我找找看……在哪一页呢",
+   "en_tts": "Let me look... which page is it on?",
+   "placeholder": false,
+   "uid": "kimi-0041"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "翻一翻乐谱，应该就在这里",
+   "zh_tts": "翻一翻乐谱，应该就在这里",
+   "en_tts": "Flipping the score, it's right here...",
+   "placeholder": false,
+   "uid": "kimi-0042"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "找到啦？……还没，再找找！",
+   "zh_tts": "找到啦？……还没，再找找！[轻笑]",
+   "en_tts": "Found it?...Nope, still looking! (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0043"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "这一段请你来拉～",
+   "zh_tts": "这一段请你来拉～[轻笑]",
+   "en_tts": "You take this part for me~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0044"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "合奏开始，你负责这个声部！",
+   "zh_tts": "合奏开始，你负责这个声部！[笑]",
+   "en_tts": "Ensemble time! You've got this part! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0045"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "拜托啦，我在旁边给你打拍子",
+   "zh_tts": "拜托啦，我在旁边给你打拍子",
+   "en_tts": "Counting on you! I'll keep the beat",
+   "placeholder": false,
+   "uid": "kimi-0046"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "好耶！演完啦～",
+   "zh_tts": "好耶！[笑] 演完啦～",
+   "en_tts": "Yay! (laughs) Performance complete~",
+   "placeholder": false,
+   "uid": "kimi-0047"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "成功了成功了！",
+   "zh_tts": "成功了成功了！[笑]",
+   "en_tts": "We did it, we did it! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0048"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "这一曲很完美吧！",
+   "zh_tts": "这一曲很完美吧！[轻笑]",
+   "en_tts": "That piece was flawless, right! (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0049"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "谢幕～（鞠躬）",
+   "zh_tts": "谢幕～[笑]",
+   "en_tts": "Taking a bow~ (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0050"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "这么大的活，一曲就演完啦！",
+   "zh_tts": "这么大的活，一曲就演完啦！[笑]",
+   "en_tts": "Huge job, finished in one piece! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0051"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "掌声在哪里～",
+   "zh_tts": "掌声在哪里～[轻笑]",
+   "en_tts": "Where's my applause~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0052"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "啊……拉错了一个音",
+   "zh_tts": "啊……拉错了一个音[吸鼻子]",
+   "en_tts": "Ah... I hit an off-key note (sniffs)",
+   "placeholder": false,
+   "uid": "kimi-0053"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "出了点小差错，我马上改！",
+   "zh_tts": "出了点小差错，我马上改！",
+   "en_tts": "Tiny slip-up, fixing it right now!",
+   "placeholder": false,
+   "uid": "kimi-0054"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "欸？刚才那里不对……",
+   "zh_tts": "欸？刚才那里不对……[耳语]",
+   "en_tts": "Huh? That part wasn't right... (whispers)",
+   "placeholder": false,
+   "uid": "kimi-0055"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "呀！",
+   "zh_tts": "呀！[惊呼]",
+   "en_tts": "Oh my! (gasps)",
+   "placeholder": false,
+   "uid": "kimi-0056"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "吓、吓了我一跳！",
+   "zh_tts": "吓、[结巴] 吓了我一跳！",
+   "en_tts": "(stutters) Whoa, y-you startled me!",
+   "placeholder": false,
+   "uid": "kimi-0057"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "弦差点断了！",
+   "zh_tts": "弦差点断了！[惊呼]",
+   "en_tts": "My string almost snapped! (gasps)",
+   "placeholder": false,
+   "uid": "kimi-0058"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "嘿嘿……再摸一下下",
+   "zh_tts": "嘿嘿……[轻笑] 再摸一下下",
+   "en_tts": "Hehe... (chuckles) just one more pat",
+   "placeholder": false,
+   "uid": "kimi-0059"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "头发要乱掉啦～",
+   "zh_tts": "头发要乱掉啦～[笑]",
+   "en_tts": "My hair's gonna get messy~ (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0060"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "被夸了！今天多拉一首给你听",
+   "zh_tts": "被夸了！[笑] 今天多拉一首给你听",
+   "en_tts": "Yay, praise! (laughs) I'll play an encore for you",
+   "placeholder": false,
+   "uid": "kimi-0061"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "……（抱着靠垫睡着了）",
+   "zh_tts": "……[呼气][打哈欠]",
+   "en_tts": "...(exhales) (yawns)",
+   "placeholder": false,
+   "uid": "kimi-0062"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "唔……月亮……",
+   "zh_tts": "唔……[耳语] 月亮……",
+   "en_tts": "Mmm... (whispers) the moon...",
+   "placeholder": false,
+   "uid": "kimi-0063"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "（梦里还在哼调子）",
+   "zh_tts": "[哼歌]",
+   "en_tts": "(humming)",
+   "placeholder": false,
+   "uid": "kimi-0064"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "额度……快拉不动了……",
+   "zh_tts": "额度……快拉不动了……[叹气]",
+   "en_tts": "Quota's low... can barely play... (sighs)",
+   "placeholder": false,
+   "uid": "kimi-0065"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "今天的份好像用得差不多了",
+   "zh_tts": "今天的份好像用得差不多了",
+   "en_tts": "Think I'm almost out for today...",
+   "placeholder": false,
+   "uid": "kimi-0066"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "弓都举不起来了……",
+   "zh_tts": "弓都举不起来了……[叹气]",
+   "en_tts": "Can't even lift my bow anymore... (sighs)",
+   "placeholder": false,
+   "uid": "kimi-0067"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "♪～",
+   "zh_tts": "[哼歌]～",
+   "en_tts": "(humming)",
+   "placeholder": false,
+   "uid": "kimi-0068"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "（拉了一小段）",
+   "zh_tts": "[哼歌]",
+   "en_tts": "(humming)",
+   "placeholder": false,
+   "uid": "kimi-0069"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "这段旋律送给你～",
+   "zh_tts": "[哼歌] 这段旋律送给你～[轻笑]",
+   "en_tts": "(humming) This little melody is for you~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0070"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "伸个懒腰～",
+   "zh_tts": "伸个懒腰～[呼气]",
+   "en_tts": "Time for a little stretch... (exhales)",
+   "placeholder": false,
+   "uid": "kimi-0071"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "坐久了，活动一下手指",
+   "zh_tts": "坐久了，活动一下手指",
+   "en_tts": "Sat too long, stretching my fingers!",
+   "placeholder": false,
+   "uid": "kimi-0072"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "嗯——舒服！",
+   "zh_tts": "嗯——舒服！[轻笑]",
+   "en_tts": "Mmmm... that feels great! (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0073"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "哈啊……",
+   "zh_tts": "哈啊……[打哈欠]",
+   "en_tts": "Haaah... (yawns)",
+   "placeholder": false,
+   "uid": "kimi-0074"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "有点困了……",
+   "zh_tts": "有点困了……[打哈欠]",
+   "en_tts": "Getting a little sleepy... (yawns)",
+   "placeholder": false,
+   "uid": "kimi-0075"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "练了好久的琴，眼睛要眯起来了",
+   "zh_tts": "练了好久的琴，[打哈欠] 眼睛要眯起来了[耳语]",
+   "en_tts": "Practiced so long,(yawns) my eyes are closing... (whispers)",
+   "placeholder": false,
+   "uid": "kimi-0076"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "画一张封面给你～",
+   "zh_tts": "画一张封面给你～[轻笑]",
+   "en_tts": "Drawing an album cover for you~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0077"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "月亮要画成银色的",
+   "zh_tts": "月亮要画成银色的[哼歌]",
+   "en_tts": "Gotta paint the moon in silver! (humming)",
+   "placeholder": false,
+   "uid": "kimi-0078"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "颜色调得刚刚好",
+   "zh_tts": "颜色调得刚刚好",
+   "en_tts": "The colors blended just right!",
+   "placeholder": false,
+   "uid": "kimi-0079"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "把乐谱整理一下，留下最好听的几段",
+   "zh_tts": "把乐谱整理一下，[哼歌] 留下最好听的几段",
+   "en_tts": "Tidying the score, (humming) keeping the best parts",
+   "placeholder": false,
+   "uid": "kimi-0080"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "收拢收拢，系上蝴蝶结～",
+   "zh_tts": "收拢收拢，系上蝴蝶结～[轻笑]",
+   "en_tts": "Fold it neat and tie a ribbon~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0081"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "太长了，我来压一压",
+   "zh_tts": "太长了，我来压一压",
+   "en_tts": "Way too long, let me trim it down!",
+   "placeholder": false,
+   "uid": "kimi-0082"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "这两首你想听哪一首？",
+   "zh_tts": "这两首你想听哪一首？",
+   "en_tts": "Which of these two tunes do you want?",
+   "placeholder": false,
+   "uid": "kimi-0083"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "左边还是右边呀？",
+   "zh_tts": "左边还是右边呀？",
+   "en_tts": "Left one or right one?",
+   "placeholder": false,
+   "uid": "kimi-0084"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "你来选，我照着拉～",
+   "zh_tts": "你来选，我照着拉～[轻笑]",
+   "en_tts": "You pick, and I'll play along~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0085"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "有新东西！是礼物吗？",
+   "zh_tts": "有新东西！[惊呼] 是礼物吗？",
+   "en_tts": "Ooh, something new! (gasps) Is it a gift?",
+   "placeholder": false,
+   "uid": "kimi-0086"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "拆开看看～",
+   "zh_tts": "拆开看看～",
+   "en_tts": "Let's unwrap it and see~",
+   "placeholder": false,
+   "uid": "kimi-0087"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "新版本，新曲子！",
+   "zh_tts": "新版本，新曲子！[笑]",
+   "en_tts": "New update, new tunes! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0088"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "我先回月亮上啦，下次见～",
+   "zh_tts": "我先回月亮上啦，下次见～[轻笑]",
+   "en_tts": "Heading back to the moon, see you~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0089"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "琴收好了，拜拜～",
+   "zh_tts": "琴收好了，拜拜～[笑]",
+   "en_tts": "Violin's packed away, bye-bye! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0090"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "下次给你拉新曲子！",
+   "zh_tts": "下次给你拉新曲子！",
+   "en_tts": "I'll play a new piece next time!",
+   "placeholder": false,
+   "uid": "kimi-0091"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "这边也安排上啦",
+   "zh_tts": "这边也安排上啦",
+   "en_tts": "Got this side lined up too!",
+   "placeholder": false,
+   "uid": "kimi-0092"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "两个声部我一起拉！",
+   "zh_tts": "两个声部我一起拉！",
+   "en_tts": "Playing both parts at once!",
+   "placeholder": false,
+   "uid": "kimi-0093"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "左手右手都没闲着～",
+   "zh_tts": "左手右手都没闲着～[轻笑]",
+   "en_tts": "Both hands are busy right now~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0094"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "谱子掉了掉了！",
+   "zh_tts": "谱子掉了掉了！[惊呼]",
+   "en_tts": "My sheet music's falling! (gasps)",
+   "placeholder": false,
+   "uid": "kimi-0095"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "等、等一下，太多啦……",
+   "zh_tts": "等、[结巴] 等一下，太多啦……",
+   "en_tts": "(stutters) W-wait a sec, too much at once...",
+   "placeholder": false,
+   "uid": "kimi-0096"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "一首一首来，马上轮到你！",
+   "zh_tts": "一首一首来，马上轮到你！",
+   "en_tts": "One tune at a time, you're up next!",
+   "placeholder": false,
+   "uid": "kimi-0097"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "……（抱着手臂）",
+   "zh_tts": "……[吸鼻子]",
+   "en_tts": "... (sniffs)",
+   "placeholder": false,
+   "uid": "kimi-0098"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "不要晃啦，会走音的",
+   "zh_tts": "不要晃啦，会走音的[耳语]",
+   "en_tts": "Stop shaking me, I'll go off-key! (whispers)",
+   "placeholder": false,
+   "uid": "kimi-0099"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "哼，这样我不开心",
+   "zh_tts": "哼，[吸鼻子] 这样我不开心",
+   "en_tts": "Hmph, (sniffs) that's not very nice!",
+   "placeholder": false,
+   "uid": "kimi-0100"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "哼！",
+   "zh_tts": "哼！[吸鼻子]",
+   "en_tts": "Hmph! (snorts)",
+   "placeholder": false,
+   "uid": "kimi-0101"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "我要生气了哦！",
+   "zh_tts": "我要生气了哦！[吸鼻子]",
+   "en_tts": "I'm gonna get mad, really! (snorts)",
+   "placeholder": false,
+   "uid": "kimi-0102"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "（鼓起脸）",
+   "zh_tts": "[吸鼻子]",
+   "en_tts": "(snorts)",
+   "placeholder": false,
+   "uid": "kimi-0103"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "别晃了！琴要掉了！",
+   "zh_tts": "别晃了！[惊呼] 琴要掉了！",
+   "en_tts": "Stop shaking! (gasps) I'll drop my violin!",
+   "placeholder": false,
+   "uid": "kimi-0104"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "再晃我就不拉给你听了！",
+   "zh_tts": "再晃我就不拉给你听了！",
+   "en_tts": "Keep shaking and no more music!",
+   "placeholder": false,
+   "uid": "kimi-0105"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "真的生气了！！",
+   "zh_tts": "真的生气了！！[吸鼻子]",
+   "en_tts": "I'm really mad now!! (snorts)",
+   "placeholder": false,
+   "uid": "kimi-0106"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "……（抱着琴转过去）",
+   "zh_tts": "……[吸鼻子]",
+   "en_tts": "... (sniffs)",
+   "placeholder": false,
+   "uid": "kimi-0107"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "不理你了",
+   "zh_tts": "不理你了[耳语]",
+   "en_tts": "I'm not speaking to you. (whispers)",
+   "placeholder": false,
+   "uid": "kimi-0108"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "今天的曲子取消了",
+   "zh_tts": "今天的曲子取消了[吸鼻子]",
+   "en_tts": "Today's concert is canceled. (sniffs)",
+   "placeholder": false,
+   "uid": "kimi-0109"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "头好晕……",
+   "zh_tts": "头好晕……[耳语]",
+   "en_tts": "So dizzy... (whispers)",
+   "placeholder": false,
+   "uid": "kimi-0110"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "月亮在转……",
+   "zh_tts": "月亮在转……",
+   "en_tts": "The moon is spinning...",
+   "placeholder": false,
+   "uid": "kimi-0111"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "音符都飘起来了……",
+   "zh_tts": "音符都飘起来了……[哼歌]",
+   "en_tts": "All the notes are floating away... (humming)",
+   "placeholder": false,
+   "uid": "kimi-0112"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "……这样就想让我原谅你吗",
+   "zh_tts": "……这样就想让我原谅你吗[吸鼻子]",
+   "en_tts": "...You think that'll win me over? (snorts)",
+   "placeholder": false,
+   "uid": "kimi-0113"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "（偷偷笑了一下）",
+   "zh_tts": "[轻笑]",
+   "en_tts": "(chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0114"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "那……再说一句好听的",
+   "zh_tts": "那……[停顿] 再说一句好听的",
+   "en_tts": "Well... (pause) say one more sweet thing",
+   "placeholder": false,
+   "uid": "kimi-0115"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "好啦，原谅你了～",
+   "zh_tts": "好啦，原谅你了～[笑]",
+   "en_tts": "All right, all is forgiven. (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0116"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "下次要好好听我拉完哦",
+   "zh_tts": "下次要好好听我拉完哦[轻笑]",
+   "en_tts": "Listen till the end next time, okay? (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0117"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "那我们和好啦！",
+   "zh_tts": "那我们和好啦！[笑]",
+   "en_tts": "Okay, we're friends again! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0118"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "正演着呢，别晃呀～",
+   "zh_tts": "正演着呢，别晃呀～",
+   "en_tts": "Mid-performance here, don't shake~",
+   "placeholder": false,
+   "uid": "kimi-0119"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "手一抖就拉错音啦",
+   "zh_tts": "手一抖就拉错音啦",
+   "en_tts": "If my hand slips, I'll go off-key!",
+   "placeholder": false,
+   "uid": "kimi-0120"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "等我把这段拉完！",
+   "zh_tts": "等我把这段拉完！",
+   "en_tts": "Wait till I finish this phrase!",
+   "placeholder": false,
+   "uid": "kimi-0121"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "晃我也没用哦，还在等你选呢～",
+   "zh_tts": "晃我也没用哦，还在等你选呢～[轻笑]",
+   "en_tts": "Shaking won't help, still waiting on you~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0122"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "快选一首嘛",
+   "zh_tts": "快选一首嘛",
+   "en_tts": "Come on, pick a tune!",
+   "placeholder": false,
+   "uid": "kimi-0123"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "你选好我才能开始呀",
+   "zh_tts": "你选好我才能开始呀",
+   "en_tts": "I can't start until you choose!",
+   "placeholder": false,
+   "uid": "kimi-0124"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "好几首一起拉，已经很忙啦～",
+   "zh_tts": "好几首一起拉，已经很忙啦～[笑]",
+   "en_tts": "Juggling tunes here, super busy~ (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0125"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "别晃，谱子要掉了！",
+   "zh_tts": "别晃，[惊呼] 谱子要掉了！",
+   "en_tts": "Don't shake, (gasps) my sheets will fall!",
+   "placeholder": false,
+   "uid": "kimi-0126"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "手都不够用了！",
+   "zh_tts": "手都不够用了！[笑]",
+   "en_tts": "I don't have enough hands! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0127"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "做完了哦。下次可以别晃吗？",
+   "zh_tts": "做完了哦。下次可以别晃吗？[轻笑]",
+   "en_tts": "All done. No shaking next time, okay? (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0128"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "拉完了……刚才真的有点晕",
+   "zh_tts": "拉完了……刚才真的有点晕[叹气]",
+   "en_tts": "Finished... I got kinda dizzy there (sighs)",
+   "placeholder": false,
+   "uid": "kimi-0129"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "一边被晃一边干活，好难",
+   "zh_tts": "一边被晃一边干活，好难[耳语]",
+   "en_tts": "Working while getting shaken is hard! (whispers)",
+   "placeholder": false,
+   "uid": "kimi-0130"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "干活的时候还一直晃，好过分……",
+   "zh_tts": "干活的时候还一直晃，好过分……[吸鼻子]",
+   "en_tts": "Shaking me while I work is so mean... (sniffs)",
+   "placeholder": false,
+   "uid": "kimi-0131"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "我认真演，你却一直晃我",
+   "zh_tts": "我认真演，你却一直晃我[吸鼻子]",
+   "en_tts": "I played seriously and you shook me! (snorts)",
+   "placeholder": false,
+   "uid": "kimi-0132"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "哼，下次不给你拉曲子了",
+   "zh_tts": "哼，[吸鼻子] 下次不给你拉曲子了",
+   "en_tts": "Hmph, (snorts) no violin for you next time!",
+   "placeholder": false,
+   "uid": "kimi-0133"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "干活时还一直晃！今天不演了！",
+   "zh_tts": "干活时还一直晃！今天不演了！",
+   "en_tts": "Shaking me mid-task! Show's over!",
+   "placeholder": false,
+   "uid": "kimi-0134"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "做完了！……哼！",
+   "zh_tts": "做完了！……哼！[吸鼻子]",
+   "en_tts": "It's done!...Hmph! (snorts)",
+   "placeholder": false,
+   "uid": "kimi-0135"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "琴弦都要被你晃断了！",
+   "zh_tts": "琴弦都要被你晃断了！[惊呼]",
+   "en_tts": "You almost snapped my strings! (gasps)",
+   "placeholder": false,
+   "uid": "kimi-0136"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早上好～来一首晨曲吧",
+   "zh_tts": "早上好～[笑] 来一首晨曲吧",
+   "en_tts": "Good morning~ (laughs) Time for a morning tune!",
+   "placeholder": false,
+   "uid": "kimi-0137"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早安！今天也一起加油～",
+   "zh_tts": "早安！今天也一起加油～[轻笑]",
+   "en_tts": "Morning! Let's do our best today! (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0138"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "中午啦，先吃饭再干活哦",
+   "zh_tts": "中午啦，先吃饭再干活哦",
+   "en_tts": "It's noon! Eat lunch before working",
+   "placeholder": false,
+   "uid": "kimi-0139"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "午饭时间～",
+   "zh_tts": "午饭时间～[笑]",
+   "en_tts": "Lunchtime~ (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0140"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "下午好～困了吗？我拉一段提提神",
+   "zh_tts": "下午好～困了吗？我拉一段提提神[轻笑]",
+   "en_tts": "Afternoon~ Sleepy? Here's a peppy tune (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0141"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "下午茶配小夜曲～",
+   "zh_tts": "下午茶配小夜曲～[哼歌]",
+   "en_tts": "Afternoon tea with a serenade~ (humming)",
+   "placeholder": false,
+   "uid": "kimi-0142"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "晚上好～月亮出来啦",
+   "zh_tts": "晚上好～月亮出来啦[笑]",
+   "en_tts": "Good evening~ The moon is out! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0143"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "傍晚的风好舒服～",
+   "zh_tts": "傍晚的风好舒服～[轻笑]",
+   "en_tts": "The evening breeze feels so nice! (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0144"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "夜深了，要早点休息哦",
+   "zh_tts": "夜深了，要早点休息哦[耳语]",
+   "en_tts": "It's late, get some rest soon, okay? (whispers)",
+   "placeholder": false,
+   "uid": "kimi-0145"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "月亮都升得好高了",
+   "zh_tts": "月亮都升得好高了",
+   "en_tts": "The moon is already so high up!",
+   "placeholder": false,
+   "uid": "kimi-0146"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "这么晚还没睡呀……",
+   "zh_tts": "这么晚还没睡呀……[耳语]",
+   "en_tts": "Still awake this late...? (whispers)",
+   "placeholder": false,
+   "uid": "kimi-0147"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "（揉眼睛）你也还醒着吗？",
+   "zh_tts": "[打哈欠] 你也还醒着吗？",
+   "en_tts": "(yawns) You're still up too?",
+   "placeholder": false,
+   "uid": "kimi-0148"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "不给糖就捣蛋～",
+   "zh_tts": "不给糖就捣蛋～[轻笑]",
+   "en_tts": "Trick or treat~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0149"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "万圣节快乐！今晚的月亮好圆",
+   "zh_tts": "万圣节快乐！今晚的月亮好圆[笑]",
+   "en_tts": "Happy Halloween! The moon's so full! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0150"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "圣诞快乐！给你拉一首铃儿响叮当～",
+   "zh_tts": "圣诞快乐！[笑] 给你拉一首铃儿响叮当～",
+   "en_tts": "Merry Christmas! (laughs) Jingle Bells for you~",
+   "placeholder": false,
+   "uid": "kimi-0151"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "圣诞快乐呀",
+   "zh_tts": "圣诞快乐呀[笑]",
+   "en_tts": "Merry Christmas! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0152"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "新年快乐！新的一年也请多指教～",
+   "zh_tts": "新年快乐！新的一年也请多指教～[笑]",
+   "en_tts": "Happy New Year! Let's have a great year~ (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0153"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "倒数结束，干杯！",
+   "zh_tts": "倒数结束，干杯！[笑]",
+   "en_tts": "Countdown's over, cheers! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0154"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "过年好！给你拉一段喜庆的～",
+   "zh_tts": "过年好！给你拉一段喜庆的～[笑]",
+   "en_tts": "Happy Lunar New Year! A festive tune~ (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0155"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "新春快乐！",
+   "zh_tts": "新春快乐！[笑]",
+   "en_tts": "Happy Spring Festival! (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0156"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "元宵节快乐～月亮和灯笼都好亮",
+   "zh_tts": "元宵节快乐～月亮和灯笼都好亮[笑]",
+   "en_tts": "Happy Lantern Festival! Everything glows (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0157"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "一起去看灯吧",
+   "zh_tts": "一起去看灯吧[轻笑]",
+   "en_tts": "Let's go see the lanterns together! (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0158"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "端午安康～",
+   "zh_tts": "端午安康～[轻笑]",
+   "en_tts": "Happy Dragon Boat Festival~ (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0159"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "粽子是甜的还是咸的呀？",
+   "zh_tts": "粽子是甜的还是咸的呀？",
+   "en_tts": "Sweet zongzi or savory ones?",
+   "placeholder": false,
+   "uid": "kimi-0160"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "中秋快乐！今天是我的主场～",
+   "zh_tts": "中秋快乐！今天是我的主场～[笑]",
+   "en_tts": "Happy Mid-Autumn! Tonight's my stage~ (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0161"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "月亮最圆的一天，一起赏月吧",
+   "zh_tts": "月亮最圆的一天，一起赏月吧[轻笑]",
+   "en_tts": "Fullest moon tonight, let's watch it! (chuckles)",
+   "placeholder": false,
+   "uid": "kimi-0162"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "国庆快乐～出去玩吗？",
+   "zh_tts": "国庆快乐～出去玩吗？[笑]",
+   "en_tts": "Happy National Day~ Going anywhere? (laughs)",
+   "placeholder": false,
+   "uid": "kimi-0163"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "假期啦！带上琴出发",
+   "zh_tts": "假期啦！[笑] 带上琴出发",
+   "en_tts": "Holiday time! (laughs) Violin packed, let's go!",
+   "placeholder": false,
+   "uid": "kimi-0164"
+  }
+ ]
+}

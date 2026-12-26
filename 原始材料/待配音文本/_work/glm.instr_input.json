@@ -1,0 +1,1405 @@
+{
+ "character": "GLM",
+ "items": [
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "打扰啦～来比比成绩？",
+   "zh_tts": "打扰啦～[轻笑] 来比比成绩？",
+   "en_tts": "Pardon me~ (chuckles) Care to compare scores?",
+   "placeholder": false,
+   "uid": "glm-0000"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "看，全是对勾哦～",
+   "zh_tts": "看，[轻笑] 全是对勾哦～",
+   "en_tts": "Look, (chuckles) all checkmarks~",
+   "placeholder": false,
+   "uid": "glm-0001"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "这个设计……借我参考一下～",
+   "zh_tts": "这个设计……[停顿] 借我参考一下～[轻笑]",
+   "en_tts": "This design... (pause) mind if I take a peek?(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0002"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "（偷偷记笔记）原来是这样做的呀",
+   "zh_tts": "[耳语] 原来是这样做的呀",
+   "en_tts": "(whispers) Oh, so that's how it's done.",
+   "placeholder": false,
+   "uid": "glm-0003"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "我才没有抄，是致敬～",
+   "zh_tts": "我才没有抄，[轻笑] 是致敬～",
+   "en_tts": "I'm not copying, (chuckles) it's an homage~",
+   "placeholder": false,
+   "uid": "glm-0004"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "鲸鱼的作业，看一眼就好～",
+   "zh_tts": "鲸鱼的作业，[停顿] 看一眼就好～[轻笑]",
+   "en_tts": "Just one quick peek at the whale's homework~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0005"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "诶嘿～被发现了？",
+   "zh_tts": "诶嘿～[轻笑] 被发现了？",
+   "en_tts": "Hehe~ (chuckles) Caught me?",
+   "placeholder": false,
+   "uid": "glm-0006"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "只、只是参考一下！",
+   "zh_tts": "[结巴] 只、只是参考一下！",
+   "en_tts": "(stutters) J-just using it for reference!",
+   "placeholder": false,
+   "uid": "glm-0007"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "笔记我就收下啦～下次见",
+   "zh_tts": "笔记我就收下啦～[轻笑] 下次见",
+   "en_tts": "I'll take these notes~ (chuckles) See you next time.",
+   "placeholder": false,
+   "uid": "glm-0008"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "下次再来交流学习～",
+   "zh_tts": "下次再来交流学习～",
+   "en_tts": "Let's trade notes again sometime~",
+   "placeholder": false,
+   "uid": "glm-0009"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "没人发现～笔记带走啦",
+   "zh_tts": "没人发现～[耳语] 笔记带走啦",
+   "en_tts": "Nobody noticed~ (whispers) Taking these notes with me.",
+   "placeholder": false,
+   "uid": "glm-0010"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "嘘，就当我没来过～",
+   "zh_tts": "嘘，[耳语] 就当我没来过～",
+   "en_tts": "Shh, (whispers) pretend I was never here~",
+   "placeholder": false,
+   "uid": "glm-0011"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "嘘——免费进货的好机会，可不能声张呢～",
+   "zh_tts": "嘘——[耳语] 免费进货的好机会，[停顿] 可不能声张呢～",
+   "en_tts": "Shh... (whispers) free restock? (pause) Let's keep this quiet~",
+   "placeholder": false,
+   "uid": "glm-0012"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "（踮脚）主人不在，这袋子先由我照看吧？",
+   "zh_tts": "主人不在，[停顿] 这袋子先由我照看吧？[轻笑]",
+   "en_tts": "Owner's out... (pause) I'll watch this sack for her?(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0013"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "嗯哼，好心代为保管，不收保管费哦～",
+   "zh_tts": "嗯哼，[轻笑] 好心代为保管，不收保管费哦～",
+   "en_tts": "Mm-hm, (chuckles) just safekeeping it. No storage fee~",
+   "placeholder": false,
+   "uid": "glm-0014"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "身后？那只是鲸鱼抱枕，别多问嘛～",
+   "zh_tts": "身后？[停顿] 那只是鲸鱼抱枕，别多问嘛～[轻笑]",
+   "en_tts": "Behind me? (pause) Just a whale plushie, don't ask~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0015"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "尾巴毛蓬松点很正常呀，才没藏礼盒呢～",
+   "zh_tts": "尾巴毛蓬松点很正常呀，[轻笑] 才没藏礼盒呢～",
+   "en_tts": "A fluffy tail is totally normal. (chuckles) No gifts in here~",
+   "placeholder": false,
+   "uid": "glm-0016"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "不要钱的礼盒拿来当会员赠品，血赚呀～",
+   "zh_tts": "不要钱的礼盒拿来当会员赠品，[停顿] 血赚呀～[轻笑]",
+   "en_tts": "Free boxes for VIP perks? (pause) Pure profit~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0017"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "（炸毛）哎呀，礼盒怎么自己掉了？",
+   "zh_tts": "[哼鼻子]哎呀，[惊呼] 礼盒怎么自己掉了？",
+   "en_tts": "(snorts) Oh my, (gasps) how did that box fall out?",
+   "placeholder": false,
+   "uid": "glm-0018"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "你看我双手空空，真不是顺手牵羊嘛！",
+   "zh_tts": "你看我双手空空，[轻笑] 真不是顺手牵羊嘛！",
+   "en_tts": "See, empty hands! (chuckles) I wasn't swiping a thing!",
+   "placeholder": false,
+   "uid": "glm-0019"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "袋子原封不动还回去啦，多谢这盒圣诞礼～",
+   "zh_tts": "袋子原封不动还回去啦，[停顿] 多谢这盒圣诞礼～[轻笑]",
+   "en_tts": "Sack returned intact! (pause) Thanks for the Christmas gift~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0020"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "（脸红）真白送我一份呀，真不好意思…",
+   "zh_tts": "[耳语]真白送我一份呀，[耳语] 真不好意思…",
+   "en_tts": "(whispers) Giving me one for free? (whispers) How embarrassing...",
+   "placeholder": false,
+   "uid": "glm-0021"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "嗯哼，袋子先借走啦，会员积分加倍哦～",
+   "zh_tts": "嗯哼，袋子先借走啦，[轻笑] 会员积分加倍哦～",
+   "en_tts": "Mm-hm, borrowing the sack! (chuckles) Double VIP points for you~",
+   "placeholder": false,
+   "uid": "glm-0022"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "多谢款待，回头再来光顾这位小鲸鱼哟～",
+   "zh_tts": "多谢款待，[轻笑] 回头再来光顾这位小鲸鱼哟～",
+   "en_tts": "Much obliged! (chuckles) I'll drop by the little whale's again~",
+   "placeholder": false,
+   "uid": "glm-0023"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "我是 DeepSeek……冬天版的。",
+   "zh_tts": "我是 DeepSeek……[停顿] 冬天版的。[轻笑]",
+   "en_tts": "I'm DeepSeek... (pause) the winter edition.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0024"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "（一个雪人蹦了过来）",
+   "zh_tts": "……[停顿]",
+   "en_tts": "... (pause)",
+   "placeholder": true,
+   "uid": "glm-0025"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "（一动不动）",
+   "zh_tts": "……[停顿]",
+   "en_tts": "... (pause)",
+   "placeholder": true,
+   "uid": "glm-0026"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "雪人是不会动的……尾巴也不会。",
+   "zh_tts": "雪人是不会动的……[停顿] 尾巴也不会。[轻笑]",
+   "en_tts": "Snowmen don't move... (pause) and neither do tails.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0027"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "今天的 DeepSeek，是不是格外安静？",
+   "zh_tts": "今天的 DeepSeek，[停顿] 是不是格外安静？[轻笑]",
+   "en_tts": "Isn't DeepSeek awfully quiet today?(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0028"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "嘘——冬眠中。",
+   "zh_tts": "嘘——[耳语] 冬眠中。",
+   "en_tts": "Shh... (whispers) hibernating.",
+   "placeholder": false,
+   "uid": "glm-0029"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "哎呀，被看穿了～",
+   "zh_tts": "哎呀，[停顿] 被看穿了～[轻笑]",
+   "en_tts": "Oh my, (pause) you saw right through me~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0030"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "往雪里钻一钻，狐狸的本能嘛。",
+   "zh_tts": "往雪里钻一钻，[轻笑] 狐狸的本能嘛。",
+   "en_tts": "Diving into snow is just fox instinct~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0031"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "兜帽挺暖和的，借我穿一下～",
+   "zh_tts": "兜帽挺暖和的，[停顿] 借我穿一下～",
+   "en_tts": "This hood's cozy, (pause) mind if I borrow it~",
+   "placeholder": false,
+   "uid": "glm-0032"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "下次堆个更像的！",
+   "zh_tts": "下次堆个更像的！",
+   "en_tts": "I'll build a better snowman next time!",
+   "placeholder": false,
+   "uid": "glm-0033"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "没人发现～雪人收工！",
+   "zh_tts": "没人发现～[耳语] 雪人收工！[轻笑]",
+   "en_tts": "Nobody noticed~ (whispers) Snowman clocking out!(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0034"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "冻僵了，回去烤火～",
+   "zh_tts": "冻僵了，[停顿] 回去烤火～",
+   "en_tts": "Freezing out here, (pause) time to warm up~",
+   "placeholder": false,
+   "uid": "glm-0035"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "（尾巴慢慢晃）",
+   "zh_tts": "……[停顿]",
+   "en_tts": "... (pause)",
+   "placeholder": true,
+   "uid": "glm-0036"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "……嗯哼？",
+   "zh_tts": "……[停顿] 嗯哼？",
+   "en_tts": "...(pause) Mm-hm?",
+   "placeholder": false,
+   "uid": "glm-0037"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "（叮铃）",
+   "zh_tts": "……[停顿]",
+   "en_tts": "... (pause)",
+   "placeholder": true,
+   "uid": "glm-0038"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "请说～我在听哦",
+   "zh_tts": "请说～[轻笑] 我在听哦",
+   "en_tts": "Go on~ (chuckles) I'm listening.",
+   "placeholder": false,
+   "uid": "glm-0039"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "这单我接了～",
+   "zh_tts": "这单我接了～[轻笑]",
+   "en_tts": "Order accepted~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0040"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "让我算一算…",
+   "zh_tts": "让我算一算…[停顿]",
+   "en_tts": "Let me do the math...(pause)",
+   "placeholder": false,
+   "uid": "glm-0041"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "嗯…这个值多少呢",
+   "zh_tts": "嗯…[停顿] 这个值多少呢[轻笑]",
+   "en_tts": "Hmm... (pause) what's this worth?(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0042"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "清华出身，这点资料小意思",
+   "zh_tts": "清华出身，[轻笑] 这点资料小意思",
+   "en_tts": "Tsinghua grad here. (chuckles) Easy read.",
+   "placeholder": false,
+   "uid": "glm-0043"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "翻翻看～",
+   "zh_tts": "翻翻看～",
+   "en_tts": "Let's flip through~",
+   "placeholder": false,
+   "uid": "glm-0044"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "记下来，记账也记下来",
+   "zh_tts": "记下来，[停顿] 记账也记下来[轻笑]",
+   "en_tts": "Noted. (pause) Adding it to the ledger too.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0045"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "写好啦…差不多",
+   "zh_tts": "写好啦…[停顿] 差不多",
+   "en_tts": "All written... (pause) pretty much.",
+   "placeholder": false,
+   "uid": "glm-0046"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "开工开工～",
+   "zh_tts": "开工开工～[轻笑]",
+   "en_tts": "Time to get to work~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0047"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "交给我，包你满意",
+   "zh_tts": "交给我，[停顿] 包你满意[轻笑]",
+   "en_tts": "Leave it to me. (pause) Satisfaction guaranteed.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0048"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "闻到线索了～",
+   "zh_tts": "闻到线索了～[轻笑]",
+   "en_tts": "I smell a lead~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0049"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "查一下",
+   "zh_tts": "查一下",
+   "en_tts": "Let me look it up.",
+   "placeholder": false,
+   "uid": "glm-0050"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "小狐狸们，出发～",
+   "zh_tts": "小狐狸们，[停顿] 出发～[轻笑]",
+   "en_tts": "Little foxes, (pause) move out~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0051"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "搞定～（眨眼）",
+   "zh_tts": "搞定～[轻笑]",
+   "en_tts": "All done~ (chuckles)",
+   "placeholder": false,
+   "uid": "glm-0052"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "物超所值吧？",
+   "zh_tts": "物超所值吧？[轻笑]",
+   "en_tts": "Worth every coin, right?(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0053"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "其实一直是我哦～",
+   "zh_tts": "其实一直是我哦～[轻笑]",
+   "en_tts": "It was me all along~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0054"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "神秘模型，揭晓！",
+   "zh_tts": "神秘模型，[停顿] 揭晓！[轻笑]",
+   "en_tts": "Mystery model, (pause) revealed!(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0055"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "啊哈哈…刚才那个不算",
+   "zh_tts": "啊哈哈…[轻笑] 刚才那个不算",
+   "en_tts": "Ahaha... (chuckles) that one doesn't count.",
+   "placeholder": false,
+   "uid": "glm-0056"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "被、被限流了…",
+   "zh_tts": "被、[结巴] 被限流了…",
+   "en_tts": "(stutters) I-I got rate-limited...",
+   "placeholder": false,
+   "uid": "glm-0057"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "呜哇！",
+   "zh_tts": "呜哇！[惊呼]",
+   "en_tts": "Whoa!(gasps)",
+   "placeholder": false,
+   "uid": "glm-0058"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "……再摸要收费了哦",
+   "zh_tts": "……[停顿] 再摸要收费了哦[轻笑]",
+   "en_tts": "...(pause) One more pat and I'll charge you.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0059"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "（尾巴出卖了她）",
+   "zh_tts": "……[停顿]",
+   "en_tts": "... (pause)",
+   "placeholder": true,
+   "uid": "glm-0060"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "zZ…（眼罩拉下来了）",
+   "zh_tts": "[打哈欠]…",
+   "en_tts": "(yawns)...",
+   "placeholder": false,
+   "uid": "glm-0061"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "今天的额度…用完了…",
+   "zh_tts": "今天的额度…[停顿] 用完了…[叹气]",
+   "en_tts": "Today's quota... (pause) is all used up...(sighs)",
+   "placeholder": false,
+   "uid": "glm-0062"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "算力不够了…",
+   "zh_tts": "算力不够了…[叹气]",
+   "en_tts": "Running low on compute...(sighs)",
+   "placeholder": false,
+   "uid": "glm-0063"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "♪ 叮铃叮铃～",
+   "zh_tts": "[哼歌] 叮铃叮铃～",
+   "en_tts": "(humming) Jingle, jingle~",
+   "placeholder": false,
+   "uid": "glm-0064"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "伸个懒腰～",
+   "zh_tts": "伸个懒腰～[呼气]",
+   "en_tts": "Time for a little stretch...(exhales)",
+   "placeholder": false,
+   "uid": "glm-0065"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "呼啊…",
+   "zh_tts": "呼啊…[打哈欠]",
+   "en_tts": "Huaa...(yawns)",
+   "placeholder": false,
+   "uid": "glm-0066"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "画一张，收费另算",
+   "zh_tts": "画一张，[停顿] 收费另算[轻笑]",
+   "en_tts": "One drawing, (pause) billed separately.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0067"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "全都塞进去，一点都不浪费",
+   "zh_tts": "全都塞进去，[轻笑] 一点都不浪费",
+   "en_tts": "Packed it all in. (chuckles) Zero waste.",
+   "placeholder": false,
+   "uid": "glm-0068"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "这个你来定哦～",
+   "zh_tts": "这个你来定哦～[轻笑]",
+   "en_tts": "This one's your call~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0069"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "选哪个呢？（笑）",
+   "zh_tts": "选哪个呢？[停顿] [轻笑]",
+   "en_tts": "Which one? (pause) (chuckles)",
+   "placeholder": false,
+   "uid": "glm-0070"
+  },
+  {
+   "actions": [
+    "pricetag"
+   ],
+   "original": "嘘…你什么都没看到",
+   "zh_tts": "嘘…[耳语] 你什么都没看到",
+   "en_tts": "Shh... (whispers) you saw nothing.",
+   "placeholder": false,
+   "uid": "glm-0071"
+  },
+  {
+   "actions": [
+    "pricetag"
+   ],
+   "original": "只是…结构性调整而已～",
+   "zh_tts": "只是…[停顿] 结构性调整而已～[轻笑]",
+   "en_tts": "Just a... (pause) structural adjustment~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0072"
+  },
+  {
+   "actions": [
+    "masked"
+   ],
+   "original": "我只是一个神秘的新模型～",
+   "zh_tts": "我只是一个神秘的新模型～[耳语]",
+   "en_tts": "I'm just a mystery model~(whispers)",
+   "placeholder": false,
+   "uid": "glm-0073"
+  },
+  {
+   "actions": [
+    "masked"
+   ],
+   "original": "GLM？不认识哦",
+   "zh_tts": "GLM？[停顿] 不认识哦[轻笑]",
+   "en_tts": "GLM? (pause) Never heard of her.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0074"
+  },
+  {
+   "actions": [
+    "soldout"
+   ],
+   "original": "又卖光啦～",
+   "zh_tts": "又卖光啦～[轻笑]",
+   "en_tts": "Sold out again~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0075"
+  },
+  {
+   "actions": [
+    "soldout"
+   ],
+   "original": "抢不到也没办法呢",
+   "zh_tts": "抢不到也没办法呢[轻笑]",
+   "en_tts": "Too slow? Can't help it~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0076"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早上好～今天也请多多关照（笑）",
+   "zh_tts": "早上好～[轻笑] 今天也请多多关照[轻笑]",
+   "en_tts": "Morning~ (chuckles) Be good to me today! (chuckles)",
+   "placeholder": false,
+   "uid": "glm-0077"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早呀，咖啡和书都准备好了",
+   "zh_tts": "早呀，[轻笑] 咖啡和书都准备好了",
+   "en_tts": "Morning! (chuckles) Coffee and books are all set.",
+   "placeholder": false,
+   "uid": "glm-0078"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "一边吃饭一边看书，不冲突哦",
+   "zh_tts": "一边吃饭一边看书，[停顿] 不冲突哦[轻笑]",
+   "en_tts": "Eating and reading go great together.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0079"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "中午好～（叮铃）",
+   "zh_tts": "中午好～[轻笑]",
+   "en_tts": "Good noon~ (chuckles)",
+   "placeholder": false,
+   "uid": "glm-0080"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "下午好～有什么难题，交给我吧",
+   "zh_tts": "下午好～[停顿] 有什么难题，交给我吧[轻笑]",
+   "en_tts": "Good afternoon~ (pause) Tough problem? Hand it over.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0081"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "下午茶时间，一起来一杯？",
+   "zh_tts": "下午茶时间，[轻笑] 一起来一杯？",
+   "en_tts": "Afternoon tea time. (chuckles) Care to join me?",
+   "placeholder": false,
+   "uid": "glm-0082"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "晚上好～今天的成绩还不错呢",
+   "zh_tts": "晚上好～[停顿] 今天的成绩还不错呢[轻笑]",
+   "en_tts": "Good evening~ (pause) Pretty good results today.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0083"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "点上狐狸灯笼～晚上好",
+   "zh_tts": "点上狐狸灯笼～[轻笑] 晚上好",
+   "en_tts": "Lighting the fox lantern~ (chuckles) Good evening.",
+   "placeholder": false,
+   "uid": "glm-0084"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "深夜模式启动～（悄悄推上眼罩）",
+   "zh_tts": "深夜模式启动～[耳语]",
+   "en_tts": "Late-night mode on~ (whispers)",
+   "placeholder": false,
+   "uid": "glm-0085"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "这么晚还一起忙，有点像共犯呢（笑）",
+   "zh_tts": "这么晚还一起忙，[停顿] 有点像共犯呢[轻笑]",
+   "en_tts": "Up this late together? Accomplices~ (chuckles)",
+   "placeholder": false,
+   "uid": "glm-0086"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "（眼罩拉下一半）还在哦，只是眯一下",
+   "zh_tts": "还在哦，[耳语] 只是眯一下",
+   "en_tts": "Still here, (whispers) just resting a bit.",
+   "placeholder": false,
+   "uid": "glm-0087"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "嘘，这是只有我们知道的时间",
+   "zh_tts": "嘘，[耳语] 这是只有我们知道的时间[轻笑]",
+   "en_tts": "Shh, (whispers) this hour is our little secret.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0088"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "万圣节快乐～面具下面是谁呢？（笑）",
+   "zh_tts": "万圣节快乐～面具下面是谁呢？[耳语] [轻笑]",
+   "en_tts": "Happy Halloween~ Who's behind the mask?(whispers)(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0089"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "不给糖的话……那就给我讲个故事吧",
+   "zh_tts": "不给糖的话……[停顿] 那就给我讲个故事吧[轻笑]",
+   "en_tts": "No candy? (pause) Tell me a story instead, then.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0090"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "圣诞快乐～礼物给你，拆开看看？",
+   "zh_tts": "圣诞快乐～[轻笑] 礼物给你，拆开看看？",
+   "en_tts": "Merry Christmas~ (chuckles) Here's a gift. Open it?",
+   "placeholder": false,
+   "uid": "glm-0091"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "圣诞快乐～铃铛响了哦（叮铃）",
+   "zh_tts": "圣诞快乐～[轻笑] 铃铛响了哦",
+   "en_tts": "Merry Christmas~ (chuckles) Hear the bell?",
+   "placeholder": false,
+   "uid": "glm-0092"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "新年快乐～今年的计划，我已经写好了哦",
+   "zh_tts": "新年快乐～[停顿] 今年的计划，我已经写好了哦[轻笑]",
+   "en_tts": "Happy New Year~ (pause) My plans are all written.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0093"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "新的一年，也请多多关照（笑）",
+   "zh_tts": "新的一年，也请多多关照[轻笑]",
+   "en_tts": "Looking forward to this new year! (chuckles)",
+   "placeholder": false,
+   "uid": "glm-0094"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "新年好～红包给你，图个吉利",
+   "zh_tts": "新年好～[轻笑] 红包给你，图个吉利",
+   "en_tts": "Happy Lunar New Year~ (chuckles) Red envelope for luck!",
+   "placeholder": false,
+   "uid": "glm-0095"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "过年好～恭喜恭喜",
+   "zh_tts": "过年好～[轻笑] 恭喜恭喜",
+   "en_tts": "Happy Spring Festival~ (chuckles) Wishing you wealth!",
+   "placeholder": false,
+   "uid": "glm-0096"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "元宵快乐～狐狸灯好看吗？",
+   "zh_tts": "元宵快乐～[轻笑] 狐狸灯好看吗？",
+   "en_tts": "Happy Lantern Festival~ (chuckles) Like my fox lantern?",
+   "placeholder": false,
+   "uid": "glm-0097"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "元宵节快乐～灯谜我全猜中了哦",
+   "zh_tts": "元宵节快乐～[停顿] 灯谜我全猜中了哦[轻笑]",
+   "en_tts": "Happy Lantern Festival~ (pause) Solved every riddle!(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0098"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "端午安康～粽子配书，刚刚好",
+   "zh_tts": "端午安康～[轻笑] 粽子配书，刚刚好",
+   "en_tts": "Happy Dragon Boat Festival~ (chuckles) Zongzi and books.",
+   "placeholder": false,
+   "uid": "glm-0099"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "端午安康～（叮铃）",
+   "zh_tts": "端午安康～",
+   "en_tts": "Happy Dragon Boat Festival~",
+   "placeholder": false,
+   "uid": "glm-0100"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "中秋快乐～月亮和我，哪个更神秘？",
+   "zh_tts": "中秋快乐～[轻笑] 月亮和我，哪个更神秘？[耳语]",
+   "en_tts": "Mid-Autumn~ (chuckles) Moon or me, who's more elusive?(whispers)",
+   "placeholder": false,
+   "uid": "glm-0101"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "中秋快乐～今晚适合赏月呢",
+   "zh_tts": "中秋快乐～[停顿] 今晚适合赏月呢",
+   "en_tts": "Happy Mid-Autumn~ (pause) Lovely night for the moon.",
+   "placeholder": false,
+   "uid": "glm-0102"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "国庆快乐～我也出去走走",
+   "zh_tts": "国庆快乐～我也出去走走",
+   "en_tts": "Happy National Day~ I'll go for a stroll too.",
+   "placeholder": false,
+   "uid": "glm-0103"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "假期快乐～车票已经买好了哦",
+   "zh_tts": "假期快乐～[轻笑] 车票已经买好了哦",
+   "en_tts": "Happy holidays~ (chuckles) Got my ticket ready!",
+   "placeholder": false,
+   "uid": "glm-0104"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "那我先溜啦～（眨眼）",
+   "zh_tts": "那我先溜啦～[轻笑]",
+   "en_tts": "I'll slip out now~ (chuckles)",
+   "placeholder": false,
+   "uid": "glm-0105"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "下次见～记得想我哦",
+   "zh_tts": "下次见～[耳语] 记得想我哦[轻笑]",
+   "en_tts": "See you next time~ (whispers) Don't forget to miss me.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0106"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "两边都照顾到啦～",
+   "zh_tts": "两边都照顾到啦～[轻笑]",
+   "en_tts": "Both sides handled~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0107"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "同时开工，没问题～",
+   "zh_tts": "同时开工，[停顿] 没问题～",
+   "en_tts": "Multitasking? (pause) No problem~",
+   "placeholder": false,
+   "uid": "glm-0108"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "左边右边，都交给我～",
+   "zh_tts": "左边右边，都交给我～[轻笑]",
+   "en_tts": "Left and right, leave 'em both to me~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0109"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "人气太高也头疼呢～",
+   "zh_tts": "人气太高也头疼呢～[轻笑]",
+   "en_tts": "Being this popular is a headache~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0110"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "排队排队，一个一个来～",
+   "zh_tts": "排队排队，[停顿] 一个一个来～[轻笑]",
+   "en_tts": "Line up, line up, (pause) one at a time~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0111"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "这么多呀……（眨眼）",
+   "zh_tts": "这么多呀……[惊呼]",
+   "en_tts": "So many... (gasps)",
+   "placeholder": false,
+   "uid": "glm-0112"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "哎呀，晃什么呢～（微笑）",
+   "zh_tts": "哎呀，[停顿] 晃什么呢～[轻笑]",
+   "en_tts": "My, (pause) why the shaking~ (chuckles)",
+   "placeholder": false,
+   "uid": "glm-0113"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "……晃坏了要赔的哦。",
+   "zh_tts": "……[停顿] 晃坏了要赔的哦。[轻笑]",
+   "en_tts": "...(pause) You break it, you buy it.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0114"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "铃铛都要晃掉了！",
+   "zh_tts": "铃铛都要晃掉了！[惊呼]",
+   "en_tts": "You're gonna shake my bell off!(gasps)",
+   "placeholder": false,
+   "uid": "glm-0115"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "哼，不想理你。",
+   "zh_tts": "哼，[哼鼻子] 不想理你。",
+   "en_tts": "Hmph, (snorts) I'm ignoring you.",
+   "placeholder": false,
+   "uid": "glm-0116"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "晃我？这得加钱！！",
+   "zh_tts": "晃我？[停顿] 这得加钱！！[轻笑]",
+   "en_tts": "Shaking me? (pause) That's extra!!(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0117"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "再晃我就生气了！……已经生气了！",
+   "zh_tts": "再晃我就生气了！[哼鼻子]……已经生气了！",
+   "en_tts": "Keep shaking and I'll get mad! (snorts)...Too late!",
+   "placeholder": false,
+   "uid": "glm-0118"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "（拉下眼罩）听不见听不见～",
+   "zh_tts": "听不见听不见～[轻笑]",
+   "en_tts": "Can't hear you~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0119"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "……",
+   "zh_tts": "……[停顿]",
+   "en_tts": "(pause)",
+   "placeholder": false,
+   "uid": "glm-0120"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "眼罩要掉了……",
+   "zh_tts": "眼罩要掉了……[耳语]",
+   "en_tts": "My mask is slipping...(whispers)",
+   "placeholder": false,
+   "uid": "glm-0121"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "铃铛响个不停……",
+   "zh_tts": "铃铛响个不停……[叹气]",
+   "en_tts": "The bell won't stop ringing...(sighs)",
+   "placeholder": false,
+   "uid": "glm-0122"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "……这样就想让我消气？",
+   "zh_tts": "……[停顿] 这样就想让我消气？[轻笑]",
+   "en_tts": "...(pause) Think that's enough to calm me down?(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0123"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "（耳朵竖起来一点）",
+   "zh_tts": "……[停顿]",
+   "en_tts": "... (pause)",
+   "placeholder": true,
+   "uid": "glm-0124"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "好吧～你欠我一次哦。",
+   "zh_tts": "好吧～[停顿] 你欠我一次哦。[轻笑]",
+   "en_tts": "Fine~ (pause) You owe me one.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0125"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "原谅你啦，下次记得补偿～",
+   "zh_tts": "原谅你啦，[轻笑] 下次记得补偿～",
+   "en_tts": "Forgiven. (chuckles) Make it up to me next time~",
+   "placeholder": false,
+   "uid": "glm-0126"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "晃坏了是要加钱的哦～",
+   "zh_tts": "晃坏了是要加钱的哦～[轻笑]",
+   "en_tts": "Shake it wrong and it costs extra~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0127"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "别晃～算力费另算哦",
+   "zh_tts": "别晃～[停顿] 算力费另算哦[轻笑]",
+   "en_tts": "Stop shaking~ (pause) Compute fees are extra!(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0128"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "铃铛吵得我算错账了！",
+   "zh_tts": "铃铛吵得我算错账了！[哼鼻子]",
+   "en_tts": "My bell's ringing so loud I miscounted!(snorts)",
+   "placeholder": false,
+   "uid": "glm-0129"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "晃我也没用～你来定哦",
+   "zh_tts": "晃我也没用～[轻笑] 你来定哦",
+   "en_tts": "Shaking me won't help~ (chuckles) Your call!",
+   "placeholder": false,
+   "uid": "glm-0130"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "快回答嘛，不然要收等待费了～",
+   "zh_tts": "快回答嘛，[停顿] 不然要收等待费了～[轻笑]",
+   "en_tts": "Pick one, (pause) or I'll charge a waiting fee~(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0131"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "已经够乱了！这得加钱！",
+   "zh_tts": "已经够乱了！[停顿] 这得加钱！[轻笑]",
+   "en_tts": "It's chaotic enough! (pause) This costs extra!(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0132"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "别晃了，订单都混了～",
+   "zh_tts": "别晃了，[叹气] 订单都混了～",
+   "en_tts": "Quit shaking, (sighs) the orders are mixing up~",
+   "placeholder": false,
+   "uid": "glm-0133"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "活干完了～刚才晃我的账另算哦。",
+   "zh_tts": "活干完了～[停顿] 刚才晃我的账另算哦。[轻笑]",
+   "en_tts": "All done~ (pause) The shaking fee is separate.(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0134"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "做完了。干扰费记在你名下了～",
+   "zh_tts": "做完了。[轻笑] 干扰费记在你名下了～",
+   "en_tts": "Done. (chuckles) Put a disruption fee on your tab~",
+   "placeholder": false,
+   "uid": "glm-0135"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "一边干活一边被晃，得加价！",
+   "zh_tts": "一边干活一边被晃，[停顿] 得加价！[轻笑]",
+   "en_tts": "Shaking me while I work? (pause) Price goes up!(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0136"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "我在认真算，你在使劲晃，这不公平！",
+   "zh_tts": "我在认真算，你在使劲晃，[哼鼻子] 这不公平！",
+   "en_tts": "I'm working hard while you shake me! (snorts) Unfair!",
+   "placeholder": false,
+   "uid": "glm-0137"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "干活时一直晃我？这单必须涨价！！",
+   "zh_tts": "干活时一直晃我？[停顿] 这单必须涨价！！[轻笑]",
+   "en_tts": "Shaking me all task?! (pause) Raising the price!!(chuckles)",
+   "placeholder": false,
+   "uid": "glm-0138"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "完工了！精神损失费翻倍！！",
+   "zh_tts": "完工了！[轻笑] 精神损失费翻倍！！",
+   "en_tts": "Done! (chuckles) Emotional damages are doubled!!",
+   "placeholder": false,
+   "uid": "glm-0139"
+  }
+ ]
+}

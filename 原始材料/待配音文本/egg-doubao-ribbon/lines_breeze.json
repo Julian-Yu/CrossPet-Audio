@@ -1,0 +1,170 @@
+{
+ "folder": "egg-doubao-ribbon",
+ "character": "豆包",
+ "voice_id": "voc_Ms4gtNUWvAuFsXH1-VY8lsYA",
+ "source": "characters/egg-doubao-ribbon/character.json",
+ "note": "角色按 name 字段判定（彩蛋 folder 名可能与角色不同）；en 条目来自 en-lines.js 翻译映射；{xxx} 为运行时变量，保留原样",
+ "entries": [
+  {
+   "id": "egg-doubao-ribbon/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "嘿嘿，我的头套！礼盒在动？",
+   "tts_text": "嘿嘿，[轻笑] 我的头套！礼盒在动？[惊呼]",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "开心找到头套，随即发现礼盒在动，先喜后惊，语速快、好奇。"
+  },
+  {
+   "id": "egg-doubao-ribbon/pop/0:en",
+   "action": "pop",
+   "idx": 0,
+   "original": "Hehe, my plush hood! The box moved?",
+   "tts_text": "Hehe, (chuckles) my plush hood! The box moved? (gasps)",
+   "lang": "en",
+   "file": "../../音频/egg-doubao-ribbon/pop_0_en.wav",
+   "status": "ready",
+   "zh_source": "嘿嘿，我的头套！礼盒在动？",
+   "instructions": "She finds her hood, then notices the gift box stir, delighted then surprised, quick and curious."
+  },
+  {
+   "id": "egg-doubao-ribbon/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "纯毛绒头套，没藏东西！",
+   "tts_text": "纯毛绒头套，[结巴] 没藏东西！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "心虚掩饰头套里藏了东西，结巴装无辜，语速快、越描越黑。"
+  },
+  {
+   "id": "egg-doubao-ribbon/pretend/0:en",
+   "action": "pretend",
+   "idx": 0,
+   "original": "Just my mascot head! Nothing inside!",
+   "tts_text": "Just my mascot head! (stutters) Nothing inside!",
+   "lang": "en",
+   "file": "../../音频/egg-doubao-ribbon/pretend_0_en.wav",
+   "status": "ready",
+   "zh_source": "纯毛绒头套，没藏东西！",
+   "instructions": "She nervously insists nothing is hidden in the hood, stammering innocence, quick, over-explaining."
+  },
+  {
+   "id": "egg-doubao-ribbon/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "白尾巴在摇？新款电动挂件啦！",
+   "tts_text": "白尾巴在摇？[轻笑] 新款电动挂件啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "尾巴摇动被问，急中生智编借口，轻笑掩饰，语速快、心虚俏皮。"
+  },
+  {
+   "id": "egg-doubao-ribbon/pretend/1:en",
+   "action": "pretend",
+   "idx": 1,
+   "original": "Wagging white tail? Battery-powered!",
+   "tts_text": "Wagging white tail? (chuckles) Battery-powered!",
+   "lang": "en",
+   "file": "../../音频/egg-doubao-ribbon/pretend_1_en.wav",
+   "status": "ready",
+   "zh_source": "白尾巴在摇？新款电动挂件啦！",
+   "instructions": "Asked about the wagging tail, she invents an excuse, chuckling to cover, quick and guilty-cute."
+  },
+  {
+   "id": "egg-doubao-ribbon/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "尾巴自己晃？冬天的静电真厉害！",
+   "tts_text": "尾巴自己晃？[轻笑] 冬天的静电真厉害！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "继续找借口说是静电，轻笑装傻，语速偏快，心虚又迷糊。"
+  },
+  {
+   "id": "egg-doubao-ribbon/pretend/2:en",
+   "action": "pretend",
+   "idx": 2,
+   "original": "Moving tail? Winter static is wild!",
+   "tts_text": "Moving tail? (chuckles) Winter static is wild!",
+   "lang": "en",
+   "file": "../../音频/egg-doubao-ribbon/pretend_2_en.wav",
+   "status": "ready",
+   "zh_source": "尾巴自己晃？冬天的静电真厉害！",
+   "instructions": "She blames the cold-season static, chuckling and playing dumb, quick, guilty and scatterbrained."
+  },
+  {
+   "id": "egg-doubao-ribbon/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "哇！头套里孵出只小白龙！",
+   "tts_text": "哇！[惊呼] 头套里孵出只小白龙！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "头套里竟孵出小白龙，惊喜惊呼，音调上扬、语速快，又惊又喜。"
+  },
+  {
+   "id": "egg-doubao-ribbon/caught/0:en",
+   "action": "caught",
+   "idx": 0,
+   "original": "Whoa! My plush hood hatched a dragon!",
+   "tts_text": "Whoa! (gasps) My plush hood hatched a dragon!",
+   "lang": "en",
+   "file": "../../音频/egg-doubao-ribbon/caught_0_en.wav",
+   "status": "ready",
+   "zh_source": "哇！头套里孵出只小白龙！",
+   "instructions": "A little dragon hatches from her hood, she gasps in delight, high and quick, shocked and thrilled."
+  },
+  {
+   "id": "egg-doubao-ribbon/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "收到收到！你戴更萌，回盒拜拜！",
+   "tts_text": "收到收到！[轻笑] 你戴更萌，回盒拜拜！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "爽快夸对方戴更萌，嘴甜告别，轻快带笑，语速偏快，大方。"
+  },
+  {
+   "id": "egg-doubao-ribbon/bye/0:en",
+   "action": "bye",
+   "idx": 0,
+   "original": "Got it! Cuter on you—box time, bye!",
+   "tts_text": "Got it! (chuckles) Cuter on you—box time, bye!",
+   "lang": "en",
+   "file": "../../音频/egg-doubao-ribbon/bye_0_en.wav",
+   "status": "ready",
+   "zh_source": "收到收到！你戴更萌，回盒拜拜！",
+   "instructions": "She sweetly says it suits you better and says bye, quick and smiling, generous."
+  },
+  {
+   "id": "egg-doubao-ribbon/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "好嘞，溜啦！白赚条会摇的尾巴！",
+   "tts_text": "好嘞，溜啦！[轻笑] 白赚条会摇的尾巴！",
+   "lang": "zh",
+   "file": "../../音频/egg-doubao-ribbon/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "得意窃喜白赚条尾巴，轻快带笑，语速偏快，小赚一笔的雀跃。"
+  },
+  {
+   "id": "egg-doubao-ribbon/escape/0:en",
+   "action": "escape",
+   "idx": 0,
+   "original": "All clear! Scored a bonus wagging tail!",
+   "tts_text": "All clear! (chuckles) Scored a bonus wagging tail!",
+   "lang": "en",
+   "file": "../../音频/egg-doubao-ribbon/escape_0_en.wav",
+   "status": "ready",
+   "zh_source": "好嘞，溜啦！白赚条会摇的尾巴！",
+   "instructions": "She sneaks off, thrilled to have gained a swishing tail, quick and smiling, gleeful."
+  }
+ ]
+}

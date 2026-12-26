@@ -1,0 +1,146 @@
+{
+ "meta": {
+  "folder": "egg-claude",
+  "character": "Claude",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-claude-cf7ebe9221bf4ccca12d2d51fe48ab8e",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-claude/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "锵锵～我是 Claude 哦！",
+   "tts_text": "锵锵～我是 Claude 哦！",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文刻意放轻模仿文静口吻自我介绍，尾音漏点调皮，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "Claude 驾到～（大概）",
+   "tts_text": "Claude 驾到～",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文装模作样又心虚小声登场，文静里透着不确定，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "（翻书）嗯……这个问题很有意思呢。",
+   "tts_text": "嗯…… 这个问题很有意思呢。",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文边翻书边模仿沉思轻声，刻意慢而文静装得认真音量小，克制幅度小。"
+  },
+  {
+   "id": "egg-claude/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "让我想想…（努力装文静）",
+   "tts_text": "让我想想…",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文努力装文静小声思考，刻意放慢放轻端庄里绷着不自然，克制幅度小。"
+  },
+  {
+   "id": "egg-claude/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "（偷偷看你有没有发现）",
+   "tts_text": "嗯……",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文极轻气息偷偷观察不出声说话，心虚而紧张，克制情绪幅度小。",
+   "wordless_anchor": true,
+   "needs_audition": true
+  },
+  {
+   "id": "egg-claude/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "……我很像 Claude 吧？",
+   "tts_text": "…… 我很像 Claude 吧？",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文心虚试探小声询问，轻轻问期待认可又怕被拆穿，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "诶？！尾、尾巴露出来了？！",
+   "tts_text": "诶？！[gasp] 尾、尾巴露出来了？！",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文伪装被拆穿小声惊慌，结巴而急音量仍压着不尖叫，克制幅度小。"
+  },
+  {
+   "id": "egg-claude/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "不、不是我！我是 Claude！",
+   "tts_text": "不、不是我！我是 Claude！",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文被抓包后结巴小声狡辩，心虚而急越描越黑音量仍低，克制幅度小。"
+  },
+  {
+   "id": "egg-claude/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "略略略～下次还来！",
+   "tts_text": "略略略～下次还来！",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文溜走前小声调皮吐舌告别，轻快但音量小得意藏着，克制幅度小。"
+  },
+  {
+   "id": "egg-claude/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "被发现了，溜了溜了～",
+   "tts_text": "被发现了，溜了溜了～",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文被识破后小声开溜，心虚俏皮语速略快音量低，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "没人发现～下次见！",
+   "tts_text": "没人发现～下次见！",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文庆幸没被发现小声告别，松口气轻而短不张扬，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "嘿嘿，完美伪装～",
+   "tts_text": "嘿嘿，完美伪装～",
+   "lang": "zh",
+   "file": "../../音频/egg-claude/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文自认伪装成功小声得意，偷偷开心音量小，克制情绪幅度小略害羞。"
+  }
+ ]
+}

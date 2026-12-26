@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "folder": "egg-deepseek-feed",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-deepseek-c1a360d6e9924706afb49b754a8efa96",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-deepseek-feed/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "刚蒸好的白米饭～",
+   "tts_text": "刚蒸好的白米饭～",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文眼馋得意，炫耀刚蒸好的白饭尾音上扬拖长，咽口水。"
+  },
+  {
+   "id": "egg-deepseek-feed/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "今天的饭，蒸得特别香！",
+   "tts_text": "今天的饭，蒸得特别香！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文兴奋眼馋语速快，夸今天饭特别香，特别香重读咽口水。"
+  },
+  {
+   "id": "egg-deepseek-feed/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "（扇扇香味）好香呀～",
+   "tts_text": "好香呀～[gasp]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先吸气再软糯赞叹，扇香陶醉尾音拖长，享受。"
+  },
+  {
+   "id": "egg-deepseek-feed/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "白米饭……香喷喷……",
+   "tts_text": "白米饭…… 香喷喷……",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文含糊咽口水慢速拖长，念白饭香喷喷流口水，馋。"
+  },
+  {
+   "id": "egg-deepseek-feed/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "（吹一吹）还热乎着呢",
+   "tts_text": "还热乎着呢",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先轻轻吹气再得意语速适中，吹饭还热乎，尾音上扬。"
+  },
+  {
+   "id": "egg-deepseek-feed/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "有没有谁……闻到了呀～",
+   "tts_text": "有没有谁…… 闻到了呀～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先停顿后狡黠试探，故意飘香引谁闻到，尾音上扬，一声狡黠地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-feed/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "哇，龙崽爬过来了？！",
+   "tts_text": "哇，[gasp] 龙崽爬过来了？！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促惊呼音调拔高语速快，龙崽爬过来惊讶，又惊又喜。"
+  },
+  {
+   "id": "egg-deepseek-feed/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "……你闻到了对吧？",
+   "tts_text": "…… 你闻到了对吧？[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先停顿后得意，戳穿龙崽闻到了，问句上扬俏皮，一声得意地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-feed/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "额度被砍了？来，分你一半～",
+   "tts_text": "额度被砍了？ 来，分你一半～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先关切后豪气，大方分一半额度，尾音上扬拖长，一声豪气地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-feed/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "多吃点，我这儿管饱，还便宜～",
+   "tts_text": "多吃点，我这儿管饱，还便宜～[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文豪气语速快，热情招呼管饱还便宜，尾音上扬，一声爽朗地大笑。"
+  },
+  {
+   "id": "egg-deepseek-feed/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "嗯～好吃！（扒饭）",
+   "tts_text": "嗯～好吃！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促开心，扒饭满足好吃，含饭咂嘴咽口水。"
+  },
+  {
+   "id": "egg-deepseek-feed/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "白米饭果然最香了～",
+   "tts_text": "白米饭果然最香了～",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文满足眼馋，感叹白饭最香尾音上扬拖长，咽口水。"
+  },
+  {
+   "id": "egg-deepseek-feed/escape/2",
+   "action": "escape",
+   "idx": 2,
+   "original": "再来一口……再来一口……",
+   "tts_text": "再来一口…… 再来一口……",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-feed/escape_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文含糊重复慢速拖长，忍不住再来一口越说越馋，咽口水。"
+  }
+ ]
+}

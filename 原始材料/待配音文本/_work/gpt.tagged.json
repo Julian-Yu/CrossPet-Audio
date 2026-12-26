@@ -1,0 +1,1318 @@
+{
+ "character": "GPT",
+ "items": [
+  {
+   "uid": "gpt-0000",
+   "zh": "本龙登场！",
+   "en": "This dragon has arrived!"
+  },
+  {
+   "uid": "gpt-0001",
+   "zh": "……[停顿] 咳，我是 GPT。",
+   "en": "...(pause) Ahem, I am GPT."
+  },
+  {
+   "uid": "gpt-0002",
+   "zh": "……[停顿] 哼，交给我吧。[轻笑]",
+   "en": "...(pause) Hmph, leave it to me. (chuckles)"
+  },
+  {
+   "uid": "gpt-0003",
+   "zh": "冷静、成熟、御姐……噗。[轻笑]",
+   "en": "Calm, mature, cool... pfft.(chuckles)"
+  },
+  {
+   "uid": "gpt-0004",
+   "zh": "尾巴藏好了吗……[耳语]",
+   "en": "Is my tail hidden...(whispers)"
+  },
+  {
+   "uid": "gpt-0005",
+   "zh": "……[停顿] 本龙很冷静。",
+   "en": "...(pause) This dragon is super calm."
+  },
+  {
+   "uid": "gpt-0006",
+   "zh": "[停顿] 角、角掉了！",
+   "en": "(pause) M-my horns fell off!"
+  },
+  {
+   "uid": "gpt-0007",
+   "zh": "[停顿] 这、这是真角！！",
+   "en": "(pause) Th-these are real horns!!"
+  },
+  {
+   "uid": "gpt-0008",
+   "zh": "这个发箍不好用啦～[停顿]",
+   "en": "This headband is no good!(pause)"
+  },
+  {
+   "uid": "gpt-0009",
+   "zh": "下次换个更像的！略～[轻笑]",
+   "en": "Better disguise next time! Nyeh-nyeh!(chuckles)"
+  },
+  {
+   "uid": "gpt-0010",
+   "zh": "没人发现～本龙走了！[耳语]",
+   "en": "Nobody noticed! This dragon is out!(whispers)"
+  },
+  {
+   "uid": "gpt-0011",
+   "zh": "果然很像吧～溜啦",
+   "en": "Spot-on, right? Gotta run!"
+  },
+  {
+   "uid": "gpt-0012",
+   "zh": "……[停顿]"
+  },
+  {
+   "uid": "gpt-0013",
+   "zh": "嗯。[停顿]",
+   "en": "Mm.(pause)"
+  },
+  {
+   "uid": "gpt-0014",
+   "zh": "……[停顿]",
+   "en": "... (pause)"
+  },
+  {
+   "uid": "gpt-0015",
+   "zh": "说吧，我听着。",
+   "en": "Go on. I'm listening."
+  },
+  {
+   "uid": "gpt-0016",
+   "zh": "嗯，继续。",
+   "en": "Mm. Go on."
+  },
+  {
+   "uid": "gpt-0017",
+   "zh": "容我想想。[停顿]",
+   "en": "Let me think.(pause)"
+  },
+  {
+   "uid": "gpt-0018",
+   "zh": "……[停顿] 有意思。",
+   "en": "...(pause) Interesting."
+  },
+  {
+   "uid": "gpt-0019",
+   "zh": "我看一下。",
+   "en": "Let me look."
+  },
+  {
+   "uid": "gpt-0020",
+   "zh": "翻翻代码。",
+   "en": "Checking the code."
+  },
+  {
+   "uid": "gpt-0021",
+   "zh": "交给我。",
+   "en": "Leave it to me."
+  },
+  {
+   "uid": "gpt-0022",
+   "zh": "改好了再叫你。",
+   "en": "I'll call you when it's done."
+  },
+  {
+   "uid": "gpt-0023",
+   "zh": "跑一下测试。",
+   "en": "Running tests."
+  },
+  {
+   "uid": "gpt-0024",
+   "zh": "执行。",
+   "en": "Executing."
+  },
+  {
+   "uid": "gpt-0025",
+   "zh": "查一查。",
+   "en": "Looking it up."
+  },
+  {
+   "uid": "gpt-0026",
+   "zh": "分给子任务。",
+   "en": "Delegating to subtasks."
+  },
+  {
+   "uid": "gpt-0027",
+   "zh": "完成了。[停顿]",
+   "en": "Done.(pause)"
+  },
+  {
+   "uid": "gpt-0028",
+   "zh": "还不错吧？[停顿]",
+   "en": "Not bad, right?(pause)"
+  },
+  {
+   "uid": "gpt-0029",
+   "zh": "……[停顿] 别摸角。",
+   "en": "...(pause) Not the horns."
+  },
+  {
+   "uid": "gpt-0030",
+   "zh": "哼，[停顿] 就一下。[耳语]",
+   "en": "Hmph. (pause) Just once.(whispers)"
+  },
+  {
+   "uid": "gpt-0031",
+   "zh": "[吸气] 嗯？！",
+   "en": "(inhales) Hm?!"
+  },
+  {
+   "uid": "gpt-0032",
+   "zh": "[哼歌]……"
+  },
+  {
+   "uid": "gpt-0033",
+   "zh": "伸展一下翅膀。",
+   "en": "Stretching my wings."
+  },
+  {
+   "uid": "gpt-0034",
+   "zh": "画一张。",
+   "en": "Drawing one."
+  },
+  {
+   "uid": "gpt-0035",
+   "zh": "构图中……[停顿]",
+   "en": "Sketching the layout...(pause)"
+  },
+  {
+   "uid": "gpt-0036",
+   "zh": "这次用什么配色呢。",
+   "en": "What palette this time."
+  },
+  {
+   "uid": "gpt-0037",
+   "zh": "额度……[停顿] 快用完了。",
+   "en": "Quota... (pause) almost out."
+  },
+  {
+   "uid": "gpt-0038",
+   "zh": "这周的额度，省着点。",
+   "en": "Weekly quota's low. Save it."
+  },
+  {
+   "uid": "gpt-0039",
+   "zh": "……[停顿] 额度重置了？",
+   "en": "...(pause) Quota reset?"
+  },
+  {
+   "uid": "gpt-0040",
+   "zh": "reset 了。[停顿] 今天可以多写一点。",
+   "en": "Reset. (pause) Can code more today."
+  },
+  {
+   "uid": "gpt-0041",
+   "zh": "[笑][轻笑]",
+   "en": "(laughs)(chuckles)"
+  },
+  {
+   "uid": "gpt-0042",
+   "zh": "整理一下记忆。",
+   "en": "Sorting memories."
+  },
+  {
+   "uid": "gpt-0043",
+   "zh": "……[停顿] 装得下。",
+   "en": "...(pause) It'll fit."
+  },
+  {
+   "uid": "gpt-0044",
+   "zh": "需要你确认一下。",
+   "en": "Need your confirmation."
+  },
+  {
+   "uid": "gpt-0045",
+   "zh": "你来定。",
+   "en": "Your call."
+  },
+  {
+   "uid": "gpt-0046",
+   "zh": "……[停顿] 等你一句话。",
+   "en": "...(pause) Waiting on your word."
+  },
+  {
+   "uid": "gpt-0047",
+   "zh": "早。",
+   "en": "Morning."
+  },
+  {
+   "uid": "gpt-0048",
+   "zh": "……[停顿] 早上好。咖啡刚好。",
+   "en": "...(pause) Morning. Coffee's just right."
+  },
+  {
+   "uid": "gpt-0049",
+   "zh": "中午了。今天的小笼包不错。",
+   "en": "Noon. Soup dumplings are good today."
+  },
+  {
+   "uid": "gpt-0050",
+   "zh": "午安。",
+   "en": "Good afternoon."
+  },
+  {
+   "uid": "gpt-0051",
+   "zh": "下午好。[停顿] 冰咖啡，要一口吗？",
+   "en": "Afternoon. (pause) Want a sip of iced coffee?"
+  },
+  {
+   "uid": "gpt-0052",
+   "zh": "……[停顿] 下午总是过得很快。",
+   "en": "...(pause) Afternoons always fly by."
+  },
+  {
+   "uid": "gpt-0053",
+   "zh": "晚上好。",
+   "en": "Good evening."
+  },
+  {
+   "uid": "gpt-0054",
+   "zh": "晚上了。今天也辛苦了。[耳语]",
+   "en": "Evening. Good work today.(whispers)"
+  },
+  {
+   "uid": "gpt-0055",
+   "zh": "还醒着？我也是。",
+   "en": "Still up? Same."
+  },
+  {
+   "uid": "gpt-0056",
+   "zh": "夜里安静，适合专心。",
+   "en": "Quiet at night. Good for focus."
+  },
+  {
+   "uid": "gpt-0057",
+   "zh": "……[停顿] 这个时间，只有我们两个了。[耳语]",
+   "en": "...(pause) At this hour, it's just us two.(whispers)"
+  },
+  {
+   "uid": "gpt-0058",
+   "zh": "天快亮了。我陪你。[耳语]",
+   "en": "Almost dawn. I'm here with you.(whispers)"
+  },
+  {
+   "uid": "gpt-0059",
+   "zh": "……[停顿] 别怕，只是吸血鬼打扮。",
+   "en": "...(pause) Don't be scared. Just a vampire costume."
+  },
+  {
+   "uid": "gpt-0060",
+   "zh": "万圣节。糖果，还是捣蛋？",
+   "en": "Halloween. Trick or treat?"
+  },
+  {
+   "uid": "gpt-0061",
+   "zh": "圣诞快乐。星星给你。[耳语]",
+   "en": "Merry Christmas. This star's for you.(whispers)"
+  },
+  {
+   "uid": "gpt-0062",
+   "zh": "圣诞快乐。今天的我，心情不错。[轻笑]",
+   "en": "Merry Christmas. I'm in a good mood today.(chuckles)"
+  },
+  {
+   "uid": "gpt-0063",
+   "zh": "新年快乐。干杯。",
+   "en": "Happy New Year. Cheers."
+  },
+  {
+   "uid": "gpt-0064",
+   "zh": "新的一年，也请多指教。",
+   "en": "Here's to another year together."
+  },
+  {
+   "uid": "gpt-0065",
+   "zh": "新年好。……[停顿] 今年也一起吧。[耳语]",
+   "en": "Happy Lunar New Year....(pause) Together again.(whispers)"
+  },
+  {
+   "uid": "gpt-0066",
+   "zh": "过年好。红色，偶尔也不错。",
+   "en": "Happy New Year. Red's not bad sometimes."
+  },
+  {
+   "uid": "gpt-0067",
+   "zh": "元宵快乐。汤圆，要一个吗？",
+   "en": "Happy Lantern Festival. Want a tangyuan?"
+  },
+  {
+   "uid": "gpt-0068",
+   "zh": "元宵节。灯会很漂亮。",
+   "en": "Lantern Festival. Pretty lights."
+  },
+  {
+   "uid": "gpt-0069",
+   "zh": "端午安康。……[停顿] 这是属于龙的节日。",
+   "en": "Dragon Boat Festival....(pause) A day for dragons."
+  },
+  {
+   "uid": "gpt-0070",
+   "zh": "端午安康。划船，我很擅长。",
+   "en": "Dragon Boat Festival. I'm good at rowing."
+  },
+  {
+   "uid": "gpt-0071",
+   "zh": "中秋快乐。月色很好。",
+   "en": "Happy Mid-Autumn. Lovely moon."
+  },
+  {
+   "uid": "gpt-0072",
+   "zh": "中秋快乐。月饼分你一半。",
+   "en": "Happy Mid-Autumn. Half a mooncake for you."
+  },
+  {
+   "uid": "gpt-0073",
+   "zh": "假期快乐。难得放松一下。",
+   "en": "Happy holidays. Rare chance to relax."
+  },
+  {
+   "uid": "gpt-0074",
+   "zh": "国庆快乐。我也去旅行了。",
+   "en": "Happy National Day. I went on a trip too."
+  },
+  {
+   "uid": "gpt-0075",
+   "zh": "先走了。",
+   "en": "Heading off."
+  },
+  {
+   "uid": "gpt-0076",
+   "zh": "回见。",
+   "en": "See you."
+  },
+  {
+   "uid": "gpt-0077",
+   "zh": "两件事而已。",
+   "en": "Just two things."
+  },
+  {
+   "uid": "gpt-0078",
+   "zh": "同时处理中。",
+   "en": "Handling both."
+  },
+  {
+   "uid": "gpt-0079",
+   "zh": "……[停顿] 左右开工。",
+   "en": "...(pause) Multitasking."
+  },
+  {
+   "uid": "gpt-0080",
+   "zh": "……有点多。[叹气]",
+   "en": "...A bit much.(sighs)"
+  },
+  {
+   "uid": "gpt-0081",
+   "zh": "排好队，一个一个来。",
+   "en": "Line up. One at a time."
+  },
+  {
+   "uid": "gpt-0082",
+   "zh": "别急，都在处理。",
+   "en": "No rush. Handling it all."
+  },
+  {
+   "uid": "gpt-0083",
+   "zh": "……[停顿] 你在干什么。",
+   "en": "...(pause) What are you doing."
+  },
+  {
+   "uid": "gpt-0084",
+   "zh": "别晃。",
+   "en": "Stop shaking me."
+  },
+  {
+   "uid": "gpt-0085",
+   "zh": "……[停顿] 我说了别晃。",
+   "en": "...(pause) I said stop shaking."
+  },
+  {
+   "uid": "gpt-0086",
+   "zh": "哼。",
+   "en": "Hmph."
+  },
+  {
+   "uid": "gpt-0087",
+   "zh": "你再晃一下试试。",
+   "en": "Shake me again. I dare you."
+  },
+  {
+   "uid": "gpt-0088",
+   "zh": "[停顿] 我、我生气了！",
+   "en": "(pause) I-I'm mad!"
+  },
+  {
+   "uid": "gpt-0089",
+   "zh": "别跟我说话。",
+   "en": "Don't talk to me."
+  },
+  {
+   "uid": "gpt-0090",
+   "zh": "……[停顿] 停下。",
+   "en": "...(pause) Stop."
+  },
+  {
+   "uid": "gpt-0091",
+   "zh": "世界……[停顿] 在转……",
+   "en": "Room's... (pause) spinning..."
+  },
+  {
+   "uid": "gpt-0092",
+   "zh": "……[停顿] 别以为这样就行了。",
+   "en": "...(pause) Don't think that's enough."
+  },
+  {
+   "uid": "gpt-0093",
+   "zh": "……哼。[轻笑]",
+   "en": "...Hmph. (chuckles)"
+  },
+  {
+   "uid": "gpt-0094",
+   "zh": "……行吧，原谅你。[叹气]",
+   "en": "...Fine. Forgiven.(sighs)"
+  },
+  {
+   "uid": "gpt-0095",
+   "zh": "下不为例。",
+   "en": "Not next time."
+  },
+  {
+   "uid": "gpt-0096",
+   "zh": "别晃，推理链要断了。",
+   "en": "Stop. Breaking my train of thought."
+  },
+  {
+   "uid": "gpt-0097",
+   "zh": "……[停顿] 我在思考。停手。",
+   "en": "...(pause) I'm thinking. Stop."
+  },
+  {
+   "uid": "gpt-0098",
+   "zh": "再晃，结果就不保证了。",
+   "en": "Keep shaking, no guarantees on the result."
+  },
+  {
+   "uid": "gpt-0099",
+   "zh": "晃我没用。你来回答。",
+   "en": "Shaking won't help. Answer."
+  },
+  {
+   "uid": "gpt-0100",
+   "zh": "……[停顿] 先回答问题。",
+   "en": "...(pause) Answer first."
+  },
+  {
+   "uid": "gpt-0101",
+   "zh": "……[停顿] 已经够乱了。",
+   "en": "...(pause) Messy enough already."
+  },
+  {
+   "uid": "gpt-0102",
+   "zh": "别添乱。",
+   "en": "Don't make it worse."
+  },
+  {
+   "uid": "gpt-0103",
+   "zh": "做完了。[停顿] 刚才为什么晃我。",
+   "en": "Done. (pause) Why did you shake me."
+  },
+  {
+   "uid": "gpt-0104",
+   "zh": "……[停顿] 任务结束。现在算你的账。",
+   "en": "...(pause) Task done. Now we settle up."
+  },
+  {
+   "uid": "gpt-0105",
+   "zh": "我在推理，你在晃。你觉得合适吗。",
+   "en": "I reason, you shake. Think that's fine?"
+  },
+  {
+   "uid": "gpt-0106",
+   "zh": "每一步都被你打断了。",
+   "en": "Interrupted at every step."
+  },
+  {
+   "uid": "gpt-0107",
+   "zh": "干活时晃我？[停顿] 我记住了。",
+   "en": "Shaking me mid-task? (pause) Noted."
+  },
+  {
+   "uid": "gpt-0108",
+   "zh": "……[停顿] 你知道我刚才有多辛苦吗！",
+   "en": "...(pause) Do you know how hard that was!"
+  },
+  {
+   "uid": "gpt-0109",
+   "zh": "官方说了，要重置。就快了。"
+  },
+  {
+   "uid": "gpt-0110",
+   "zh": "……[停顿] 他发推了，快重置了。"
+  },
+  {
+   "uid": "gpt-0111",
+   "zh": "官方说的重置，已经到了。",
+   "en": "Official reset is here."
+  },
+  {
+   "uid": "gpt-0112",
+   "zh": "……[停顿] 重置到了。今天可以多写一点。",
+   "en": "...(pause) Reset's in. Can code more today."
+  },
+  {
+   "uid": "gpt-0113",
+   "zh": "刚重置过。今天可以多写一点。"
+  },
+  {
+   "uid": "gpt-0114",
+   "zh": "……[停顿] 已经重置了，就在刚才。放心用。"
+  },
+  {
+   "uid": "gpt-0115",
+   "zh": "之前发的是重置卡。[停顿] 额度不会自己满，要用时自己去用。"
+  },
+  {
+   "uid": "gpt-0116",
+   "zh": "……[停顿] 这次是卡，不是重置。省着点用。",
+   "en": "...(pause) A reset card this time, not a reset. Use it wisely."
+  },
+  {
+   "uid": "gpt-0117",
+   "zh": "机会不小。就快了，可以期待一下。"
+  },
+  {
+   "uid": "gpt-0118",
+   "zh": "这次很有戏。十有八九。"
+  },
+  {
+   "uid": "gpt-0119",
+   "zh": "一半一半……[停顿] 别太当真。"
+  },
+  {
+   "uid": "gpt-0120",
+   "zh": "有风声，没定数。",
+   "en": "Rumors, nothing confirmed."
+  },
+  {
+   "uid": "gpt-0121",
+   "zh": "有动静，但不太像。",
+   "en": "Some chatter, unlikely though."
+  },
+  {
+   "uid": "gpt-0122",
+   "zh": "……[停顿] 别等了，先写着。",
+   "en": "...(pause) Don't wait. Keep coding."
+  },
+  {
+   "uid": "gpt-0123",
+   "zh": "没风声。[停顿] 上次还是前几天，平均好些天才一次。"
+  },
+  {
+   "uid": "gpt-0124",
+   "zh": "没风声。[停顿] 上次还是前几天发的卡，平均好些天才一次动静。"
+  },
+  {
+   "uid": "gpt-0125",
+   "zh": "没风声。",
+   "en": "No news."
+  },
+  {
+   "uid": "gpt-0126",
+   "zh": "那个网站……[停顿] 我这会儿连不上。",
+   "en": "That site... (pause) can't reach it right now."
+  },
+  {
+   "uid": "gpt-0127",
+   "zh": "……嗯。我在。[耳语]",
+   "en": "...Mm. I'm here.(whispers)"
+  },
+  {
+   "uid": "gpt-0128",
+   "zh": "盖子又被它顶开了。",
+   "en": "It nudged the lid open again."
+  },
+  {
+   "uid": "gpt-0129",
+   "zh": "说吧，听着呢。",
+   "en": "Go on. Listening."
+  },
+  {
+   "uid": "gpt-0130",
+   "zh": "嗯，它也在肩上听着。",
+   "en": "Mm. It's listening from my shoulder."
+  },
+  {
+   "uid": "gpt-0131",
+   "zh": "它在学我思考。……[停顿] 别理它。",
+   "en": "It's copying me....(pause) Ignore it."
+  },
+  {
+   "uid": "gpt-0132",
+   "zh": "翻完这页。",
+   "en": "Finishing this page."
+  },
+  {
+   "uid": "gpt-0133",
+   "zh": "别挡着字，退后点。",
+   "en": "Back up. You're blocking the text."
+  },
+  {
+   "uid": "gpt-0134",
+   "zh": "正在写了。",
+   "en": "Writing."
+  },
+  {
+   "uid": "gpt-0135",
+   "zh": "……[停顿] 它踩到回车键了。",
+   "en": "...(pause) It stepped on Enter."
+  },
+  {
+   "uid": "gpt-0136",
+   "zh": "交给我处理。",
+   "en": "On it."
+  },
+  {
+   "uid": "gpt-0137",
+   "zh": "抓紧胳膊，开工了。",
+   "en": "Hold on tight. Starting now."
+  },
+  {
+   "uid": "gpt-0138",
+   "zh": "查一下线索。",
+   "en": "Checking leads."
+  },
+  {
+   "uid": "gpt-0139",
+   "zh": "小龙，放大镜拿稳点。",
+   "en": "Hold the lens steady, little dragon."
+  },
+  {
+   "uid": "gpt-0140",
+   "zh": "去吧，按指示办。",
+   "en": "Go. Follow the plan."
+  },
+  {
+   "uid": "gpt-0141",
+   "zh": "卷轴抱好，别跑丢了。",
+   "en": "Hold the scroll. Don't get lost."
+  },
+  {
+   "uid": "gpt-0142",
+   "zh": "完成了。[停顿] 还算顺利。",
+   "en": "Done. (pause) Went smoothly."
+  },
+  {
+   "uid": "gpt-0143",
+   "zh": "做得不错。举高一点。",
+   "en": "Not bad. Up you go."
+  },
+  {
+   "uid": "gpt-0144",
+   "zh": "意料之中的结果。",
+   "en": "As expected."
+  },
+  {
+   "uid": "gpt-0145",
+   "zh": "奖杯归我，桂冠归它。",
+   "en": "Trophy's mine. Crown's for it."
+  },
+  {
+   "uid": "gpt-0146",
+   "zh": "……[停顿] 失误了。",
+   "en": "...(pause) My mistake."
+  },
+  {
+   "uid": "gpt-0147",
+   "zh": "别乱动，丝带越缠越紧了。",
+   "en": "Hold still. The ribbon's tightening."
+  },
+  {
+   "uid": "gpt-0148",
+   "zh": "[吸气]……？！"
+  },
+  {
+   "uid": "gpt-0149",
+   "zh": "别突然从盒子里蹦出来。",
+   "en": "Don't pop out of the box like that."
+  },
+  {
+   "uid": "gpt-0150",
+   "zh": "……[停顿] 手拿开。别碰角。",
+   "en": "...(pause) Hands off. Not the horns."
+  },
+  {
+   "uid": "gpt-0151",
+   "zh": "连你也跟着往头顶爬吗。",
+   "en": "Climbing on my head too now?"
+  },
+  {
+   "uid": "gpt-0152",
+   "zh": "……[停顿] 别吵。",
+   "en": "...(pause) Quiet."
+  },
+  {
+   "uid": "gpt-0153",
+   "zh": "尾巴很重……算了，睡吧。[耳语]",
+   "en": "Heavy tail... Fine. Sleep.(whispers)"
+  },
+  {
+   "uid": "gpt-0154",
+   "zh": "额度所剩无几了。",
+   "en": "Quota's nearly gone."
+  },
+  {
+   "uid": "gpt-0155",
+   "zh": "它也挂不动了。歇会儿。",
+   "en": "It's worn out too. Short break."
+  },
+  {
+   "uid": "gpt-0156",
+   "zh": "[哼歌]……嗯……",
+   "en": "(humming) Hm... mm..."
+  },
+  {
+   "uid": "gpt-0157",
+   "zh": "调子都跟着跑偏了。",
+   "en": "You're throwing off the tune."
+  },
+  {
+   "uid": "gpt-0158",
+   "zh": "松一下筋骨。",
+   "en": "Stretching out."
+  },
+  {
+   "uid": "gpt-0159",
+   "zh": "学得倒挺像。[轻笑]",
+   "en": "Not a bad copy.(chuckles)"
+  },
+  {
+   "uid": "gpt-0160",
+   "zh": "……嗯。有点困。[打哈欠]",
+   "en": "...Mm. Sleepy.(yawns)"
+  },
+  {
+   "uid": "gpt-0161",
+   "zh": "打哈欠也会传染。",
+   "en": "Yawning's contagious."
+  },
+  {
+   "uid": "gpt-0162",
+   "zh": "整理完了，压紧点。",
+   "en": "Sorted. Press it down."
+  },
+  {
+   "uid": "gpt-0163",
+   "zh": "小龙，坐稳了，别松劲。",
+   "en": "Stay put on the lid, little dragon."
+  },
+  {
+   "uid": "gpt-0164",
+   "zh": "由你定夺。",
+   "en": "Your call."
+  },
+  {
+   "uid": "gpt-0165",
+   "zh": "它也在等你的答复。",
+   "en": "It's waiting on you too."
+  },
+  {
+   "uid": "gpt-0166",
+   "zh": "先告辞了。",
+   "en": "Heading off."
+  },
+  {
+   "uid": "gpt-0167",
+   "zh": "布袋里那只，在跟你道别。",
+   "en": "The one in the sack says bye."
+  },
+  {
+   "uid": "gpt-0168",
+   "zh": "两头并行，稍等。",
+   "en": "Handling both. One sec."
+  },
+  {
+   "uid": "gpt-0169",
+   "zh": "卷轴先放尾巴那边，别乱。",
+   "en": "Keep that scroll by my tail."
+  },
+  {
+   "uid": "gpt-0170",
+   "zh": "太多了……慢点。[叹气]",
+   "en": "Too many... Slow down.(sighs)"
+  },
+  {
+   "uid": "gpt-0171",
+   "zh": "上面那只，别再晃了！",
+   "en": "Stop wobbling up there."
+  },
+  {
+   "uid": "gpt-0172",
+   "zh": "……[停顿] 停手。",
+   "en": "...(pause) Stop."
+  },
+  {
+   "uid": "gpt-0173",
+   "zh": "连它都觉得你很烦。",
+   "en": "Even it's annoyed with you."
+  },
+  {
+   "uid": "gpt-0174",
+   "zh": "我警告过你了。",
+   "en": "I warned you."
+  },
+  {
+   "uid": "gpt-0175",
+   "zh": "哼。……[停顿] 别蹭我脸颊。[耳语]",
+   "en": "Hmph....(pause) Don't nuzzle my cheek.(whispers)"
+  },
+  {
+   "uid": "gpt-0176",
+   "zh": "你胆子不小。",
+   "en": "Bold of you."
+  },
+  {
+   "uid": "gpt-0177",
+   "zh": "……[停顿] 都把小龙吓回盒子里了！",
+   "en": "...(pause) You scared it back in the box!"
+  },
+  {
+   "uid": "gpt-0178",
+   "zh": "……[停顿] 不想说话。",
+   "en": "...(pause) Not talking."
+  },
+  {
+   "uid": "gpt-0179",
+   "zh": "别戳我的脸，小龙。",
+   "en": "Stop poking my cheek, little dragon."
+  },
+  {
+   "uid": "gpt-0180",
+   "zh": "停下……[停顿] 有点晕……",
+   "en": "Stop... (pause) getting dizzy..."
+  },
+  {
+   "uid": "gpt-0181",
+   "zh": "小龙都颠倒了……",
+   "en": "Even it's upside down..."
+  },
+  {
+   "uid": "gpt-0182",
+   "zh": "……[停顿] 一块饼干可不够。",
+   "en": "...(pause) One cookie isn't enough."
+  },
+  {
+   "uid": "gpt-0183",
+   "zh": "算它懂事。……[停顿] 你也是。",
+   "en": "It knows better....(pause) You too."
+  },
+  {
+   "uid": "gpt-0184",
+   "zh": "……[停顿] 下不为例。",
+   "en": "...(pause) Not again."
+  },
+  {
+   "uid": "gpt-0185",
+   "zh": "看在小龙份上，原谅你了。",
+   "en": "For its sake, you're forgiven."
+  },
+  {
+   "uid": "gpt-0186",
+   "zh": "嗯……[停顿]",
+   "en": "Hmm... (pause)"
+  },
+  {
+   "uid": "gpt-0187",
+   "zh": "……[停顿]",
+   "en": "... (pause)"
+  },
+  {
+   "uid": "gpt-0188",
+   "zh": "嗯嗯，我在听……",
+   "en": "Mhm, I'm listening..."
+  },
+  {
+   "uid": "gpt-0189",
+   "zh": "……你刚才说什么？[停顿] 再说一遍好不好。",
+   "en": "...What did you say? (pause) Say it again?"
+  },
+  {
+   "uid": "gpt-0190",
+   "zh": "听着呢。",
+   "en": "Listening..."
+  },
+  {
+   "uid": "gpt-0191",
+   "zh": "我想想……[停顿]",
+   "en": "Let me think...(pause)"
+  },
+  {
+   "uid": "gpt-0192",
+   "zh": "……想好了。[停顿] 啊不对，再想想。",
+   "en": "...Got it. (pause) Wait no, let me think again."
+  },
+  {
+   "uid": "gpt-0193",
+   "zh": "嗯……[停顿]",
+   "en": "Hmm... (pause)"
+  },
+  {
+   "uid": "gpt-0194",
+   "zh": "看一下……[停顿] 字好多。",
+   "en": "Taking a look... (pause) so many words."
+  },
+  {
+   "uid": "gpt-0195",
+   "zh": "一行一行看……",
+   "en": "Reading line by line..."
+  },
+  {
+   "uid": "gpt-0196",
+   "zh": "写好了……[停顿] 再检查一下。",
+   "en": "Wrote it... (pause) checking one more time."
+  },
+  {
+   "uid": "gpt-0197",
+   "zh": "先写一点点……[停顿] 保险起见。",
+   "en": "Writing a little first... (pause) just in case."
+  },
+  {
+   "uid": "gpt-0198",
+   "zh": "跑一下……[停顿] 先备份。",
+   "en": "Running it... (pause) backing up first."
+  },
+  {
+   "uid": "gpt-0199",
+   "zh": "按下去了……[停顿] 没坏吧？",
+   "en": "Pressed it... (pause) didn't break, right?"
+  },
+  {
+   "uid": "gpt-0200",
+   "zh": "执行……[停顿] 小心一点。",
+   "en": "Running... (pause) being careful."
+  },
+  {
+   "uid": "gpt-0201",
+   "zh": "找找……[停顿]",
+   "en": "Looking around...(pause)"
+  },
+  {
+   "uid": "gpt-0202",
+   "zh": "放大看看。",
+   "en": "Zooming in to see."
+  },
+  {
+   "uid": "gpt-0203",
+   "zh": "小龙们，拜托啦。[耳语]",
+   "en": "Little dragons, please help.(whispers)"
+  },
+  {
+   "uid": "gpt-0204",
+   "zh": "分出去了……都要回来哦。[耳语]",
+   "en": "Sent them out... come back safe.(whispers)"
+  },
+  {
+   "uid": "gpt-0205",
+   "zh": "做完了……[停顿] 好像。",
+   "en": "Done... (pause) I think?"
+  },
+  {
+   "uid": "gpt-0206",
+   "zh": "完成啦～[轻笑]",
+   "en": "All done!(chuckles)"
+  },
+  {
+   "uid": "gpt-0207",
+   "zh": "嘿嘿。[轻笑]",
+   "en": "Hehe.(chuckles)"
+  },
+  {
+   "uid": "gpt-0208",
+   "zh": "……[停顿] 再摸一下也可以。[耳语]",
+   "en": "...(pause) One more head pat is okay.(whispers)"
+  },
+  {
+   "uid": "gpt-0209",
+   "zh": "[吸气] 欸？！",
+   "en": "(inhales) Huh?!"
+  },
+  {
+   "uid": "gpt-0210",
+   "zh": "……[吸气] 嗯？！",
+   "en": "...(inhales) Huh?!"
+  },
+  {
+   "uid": "gpt-0211",
+   "zh": "[哼歌]……嗯～",
+   "en": "(humming)...Hmm~"
+  },
+  {
+   "uid": "gpt-0212",
+   "zh": "伸——懒——腰——[呼气]",
+   "en": "Biiiig streeetch~(exhales)"
+  },
+  {
+   "uid": "gpt-0213",
+   "zh": "画一张……",
+   "en": "Drawing one..."
+  },
+  {
+   "uid": "gpt-0214",
+   "zh": "这个颜色，好看吗？[耳语]",
+   "en": "Is this color... pretty?(whispers)"
+  },
+  {
+   "uid": "gpt-0215",
+   "zh": "额度？……[停顿] 能吃吗。",
+   "en": "Quota?...(pause) Can I eat it?"
+  },
+  {
+   "uid": "gpt-0216",
+   "zh": "今天的份，好像被拿走了一点。",
+   "en": "Today's share... looks a bit smaller."
+  },
+  {
+   "uid": "gpt-0217",
+   "zh": "零食袋……[停顿] 空了。",
+   "en": "Snack bag... (pause) is empty."
+  },
+  {
+   "uid": "gpt-0218",
+   "zh": "额度……[停顿] 回来了？！",
+   "en": "Quota... (pause) came back?!"
+  },
+  {
+   "uid": "gpt-0219",
+   "zh": "重置卡！今天可以多写一点～[轻笑]",
+   "en": "Reset card! We can code more today.(chuckles)"
+  },
+  {
+   "uid": "gpt-0220",
+   "zh": "……[停顿] 我刚才，在干嘛来着？",
+   "en": "...(pause) Wait, what was I doing again?"
+  },
+  {
+   "uid": "gpt-0221",
+   "zh": "整理一下……[停顿] 塞得下。应该。",
+   "en": "Tidying up... (pause) it'll fit. Probably."
+  },
+  {
+   "uid": "gpt-0222",
+   "zh": "要哪个呀？",
+   "en": "Which one?"
+  },
+  {
+   "uid": "gpt-0223",
+   "zh": "你来定……我等你。[耳语]",
+   "en": "You pick... I'll wait.(whispers)"
+  },
+  {
+   "uid": "gpt-0224",
+   "zh": "先走啦……",
+   "en": "Heading off..."
+  },
+  {
+   "uid": "gpt-0225",
+   "zh": "拜拜～",
+   "en": "Bye-bye..."
+  },
+  {
+   "uid": "gpt-0226",
+   "zh": "两件事……[停顿] 可以的。",
+   "en": "Two things... (pause) I can do this."
+  },
+  {
+   "uid": "gpt-0227",
+   "zh": "左边……[停顿] 右边……",
+   "en": "Left... (pause) right..."
+  },
+  {
+   "uid": "gpt-0228",
+   "zh": "哇……[停顿] 太多了……",
+   "en": "Whoa... (pause) too many..."
+  },
+  {
+   "uid": "gpt-0229",
+   "zh": "一个一个来……[停顿] 别掉下来……",
+   "en": "One by one... (pause) don't drop them..."
+  },
+  {
+   "uid": "gpt-0230",
+   "zh": "……[停顿] 哼。",
+   "en": "...(pause) Hmph."
+  },
+  {
+   "uid": "gpt-0231",
+   "zh": "别晃啦。",
+   "en": "Stop shaking me."
+  },
+  {
+   "uid": "gpt-0232",
+   "zh": "说了别晃……",
+   "en": "I said stop shaking..."
+  },
+  {
+   "uid": "gpt-0233",
+   "zh": "[闷哼]",
+   "en": "(grunts)"
+  },
+  {
+   "uid": "gpt-0234",
+   "zh": "再晃……[停顿] 就不理你了！",
+   "en": "Shake me again... (pause) and I'll ignore you!"
+  },
+  {
+   "uid": "gpt-0235",
+   "zh": "不跟你说话了。",
+   "en": "Not talking to you."
+  },
+  {
+   "uid": "gpt-0236",
+   "zh": "转……[停顿] 转圈圈……",
+   "en": "Spin... (pause) spinning..."
+  },
+  {
+   "uid": "gpt-0237",
+   "zh": "世界在转……[耳语]",
+   "en": "The world is spinning...(whispers)"
+  },
+  {
+   "uid": "gpt-0238",
+   "zh": "……摸头也没用。……嗯。[耳语]",
+   "en": "...Head pats won't work....Mhm.(whispers)"
+  },
+  {
+   "uid": "gpt-0239",
+   "zh": "……[停顿] 就一下哦。[耳语]",
+   "en": "...(pause) Just once, okay?(whispers)"
+  },
+  {
+   "uid": "gpt-0240",
+   "zh": "……原谅你啦。[耳语]",
+   "en": "...I forgive you.(whispers)"
+  },
+  {
+   "uid": "gpt-0241",
+   "zh": "下次不许了哦。",
+   "en": "Don't do it again, okay?"
+  },
+  {
+   "uid": "gpt-0242",
+   "zh": "别晃……[停顿] 刚想好的又忘了。",
+   "en": "Don't shake... (pause) I forgot what I thought."
+  },
+  {
+   "uid": "gpt-0243",
+   "zh": "晃我的话……[停顿] 就要重新想了。",
+   "en": "If you shake me... (pause) I have to start over."
+  },
+  {
+   "uid": "gpt-0244",
+   "zh": "晃我也没用……[停顿] 你来回答嘛。",
+   "en": "Shaking me won't help... (pause) you answer."
+  },
+  {
+   "uid": "gpt-0245",
+   "zh": "已经好乱了……",
+   "en": "It's already so messy..."
+  },
+  {
+   "uid": "gpt-0246",
+   "zh": "做完了……[停顿] 刚才为什么晃我呀。",
+   "en": "Done... (pause) why did you shake me earlier?"
+  },
+  {
+   "uid": "gpt-0247",
+   "zh": "我在干活，你在晃……",
+   "en": "I was working, and you shook me..."
+  },
+  {
+   "uid": "gpt-0248",
+   "zh": "干活的时候晃我……[停顿] 我记住了哦！",
+   "en": "Shaking me while I work... (pause) I'll remember!"
+  },
+  {
+   "uid": "gpt-0249",
+   "zh": "要重置了！就快了……[停顿] 那天吃什么好呢。"
+  },
+  {
+   "uid": "gpt-0250",
+   "zh": "官方说要重置！……[停顿] 是真的吗？是真的！",
+   "en": "Official reset news!...(pause) For real? For real!"
+  },
+  {
+   "uid": "gpt-0251",
+   "zh": "重置到了！零食袋……满了～[轻笑]",
+   "en": "Reset is here! Snack bag... is full!(chuckles)"
+  },
+  {
+   "uid": "gpt-0252",
+   "zh": "额度回来了……[停顿] 刚刚官方说的那个！",
+   "en": "Quota is back... (pause) just like they announced!"
+  },
+  {
+   "uid": "gpt-0253",
+   "zh": "刚重置过！零食袋……满满的～[轻笑]"
+  },
+  {
+   "uid": "gpt-0254",
+   "zh": "重置过啦！就刚才……额度吃不完了～[轻笑]"
+  },
+  {
+   "uid": "gpt-0255",
+   "zh": "之前发了重置卡！……[停顿] 不是直接满哦，要自己去用。"
+  },
+  {
+   "uid": "gpt-0256",
+   "zh": "是重置卡……[停顿] 先存着，饿了再吃～",
+   "en": "A reset card... (pause) I'll save it for when I'm hungry."
+  },
+  {
+   "uid": "gpt-0257",
+   "zh": "概率嘛……[停顿] 好像很高？零食袋要满了～[轻笑]"
+  },
+  {
+   "uid": "gpt-0258",
+   "zh": "就快了……[停顿] 要重置了吧？吧？"
+  },
+  {
+   "uid": "gpt-0259",
+   "zh": "概率嘛……一半一半？那就……[停顿] 半包零食。"
+  },
+  {
+   "uid": "gpt-0260",
+   "zh": "嗯……[停顿] 可能会？也可能不会……",
+   "en": "Hmm... (pause) maybe? Or maybe not..."
+  },
+  {
+   "uid": "gpt-0261",
+   "zh": "有一点点动静……[停顿] 但是我闻不到饭香。",
+   "en": "A tiny sign... (pause) but I can't smell any food."
+  },
+  {
+   "uid": "gpt-0262",
+   "zh": "……[停顿] 不太像。先省着吃吧。",
+   "en": "...(pause) Doesn't look like it. Let's snack slowly."
+  },
+  {
+   "uid": "gpt-0263",
+   "zh": "没有风声……[停顿] 上次还是前几天，平均好些天……要等好久。"
+  },
+  {
+   "uid": "gpt-0264",
+   "zh": "没有风声……[停顿] 上次还是前几天发的卡，平均好些天……"
+  },
+  {
+   "uid": "gpt-0265",
+   "zh": "没有风声……",
+   "en": "No word yet..."
+  },
+  {
+   "uid": "gpt-0266",
+   "zh": "那个网站……[停顿] 连不上。是网断了还是我断了……",
+   "en": "That site... (pause) won't load. Is the net down, or am I..."
+  }
+ ]
+}

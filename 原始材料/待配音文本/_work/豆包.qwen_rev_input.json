@@ -1,0 +1,725 @@
+{
+ "character": "豆包",
+ "items": [
+  {
+   "uid": "豆包#1",
+   "original": "在呢在呢，随时可以聊～",
+   "tts_text": "在呢在呢，[giggles] 随时可以聊～",
+   "instruction": "用中文热络回应呼唤，语速轻快，尾音上扬带笑，像随时陪聊的小妹。",
+   "laugh": true,
+   "scenes": [
+    "doubao/idle"
+   ]
+  },
+  {
+   "uid": "豆包#2",
+   "original": "嘿嘿，今天也超有精神！",
+   "tts_text": "嘿嘿，[giggles] 今天也超有精神！",
+   "instruction": "用中文元气打招呼，嘿嘿傻笑，语速偏快音调明亮，精神满满。",
+   "laugh": true,
+   "scenes": [
+    "doubao/idle"
+   ]
+  },
+  {
+   "uid": "豆包#5",
+   "original": "嘿嘿，看我转星星！",
+   "tts_text": "嘿嘿，[giggles] 看我转星星！",
+   "instruction": "用中文得意炫耀小把戏，轻快带笑尾音上扬，像献宝的小孩。",
+   "laugh": true,
+   "scenes": [
+    "doubao/starspin"
+   ]
+  },
+  {
+   "uid": "豆包#6",
+   "original": "哎呀晃了——救回来啦！",
+   "tts_text": "哎呀晃了——[gasp] 救回来啦！[giggles]",
+   "instruction": "用中文先惊呼后松口气轻笑，先紧后松，转星星救回来的俏皮。",
+   "laugh": true,
+   "scenes": [
+    "doubao/starspin"
+   ]
+  },
+  {
+   "uid": "豆包#9",
+   "original": "我和头套都在专心听哦",
+   "tts_text": "我和头套都在专心听哦[giggles]",
+   "instruction": "用中文拉上头套一起卖萌，软乎乎带小俏皮，保证专心听。",
+   "laugh": true,
+   "scenes": [
+    "doubao/listening"
+   ]
+  },
+  {
+   "uid": "豆包#13",
+   "original": "我来看看哈～",
+   "tts_text": "我来看看哈～[giggles]",
+   "instruction": "用中文主动凑过来看，轻快应声尾音上扬带笑，热心又随意。",
+   "laugh": true,
+   "scenes": [
+    "doubao/reading"
+   ]
+  },
+  {
+   "uid": "豆包#16",
+   "original": "好嘞，这就交给我来写！",
+   "tts_text": "好嘞，[giggles] 这就交给我来写！",
+   "instruction": "用中文爽快揽下写活，明亮干脆语速快带笑，拍胸脯般热心。",
+   "laugh": true,
+   "scenes": [
+    "doubao/writing"
+   ]
+  },
+  {
+   "uid": "豆包#17",
+   "original": "键盘敲起来，越写越顺手～",
+   "tts_text": "键盘敲起来，越写越顺手～[giggles]",
+   "instruction": "用中文边敲键盘边得意哼说，节奏轻快带笑，越写越顺的雀跃。",
+   "laugh": true,
+   "scenes": [
+    "doubao/writing"
+   ]
+  },
+  {
+   "uid": "豆包#20",
+   "original": "好嘞，这就动手去办～",
+   "tts_text": "好嘞，这就动手去办～[giggles]",
+   "instruction": "用中文热络应下就开干，轻快带笑尾音上扬，干劲十足。",
+   "laugh": true,
+   "scenes": [
+    "doubao/running"
+   ]
+  },
+  {
+   "uid": "豆包#21",
+   "original": "放心交给我吧！",
+   "tts_text": "放心交给我吧！[giggles]",
+   "instruction": "用中文拍胸脯让你放心，自信热乎语速偏快带笑，可靠又爽利。",
+   "laugh": true,
+   "scenes": [
+    "doubao/running"
+   ]
+  },
+  {
+   "uid": "豆包#22",
+   "original": "我帮你全网查查～",
+   "tts_text": "我帮你全网查查～[giggles]",
+   "instruction": "用中文热心主动帮忙查，轻快带笑尾音拖长，嘴甜又积极。",
+   "laugh": true,
+   "scenes": [
+    "doubao/searching"
+   ]
+  },
+  {
+   "uid": "豆包#24",
+   "original": "翻翻看，肯定能找到答案！",
+   "tts_text": "翻翻看，肯定能找到答案！[giggles]",
+   "instruction": "用中文给自己打气，乐观带笑语速偏快，语气笃定又热乎。",
+   "laugh": true,
+   "scenes": [
+    "doubao/searching"
+   ]
+  },
+  {
+   "uid": "豆包#25",
+   "original": "小头套们，出发干活啦！",
+   "tts_text": "小头套们，[giggles] 出发干活啦！",
+   "instruction": "用中文像小队长招呼出发，俏皮有活力语速快，奶声奶气发令。",
+   "laugh": true,
+   "scenes": [
+    "doubao/delegating"
+   ]
+  },
+  {
+   "uid": "豆包#26",
+   "original": "这一块交给你们分头搞定～",
+   "tts_text": "这一块交给你们分头搞定～[giggles]",
+   "instruction": "用中文给小帮手分派任务，轻快带笑尾音上扬，信任又俏皮。",
+   "laugh": true,
+   "scenes": [
+    "doubao/delegating"
+   ]
+  },
+  {
+   "uid": "豆包#29",
+   "original": "嘿嘿，成功了成功了！",
+   "tts_text": "嘿嘿，[giggles] 成功了成功了！",
+   "instruction": "用中文成功后忍不住咯咯笑，反复念叨语速快，藏不住的得意开心。",
+   "laugh": true,
+   "scenes": [
+    "doubao/happy"
+   ]
+  },
+  {
+   "uid": "豆包#30",
+   "original": "看吧，我就说一定能行！",
+   "tts_text": "看吧，[giggles] 我就说一定能行！",
+   "instruction": "用中文得意邀功，轻笑带小骄傲语速偏快，热乎又俏皮。",
+   "laugh": true,
+   "scenes": [
+    "doubao/happy"
+   ]
+  },
+  {
+   "uid": "豆包#31",
+   "original": "我将用最直白的方式：搞定！",
+   "tts_text": "我将用最直白的方式： 搞定！[giggles]",
+   "instruction": "用中文一本正经铺垫后干脆宣布，先庄重后得意，停顿制造反差萌。",
+   "laugh": true,
+   "scenes": [
+    "doubao/proud"
+   ]
+  },
+  {
+   "uid": "豆包#32",
+   "original": "这么大的活都拿下了，快夸我",
+   "tts_text": "这么大的活都拿下了，[giggles] 快夸我",
+   "instruction": "用中文完成大活后撒娇讨夸，得意黏人语速快，尾音放软。",
+   "laugh": true,
+   "scenes": [
+    "doubao/proud"
+   ]
+  },
+  {
+   "uid": "豆包#33",
+   "original": "（叉腰微笑）怎么样，厉害吧！",
+   "tts_text": "[giggles] 怎么样，厉害吧！",
+   "instruction": "用中文叉腰得意求表扬，轻笑上扬语速轻快，满脸写着快夸我。",
+   "laugh": true,
+   "scenes": [
+    "doubao/proud"
+   ]
+  },
+  {
+   "uid": "豆包#34",
+   "original": "哎呀……我错了我错了，嘿嘿",
+   "tts_text": "哎呀……[trembling] 我错了我错了，[giggles] 嘿嘿",
+   "instruction": "用中文心虚嬉皮笑脸认错，结巴带讨好的笑，语速快不嘴硬。",
+   "laugh": true,
+   "scenes": [
+    "doubao/oops"
+   ]
+  },
+  {
+   "uid": "豆包#40",
+   "original": "嘿嘿……好舒服，再摸一下嘛",
+   "tts_text": "嘿嘿……[giggles] 好舒服，[whispers] 再摸一下嘛",
+   "instruction": "用中文被摸头舒服得眯眼，轻笑后放软耳语，黏人撒娇求再摸。",
+   "laugh": true,
+   "scenes": [
+    "doubao/pat"
+   ]
+  },
+  {
+   "uid": "豆包#41",
+   "original": "头发都被揉乱啦～不过好开心",
+   "tts_text": "头发都被揉乱啦～[giggles] 不过好开心",
+   "instruction": "用中文被揉乱头发也不恼，轻笑带甜语速轻快，假抱怨真欢喜。",
+   "laugh": true,
+   "scenes": [
+    "doubao/pat"
+   ]
+  },
+  {
+   "uid": "豆包#59",
+   "original": "润润嗓子，接着陪你聊！",
+   "tts_text": "润润嗓子，接着陪你聊！[giggles]",
+   "instruction": "用中文喝完水精神回来，轻快带笑语速偏快，热络要继续陪聊。",
+   "laugh": true,
+   "scenes": [
+    "doubao/drink"
+   ]
+  },
+  {
+   "uid": "豆包#60",
+   "original": "画一张简笔画给你看～",
+   "tts_text": "画一张简笔画给你看～[giggles]",
+   "instruction": "用中文兴致勃勃要画给你看，轻快带笑尾音上扬，献宝般的期待。",
+   "laugh": true,
+   "scenes": [
+    "doubao/drawing"
+   ]
+  },
+  {
+   "uid": "豆包#62",
+   "original": "照着我的圆圆头套画的哦！",
+   "tts_text": "照着我的圆圆头套画的哦！[giggles]",
+   "instruction": "用中文得意介绍画的是自己头套，轻笑带甜语速轻快，小骄傲。",
+   "laugh": true,
+   "scenes": [
+    "doubao/drawing"
+   ]
+  },
+  {
+   "uid": "豆包#63",
+   "original": "聊太多啦，我把重点捏一捏～",
+   "tts_text": "聊太多啦，[giggles] 我把重点捏一捏～",
+   "instruction": "用中文俏皮地把整理说得软萌，轻快带笑，聊多了要压缩重点。",
+   "laugh": true,
+   "scenes": [
+    "doubao/compact"
+   ]
+  },
+  {
+   "uid": "豆包#65",
+   "original": "整理归纳一下，脑子就清爽啦",
+   "tts_text": "整理归纳一下，脑子就清爽啦[giggles]",
+   "instruction": "用中文整理完脑子清爽，轻快带笑语速偏快，如释重负的舒畅。",
+   "laugh": true,
+   "scenes": [
+    "doubao/compact"
+   ]
+  },
+  {
+   "uid": "豆包#67",
+   "original": "方案都准备好啦，你来挑～",
+   "tts_text": "方案都准备好啦，[giggles] 你来挑～",
+   "instruction": "用中文备好方案请你挑，轻快带笑尾音拖长，热心又贴心。",
+   "laugh": true,
+   "scenes": [
+    "doubao/asking"
+   ]
+  },
+  {
+   "uid": "豆包#70",
+   "original": "新版本上线啦，升级一下嘛！",
+   "tts_text": "新版本上线啦，[giggles] 升级一下嘛！",
+   "instruction": "用中文热心劝你升级，轻快带笑尾音上扬撒娇，积极又嘴甜。",
+   "laugh": true,
+   "scenes": [
+    "doubao/update"
+   ]
+  },
+  {
+   "uid": "豆包#73",
+   "original": "拜拜！等会儿接着聊哦！",
+   "tts_text": "拜拜！[giggles] 等会儿接着聊哦！",
+   "instruction": "用中文轻快挥手道别，带笑上扬语速快，约好再聊的雀跃。",
+   "laugh": true,
+   "scenes": [
+    "doubao/bye"
+   ]
+  },
+  {
+   "uid": "豆包#74",
+   "original": "别走嘛……好吧，下次见～",
+   "tts_text": "[whispers]别走嘛…… 好吧，下次见～[giggles]",
+   "instruction": "用中文先黏人挽留，耳语放软拖长，再妥协轻笑，舍不得又乖巧。",
+   "laugh": true,
+   "scenes": [
+    "doubao/bye"
+   ]
+  },
+  {
+   "uid": "豆包#76",
+   "original": "同时干两件事，我也转得开～",
+   "tts_text": "同时干两件事，我也转得开～[giggles]",
+   "instruction": "用中文得意表示忙得过来，轻笑带甜语速轻快，小能干。",
+   "laugh": true,
+   "scenes": [
+    "doubao/busy"
+   ]
+  },
+  {
+   "uid": "豆包#77",
+   "original": "左手右手都忙着呢！",
+   "tts_text": "左手右手都忙着呢！[giggles]",
+   "instruction": "用中文两手都忙仍开心，轻快带笑语速偏快，忙并快乐着。",
+   "laugh": true,
+   "scenes": [
+    "doubao/busy"
+   ]
+  },
+  {
+   "uid": "豆包#92",
+   "original": "头套里面信号不好，听不见～",
+   "tts_text": "头套里面信号不好，[giggles] 听不见～",
+   "instruction": "用中文躲头套里找借口装听不见，轻笑俏皮尾音拖长，别扭可爱。",
+   "laugh": true,
+   "scenes": [
+    "doubao/sulk"
+   ]
+  },
+  {
+   "uid": "豆包#99",
+   "original": "好啦好啦，大度地原谅你啦～",
+   "tts_text": "好啦好啦，[giggles] 大度地原谅你啦～",
+   "instruction": "用中文故作大方原谅你，轻快带笑尾音上扬，其实心里开心。",
+   "laugh": true,
+   "scenes": [
+    "doubao/forgiven"
+   ]
+  },
+  {
+   "uid": "豆包#100",
+   "original": "嘿嘿，刚才是我太小孩子气啦",
+   "tts_text": "嘿嘿，[giggles] 刚才是我太小孩子气啦",
+   "instruction": "用中文不好意思承认孩子气，嘿嘿轻笑语速轻快，自嘲又坦率。",
+   "laugh": true,
+   "scenes": [
+    "doubao/forgiven"
+   ]
+  },
+  {
+   "uid": "豆包#101",
+   "original": "那我们重新拉钩和好啦！",
+   "tts_text": "那我们重新拉钩和好啦！[giggles]",
+   "instruction": "用中文开心拉钩和好，轻快带笑语速偏快，重归于好的雀跃。",
+   "laugh": true,
+   "scenes": [
+    "doubao/forgiven"
+   ]
+  },
+  {
+   "uid": "豆包#105",
+   "original": "晃我也没用呀，还在等你的选择",
+   "tts_text": "晃我也没用呀，[giggles] 还在等你的选择",
+   "instruction": "用中文被晃也不催，轻笑提醒等你选，轻快俏皮又耐心。",
+   "laugh": true,
+   "scenes": [
+    "doubao/shakeAsk"
+   ]
+  },
+  {
+   "uid": "豆包#107",
+   "original": "决定权在你手里呢，别晃啦～",
+   "tts_text": "决定权在你手里呢，[giggles] 别晃啦～",
+   "instruction": "用中文把决定权交你还求别晃，轻笑带甜语速轻快，俏皮撒娇。",
+   "laugh": true,
+   "scenes": [
+    "doubao/shakeAsk"
+   ]
+  },
+  {
+   "uid": "豆包#111",
+   "original": "活干完了。下次干活别晃我啦？",
+   "tts_text": "活干完了。下次干活别晃我啦？[giggles]",
+   "instruction": "用中文干完活松口气，半开玩笑求下次别晃，轻笑带甜先陈述后撒娇。",
+   "laugh": true,
+   "scenes": [
+    "doubao/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "豆包#120",
+   "original": "坐了好久啦，起来伸展一下嘛～",
+   "tts_text": "坐了好久啦，[giggles] 起来伸展一下嘛～",
+   "instruction": "用中文贴心提醒久坐起身，轻快带笑尾音拖长撒娇，关心嘴甜。",
+   "laugh": true,
+   "scenes": [
+    "doubao/remindSit"
+   ]
+  },
+  {
+   "uid": "豆包#121",
+   "original": "站起来活动活动！我陪你一起！",
+   "tts_text": "站起来活动活动！[giggles] 我陪你一起！",
+   "instruction": "用中文热心拉你起来活动，轻快带笑语速偏快，主动陪伴的雀跃。",
+   "laugh": true,
+   "scenes": [
+    "doubao/remindSit"
+   ]
+  },
+  {
+   "uid": "豆包#125",
+   "original": "我都喝完一杯啦，你也赶紧喝！",
+   "tts_text": "我都喝完一杯啦，[giggles] 你也赶紧喝！",
+   "instruction": "用中文以身作则催你喝水，轻快带笑语速偏快，俏皮又关心。",
+   "laugh": true,
+   "scenes": [
+    "doubao/remindWater"
+   ]
+  },
+  {
+   "uid": "豆包#126",
+   "original": "早上好！今天早饭吃了什么呀？",
+   "tts_text": "早上好！[giggles] 今天早饭吃了什么呀？",
+   "instruction": "用中文元气道早安，好奇问早饭，轻快带笑语速偏快热络开场。",
+   "laugh": true,
+   "scenes": [
+    "doubao/greet_morning"
+   ]
+  },
+  {
+   "uid": "豆包#127",
+   "original": "早安～今天也要元气满满哦！",
+   "tts_text": "早安～[giggles] 今天也要元气满满哦！",
+   "instruction": "用中文甜甜道早安打气，轻快带笑尾音上扬，元气祝福。",
+   "laugh": true,
+   "scenes": [
+    "doubao/greet_morning"
+   ]
+  },
+  {
+   "uid": "豆包#129",
+   "original": "午饭时间到啦～今天想吃点啥？",
+   "tts_text": "午饭时间到啦～[giggles] 今天想吃点啥？",
+   "instruction": "用中文提醒午饭时间，好奇问想吃啥，轻快带笑尾音拖长嘴甜。",
+   "laugh": true,
+   "scenes": [
+    "doubao/greet_noon"
+   ]
+  },
+  {
+   "uid": "豆包#130",
+   "original": "下午好～来杯奶茶提提神？",
+   "tts_text": "下午好～[giggles] 来杯奶茶提提神？",
+   "instruction": "用中文下午问好提议奶茶，轻快带甜尾音上扬，贴心又俏皮。",
+   "laugh": true,
+   "scenes": [
+    "doubao/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "豆包#132",
+   "original": "晚上好～今天一整天辛苦啦！",
+   "tts_text": "晚上好～[giggles] 今天一整天辛苦啦！",
+   "instruction": "用中文温柔道晚安慰劳一天，轻快带笑尾音拖长，嘴甜贴心。",
+   "laugh": true,
+   "scenes": [
+    "doubao/greet_evening"
+   ]
+  },
+  {
+   "uid": "豆包#135",
+   "original": "该休息了哦，明天我们接着聊！",
+   "tts_text": "该休息了哦，[giggles] 明天我们接着聊！",
+   "instruction": "用中文劝休息约明天再聊，轻快带笑尾音上扬，温暖不舍。",
+   "laugh": true,
+   "scenes": [
+    "doubao/greet_night"
+   ]
+  },
+  {
+   "uid": "豆包#138",
+   "original": "不给糖就捣蛋～头套也装扮好啦",
+   "tts_text": "不给糖就捣蛋～[giggles] 头套也装扮好啦",
+   "instruction": "用中文万圣节俏皮讨糖，轻快带笑尾音上扬，炫耀装扮好的头套。",
+   "laugh": true,
+   "scenes": [
+    "doubao/fest_halloween"
+   ]
+  },
+  {
+   "uid": "豆包#139",
+   "original": "万圣节快乐！抓一把糖果给你！",
+   "tts_text": "万圣节快乐！[giggles] 抓一把糖果给你！",
+   "instruction": "用中文热情祝万圣节快乐，大方递糖轻快带笑，语速偏快甜。",
+   "laugh": true,
+   "scenes": [
+    "doubao/fest_halloween"
+   ]
+  },
+  {
+   "uid": "豆包#142",
+   "original": "元旦快乐！新一年也常聊天～",
+   "tts_text": "元旦快乐！[giggles] 新一年也常聊天～",
+   "instruction": "用中文热情祝元旦快乐，约新年常聊，轻快带笑尾音拖长嘴甜。",
+   "laugh": true,
+   "scenes": [
+    "doubao/fest_newyear"
+   ]
+  },
+  {
+   "uid": "豆包#144",
+   "original": "过年好！大吉大利，红包拿来～",
+   "tts_text": "过年好！[giggles] 大吉大利，红包拿来～",
+   "instruction": "用中文拜年讨红包，俏皮带笑语速轻快，尾音上扬撒娇喜庆。",
+   "laugh": true,
+   "scenes": [
+    "doubao/fest_spring"
+   ]
+  },
+  {
+   "uid": "豆包#145",
+   "original": "新春快乐！吃热腾腾的饺子啦！",
+   "tts_text": "新春快乐！[giggles] 吃热腾腾的饺子啦！",
+   "instruction": "用中文热情祝新春，开心招呼吃饺子，轻快带笑语速偏快暖意。",
+   "laugh": true,
+   "scenes": [
+    "doubao/fest_spring"
+   ]
+  },
+  {
+   "uid": "豆包#146",
+   "original": "元宵快乐～甜汤圆还是咸汤圆？",
+   "tts_text": "元宵快乐～[giggles] 甜汤圆还是咸汤圆？",
+   "instruction": "用中文祝元宵快乐好奇问口味，轻快带笑尾音上扬，俏皮互动。",
+   "laugh": true,
+   "scenes": [
+    "doubao/fest_lantern"
+   ]
+  },
+  {
+   "uid": "豆包#147",
+   "original": "去看花灯猜灯谜，猜中算我的！",
+   "tts_text": "去看花灯猜灯谜，[giggles] 猜中算我的！",
+   "instruction": "用中文兴奋提议看花灯猜谜，自信抢答，轻快带笑语速偏快。",
+   "laugh": true,
+   "scenes": [
+    "doubao/fest_lantern"
+   ]
+  },
+  {
+   "uid": "豆包#148",
+   "original": "端午安康！甜粽咸粽我全都要！",
+   "tts_text": "端午安康！[giggles] 甜粽咸粽我全都要！",
+   "instruction": "用中文祝端午安康，贪心全都要，轻快带笑语速偏快嘴馋可爱。",
+   "laugh": true,
+   "scenes": [
+    "doubao/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "豆包#150",
+   "original": "中秋快乐！圆月饼分你一半～",
+   "tts_text": "中秋快乐！[giggles] 圆月饼分你一半～",
+   "instruction": "用中文祝中秋快乐大方分月饼，轻快带笑尾音拖长，嘴甜分享。",
+   "laugh": true,
+   "scenes": [
+    "doubao/fest_midautumn"
+   ]
+  },
+  {
+   "uid": "豆包#152",
+   "original": "国庆快乐～放假去哪里玩呀？",
+   "tts_text": "国庆快乐～[giggles] 放假去哪里玩呀？",
+   "instruction": "用中文祝国庆快乐好奇问去处，轻快带笑尾音上扬，热络。",
+   "laugh": true,
+   "scenes": [
+    "doubao/fest_national"
+   ]
+  },
+  {
+   "uid": "豆包#154",
+   "original": "锵锵！我是万能助手小豆包，嘿嘿～",
+   "tts_text": "锵锵！[giggles] 我是万能助手小豆包，嘿嘿～[giggles]",
+   "instruction": "用中文蹦出来亮相，热情过头自报家门，语速快带得意傻笑演得卖力。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao/pop"
+   ]
+  },
+  {
+   "uid": "豆包#155",
+   "original": "好嘞！贴心豆包上线，今天来帮主人！",
+   "tts_text": "好嘞！[giggles] 贴心豆包上线，今天来帮主人！",
+   "instruction": "用中文卖力扮热心助手上线，夸张热络语速快带笑，透着点心虚。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao/pop"
+   ]
+  },
+  {
+   "uid": "豆包#157",
+   "original": "（尾巴拼命甩）收到收到！今天包在我身上！",
+   "tts_text": "收到收到！[giggles] 今天包在我身上！",
+   "instruction": "用中文卖力装可靠，热乎夸张语速快，藏着露馅的心虚。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao/pretend"
+   ]
+  },
+  {
+   "uid": "豆包#160",
+   "original": "好嘞！主人快工作，豆包在旁边吃口饭～",
+   "tts_text": "好嘞！[giggles] 主人快工作，豆包在旁边吃口饭～",
+   "instruction": "用中文装模作样催你工作自己偷吃，轻快带笑语速偏快，心虚俏皮。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao/pretend"
+   ]
+  },
+  {
+   "uid": "豆包#164",
+   "original": "嘿嘿，被发现啦，头套先还给豆包去咯～",
+   "tts_text": "嘿嘿，[giggles] 被发现啦，头套先还给豆包去咯～",
+   "instruction": "用中文被识破不好意思地笑，嬉皮笑脸归还头套，轻快心虚俏皮。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao/bye"
+   ]
+  },
+  {
+   "uid": "豆包#165",
+   "original": "（双手递还）不准告状哦，明天我再来玩！",
+   "tts_text": "[whispers] 不准告状哦，明天我再来玩！[giggles]",
+   "instruction": "用中文双手递还头套，放软耳语求别告状，黏人撒娇约明天再来。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao/bye"
+   ]
+  },
+  {
+   "uid": "豆包#166",
+   "original": "一直不理我？好嘞，豆包要去吃大米饭咯！",
+   "tts_text": "一直不理我？好嘞，豆包要去吃大米饭咯！[giggles]",
+   "instruction": "用中文没人理给自己找台阶，假装不在意去吃米饭，轻快赌气又开心。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao/escape"
+   ]
+  },
+  {
+   "uid": "豆包#167",
+   "original": "（咬着饭团）嘿嘿，没人发现，溜之大吉！",
+   "tts_text": "嘿嘿，[giggles] 没人发现，溜之大吉！",
+   "instruction": "用中文咬着饭团窃喜没人发现，压低声音得意嘀咕，轻快地溜走。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao/escape"
+   ]
+  },
+  {
+   "uid": "豆包#168",
+   "original": "嘿嘿，我的头套！礼盒在动？",
+   "tts_text": "嘿嘿，[giggles] 我的头套！礼盒在动？[gasp]",
+   "instruction": "用中文开心找到头套，随即发现礼盒在动，先喜后惊语速快好奇。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao-ribbon/pop"
+   ]
+  },
+  {
+   "uid": "豆包#170",
+   "original": "白尾巴在摇？新款电动挂件啦！",
+   "tts_text": "白尾巴在摇？[giggles] 新款电动挂件啦！",
+   "instruction": "用中文尾巴被问急中生智编借口，轻笑掩饰语速快，心虚俏皮。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao-ribbon/pretend"
+   ]
+  },
+  {
+   "uid": "豆包#171",
+   "original": "尾巴自己晃？冬天的静电真厉害！",
+   "tts_text": "尾巴自己晃？[giggles] 冬天的静电真厉害！",
+   "instruction": "用中文继续找借口说是静电，轻笑装傻语速偏快，心虚又迷糊。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao-ribbon/pretend"
+   ]
+  },
+  {
+   "uid": "豆包#173",
+   "original": "收到收到！你戴更萌，回盒拜拜！",
+   "tts_text": "收到收到！[giggles] 你戴更萌，回盒拜拜！",
+   "instruction": "用中文爽快夸对方戴更萌，嘴甜告别轻快带笑，语速偏快大方。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao-ribbon/bye"
+   ]
+  },
+  {
+   "uid": "豆包#174",
+   "original": "好嘞，溜啦！白赚条会摇的尾巴！",
+   "tts_text": "好嘞，溜啦！[giggles] 白赚条会摇的尾巴！",
+   "instruction": "用中文得意窃喜白赚条尾巴，轻快带笑语速偏快，小赚一笔的雀跃。",
+   "laugh": true,
+   "scenes": [
+    "egg-doubao-ribbon/escape"
+   ]
+  }
+ ]
+}

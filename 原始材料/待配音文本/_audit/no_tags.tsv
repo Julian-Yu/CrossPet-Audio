@@ -1,0 +1,569 @@
+file	line	folder	character	id	action	idx	lang	original	tts_text	tags
+claude/lines.json	233	claude	Claude	claude/reading/0	reading	0	zh	翻书中…	翻书中…	
+claude/lines.json	243	claude	Claude	claude/reading/0:en	reading	0	en	Flipping through...	Flipping through...	
+claude/lines.json	275	claude	Claude	claude/reading/2	reading	2	zh	读读看	读读看	
+claude/lines.json	285	claude	Claude	claude/reading/2:en	reading	2	en	Let me read this.	Let me read this.	
+claude/lines.json	317	claude	Claude	claude/writing/1	writing	1	zh	动笔中…	动笔中…	
+claude/lines.json	327	claude	Claude	claude/writing/1:en	writing	1	en	Putting pen to paper...	Putting pen to paper...	
+claude/lines.json	359	claude	Claude	claude/running/0	running	0	zh	跑个命令	跑个命令	
+claude/lines.json	369	claude	Claude	claude/running/0:en	running	0	en	Running a command.	Running a command.	
+claude/lines.json	380	claude	Claude	claude/running/1	running	1	zh	敲键盘中…	敲键盘中…	
+claude/lines.json	390	claude	Claude	claude/running/1:en	running	1	en	Typing away...	Typing away...	
+claude/lines.json	401	claude	Claude	claude/running/2	running	2	zh	执行！	执行！	
+claude/lines.json	411	claude	Claude	claude/running/2:en	running	2	en	Running it!	Running it!	
+claude/lines.json	422	claude	Claude	claude/searching/0	searching	0	zh	上网查查	上网查查	
+claude/lines.json	432	claude	Claude	claude/searching/0:en	searching	0	en	Looking it up online.	Looking it up online.	
+claude/lines.json	443	claude	Claude	claude/searching/1	searching	1	zh	找资料中…	找资料中…	
+claude/lines.json	453	claude	Claude	claude/searching/1:en	searching	1	en	Searching for info...	Searching for info...	
+claude/lines.json	485	claude	Claude	claude/delegating/0	delegating	0	zh	叫个帮手	叫个帮手	
+claude/lines.json	495	claude	Claude	claude/delegating/0:en	delegating	0	en	Calling a helper.	Calling a helper.	
+claude/lines.json	894	claude	Claude	claude/sleeping/1	sleeping	1	zh	……呼……	……呼……	
+claude-antlers/lines.json	244	claude-antlers	Claude	claude-antlers/running/1	running	1	zh	这就动手跑一下。	这就动手跑一下。	
+claude-antlers/lines.json	254	claude-antlers	Claude	claude-antlers/running/1:en	running	1	en	I'll run that right now.	I'll run that right now.	
+claude-saint/lines.json	254	claude-saint	Claude	claude-saint/reading/2	reading	2	zh	细细读一遍。	细细读一遍。	
+claude-saint/lines.json	264	claude-saint	Claude	claude-saint/reading/2:en	reading	2	en	Reading through this carefully.	Reading through this carefully.	
+claude-saint/lines.json	317	claude-saint	Claude	claude-saint/writing/2	writing	2	zh	这里改得工整些。	这里改得工整些。	
+claude-saint/lines.json	327	claude-saint	Claude	claude-saint/writing/2:en	writing	2	en	Let me make this part tidier.	Let me make this part tidier.	
+claude-saint/lines.json	359	claude-saint	Claude	claude-saint/running/1	running	1	zh	照章办事中…	照章办事中…	
+claude-saint/lines.json	369	claude-saint	Claude	claude-saint/running/1:en	running	1	en	Proceeding by the book...	Proceeding by the book...	
+claude-saint/lines.json	401	claude-saint	Claude	claude-saint/searching/0	searching	0	zh	去查一查出处。	去查一查出处。	
+claude-saint/lines.json	411	claude-saint	Claude	claude-saint/searching/0:en	searching	0	en	Let me verify the source.	Let me verify the source.	
+claude-saint/lines.json	506	claude-saint	Claude	claude-saint/delegating/2	delegating	2	zh	这件交给她们。	这件交给她们。	
+claude-saint/lines.json	516	claude-saint	Claude	claude-saint/delegating/2:en	delegating	2	en	I shall leave this one to them.	I shall leave this one to them.	
+claude-saint/lines.json	873	claude-saint	Claude	claude-saint/sleeping/1	sleeping	1	zh	……呼……	……呼……	
+deepseek/lines.json	23	deepseek	DeepSeek	deepseek/idle/1	idle	1	zh	咕噜咕噜	咕噜咕噜	
+deepseek/lines.json	33	deepseek	DeepSeek	deepseek/idle/1:en	idle	1	en	Blub blub...	Blub blub...	
+deepseek/lines.json	128	deepseek	DeepSeek	deepseek/thinking/1	thinking	1	zh	让我潜下去想想	让我潜下去想想	
+deepseek/lines.json	138	deepseek	DeepSeek	deepseek/thinking/1:en	thinking	1	en	Let me dive deep and think!	Let me dive deep and think!	
+deepseek/lines.json	149	deepseek	DeepSeek	deepseek/reading/0	reading	0	zh	翻翻资料	翻翻资料	
+deepseek/lines.json	159	deepseek	DeepSeek	deepseek/reading/0:en	reading	0	en	Flipping through the docs...	Flipping through the docs...	
+deepseek/lines.json	170	deepseek	DeepSeek	deepseek/reading/1	reading	1	zh	读读看	读读看	
+deepseek/lines.json	180	deepseek	DeepSeek	deepseek/reading/1:en	reading	1	en	Let me read this.	Let me read this.	
+deepseek/lines.json	233	deepseek	DeepSeek	deepseek/running/0	running	0	zh	跑一下	跑一下	
+deepseek/lines.json	243	deepseek	DeepSeek	deepseek/running/0:en	running	0	en	Running it now!	Running it now!	
+deepseek/lines.json	254	deepseek	DeepSeek	deepseek/running/1	running	1	zh	执行！	执行！	
+deepseek/lines.json	264	deepseek	DeepSeek	deepseek/running/1:en	running	1	en	Running it!	Running it!	
+deepseek/lines.json	296	deepseek	DeepSeek	deepseek/delegating/0	delegating	0	zh	叫小鱼帮忙	叫小鱼帮忙	
+deepseek/lines.json	306	deepseek	DeepSeek	deepseek/delegating/0:en	delegating	0	en	Calling little fish for help!	Calling little fish for help!	
+deepseek/lines.json	432	deepseek	DeepSeek	deepseek/hum/0:en	hum	0	en	*hums a deep-sea tune~*	*hums a deep-sea tune~*	
+deepseek/lines.json	464	deepseek	DeepSeek	deepseek/drawing/0	drawing	0	zh	画画时间！	画画时间！	
+deepseek/lines.json	474	deepseek	DeepSeek	deepseek/drawing/0:en	drawing	0	en	Drawing time!	Drawing time!	
+deepseek/lines.json	695	deepseek	DeepSeek	deepseek/swim/1	swim	1	zh	咕噜咕噜～	咕噜咕噜～	
+deepseek/lines.json	705	deepseek	DeepSeek	deepseek/swim/1:en	swim	1	en	Blub blub~	Blub blub~	
+deepseek/lines.json	716	deepseek	DeepSeek	deepseek/swim/2	swim	2	zh	深海遨游中	深海遨游中	
+deepseek/lines.json	726	deepseek	DeepSeek	deepseek/swim/2:en	swim	2	en	Cruising the deep sea~	Cruising the deep sea~	
+deepseek/lines.json	758	deepseek	DeepSeek	deepseek/deepthink/1	deepthink	1	zh	让我潜到问题最深处	让我潜到问题最深处	
+deepseek/lines.json	768	deepseek	DeepSeek	deepseek/deepthink/1:en	deepthink	1	en	Diving to the bottom of this problem...	Diving to the bottom of this problem...	
+deepseek/lines.json	936	deepseek	DeepSeek	deepseek/compact/0:en	compact	0	en	I-it won't fit anymore!	I-it won't fit anymore!	
+deepseek/lines.json	947	deepseek	DeepSeek	deepseek/compact/1	compact	1	zh	（用尾巴压住箱子）	（用尾巴压住箱子）	
+deepseek/lines.json	957	deepseek	DeepSeek	deepseek/compact/1:en	compact	1	en	*squishes box shut with tail*	*squishes box shut with tail*	
+deepseek/lines.json	1640	deepseek	DeepSeek	deepseek/bye/1	bye	1	zh	下次见！	下次见！	
+deepseek/lines.json	1650	deepseek	DeepSeek	deepseek/bye/1:en	bye	1	en	See ya next time!	See ya next time!	
+deepseek/lines.json	1703	deepseek	DeepSeek	deepseek/busy/2	busy	2	zh	左手一份右手一份！	左手一份右手一份！	
+deepseek/lines.json	1713	deepseek	DeepSeek	deepseek/busy/2:en	busy	2	en	One in each hand!	One in each hand!	
+deepseek/lines.json	1745	deepseek	DeepSeek	deepseek/swamped/1	swamped	1	zh	脑子要转不过来了！	脑子要转不过来了！	
+deepseek/lines.json	1755	deepseek	DeepSeek	deepseek/swamped/1:en	swamped	1	en	My brain's spinning too fast!	My brain's spinning too fast!	
+deepseek/lines.json	1776	deepseek	DeepSeek	deepseek/swamped/2:en	swamped	2	en	Th-the papers are flying away!	Th-the papers are flying away!	
+deepseek/lines.json	1808	deepseek	DeepSeek	deepseek/annoyed/1	annoyed	1	zh	（尾巴啪啪拍地）	（尾巴啪啪拍地）	
+deepseek/lines.json	1818	deepseek	DeepSeek	deepseek/annoyed/1:en	annoyed	1	en	*slaps floor with tail*	*slaps floor with tail*	
+deepseek/lines.json	2333	deepseek	DeepSeek	deepseek/workRedhot/1	workRedhot	1	zh	代码都写完了你还晃了一路！！	代码都写完了你还晃了一路！！	
+deepseek/lines.json	2343	deepseek	DeepSeek	deepseek/workRedhot/1:en	workRedhot	1	en	Coded it all while you shook me non-stop!!	Coded it all while you shook me non-stop!!	
+deepseek-gift/lines.json	76	deepseek-gift	DeepSeek	deepseek-gift/listening/1	listening	1	zh	嗯嗯，凑近点听得更清楚！	嗯嗯，凑近点听得更清楚！	
+deepseek-gift/lines.json	86	deepseek-gift	DeepSeek	deepseek-gift/listening/1:en	listening	1	en	Mhm! Leaning in so I catch every word!	Mhm! Leaning in so I catch every word!	
+deepseek-gift/lines.json	160	deepseek-gift	DeepSeek	deepseek-gift/reading/1	reading	1	zh	字还挺多，逐行读完不漏掉！	字还挺多，逐行读完不漏掉！	
+deepseek-gift/lines.json	170	deepseek-gift	DeepSeek	deepseek-gift/reading/1:en	reading	1	en	Lots to read! Gotta catch every line!	Lots to read! Gotta catch every line!	
+deepseek-gift/lines.json	181	deepseek-gift	DeepSeek	deepseek-gift/writing/0	writing	0	zh	吊牌写仔细点，别送错人啦！	吊牌写仔细点，别送错人啦！	
+deepseek-gift/lines.json	191	deepseek-gift	DeepSeek	deepseek-gift/writing/0:en	writing	0	en	Gotta write the tag right, no mix-ups!	Gotta write the tag right, no mix-ups!	
+deepseek-gift/lines.json	265	deepseek-gift	DeepSeek	deepseek-gift/searching/0	searching	0	zh	袋子深处肯定有，我掏掏！	袋子深处肯定有，我掏掏！	
+deepseek-gift/lines.json	275	deepseek-gift	DeepSeek	deepseek-gift/searching/0:en	searching	0	en	It's deep in the sack, let me dig!	It's deep in the sack, let me dig!	
+deepseek-gift/lines.json	286	deepseek-gift	DeepSeek	deepseek-gift/searching/1	searching	1	zh	手臂伸到底，一定找得到！	手臂伸到底，一定找得到！	
+deepseek-gift/lines.json	296	deepseek-gift	DeepSeek	deepseek-gift/searching/1:en	searching	1	en	Reaching all the way down... gotta find it!	Reaching all the way down... gotta find it!	
+deepseek-gift/lines.json	328	deepseek-gift	DeepSeek	deepseek-gift/delegating/1	delegating	1	zh	分头跑一趟，你们俩加油呀！	分头跑一趟，你们俩加油呀！	
+deepseek-gift/lines.json	338	deepseek-gift	DeepSeek	deepseek-gift/delegating/1:en	delegating	1	en	Split up and deliver! You two got this!	Split up and deliver! You two got this!	
+deepseek-gift/lines.json	653	deepseek-gift	DeepSeek	deepseek-gift/hum/0:en	hum	0	en	*hums* Swimming along, gentle waves~	*hums* Swimming along, gentle waves~	
+deepseek-gift/lines.json	674	deepseek-gift	DeepSeek	deepseek-gift/hum/1:en	hum	1	en	*hums* Jingle bells, rice after delivery~	*hums* Jingle bells, rice after delivery~	
+deepseek-gift/lines.json	790	deepseek-gift	DeepSeek	deepseek-gift/compact/1	compact	1	zh	袋子别撑破，乖乖挤一挤！	袋子别撑破，乖乖挤一挤！	
+deepseek-gift/lines.json	800	deepseek-gift	DeepSeek	deepseek-gift/compact/1:en	compact	1	en	Don't burst, sack! Squeeze in nicely!	Don't burst, sack! Squeeze in nicely!	
+deepseek-gift/lines.json	853	deepseek-gift	DeepSeek	deepseek-gift/bye/0	bye	0	zh	背上袋子出发啦，回头见！	背上袋子出发啦，回头见！	
+deepseek-gift/lines.json	863	deepseek-gift	DeepSeek	deepseek-gift/bye/0:en	bye	0	en	Sack's on my back! Headed out, see ya!	Sack's on my back! Headed out, see ya!	
+deepseek-gift/lines.json	895	deepseek-gift	DeepSeek	deepseek-gift/busy/0	busy	0	zh	包装纸别滑！我先核对这盒！	包装纸别滑！我先核对这盒！	
+deepseek-gift/lines.json	905	deepseek-gift	DeepSeek	deepseek-gift/busy/0:en	busy	0	en	Don't slip, wrapping paper! Checking this!	Don't slip, wrapping paper! Checking this!	
+deepseek-gift/lines.json	1000	deepseek-gift	DeepSeek	deepseek-gift/annoyed/1	annoyed	1	zh	停下停下，尾巴要拍地啦！	停下停下，尾巴要拍地啦！	
+deepseek-gift/lines.json	1010	deepseek-gift	DeepSeek	deepseek-gift/annoyed/1:en	annoyed	1	en	Stop, stop! My tail's gonna slap the floor!	Stop, stop! My tail's gonna slap the floor!	
+deepseek-gift/lines.json	1084	deepseek-gift	DeepSeek	deepseek-gift/redhot/1	redhot	1	zh	再不停手我就咬你袖子啦！	再不停手我就咬你袖子啦！	
+deepseek-gift/lines.json	1094	deepseek-gift	DeepSeek	deepseek-gift/redhot/1:en	redhot	1	en	Stop or I'm biting your sleeve!	Stop or I'm biting your sleeve!	
+deepseek-gift/lines.json	1168	deepseek-gift	DeepSeek	deepseek-gift/dizzy/1	dizzy	1	zh	别转了，自己快变成礼物啦…	别转了，自己快变成礼物啦…	
+deepseek-gift/lines.json	1178	deepseek-gift	DeepSeek	deepseek-gift/dizzy/1:en	dizzy	1	en	Stop spinning, I'm gonna wrap myself up...	Stop spinning, I'm gonna wrap myself up...	
+deepseek-gift/lines.json	1378	deepseek-gift	DeepSeek	deepseek-gift/swim/1	swim	1	zh	咕噜咕噜，假装潜进大海里～	咕噜咕噜，假装潜进大海里～	
+deepseek-gift/lines.json	1388	deepseek-gift	DeepSeek	deepseek-gift/swim/1:en	swim	1	en	Blub blub~ Pretending I'm in the deep sea~	Blub blub~ Pretending I'm in the deep sea~	
+deepseek-hoodie/lines.json	202	deepseek-hoodie	DeepSeek	deepseek-hoodie/reading/0	reading	0	zh	仔细阅读中，一个字都不放过	仔细阅读中，一个字都不放过	
+deepseek-hoodie/lines.json	212	deepseek-hoodie	DeepSeek	deepseek-hoodie/reading/0:en	reading	0	en	Reading carefully, not missing a word.	Reading carefully, not missing a word.	
+deepseek-hoodie/lines.json	349	deepseek-hoodie	DeepSeek	deepseek-hoodie/running/1	running	1	zh	跑一下，稳稳的	跑一下，稳稳的	
+deepseek-hoodie/lines.json	359	deepseek-hoodie	DeepSeek	deepseek-hoodie/running/1:en	running	1	en	Running it now, nice and steady.	Running it now, nice and steady.	
+deepseek-hoodie/lines.json	391	deepseek-hoodie	DeepSeek	deepseek-hoodie/searching/0	searching	0	zh	严谨地查资料……	严谨地查资料……	
+deepseek-hoodie/lines.json	401	deepseek-hoodie	DeepSeek	deepseek-hoodie/searching/0:en	searching	0	en	Researching rigorously...	Researching rigorously...	
+deepseek-hoodie/lines.json	433	deepseek-hoodie	DeepSeek	deepseek-hoodie/delegating/0	delegating	0	zh	小鱼们，按计划行动！	小鱼们，按计划行动！	
+deepseek-hoodie/lines.json	443	deepseek-hoodie	DeepSeek	deepseek-hoodie/delegating/0:en	delegating	0	en	Little fish, follow the plan!	Little fish, follow the plan!	
+deepseek-hoodie/lines.json	517	deepseek-hoodie	DeepSeek	deepseek-hoodie/asking/0	asking	0	zh	需要你确认一下哦～	需要你确认一下哦～	
+deepseek-hoodie/lines.json	527	deepseek-hoodie	DeepSeek	deepseek-hoodie/asking/0:en	asking	0	en	Need your confirmation on this~	Need your confirmation on this~	
+deepseek-hoodie/lines.json	779	deepseek-hoodie	DeepSeek	deepseek-hoodie/surprised/1:en	surprised	1	en	S-Smart people don't get startled!	S-Smart people don't get startled!	
+deepseek-hoodie/lines.json	926	deepseek-hoodie	DeepSeek	deepseek-hoodie/hum/1:en	hum	1	en	Hum hum~ Another high-IQ day~	Hum hum~ Another high-IQ day~	
+deepseek-hoodie/lines.json	1252	deepseek-hoodie	DeepSeek	deepseek-hoodie/swim/1	swim	1	zh	游一圈，换换脑子	游一圈，换换脑子	
+deepseek-hoodie/lines.json	1262	deepseek-hoodie	DeepSeek	deepseek-hoodie/swim/1:en	swim	1	en	A quick swim to clear my head.	A quick swim to clear my head.	
+deepseek-hoodie/lines.json	1388	deepseek-hoodie	DeepSeek	deepseek-hoodie/compact/0:en	compact	0	en	Sorting memories... i-it won't fit!	Sorting memories... i-it won't fit!	
+deepseek-hoodie/lines.json	1756	deepseek-hoodie	DeepSeek	deepseek-hoodie/dizzy/0	dizzy	0	zh	脑子要被晃笨了！	脑子要被晃笨了！	
+deepseek-hoodie/lines.json	1766	deepseek-hoodie	DeepSeek	deepseek-hoodie/dizzy/0:en	dizzy	0	en	You're shaking the smarts out of me!	You're shaking the smarts out of me!	
+deepseek-hoodie/lines.json	2092	deepseek-hoodie	DeepSeek	deepseek-hoodie/workPuffed/1	workPuffed	1	zh	聪明的脑子都被你晃乱了好几次！	聪明的脑子都被你晃乱了好几次！	
+deepseek-hoodie/lines.json	2102	deepseek-hoodie	DeepSeek	deepseek-hoodie/workPuffed/1:en	workPuffed	1	en	You scrambled my smart brain so many times!	You scrambled my smart brain so many times!	
+deepseek-hoodie/lines.json	2134	deepseek-hoodie	DeepSeek	deepseek-hoodie/workRedhot/1	workRedhot	1	zh	卫衣都被你晃歪了一路！！	卫衣都被你晃歪了一路！！	
+deepseek-hoodie/lines.json	2144	deepseek-hoodie	DeepSeek	deepseek-hoodie/workRedhot/1:en	workRedhot	1	en	My hoodie was crooked the whole time!!	My hoodie was crooked the whole time!!	
+deepseek-knit/lines.json	97	deepseek-knit	DeepSeek	deepseek-knit/listening/1	listening	1	zh	我听着呢！（袖子挽一挽）	我听着呢！（袖子挽一挽）	
+deepseek-knit/lines.json	107	deepseek-knit	DeepSeek	deepseek-knit/listening/1:en	listening	1	en	I'm listening! *rolls up sleeves*	I'm listening! *rolls up sleeves*	
+deepseek-knit/lines.json	223	deepseek-knit	DeepSeek	deepseek-knit/reading/1	reading	1	zh	一页一页读……	一页一页读……	
+deepseek-knit/lines.json	233	deepseek-knit	DeepSeek	deepseek-knit/reading/1:en	reading	1	en	Reading page by page...	Reading page by page...	
+deepseek-knit/lines.json	265	deepseek-knit	DeepSeek	deepseek-knit/writing/0	writing	0	zh	写着呢写着呢	写着呢写着呢	
+deepseek-knit/lines.json	275	deepseek-knit	DeepSeek	deepseek-knit/writing/0:en	writing	0	en	Writing, writing!	Writing, writing!	
+deepseek-knit/lines.json	391	deepseek-knit	DeepSeek	deepseek-knit/searching/0	searching	0	zh	找找看～	找找看～	
+deepseek-knit/lines.json	401	deepseek-knit	DeepSeek	deepseek-knit/searching/0:en	searching	0	en	Let's take a look~	Let's take a look~	
+deepseek-knit/lines.json	653	deepseek-knit	DeepSeek	deepseek-knit/surprised/1:en	surprised	1	en	Y-you scared me...	Y-you scared me...	
+deepseek-knit/lines.json	904	deepseek-knit	DeepSeek	deepseek-knit/hum/2:en	hum	2	en	*hums* Heading out to play~	*hums* Heading out to play~	
+deepseek-knit/lines.json	936	deepseek-knit	DeepSeek	deepseek-knit/stretch/1	stretch	1	zh	袖子滑下来了……	袖子滑下来了……	
+deepseek-knit/lines.json	946	deepseek-knit	DeepSeek	deepseek-knit/stretch/1:en	stretch	1	en	My sleeves slipped down...	My sleeves slipped down...	
+deepseek-knit/lines.json	1030	deepseek-knit	DeepSeek	deepseek-knit/compact/1:en	compact	1	en	*squishes box* Th-there!	*squishes box* Th-there!	
+deepseek-knit/lines.json	1083	deepseek-knit	DeepSeek	deepseek-knit/asking/2	asking	2	zh	等你一句话！	等你一句话！	
+deepseek-knit/lines.json	1093	deepseek-knit	DeepSeek	deepseek-knit/asking/2:en	asking	2	en	Just say the word!	Just say the word!	
+deepseek-knit/lines.json	1439	deepseek-knit	DeepSeek	deepseek-knit/dizzy/0:en	dizzy	0	en	D-dizzy... my hat...	D-dizzy... my hat...	
+deepseek-knit/lines.json	1576	deepseek-knit	DeepSeek	deepseek-knit/busy/1	busy	1	zh	左边一份，右边一份……	左边一份，右边一份……	
+deepseek-knit/lines.json	1586	deepseek-knit	DeepSeek	deepseek-knit/busy/1:en	busy	1	en	One on the left, one on the right...	One on the left, one on the right...	
+deepseek-pajamas/lines.json	454	deepseek-pajamas	DeepSeek	deepseek-pajamas/delegating/1	delegating	1	zh	你们去，我在这儿看着（打哈欠）	你们去，我在这儿看着（打哈欠）	
+deepseek-pajamas/lines.json	464	deepseek-pajamas	DeepSeek	deepseek-pajamas/delegating/1:en	delegating	1	en	You go, I'll watch from here *yawns*	You go, I'll watch from here *yawns*	
+deepseek-pajamas/lines.json	496	deepseek-pajamas	DeepSeek	deepseek-pajamas/drawing/1	drawing	1	zh	画画最适合晚上了	画画最适合晚上了	
+deepseek-pajamas/lines.json	506	deepseek-pajamas	DeepSeek	deepseek-pajamas/drawing/1:en	drawing	1	en	Nighttime is the best for drawing.	Nighttime is the best for drawing.	
+deepseek-pajamas/lines.json	737	deepseek-pajamas	DeepSeek	deepseek-pajamas/surprised/1:en	surprised	1	en	W-woke me right up...	W-woke me right up...	
+deepseek-pajamas/lines.json	842	deepseek-pajamas	DeepSeek	deepseek-pajamas/hum/0:en	hum	0	en	*hums a lullaby~*	*hums a lullaby~*	
+deepseek-pajamas/lines.json	863	deepseek-pajamas	DeepSeek	deepseek-pajamas/hum/1:en	hum	1	en	*hums* Goodnight, ocean~	*hums* Goodnight, ocean~	
+deepseek-pajamas/lines.json	895	deepseek-pajamas	DeepSeek	deepseek-pajamas/stretch/1	stretch	1	zh	活动一下，准备睡觉	活动一下，准备睡觉	
+deepseek-pajamas/lines.json	905	deepseek-pajamas	DeepSeek	deepseek-pajamas/stretch/1:en	stretch	1	en	Quick stretch before bedtime.	Quick stretch before bedtime.	
+deepseek-pajamas/lines.json	1168	deepseek-pajamas	DeepSeek	deepseek-pajamas/swim/1	swim	1	zh	游一圈就回床上	游一圈就回床上	
+deepseek-pajamas/lines.json	1178	deepseek-pajamas	DeepSeek	deepseek-pajamas/swim/1:en	swim	1	en	One quick lap, then back to bed.	One quick lap, then back to bed.	
+deepseek-pajamas/lines.json	1294	deepseek-pajamas	DeepSeek	deepseek-pajamas/compact/1	compact	1	zh	收拾收拾，准备睡觉	收拾收拾，准备睡觉	
+deepseek-pajamas/lines.json	1304	deepseek-pajamas	DeepSeek	deepseek-pajamas/compact/1:en	compact	1	en	Tidying up, ready for bed.	Tidying up, ready for bed.	
+deepseek-winter/lines.json	76	deepseek-winter	DeepSeek	deepseek-winter/listening/0	listening	0	zh	嗯嗯，你说！（往围巾里缩了缩）	嗯嗯，你说！（往围巾里缩了缩）	
+deepseek-winter/lines.json	86	deepseek-winter	DeepSeek	deepseek-winter/listening/0:en	listening	0	en	Mhm, go ahead! *buries into scarf*	Mhm, go ahead! *buries into scarf*	
+deepseek-winter/lines.json	202	deepseek-winter	DeepSeek	deepseek-winter/reading/0	reading	0	zh	一边看一边捂手	一边看一边捂手	
+deepseek-winter/lines.json	212	deepseek-winter	DeepSeek	deepseek-winter/reading/0:en	reading	0	en	Reading while keeping my hands warm.	Reading while keeping my hands warm.	
+deepseek-winter/lines.json	370	deepseek-winter	DeepSeek	deepseek-winter/running/2	running	2	zh	干活取暖！	干活取暖！	
+deepseek-winter/lines.json	380	deepseek-winter	DeepSeek	deepseek-winter/running/2:en	running	2	en	Working to stay warm!	Working to stay warm!	
+deepseek-winter/lines.json	695	deepseek-winter	DeepSeek	deepseek-winter/oops/1:en	oops	1	en	M-my hands shivered... doesn't count!	M-my hands shivered... doesn't count!	
+deepseek-winter/lines.json	842	deepseek-winter	DeepSeek	deepseek-winter/hum/0:en	hum	0	en	*hums* It's snowing~	*hums* It's snowing~	
+deepseek-winter/lines.json	863	deepseek-winter	DeepSeek	deepseek-winter/hum/1:en	hum	1	en	*hums* Jingle bells~	*hums* Jingle bells~	
+deepseek-winter/lines.json	895	deepseek-winter	DeepSeek	deepseek-winter/stretch/1	stretch	1	zh	活动活动，暖和一下	活动活动，暖和一下	
+deepseek-winter/lines.json	905	deepseek-winter	DeepSeek	deepseek-winter/stretch/1:en	stretch	1	en	Moving around to warm up!	Moving around to warm up!	
+deepseek-winter/lines.json	916	deepseek-winter	DeepSeek	deepseek-winter/yawn/0	yawn	0	zh	冬天好容易困……	冬天好容易困……	
+deepseek-winter/lines.json	926	deepseek-winter	DeepSeek	deepseek-winter/yawn/0:en	yawn	0	en	Winter makes me so sleepy...	Winter makes me so sleepy...	
+deepseek-winter/lines.json	947	deepseek-winter	DeepSeek	deepseek-winter/yawn/1:en	yawn	1	en	*yawns* My warm bed is calling me...	*yawns* My warm bed is calling me...	
+deepseek-winter/lines.json	1168	deepseek-winter	DeepSeek	deepseek-winter/swim/1	swim	1	zh	游一圈就回来烤火	游一圈就回来烤火	
+deepseek-winter/lines.json	1178	deepseek-winter	DeepSeek	deepseek-winter/swim/1:en	swim	1	en	One quick lap, then back to the heater.	One quick lap, then back to the heater.	
+deepseek-winter/lines.json	1294	deepseek-winter	DeepSeek	deepseek-winter/compact/1	compact	1	zh	收拾收拾，过冬	收拾收拾，过冬	
+deepseek-winter/lines.json	1304	deepseek-winter	DeepSeek	deepseek-winter/compact/1:en	compact	1	en	Packing up for the winter.	Packing up for the winter.	
+doubao/lines.json	391	doubao	Doubao	doubao/writing/2	writing	2	zh	认认真真，一笔一画写好	认认真真，一笔一画写好	
+doubao/lines.json	401	doubao	Doubao	doubao/writing/2:en	writing	2	en	Writing it neatly, every single line.	Writing it neatly, every single line.	
+egg-deepseek/lines.json	202	egg-deepseek	GLM	egg-deepseek/bye/1	bye	1	zh	下次再来交流学习～	下次再来交流学习～	
+egg-deepseek/lines.json	212	egg-deepseek	GLM	egg-deepseek/bye/1:en	bye	1	en	Let's trade notes again sometime~	Let's trade notes again sometime~	
+egg-deepseek-hat/lines.json	149	egg-deepseek-hat	DeepSeek	egg-deepseek-hat/caught/0:en	caught	0	en	I-I'm not stealing! I'm practicing!	I-I'm not stealing! I'm practicing!	
+egg-deepseek-star/lines.json	44	egg-deepseek-star	DeepSeek	egg-deepseek-star/pop/1:en	pop	1	en	*whispers* The Whale constellation is totally yours truly!	*whispers* The Whale constellation is totally yours truly!	
+egg-gemini/lines.json	34	egg-gemini	Gemini	egg-gemini/pop/1	pop	1	zh	……喵？（我是 Gemini 喵）	……喵？（我是 Gemini 喵）	
+egg-gemini/lines.json	44	egg-gemini	Gemini	egg-gemini/pop/1:en	pop	1	en	...Nya? (I'm Gemini, nya.)	...Nya? (I'm Gemini, nya.)	(I'm Gemini, nya.)
+egg-glm/lines.json	170	egg-glm	DeepSeek	egg-glm/caught/1:en	caught	1	en	I-I'm just passing by!	I-I'm just passing by!	
+egg-glm-winter/lines.json	34	egg-glm-winter	GLM	egg-glm-winter/pop/1	pop	1	zh	（一个雪人蹦了过来）	（一个雪人蹦了过来）	
+egg-glm-winter/lines.json	44	egg-glm-winter	GLM	egg-glm-winter/pop/1:en	pop	1	en	*a snowman hops over*	*a snowman hops over*	
+egg-glm-winter/lines.json	55	egg-glm-winter	GLM	egg-glm-winter/pretend/0	pretend	0	zh	（一动不动）	（一动不动）	
+egg-glm-winter/lines.json	65	egg-glm-winter	GLM	egg-glm-winter/pretend/0:en	pretend	0	en	*stands completely still*	*stands completely still*	
+egg-glm-winter/lines.json	202	egg-glm-winter	GLM	egg-glm-winter/bye/1	bye	1	zh	下次堆个更像的！	下次堆个更像的！	
+egg-glm-winter/lines.json	212	egg-glm-winter	GLM	egg-glm-winter/bye/1:en	bye	1	en	I'll build a better snowman next time!	I'll build a better snowman next time!	
+egg-gpt/lines.json	13	egg-gpt	GPT	egg-gpt/pop/0	pop	0	zh	本龙登场！	本龙登场！	
+egg-gpt/lines.json	23	egg-gpt	GPT	egg-gpt/pop/0:en	pop	0	en	This dragon has arrived!	This dragon has arrived!	
+egg-gpt/lines.json	244	egg-gpt	GPT	egg-gpt/escape/1	escape	1	zh	果然很像吧～溜啦	果然很像吧～溜啦	
+egg-gpt/lines.json	254	egg-gpt	GPT	egg-gpt/escape/1:en	escape	1	en	Spot-on, right? Gotta run!	Spot-on, right? Gotta run!	
+egg-grok/lines.json	65	egg-grok	DeepSeek	egg-grok/pretend/0:en	pretend	0	en	@grok is this true? T-totally!	@grok is this true? T-totally!	
+egg-kimi-jingle/lines.json	13	egg-kimi-jingle	Kimi	egg-kimi-jingle/pop/0	pop	0	zh	红格围巾配小铃铛，一摇就是前奏呀！	红格围巾配小铃铛，一摇就是前奏呀！	
+egg-kimi-jingle/lines.json	23	egg-kimi-jingle	Kimi	egg-kimi-jingle/pop/0:en	pop	0	en	Plaid scarf and bells—instant prelude!	Plaid scarf and bells—instant prelude!	
+gemini/lines.json	34	gemini	Gemini	gemini/idle/1	idle	1	zh	（尾巴甩来甩去）	（尾巴甩来甩去）	
+gemini/lines.json	44	gemini	Gemini	gemini/idle/1:en	idle	1	en	*swishes tail*	*swishes tail*	
+gemini/lines.json	65	gemini	Gemini	gemini/listening/0	listening	0	zh	听着呢喵！	听着呢喵！	
+gemini/lines.json	75	gemini	Gemini	gemini/listening/0:en	listening	0	en	All ears nya!	All ears nya!	
+gemini/lines.json	170	gemini	Gemini	gemini/writing/0	writing	0	zh	写写写～	写写写～	
+gemini/lines.json	180	gemini	Gemini	gemini/writing/0:en	writing	0	en	Writing, writing~	Writing, writing~	
+gemini/lines.json	632	gemini	Gemini	gemini/compact/0	compact	0	zh	压缩压缩喵～	压缩压缩喵～	
+gemini/lines.json	642	gemini	Gemini	gemini/compact/0:en	compact	0	en	Squishing context nya~	Squishing context nya~	
+gemini/lines.json	716	gemini	Gemini	gemini/float/2	float	2	zh	（在空中翻了个身）	（在空中翻了个身）	
+gemini/lines.json	726	gemini	Gemini	gemini/float/2:en	float	2	en	*flips over in midair*	*flips over in midair*	
+gemini/lines.json	1409	gemini	Gemini	gemini/bye/1	bye	1	zh	下次见喵！	下次见喵！	
+gemini/lines.json	1419	gemini	Gemini	gemini/bye/1:en	bye	1	en	See ya next time!	See ya next time!	
+gemini/lines.json	1451	gemini	Gemini	gemini/busy/1	busy	1	zh	左一下右一下喵！	左一下右一下喵！	
+gemini/lines.json	1461	gemini	Gemini	gemini/busy/1:en	busy	1	en	Left paw, right paw!	Left paw, right paw!	
+gemini/lines.json	1577	gemini	Gemini	gemini/annoyed/1	annoyed	1	zh	（尾巴甩来甩去）	（尾巴甩来甩去）	
+gemini/lines.json	1587	gemini	Gemini	gemini/annoyed/1:en	annoyed	1	en	*swishes tail*	*swishes tail*	
+gemini/lines.json	2226	gemini	Gemini	gemini/resetNone/0	resetNone	0	zh	最近没重置，上次{since}天前，平均{avg}天一次喵	最近没重置，上次还是前几天，平均好些天才一次喵	
+gemini-antigravity/lines.json	55	gemini-antigravity	Gemini	gemini-antigravity/listening/0	listening	0	zh	把耳罩掀开啦，你说吧喵！	把耳罩掀开啦，你说吧喵！	
+gemini-antigravity/lines.json	65	gemini-antigravity	Gemini	gemini-antigravity/listening/0:en	listening	0	en	Headset lifted! Go ahead, I'm listening!	Headset lifted! Go ahead, I'm listening!	
+gemini-antigravity/lines.json	223	gemini-antigravity	Gemini	gemini-antigravity/running/0	running	0	zh	收到指令，全速前进喵！	收到指令，全速前进喵！	
+gemini-antigravity/lines.json	233	gemini-antigravity	Gemini	gemini-antigravity/running/0:en	running	0	en	Roger that! Full speed ahead, nya!	Roger that! Full speed ahead, nya!	
+gemini-magician/lines.json	86	gemini-magician	Gemini	gemini-magician/listening/1	listening	1	zh	嗯嗯，这个咒语我记下了！	嗯嗯，这个咒语我记下了！	
+gemini-magician/lines.json	96	gemini-magician	Gemini	gemini-magician/listening/1:en	listening	1	en	Uh-huh, got that spell noted down!	Uh-huh, got that spell noted down!	
+gemini-magician/lines.json	926	gemini-magician	Gemini	gemini-magician/float/2	float	2	zh	（披风在空中翻了个圈）	（披风在空中翻了个圈）	
+gemini-magician/lines.json	936	gemini-magician	Gemini	gemini-magician/float/2:en	float	2	en	*cape twirls in midair*	*cape twirls in midair*	
+gemini-navigator/lines.json	55	gemini-navigator	Gemini	gemini-navigator/listening/0	listening	0	zh	耳朵凑近啦，你说吧喵！	耳朵凑近啦，你说吧喵！	
+gemini-navigator/lines.json	65	gemini-navigator	Gemini	gemini-navigator/listening/0:en	listening	0	en	Ears perked up! Go ahead nya!	Ears perked up! Go ahead nya!	
+gemini-navigator/lines.json	181	gemini-navigator	Gemini	gemini-navigator/writing/0	writing	0	zh	羽毛笔沙沙写，日志不能漏！	羽毛笔沙沙写，日志不能漏！	
+gemini-navigator/lines.json	191	gemini-navigator	Gemini	gemini-navigator/writing/0:en	writing	0	en	Quill scratching! Can't miss a log entry!	Quill scratching! Can't miss a log entry!	
+glm/lines.json	13	glm	GLM	glm/idle/0	idle	0	zh	（尾巴慢慢晃）	（尾巴慢慢晃）	
+glm/lines.json	23	glm	GLM	glm/idle/0:en	idle	0	en	*tail sways slowly*	*tail sways slowly*	
+glm/lines.json	55	glm	GLM	glm/idle/2	idle	2	zh	（叮铃）	（叮铃）	
+glm/lines.json	65	glm	GLM	glm/idle/2:en	idle	2	en	*jingle*	*jingle*	
+glm/lines.json	181	glm	GLM	glm/reading/1	reading	1	zh	翻翻看～	翻翻看～	
+glm/lines.json	191	glm	GLM	glm/reading/1:en	reading	1	en	Let's flip through~	Let's flip through~	
+glm/lines.json	307	glm	GLM	glm/searching/1	searching	1	zh	查一下	查一下	
+glm/lines.json	317	glm	GLM	glm/searching/1:en	searching	1	en	Let me look it up.	Let me look it up.	
+glm/lines.json	517	glm	GLM	glm/pat/1	pat	1	zh	（尾巴出卖了她）	（尾巴出卖了她）	
+glm/lines.json	527	glm	GLM	glm/pat/1:en	pat	1	en	*her tail gives her away*	*her tail gives her away*	
+glm/lines.json	611	glm	GLM	glm/hum/0:en	hum	0	en	*hums* Jingle, jingle~	*hums* Jingle, jingle~	
+glm/lines.json	1357	glm	GLM	glm/fest_dragonboat/1	fest_dragonboat	1	zh	端午安康～（叮铃）	端午安康～（叮铃）	
+glm/lines.json	1367	glm	GLM	glm/fest_dragonboat/1:en	fest_dragonboat	1	en	Happy Dragon Boat Festival~ *jingle*	Happy Dragon Boat Festival~ *jingle*	
+glm/lines.json	1420	glm	GLM	glm/fest_national/0	fest_national	0	zh	国庆快乐～我也出去走走	国庆快乐～我也出去走走	
+glm/lines.json	1430	glm	GLM	glm/fest_national/0:en	fest_national	0	en	Happy National Day~ I'll go for a stroll too.	Happy National Day~ I'll go for a stroll too.	
+glm/lines.json	1850	glm	GLM	glm/coaxed/1	coaxed	1	zh	（耳朵竖起来一点）	（耳朵竖起来一点）	
+glm/lines.json	1860	glm	GLM	glm/coaxed/1:en	coaxed	1	en	*ears perk up a bit*	*ears perk up a bit*	
+gpt/lines.json	44	gpt	GPT	gpt/idle/2	idle	2	zh	（尾巴轻轻扫了一下）	（尾巴轻轻扫了一下）	
+gpt/lines.json	54	gpt	GPT	gpt/idle/2:en	idle	2	en	*tail flicks lightly*	*tail flicks lightly*	
+gpt/lines.json	65	gpt	GPT	gpt/listening/0	listening	0	zh	说吧，我听着。	说吧，我听着。	
+gpt/lines.json	75	gpt	GPT	gpt/listening/0:en	listening	0	en	Go on. I'm listening.	Go on. I'm listening.	
+gpt/lines.json	86	gpt	GPT	gpt/listening/1	listening	1	zh	嗯，继续。	嗯，继续。	
+gpt/lines.json	96	gpt	GPT	gpt/listening/1:en	listening	1	en	Mm. Go on.	Mm. Go on.	
+gpt/lines.json	149	gpt	GPT	gpt/reading/0	reading	0	zh	我看一下。	我看一下。	
+gpt/lines.json	159	gpt	GPT	gpt/reading/0:en	reading	0	en	Let me look.	Let me look.	
+gpt/lines.json	170	gpt	GPT	gpt/reading/1	reading	1	zh	翻翻代码。	翻翻代码。	
+gpt/lines.json	180	gpt	GPT	gpt/reading/1:en	reading	1	en	Checking the code.	Checking the code.	
+gpt/lines.json	191	gpt	GPT	gpt/writing/0	writing	0	zh	交给我。	交给我。	
+gpt/lines.json	201	gpt	GPT	gpt/writing/0:en	writing	0	en	Leave it to me.	Leave it to me.	
+gpt/lines.json	212	gpt	GPT	gpt/writing/1	writing	1	zh	改好了再叫你。	改好了再叫你。	
+gpt/lines.json	222	gpt	GPT	gpt/writing/1:en	writing	1	en	I'll call you when it's done.	I'll call you when it's done.	
+gpt/lines.json	233	gpt	GPT	gpt/running/0	running	0	zh	跑一下测试。	跑一下测试。	
+gpt/lines.json	243	gpt	GPT	gpt/running/0:en	running	0	en	Running tests.	Running tests.	
+gpt/lines.json	254	gpt	GPT	gpt/running/1	running	1	zh	执行。	执行。	
+gpt/lines.json	264	gpt	GPT	gpt/running/1:en	running	1	en	Executing.	Executing.	
+gpt/lines.json	275	gpt	GPT	gpt/searching/0	searching	0	zh	查一查。	查一查。	
+gpt/lines.json	285	gpt	GPT	gpt/searching/0:en	searching	0	en	Looking it up.	Looking it up.	
+gpt/lines.json	296	gpt	GPT	gpt/delegating/0	delegating	0	zh	分给子任务。	分给子任务。	
+gpt/lines.json	306	gpt	GPT	gpt/delegating/0:en	delegating	0	en	Delegating to subtasks.	Delegating to subtasks.	
+gpt/lines.json	432	gpt	GPT	gpt/stretch/0	stretch	0	zh	伸展一下翅膀。	伸展一下翅膀。	
+gpt/lines.json	442	gpt	GPT	gpt/stretch/0:en	stretch	0	en	Stretching my wings.	Stretching my wings.	
+gpt/lines.json	453	gpt	GPT	gpt/drawing/0	drawing	0	zh	画一张。	画一张。	
+gpt/lines.json	463	gpt	GPT	gpt/drawing/0:en	drawing	0	en	Drawing one.	Drawing one.	
+gpt/lines.json	495	gpt	GPT	gpt/drawing/2	drawing	2	zh	这次用什么配色呢。	这次用什么配色呢。	
+gpt/lines.json	505	gpt	GPT	gpt/drawing/2:en	drawing	2	en	What palette this time.	What palette this time.	
+gpt/lines.json	537	gpt	GPT	gpt/tired/1	tired	1	zh	这周的额度，省着点。	这周的额度，省着点。	
+gpt/lines.json	547	gpt	GPT	gpt/tired/1:en	tired	1	en	Weekly quota's low. Save it.	Weekly quota's low. Save it.	
+gpt/lines.json	621	gpt	GPT	gpt/compact/0	compact	0	zh	整理一下记忆。	整理一下记忆。	
+gpt/lines.json	631	gpt	GPT	gpt/compact/0:en	compact	0	en	Sorting memories.	Sorting memories.	
+gpt/lines.json	663	gpt	GPT	gpt/asking/0	asking	0	zh	需要你确认一下。	需要你确认一下。	
+gpt/lines.json	673	gpt	GPT	gpt/asking/0:en	asking	0	en	Need your confirmation.	Need your confirmation.	
+gpt/lines.json	684	gpt	GPT	gpt/asking/1	asking	1	zh	你来定。	你来定。	
+gpt/lines.json	694	gpt	GPT	gpt/asking/1:en	asking	1	en	Your call.	Your call.	
+gpt/lines.json	726	gpt	GPT	gpt/greet_morning/0	greet_morning	0	zh	早。	早。	
+gpt/lines.json	736	gpt	GPT	gpt/greet_morning/0:en	greet_morning	0	en	Morning.	Morning.	
+gpt/lines.json	768	gpt	GPT	gpt/greet_noon/0	greet_noon	0	zh	中午了。今天的小笼包不错。	中午了。今天的小笼包不错。	
+gpt/lines.json	778	gpt	GPT	gpt/greet_noon/0:en	greet_noon	0	en	Noon. Soup dumplings are good today.	Noon. Soup dumplings are good today.	
+gpt/lines.json	789	gpt	GPT	gpt/greet_noon/1	greet_noon	1	zh	午安。	午安。	
+gpt/lines.json	799	gpt	GPT	gpt/greet_noon/1:en	greet_noon	1	en	Good afternoon.	Good afternoon.	
+gpt/lines.json	852	gpt	GPT	gpt/greet_evening/0	greet_evening	0	zh	晚上好。	晚上好。	
+gpt/lines.json	862	gpt	GPT	gpt/greet_evening/0:en	greet_evening	0	en	Good evening.	Good evening.	
+gpt/lines.json	894	gpt	GPT	gpt/greet_night/0	greet_night	0	zh	还醒着？我也是。	还醒着？我也是。	
+gpt/lines.json	904	gpt	GPT	gpt/greet_night/0:en	greet_night	0	en	Still up? Same.	Still up? Same.	
+gpt/lines.json	915	gpt	GPT	gpt/greet_night/1	greet_night	1	zh	夜里安静，适合专心。	夜里安静，适合专心。	
+gpt/lines.json	925	gpt	GPT	gpt/greet_night/1:en	greet_night	1	en	Quiet at night. Good for focus.	Quiet at night. Good for focus.	
+gpt/lines.json	999	gpt	GPT	gpt/fest_halloween/1	fest_halloween	1	zh	万圣节。糖果，还是捣蛋？	万圣节。糖果，还是捣蛋？	
+gpt/lines.json	1009	gpt	GPT	gpt/fest_halloween/1:en	fest_halloween	1	en	Halloween. Trick or treat?	Halloween. Trick or treat?	
+gpt/lines.json	1062	gpt	GPT	gpt/fest_newyear/0	fest_newyear	0	zh	新年快乐。干杯。	新年快乐。干杯。	
+gpt/lines.json	1072	gpt	GPT	gpt/fest_newyear/0:en	fest_newyear	0	en	Happy New Year. Cheers.	Happy New Year. Cheers.	
+gpt/lines.json	1083	gpt	GPT	gpt/fest_newyear/1	fest_newyear	1	zh	新的一年，也请多指教。	新的一年，也请多指教。	
+gpt/lines.json	1093	gpt	GPT	gpt/fest_newyear/1:en	fest_newyear	1	en	Here's to another year together.	Here's to another year together.	
+gpt/lines.json	1125	gpt	GPT	gpt/fest_spring/1	fest_spring	1	zh	过年好。红色，偶尔也不错。	过年好。红色，偶尔也不错。	
+gpt/lines.json	1135	gpt	GPT	gpt/fest_spring/1:en	fest_spring	1	en	Happy New Year. Red's not bad sometimes.	Happy New Year. Red's not bad sometimes.	
+gpt/lines.json	1146	gpt	GPT	gpt/fest_lantern/0	fest_lantern	0	zh	元宵快乐。汤圆，要一个吗？	元宵快乐。汤圆，要一个吗？	
+gpt/lines.json	1156	gpt	GPT	gpt/fest_lantern/0:en	fest_lantern	0	en	Happy Lantern Festival. Want a tangyuan?	Happy Lantern Festival. Want a tangyuan?	
+gpt/lines.json	1167	gpt	GPT	gpt/fest_lantern/1	fest_lantern	1	zh	元宵节。灯会很漂亮。	元宵节。灯会很漂亮。	
+gpt/lines.json	1177	gpt	GPT	gpt/fest_lantern/1:en	fest_lantern	1	en	Lantern Festival. Pretty lights.	Lantern Festival. Pretty lights.	
+gpt/lines.json	1209	gpt	GPT	gpt/fest_dragonboat/1	fest_dragonboat	1	zh	端午安康。划船，我很擅长。	端午安康。划船，我很擅长。	
+gpt/lines.json	1219	gpt	GPT	gpt/fest_dragonboat/1:en	fest_dragonboat	1	en	Dragon Boat Festival. I'm good at rowing.	Dragon Boat Festival. I'm good at rowing.	
+gpt/lines.json	1230	gpt	GPT	gpt/fest_midautumn/0	fest_midautumn	0	zh	中秋快乐。月色很好。	中秋快乐。月色很好。	
+gpt/lines.json	1240	gpt	GPT	gpt/fest_midautumn/0:en	fest_midautumn	0	en	Happy Mid-Autumn. Lovely moon.	Happy Mid-Autumn. Lovely moon.	
+gpt/lines.json	1251	gpt	GPT	gpt/fest_midautumn/1	fest_midautumn	1	zh	中秋快乐。月饼分你一半。	中秋快乐。月饼分你一半。	
+gpt/lines.json	1261	gpt	GPT	gpt/fest_midautumn/1:en	fest_midautumn	1	en	Happy Mid-Autumn. Half a mooncake for you.	Happy Mid-Autumn. Half a mooncake for you.	
+gpt/lines.json	1272	gpt	GPT	gpt/fest_national/0	fest_national	0	zh	假期快乐。难得放松一下。	假期快乐。难得放松一下。	
+gpt/lines.json	1282	gpt	GPT	gpt/fest_national/0:en	fest_national	0	en	Happy holidays. Rare chance to relax.	Happy holidays. Rare chance to relax.	
+gpt/lines.json	1293	gpt	GPT	gpt/fest_national/1	fest_national	1	zh	国庆快乐。我也去旅行了。	国庆快乐。我也去旅行了。	
+gpt/lines.json	1303	gpt	GPT	gpt/fest_national/1:en	fest_national	1	en	Happy National Day. I went on a trip too.	Happy National Day. I went on a trip too.	
+gpt/lines.json	1314	gpt	GPT	gpt/bye/0	bye	0	zh	先走了。	先走了。	
+gpt/lines.json	1324	gpt	GPT	gpt/bye/0:en	bye	0	en	Heading off.	Heading off.	
+gpt/lines.json	1335	gpt	GPT	gpt/bye/1	bye	1	zh	回见。	回见。	
+gpt/lines.json	1345	gpt	GPT	gpt/bye/1:en	bye	1	en	See you.	See you.	
+gpt/lines.json	1356	gpt	GPT	gpt/busy/0	busy	0	zh	两件事而已。	两件事而已。	
+gpt/lines.json	1366	gpt	GPT	gpt/busy/0:en	busy	0	en	Just two things.	Just two things.	
+gpt/lines.json	1377	gpt	GPT	gpt/busy/1	busy	1	zh	同时处理中。	同时处理中。	
+gpt/lines.json	1387	gpt	GPT	gpt/busy/1:en	busy	1	en	Handling both.	Handling both.	
+gpt/lines.json	1440	gpt	GPT	gpt/swamped/1	swamped	1	zh	排好队，一个一个来。	排好队，一个一个来。	
+gpt/lines.json	1450	gpt	GPT	gpt/swamped/1:en	swamped	1	en	Line up. One at a time.	Line up. One at a time.	
+gpt/lines.json	1461	gpt	GPT	gpt/swamped/2	swamped	2	zh	别急，都在处理。	别急，都在处理。	
+gpt/lines.json	1471	gpt	GPT	gpt/swamped/2:en	swamped	2	en	No rush. Handling it all.	No rush. Handling it all.	
+gpt/lines.json	1503	gpt	GPT	gpt/annoyed/1	annoyed	1	zh	别晃。	别晃。	
+gpt/lines.json	1513	gpt	GPT	gpt/annoyed/1:en	annoyed	1	en	Stop shaking me.	Stop shaking me.	
+gpt/lines.json	1545	gpt	GPT	gpt/puffed/1	puffed	1	zh	哼。	哼。	
+gpt/lines.json	1555	gpt	GPT	gpt/puffed/1:en	puffed	1	en	Hmph.	Hmph.	
+gpt/lines.json	1566	gpt	GPT	gpt/redhot/0	redhot	0	zh	你再晃一下试试。	你再晃一下试试。	
+gpt/lines.json	1576	gpt	GPT	gpt/redhot/0:en	redhot	0	en	Shake me again. I dare you.	Shake me again. I dare you.	
+gpt/lines.json	1618	gpt	GPT	gpt/sulk/1	sulk	1	zh	别跟我说话。	别跟我说话。	
+gpt/lines.json	1628	gpt	GPT	gpt/sulk/1:en	sulk	1	en	Don't talk to me.	Don't talk to me.	
+gpt/lines.json	1744	gpt	GPT	gpt/forgiven/1	forgiven	1	zh	下不为例。	下不为例。	
+gpt/lines.json	1754	gpt	GPT	gpt/forgiven/1:en	forgiven	1	en	Not next time.	Not next time.	
+gpt/lines.json	1765	gpt	GPT	gpt/shakeWork/0	shakeWork	0	zh	别晃，推理链要断了。	别晃，推理链要断了。	
+gpt/lines.json	1775	gpt	GPT	gpt/shakeWork/0:en	shakeWork	0	en	Stop. Breaking my train of thought.	Stop. Breaking my train of thought.	
+gpt/lines.json	1807	gpt	GPT	gpt/shakeWork/2	shakeWork	2	zh	再晃，结果就不保证了。	再晃，结果就不保证了。	
+gpt/lines.json	1817	gpt	GPT	gpt/shakeWork/2:en	shakeWork	2	en	Keep shaking, no guarantees on the result.	Keep shaking, no guarantees on the result.	
+gpt/lines.json	1828	gpt	GPT	gpt/shakeAsk/0	shakeAsk	0	zh	晃我没用。你来回答。	晃我没用。你来回答。	
+gpt/lines.json	1838	gpt	GPT	gpt/shakeAsk/0:en	shakeAsk	0	en	Shaking won't help. Answer.	Shaking won't help. Answer.	
+gpt/lines.json	1891	gpt	GPT	gpt/shakeMulti/1	shakeMulti	1	zh	别添乱。	别添乱。	
+gpt/lines.json	1901	gpt	GPT	gpt/shakeMulti/1:en	shakeMulti	1	en	Don't make it worse.	Don't make it worse.	
+gpt/lines.json	1954	gpt	GPT	gpt/workPuffed/0	workPuffed	0	zh	我在推理，你在晃。你觉得合适吗。	我在推理，你在晃。你觉得合适吗。	
+gpt/lines.json	1964	gpt	GPT	gpt/workPuffed/0:en	workPuffed	0	en	I reason, you shake. Think that's fine?	I reason, you shake. Think that's fine?	
+gpt/lines.json	1975	gpt	GPT	gpt/workPuffed/1	workPuffed	1	zh	每一步都被你打断了。	每一步都被你打断了。	
+gpt/lines.json	1985	gpt	GPT	gpt/workPuffed/1:en	workPuffed	1	en	Interrupted at every step.	Interrupted at every step.	
+gpt/lines.json	2038	gpt	GPT	gpt/resetAnnounced/0	resetAnnounced	0	zh	官方说了，要重置。{when}。	官方说了，要重置。就快了。	
+gpt/lines.json	2058	gpt	GPT	gpt/resetDone/0	resetDone	0	zh	官方说的重置，已经到了。	官方说的重置，已经到了。	
+gpt/lines.json	2068	gpt	GPT	gpt/resetDone/0:en	resetDone	0	en	Official reset is here.	Official reset is here.	
+gpt/lines.json	2100	gpt	GPT	gpt/resetRecent/0	resetRecent	0	zh	{ago}刚重置过。今天可以多写一点。	刚重置过。今天可以多写一点。	
+gpt/lines.json	2151	gpt	GPT	gpt/resetHigh/0	resetHigh	0	zh	{chance}%。{window}，可以期待一下。	机会不小。就快了，可以期待一下。	
+gpt/lines.json	2161	gpt	GPT	gpt/resetHigh/1	resetHigh	1	zh	这次很有戏。{chance}%。	这次很有戏。十有八九。	
+gpt/lines.json	2181	gpt	GPT	gpt/resetMid/1	resetMid	1	zh	有风声，没定数。	有风声，没定数。	
+gpt/lines.json	2191	gpt	GPT	gpt/resetMid/1:en	resetMid	1	en	Rumors, nothing confirmed.	Rumors, nothing confirmed.	
+gpt/lines.json	2202	gpt	GPT	gpt/resetLow/0	resetLow	0	zh	有动静，但不太像。	有动静，但不太像。	
+gpt/lines.json	2212	gpt	GPT	gpt/resetLow/0:en	resetLow	0	en	Some chatter, unlikely though.	Some chatter, unlikely though.	
+gpt/lines.json	2264	gpt	GPT	gpt/resetQuiet/0	resetQuiet	0	zh	没风声。	没风声。	
+gpt/lines.json	2274	gpt	GPT	gpt/resetQuiet/0:en	resetQuiet	0	en	No news.	No news.	
+gpt-miracle/lines.json	34	gpt-miracle	GPT	gpt-miracle/idle/1	idle	1	zh	盖子又被它顶开了。	盖子又被它顶开了。	
+gpt-miracle/lines.json	44	gpt-miracle	GPT	gpt-miracle/idle/1:en	idle	1	en	It nudged the lid open again.	It nudged the lid open again.	
+gpt-miracle/lines.json	55	gpt-miracle	GPT	gpt-miracle/listening/0	listening	0	zh	说吧，听着呢。	说吧，听着呢。	
+gpt-miracle/lines.json	65	gpt-miracle	GPT	gpt-miracle/listening/0:en	listening	0	en	Go on. Listening.	Go on. Listening.	
+gpt-miracle/lines.json	76	gpt-miracle	GPT	gpt-miracle/listening/1	listening	1	zh	嗯，它也在肩上听着。	嗯，它也在肩上听着。	
+gpt-miracle/lines.json	86	gpt-miracle	GPT	gpt-miracle/listening/1:en	listening	1	en	Mm. It's listening from my shoulder.	Mm. It's listening from my shoulder.	
+gpt-miracle/lines.json	139	gpt-miracle	GPT	gpt-miracle/reading/0	reading	0	zh	翻完这页。	翻完这页。	
+gpt-miracle/lines.json	149	gpt-miracle	GPT	gpt-miracle/reading/0:en	reading	0	en	Finishing this page.	Finishing this page.	
+gpt-miracle/lines.json	160	gpt-miracle	GPT	gpt-miracle/reading/1	reading	1	zh	别挡着字，退后点。	别挡着字，退后点。	
+gpt-miracle/lines.json	170	gpt-miracle	GPT	gpt-miracle/reading/1:en	reading	1	en	Back up. You're blocking the text.	Back up. You're blocking the text.	
+gpt-miracle/lines.json	181	gpt-miracle	GPT	gpt-miracle/writing/0	writing	0	zh	正在写了。	正在写了。	
+gpt-miracle/lines.json	191	gpt-miracle	GPT	gpt-miracle/writing/0:en	writing	0	en	Writing.	Writing.	
+gpt-miracle/lines.json	223	gpt-miracle	GPT	gpt-miracle/running/0	running	0	zh	交给我处理。	交给我处理。	
+gpt-miracle/lines.json	233	gpt-miracle	GPT	gpt-miracle/running/0:en	running	0	en	On it.	On it.	
+gpt-miracle/lines.json	244	gpt-miracle	GPT	gpt-miracle/running/1	running	1	zh	抓紧胳膊，开工了。	抓紧胳膊，开工了。	
+gpt-miracle/lines.json	254	gpt-miracle	GPT	gpt-miracle/running/1:en	running	1	en	Hold on tight. Starting now.	Hold on tight. Starting now.	
+gpt-miracle/lines.json	265	gpt-miracle	GPT	gpt-miracle/searching/0	searching	0	zh	查一下线索。	查一下线索。	
+gpt-miracle/lines.json	275	gpt-miracle	GPT	gpt-miracle/searching/0:en	searching	0	en	Checking leads.	Checking leads.	
+gpt-miracle/lines.json	286	gpt-miracle	GPT	gpt-miracle/searching/1	searching	1	zh	小龙，放大镜拿稳点。	小龙，放大镜拿稳点。	
+gpt-miracle/lines.json	296	gpt-miracle	GPT	gpt-miracle/searching/1:en	searching	1	en	Hold the lens steady, little dragon.	Hold the lens steady, little dragon.	
+gpt-miracle/lines.json	307	gpt-miracle	GPT	gpt-miracle/delegating/0	delegating	0	zh	去吧，按指示办。	去吧，按指示办。	
+gpt-miracle/lines.json	317	gpt-miracle	GPT	gpt-miracle/delegating/0:en	delegating	0	en	Go. Follow the plan.	Go. Follow the plan.	
+gpt-miracle/lines.json	328	gpt-miracle	GPT	gpt-miracle/delegating/1	delegating	1	zh	卷轴抱好，别跑丢了。	卷轴抱好，别跑丢了。	
+gpt-miracle/lines.json	338	gpt-miracle	GPT	gpt-miracle/delegating/1:en	delegating	1	en	Hold the scroll. Don't get lost.	Hold the scroll. Don't get lost.	
+gpt-miracle/lines.json	370	gpt-miracle	GPT	gpt-miracle/happy/1	happy	1	zh	做得不错。举高一点。	做得不错。举高一点。	
+gpt-miracle/lines.json	380	gpt-miracle	GPT	gpt-miracle/happy/1:en	happy	1	en	Not bad. Up you go.	Not bad. Up you go.	
+gpt-miracle/lines.json	391	gpt-miracle	GPT	gpt-miracle/proud/0	proud	0	zh	意料之中的结果。	意料之中的结果。	
+gpt-miracle/lines.json	401	gpt-miracle	GPT	gpt-miracle/proud/0:en	proud	0	en	As expected.	As expected.	
+gpt-miracle/lines.json	412	gpt-miracle	GPT	gpt-miracle/proud/1	proud	1	zh	奖杯归我，桂冠归它。	奖杯归我，桂冠归它。	
+gpt-miracle/lines.json	422	gpt-miracle	GPT	gpt-miracle/proud/1:en	proud	1	en	Trophy's mine. Crown's for it.	Trophy's mine. Crown's for it.	
+gpt-miracle/lines.json	454	gpt-miracle	GPT	gpt-miracle/oops/1	oops	1	zh	别乱动，丝带越缠越紧了。	别乱动，丝带越缠越紧了。	
+gpt-miracle/lines.json	464	gpt-miracle	GPT	gpt-miracle/oops/1:en	oops	1	en	Hold still. The ribbon's tightening.	Hold still. The ribbon's tightening.	
+gpt-miracle/lines.json	485	gpt-miracle	GPT	gpt-miracle/surprised/1	surprised	1	zh	别突然从盒子里蹦出来。	别突然从盒子里蹦出来。	
+gpt-miracle/lines.json	495	gpt-miracle	GPT	gpt-miracle/surprised/1:en	surprised	1	en	Don't pop out of the box like that.	Don't pop out of the box like that.	
+gpt-miracle/lines.json	527	gpt-miracle	GPT	gpt-miracle/pat/1	pat	1	zh	连你也跟着往头顶爬吗。	连你也跟着往头顶爬吗。	
+gpt-miracle/lines.json	537	gpt-miracle	GPT	gpt-miracle/pat/1:en	pat	1	en	Climbing on my head too now?	Climbing on my head too now?	
+gpt-miracle/lines.json	590	gpt-miracle	GPT	gpt-miracle/tired/0	tired	0	zh	额度所剩无几了。	额度所剩无几了。	
+gpt-miracle/lines.json	600	gpt-miracle	GPT	gpt-miracle/tired/0:en	tired	0	en	Quota's nearly gone.	Quota's nearly gone.	
+gpt-miracle/lines.json	611	gpt-miracle	GPT	gpt-miracle/tired/1	tired	1	zh	它也挂不动了。歇会儿。	它也挂不动了。歇会儿。	
+gpt-miracle/lines.json	621	gpt-miracle	GPT	gpt-miracle/tired/1:en	tired	1	en	It's worn out too. Short break.	It's worn out too. Short break.	
+gpt-miracle/lines.json	653	gpt-miracle	GPT	gpt-miracle/hum/1	hum	1	zh	调子都跟着跑偏了。	调子都跟着跑偏了。	
+gpt-miracle/lines.json	663	gpt-miracle	GPT	gpt-miracle/hum/1:en	hum	1	en	You're throwing off the tune.	You're throwing off the tune.	
+gpt-miracle/lines.json	674	gpt-miracle	GPT	gpt-miracle/stretch/0	stretch	0	zh	松一下筋骨。	松一下筋骨。	
+gpt-miracle/lines.json	684	gpt-miracle	GPT	gpt-miracle/stretch/0:en	stretch	0	en	Stretching out.	Stretching out.	
+gpt-miracle/lines.json	737	gpt-miracle	GPT	gpt-miracle/yawn/1	yawn	1	zh	打哈欠也会传染。	打哈欠也会传染。	
+gpt-miracle/lines.json	747	gpt-miracle	GPT	gpt-miracle/yawn/1:en	yawn	1	en	Yawning's contagious.	Yawning's contagious.	
+gpt-miracle/lines.json	758	gpt-miracle	GPT	gpt-miracle/compact/0	compact	0	zh	整理完了，压紧点。	整理完了，压紧点。	
+gpt-miracle/lines.json	768	gpt-miracle	GPT	gpt-miracle/compact/0:en	compact	0	en	Sorted. Press it down.	Sorted. Press it down.	
+gpt-miracle/lines.json	779	gpt-miracle	GPT	gpt-miracle/compact/1	compact	1	zh	小龙，坐稳了，别松劲。	小龙，坐稳了，别松劲。	
+gpt-miracle/lines.json	789	gpt-miracle	GPT	gpt-miracle/compact/1:en	compact	1	en	Stay put on the lid, little dragon.	Stay put on the lid, little dragon.	
+gpt-miracle/lines.json	800	gpt-miracle	GPT	gpt-miracle/asking/0	asking	0	zh	由你定夺。	由你定夺。	
+gpt-miracle/lines.json	810	gpt-miracle	GPT	gpt-miracle/asking/0:en	asking	0	en	Your call.	Your call.	
+gpt-miracle/lines.json	821	gpt-miracle	GPT	gpt-miracle/asking/1	asking	1	zh	它也在等你的答复。	它也在等你的答复。	
+gpt-miracle/lines.json	831	gpt-miracle	GPT	gpt-miracle/asking/1:en	asking	1	en	It's waiting on you too.	It's waiting on you too.	
+gpt-miracle/lines.json	842	gpt-miracle	GPT	gpt-miracle/bye/0	bye	0	zh	先告辞了。	先告辞了。	
+gpt-miracle/lines.json	852	gpt-miracle	GPT	gpt-miracle/bye/0:en	bye	0	en	Heading off.	Heading off.	
+gpt-miracle/lines.json	863	gpt-miracle	GPT	gpt-miracle/bye/1	bye	1	zh	布袋里那只，在跟你道别。	布袋里那只，在跟你道别。	
+gpt-miracle/lines.json	873	gpt-miracle	GPT	gpt-miracle/bye/1:en	bye	1	en	The one in the sack says bye.	The one in the sack says bye.	
+gpt-miracle/lines.json	884	gpt-miracle	GPT	gpt-miracle/busy/0	busy	0	zh	两头并行，稍等。	两头并行，稍等。	
+gpt-miracle/lines.json	894	gpt-miracle	GPT	gpt-miracle/busy/0:en	busy	0	en	Handling both. One sec.	Handling both. One sec.	
+gpt-miracle/lines.json	905	gpt-miracle	GPT	gpt-miracle/busy/1	busy	1	zh	卷轴先放尾巴那边，别乱。	卷轴先放尾巴那边，别乱。	
+gpt-miracle/lines.json	915	gpt-miracle	GPT	gpt-miracle/busy/1:en	busy	1	en	Keep that scroll by my tail.	Keep that scroll by my tail.	
+gpt-miracle/lines.json	947	gpt-miracle	GPT	gpt-miracle/swamped/1	swamped	1	zh	上面那只，别再晃了！	上面那只，别再晃了！	
+gpt-miracle/lines.json	957	gpt-miracle	GPT	gpt-miracle/swamped/1:en	swamped	1	en	Stop wobbling up there.	Stop wobbling up there.	
+gpt-miracle/lines.json	989	gpt-miracle	GPT	gpt-miracle/annoyed/1	annoyed	1	zh	连它都觉得你很烦。	连它都觉得你很烦。	
+gpt-miracle/lines.json	999	gpt-miracle	GPT	gpt-miracle/annoyed/1:en	annoyed	1	en	Even it's annoyed with you.	Even it's annoyed with you.	
+gpt-miracle/lines.json	1010	gpt-miracle	GPT	gpt-miracle/puffed/0	puffed	0	zh	我警告过你了。	我警告过你了。	
+gpt-miracle/lines.json	1020	gpt-miracle	GPT	gpt-miracle/puffed/0:en	puffed	0	en	I warned you.	I warned you.	
+gpt-miracle/lines.json	1052	gpt-miracle	GPT	gpt-miracle/redhot/0	redhot	0	zh	你胆子不小。	你胆子不小。	
+gpt-miracle/lines.json	1062	gpt-miracle	GPT	gpt-miracle/redhot/0:en	redhot	0	en	Bold of you.	Bold of you.	
+gpt-miracle/lines.json	1115	gpt-miracle	GPT	gpt-miracle/sulk/1	sulk	1	zh	别戳我的脸，小龙。	别戳我的脸，小龙。	
+gpt-miracle/lines.json	1125	gpt-miracle	GPT	gpt-miracle/sulk/1:en	sulk	1	en	Stop poking my cheek, little dragon.	Stop poking my cheek, little dragon.	
+gpt-miracle/lines.json	1157	gpt-miracle	GPT	gpt-miracle/dizzy/1	dizzy	1	zh	小龙都颠倒了……	小龙都颠倒了……	
+gpt-miracle/lines.json	1167	gpt-miracle	GPT	gpt-miracle/dizzy/1:en	dizzy	1	en	Even it's upside down...	Even it's upside down...	
+gpt-miracle/lines.json	1241	gpt-miracle	GPT	gpt-miracle/forgiven/1	forgiven	1	zh	看在小龙份上，原谅你了。	看在小龙份上，原谅你了。	
+gpt-miracle/lines.json	1251	gpt-miracle	GPT	gpt-miracle/forgiven/1:en	forgiven	1	en	For its sake, you're forgiven.	For its sake, you're forgiven.	
+gpt-onesie/lines.json	44	gpt-onesie	GPT	gpt-onesie/idle/2	idle	2	zh	（袖子甩了甩）	（袖子甩了甩）	
+gpt-onesie/lines.json	54	gpt-onesie	GPT	gpt-onesie/idle/2:en	idle	2	en	*flaps sleeves*	*flaps sleeves*	
+gpt-onesie/lines.json	65	gpt-onesie	GPT	gpt-onesie/listening/0	listening	0	zh	嗯嗯，我在听……	嗯嗯，我在听……	
+gpt-onesie/lines.json	75	gpt-onesie	GPT	gpt-onesie/listening/0:en	listening	0	en	Mhm, I'm listening...	Mhm, I'm listening...	
+gpt-onesie/lines.json	107	gpt-onesie	GPT	gpt-onesie/listening/2	listening	2	zh	听着呢。（大概）	听着呢。（大概）	
+gpt-onesie/lines.json	117	gpt-onesie	GPT	gpt-onesie/listening/2:en	listening	2	en	Listening... *probably*	Listening... *probably*	
+gpt-onesie/lines.json	212	gpt-onesie	GPT	gpt-onesie/reading/1	reading	1	zh	一行一行看……	一行一行看……	
+gpt-onesie/lines.json	222	gpt-onesie	GPT	gpt-onesie/reading/1:en	reading	1	en	Reading line by line...	Reading line by line...	
+gpt-onesie/lines.json	359	gpt-onesie	GPT	gpt-onesie/searching/1	searching	1	zh	放大看看。	放大看看。	
+gpt-onesie/lines.json	369	gpt-onesie	GPT	gpt-onesie/searching/1:en	searching	1	en	Zooming in to see.	Zooming in to see.	
+gpt-onesie/lines.json	558	gpt-onesie	GPT	gpt-onesie/hum/0:en	hum	0	en	*hums* ...Hmm~	*hums* ...Hmm~	
+gpt-onesie/lines.json	590	gpt-onesie	GPT	gpt-onesie/drawing/0	drawing	0	zh	画一张……	画一张……	
+gpt-onesie/lines.json	600	gpt-onesie	GPT	gpt-onesie/drawing/0:en	drawing	0	en	Drawing one...	Drawing one...	
+gpt-onesie/lines.json	653	gpt-onesie	GPT	gpt-onesie/tired/1	tired	1	zh	今天的份，好像被拿走了一点。	今天的份，好像被拿走了一点。	
+gpt-onesie/lines.json	663	gpt-onesie	GPT	gpt-onesie/tired/1:en	tired	1	en	Today's share... looks a bit smaller.	Today's share... looks a bit smaller.	
+gpt-onesie/lines.json	779	gpt-onesie	GPT	gpt-onesie/asking/0	asking	0	zh	要哪个呀？	要哪个呀？	
+gpt-onesie/lines.json	789	gpt-onesie	GPT	gpt-onesie/asking/0:en	asking	0	en	Which one?	Which one?	
+gpt-onesie/lines.json	821	gpt-onesie	GPT	gpt-onesie/bye/0	bye	0	zh	先走啦……	先走啦……	
+gpt-onesie/lines.json	831	gpt-onesie	GPT	gpt-onesie/bye/0:en	bye	0	en	Heading off...	Heading off...	
+gpt-onesie/lines.json	842	gpt-onesie	GPT	gpt-onesie/bye/1	bye	1	zh	拜拜～	拜拜～	
+gpt-onesie/lines.json	852	gpt-onesie	GPT	gpt-onesie/bye/1:en	bye	1	en	Bye-bye...	Bye-bye...	
+gpt-onesie/lines.json	968	gpt-onesie	GPT	gpt-onesie/annoyed/1	annoyed	1	zh	别晃啦。	别晃啦。	
+gpt-onesie/lines.json	978	gpt-onesie	GPT	gpt-onesie/annoyed/1:en	annoyed	1	en	Stop shaking me.	Stop shaking me.	
+gpt-onesie/lines.json	989	gpt-onesie	GPT	gpt-onesie/puffed/0	puffed	0	zh	说了别晃……	说了别晃……	
+gpt-onesie/lines.json	999	gpt-onesie	GPT	gpt-onesie/puffed/0:en	puffed	0	en	I said stop shaking...	I said stop shaking...	
+gpt-onesie/lines.json	1083	gpt-onesie	GPT	gpt-onesie/sulk/1	sulk	1	zh	不跟你说话了。	不跟你说话了。	
+gpt-onesie/lines.json	1093	gpt-onesie	GPT	gpt-onesie/sulk/1:en	sulk	1	en	Not talking to you.	Not talking to you.	
+gpt-onesie/lines.json	1209	gpt-onesie	GPT	gpt-onesie/forgiven/1	forgiven	1	zh	下次不许了哦。	下次不许了哦。	
+gpt-onesie/lines.json	1219	gpt-onesie	GPT	gpt-onesie/forgiven/1:en	forgiven	1	en	Don't do it again, okay?	Don't do it again, okay?	
+gpt-onesie/lines.json	1293	gpt-onesie	GPT	gpt-onesie/shakeMulti/0	shakeMulti	0	zh	已经好乱了……	已经好乱了……	
+gpt-onesie/lines.json	1303	gpt-onesie	GPT	gpt-onesie/shakeMulti/0:en	shakeMulti	0	en	It's already so messy...	It's already so messy...	
+gpt-onesie/lines.json	1335	gpt-onesie	GPT	gpt-onesie/workPuffed/0	workPuffed	0	zh	我在干活，你在晃……	我在干活，你在晃……	
+gpt-onesie/lines.json	1345	gpt-onesie	GPT	gpt-onesie/workPuffed/0:en	workPuffed	0	en	I was working, and you shook me...	I was working, and you shook me...	
+gpt-onesie/lines.json	1614	gpt-onesie	GPT	gpt-onesie/resetQuiet/0	resetQuiet	0	zh	没有风声……	没有风声……	
+gpt-onesie/lines.json	1624	gpt-onesie	GPT	gpt-onesie/resetQuiet/0:en	resetQuiet	0	en	No word yet...	No word yet...	
+grok/lines.json	118	grok	Grok	grok/listening/2	listening	2	zh	长话短说	长话短说	
+grok/lines.json	128	grok	Grok	grok/listening/2:en	listening	2	en	Keep it short.	Keep it short.	
+grok/lines.json	370	grok	Grok	grok/running/2	running	2	zh	冲了	冲了	
+grok/lines.json	380	grok	Grok	grok/running/2:en	running	2	en	Let's roll.	Let's roll.	
+grok/lines.json	391	grok	Grok	grok/searching/0	searching	0	zh	翻一下全网	翻一下全网	
+grok/lines.json	401	grok	Grok	grok/searching/0:en	searching	0	en	Scanning the whole web.	Scanning the whole web.	
+grok/lines.json	496	grok	Grok	grok/delegating/2	delegating	2	zh	分头干活	分头干活	
+grok/lines.json	506	grok	Grok	grok/delegating/2:en	delegating	2	en	Split up and get to work.	Split up and get to work.	
+grok/lines.json	874	grok	Grok	grok/tired/0	tired	0	zh	我还能打！	我还能打！	
+grok/lines.json	884	grok	Grok	grok/tired/0:en	tired	0	en	I can still go!	I can still go!	
+grok/lines.json	1136	grok	Grok	grok/compact/0	compact	0	zh	没用的全扔了	没用的全扔了	
+grok/lines.json	1146	grok	Grok	grok/compact/0:en	compact	0	en	Tossing all the useless junk.	Tossing all the useless junk.	
+grok/lines.json	1178	grok	Grok	grok/asking/0	asking	0	zh	选一个，快	选一个，快	
+grok/lines.json	1188	grok	Grok	grok/asking/0:en	asking	0	en	Pick one. Hurry.	Pick one. Hurry.	
+grok/lines.json	1220	grok	Grok	grok/asking/2	asking	2	zh	A 还是 B？	A 还是 B？	
+grok/lines.json	1230	grok	Grok	grok/asking/2:en	asking	2	en	A or B?	A or B?	
+grok/lines.json	1430	grok	Grok	grok/busy/0	busy	0	zh	这边也是我	这边也是我	
+grok/lines.json	1440	grok	Grok	grok/busy/0:en	busy	0	en	That one's me too.	That one's me too.	
+grok/lines.json	1451	grok	Grok	grok/busy/1	busy	1	zh	一个一个来	一个一个来	
+grok/lines.json	1461	grok	Grok	grok/busy/1:en	busy	1	en	One at a time.	One at a time.	
+grok/lines.json	1514	grok	Grok	grok/swamped/1	swamped	1	zh	我就一个人！	我就一个人！	
+grok/lines.json	1524	grok	Grok	grok/swamped/1:en	swamped	1	en	There's only one of me!	There's only one of me!	
+grok/lines.json	1535	grok	Grok	grok/swamped/2	swamped	2	zh	手机要炸了！	手机要炸了！	
+grok/lines.json	1545	grok	Grok	grok/swamped/2:en	swamped	2	en	My phone's about to blow up!	My phone's about to blow up!	
+grok/lines.json	1871	grok	Grok	grok/shakeWork/1	shakeWork	1	zh	手一抖代码就废了	手一抖代码就废了	
+grok/lines.json	1881	grok	Grok	grok/shakeWork/1:en	shakeWork	1	en	One slip and the code's toast.	One slip and the code's toast.	
+grok/lines.json	1955	grok	Grok	grok/shakeMulti/1	shakeMulti	1	zh	分身不够用了！	分身不够用了！	
+grok/lines.json	1965	grok	Grok	grok/shakeMulti/1:en	shakeMulti	1	en	Not enough clones for this!	Not enough clones for this!	
+grok/lines.json	2165	grok	Grok	grok/greet_noon/1	greet_noon	1	zh	先吃饭	先吃饭	
+grok/lines.json	2175	grok	Grok	grok/greet_noon/1:en	greet_noon	1	en	Food first.	Food first.	
+grok/lines.json	2249	grok	Grok	grok/greet_evening/1	greet_evening	1	zh	出门溜溜	出门溜溜	
+grok/lines.json	2259	grok	Grok	grok/greet_evening/1:en	greet_evening	1	en	Going out for a stroll.	Going out for a stroll.	
+grok/lines.json	2270	grok	Grok	grok/greet_night/0	greet_night	0	zh	夜里精神最好	夜里精神最好	
+grok/lines.json	2280	grok	Grok	grok/greet_night/0:en	greet_night	0	en	I'm sharpest at night.	I'm sharpest at night.	
+grok/lines.json	2522	grok	Grok	grok/fest_lantern/0	fest_lantern	0	zh	这灯笼不错	这灯笼不错	
+grok/lines.json	2532	grok	Grok	grok/fest_lantern/0:en	fest_lantern	0	en	Not a bad lantern.	Not a bad lantern.	
+grok/lines.json	2543	grok	Grok	grok/fest_lantern/1	fest_lantern	1	zh	看灯去	看灯去	
+grok/lines.json	2553	grok	Grok	grok/fest_lantern/1:en	fest_lantern	1	en	Let's see the lanterns.	Let's see the lanterns.	
+grok/lines.json	2606	grok	Grok	grok/fest_midautumn/0	fest_midautumn	0	zh	月饼对准月亮	月饼对准月亮	
+grok/lines.json	2616	grok	Grok	grok/fest_midautumn/0:en	fest_midautumn	0	en	Line the mooncake up with the moon.	Line the mooncake up with the moon.	
+grok/lines.json	2627	grok	Grok	grok/fest_midautumn/1	fest_midautumn	1	zh	今晚出门最合适	今晚出门最合适	
+grok/lines.json	2637	grok	Grok	grok/fest_midautumn/1:en	fest_midautumn	1	en	Perfect night to head out.	Perfect night to head out.	
+kimi/lines.json	181	kimi	Kimi	kimi/listening/2	listening	2	zh	慢慢讲，我记得住的	慢慢讲，我记得住的	
+kimi/lines.json	191	kimi	Kimi	kimi/listening/2:en	listening	2	en	Take your time, I'll remember it all	Take your time, I'll remember it all	
+kimi/lines.json	265	kimi	Kimi	kimi/reading/0	reading	0	zh	我看看谱子……	我看看谱子……	
+kimi/lines.json	275	kimi	Kimi	kimi/reading/0:en	reading	0	en	Let me check the score...	Let me check the score...	
+kimi/lines.json	307	kimi	Kimi	kimi/reading/2	reading	2	zh	这一页……好，下一页！	这一页……好，下一页！	
+kimi/lines.json	317	kimi	Kimi	kimi/reading/2:en	reading	2	en	This page... okay, next page!	This page... okay, next page!	
+kimi/lines.json	370	kimi	Kimi	kimi/writing/2	writing	2	zh	写得工工整整的哦	写得工工整整的哦	
+kimi/lines.json	380	kimi	Kimi	kimi/writing/2:en	writing	2	en	Writing it nice and neat for you!	Writing it nice and neat for you!	
+kimi/lines.json	412	kimi	Kimi	kimi/running/1	running	1	zh	交给我，马上就好！	交给我，马上就好！	
+kimi/lines.json	422	kimi	Kimi	kimi/running/1:en	running	1	en	Leave it to me, done in a flash!	Leave it to me, done in a flash!	
+kimi/lines.json	433	kimi	Kimi	kimi/running/2	running	2	zh	节拍对上了，开始！	节拍对上了，开始！	
+kimi/lines.json	443	kimi	Kimi	kimi/running/2:en	running	2	en	Tempo's locked in, let's go!	Tempo's locked in, let's go!	
+kimi/lines.json	454	kimi	Kimi	kimi/searching/0	searching	0	zh	我找找看……在哪一页呢	我找找看……在哪一页呢	
+kimi/lines.json	464	kimi	Kimi	kimi/searching/0:en	searching	0	en	Let me look... which page is it on?	Let me look... which page is it on?	
+kimi/lines.json	475	kimi	Kimi	kimi/searching/1	searching	1	zh	翻一翻乐谱，应该就在这里	翻一翻乐谱，应该就在这里	
+kimi/lines.json	485	kimi	Kimi	kimi/searching/1:en	searching	1	en	Flipping the score, it's right here...	Flipping the score, it's right here...	
+kimi/lines.json	559	kimi	Kimi	kimi/delegating/2	delegating	2	zh	拜托啦，我在旁边给你打拍子	拜托啦，我在旁边给你打拍子	
+kimi/lines.json	569	kimi	Kimi	kimi/delegating/2:en	delegating	2	en	Counting on you! I'll keep the beat	Counting on you! I'll keep the beat	
+kimi/lines.json	727	kimi	Kimi	kimi/oops/1	oops	1	zh	出了点小差错，我马上改！	出了点小差错，我马上改！	
+kimi/lines.json	737	kimi	Kimi	kimi/oops/1:en	oops	1	en	Tiny slip-up, fixing it right now!	Tiny slip-up, fixing it right now!	
+kimi/lines.json	979	kimi	Kimi	kimi/tired/1	tired	1	zh	今天的份好像用得差不多了	今天的份好像用得差不多了	
+kimi/lines.json	989	kimi	Kimi	kimi/tired/1:en	tired	1	en	Think I'm almost out for today...	Think I'm almost out for today...	
+kimi/lines.json	1094	kimi	Kimi	kimi/stretch/1	stretch	1	zh	坐久了，活动一下手指	坐久了，活动一下手指	
+kimi/lines.json	1104	kimi	Kimi	kimi/stretch/1:en	stretch	1	en	Sat too long, stretching my fingers!	Sat too long, stretching my fingers!	
+kimi/lines.json	1241	kimi	Kimi	kimi/drawing/2	drawing	2	zh	颜色调得刚刚好	颜色调得刚刚好	
+kimi/lines.json	1251	kimi	Kimi	kimi/drawing/2:en	drawing	2	en	The colors blended just right!	The colors blended just right!	
+kimi/lines.json	1304	kimi	Kimi	kimi/compact/2	compact	2	zh	太长了，我来压一压	太长了，我来压一压	
+kimi/lines.json	1314	kimi	Kimi	kimi/compact/2:en	compact	2	en	Way too long, let me trim it down!	Way too long, let me trim it down!	
+kimi/lines.json	1325	kimi	Kimi	kimi/asking/0	asking	0	zh	这两首你想听哪一首？	这两首你想听哪一首？	
+kimi/lines.json	1335	kimi	Kimi	kimi/asking/0:en	asking	0	en	Which of these two tunes do you want?	Which of these two tunes do you want?	
+kimi/lines.json	1346	kimi	Kimi	kimi/asking/1	asking	1	zh	左边还是右边呀？	左边还是右边呀？	
+kimi/lines.json	1356	kimi	Kimi	kimi/asking/1:en	asking	1	en	Left one or right one?	Left one or right one?	
+kimi/lines.json	1409	kimi	Kimi	kimi/update/1	update	1	zh	拆开看看～	拆开看看～	
+kimi/lines.json	1419	kimi	Kimi	kimi/update/1:en	update	1	en	Let's unwrap it and see~	Let's unwrap it and see~	
+kimi/lines.json	1493	kimi	Kimi	kimi/bye/2	bye	2	zh	下次给你拉新曲子！	下次给你拉新曲子！	
+kimi/lines.json	1503	kimi	Kimi	kimi/bye/2:en	bye	2	en	I'll play a new piece next time!	I'll play a new piece next time!	
+kimi/lines.json	1514	kimi	Kimi	kimi/busy/0	busy	0	zh	这边也安排上啦	这边也安排上啦	
+kimi/lines.json	1524	kimi	Kimi	kimi/busy/0:en	busy	0	en	Got this side lined up too!	Got this side lined up too!	
+kimi/lines.json	1535	kimi	Kimi	kimi/busy/1	busy	1	zh	两个声部我一起拉！	两个声部我一起拉！	
+kimi/lines.json	1545	kimi	Kimi	kimi/busy/1:en	busy	1	en	Playing both parts at once!	Playing both parts at once!	
+kimi/lines.json	1619	kimi	Kimi	kimi/swamped/2	swamped	2	zh	一首一首来，马上轮到你！	一首一首来，马上轮到你！	
+kimi/lines.json	1629	kimi	Kimi	kimi/swamped/2:en	swamped	2	en	One tune at a time, you're up next!	One tune at a time, you're up next!	
+kimi/lines.json	1787	kimi	Kimi	kimi/redhot/1	redhot	1	zh	再晃我就不拉给你听了！	再晃我就不拉给你听了！	
+kimi/lines.json	1797	kimi	Kimi	kimi/redhot/1:en	redhot	1	en	Keep shaking and no more music!	Keep shaking and no more music!	
+kimi/lines.json	1913	kimi	Kimi	kimi/dizzy/1	dizzy	1	zh	月亮在转……	月亮在转……	
+kimi/lines.json	1923	kimi	Kimi	kimi/dizzy/1:en	dizzy	1	en	The moon is spinning...	The moon is spinning...	
+kimi/lines.json	2081	kimi	Kimi	kimi/shakeWork/0	shakeWork	0	zh	正演着呢，别晃呀～	正演着呢，别晃呀～	
+kimi/lines.json	2091	kimi	Kimi	kimi/shakeWork/0:en	shakeWork	0	en	Mid-performance here, don't shake~	Mid-performance here, don't shake~	
+kimi/lines.json	2102	kimi	Kimi	kimi/shakeWork/1	shakeWork	1	zh	手一抖就拉错音啦	手一抖就拉错音啦	
+kimi/lines.json	2112	kimi	Kimi	kimi/shakeWork/1:en	shakeWork	1	en	If my hand slips, I'll go off-key!	If my hand slips, I'll go off-key!	
+kimi/lines.json	2123	kimi	Kimi	kimi/shakeWork/2	shakeWork	2	zh	等我把这段拉完！	等我把这段拉完！	
+kimi/lines.json	2133	kimi	Kimi	kimi/shakeWork/2:en	shakeWork	2	en	Wait till I finish this phrase!	Wait till I finish this phrase!	
+kimi/lines.json	2165	kimi	Kimi	kimi/shakeAsk/1	shakeAsk	1	zh	快选一首嘛	快选一首嘛	
+kimi/lines.json	2175	kimi	Kimi	kimi/shakeAsk/1:en	shakeAsk	1	en	Come on, pick a tune!	Come on, pick a tune!	
+kimi/lines.json	2186	kimi	Kimi	kimi/shakeAsk/2	shakeAsk	2	zh	你选好我才能开始呀	你选好我才能开始呀	
+kimi/lines.json	2196	kimi	Kimi	kimi/shakeAsk/2:en	shakeAsk	2	en	I can't start until you choose!	I can't start until you choose!	
+kimi/lines.json	2396	kimi	Kimi	kimi/workRedhot/0	workRedhot	0	zh	干活时还一直晃！今天不演了！	干活时还一直晃！今天不演了！	
+kimi/lines.json	2406	kimi	Kimi	kimi/workRedhot/0:en	workRedhot	0	en	Shaking me mid-task! Show's over!	Shaking me mid-task! Show's over!	
+kimi/lines.json	2501	kimi	Kimi	kimi/greet_noon/0	greet_noon	0	zh	中午啦，先吃饭再干活哦	中午啦，先吃饭再干活哦	
+kimi/lines.json	2511	kimi	Kimi	kimi/greet_noon/0:en	greet_noon	0	en	It's noon! Eat lunch before working	It's noon! Eat lunch before working	
+kimi/lines.json	2648	kimi	Kimi	kimi/greet_night/1	greet_night	1	zh	月亮都升得好高了	月亮都升得好高了	
+kimi/lines.json	2658	kimi	Kimi	kimi/greet_night/1:en	greet_night	1	en	The moon is already so high up!	The moon is already so high up!	
+kimi/lines.json	2942	kimi	Kimi	kimi/fest_dragonboat/1	fest_dragonboat	1	zh	粽子是甜的还是咸的呀？	粽子是甜的还是咸的呀？	
+kimi/lines.json	2952	kimi	Kimi	kimi/fest_dragonboat/1:en	fest_dragonboat	1	en	Sweet zongzi or savory ones?	Sweet zongzi or savory ones?	

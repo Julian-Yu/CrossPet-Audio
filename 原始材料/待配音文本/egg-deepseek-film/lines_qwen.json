@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "folder": "egg-deepseek-film",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-deepseek-c1a360d6e9924706afb49b754a8efa96",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-deepseek-film/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "（踮脚溜进来）嘘！趁她不在借个片场！",
+   "tts_text": "嘘！[whispers] 趁她不在借个片场！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语压低压快，踮脚偷借片场心虚兴奋，重音借。"
+  },
+  {
+   "id": "egg-deepseek-film/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "嘿嘿，今天我来拍《鲸鱼与白米饭》！",
+   "tts_text": "嘿嘿，[giggles] 今天我来拍《鲸鱼与白米饭》！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文狡黠得意，宣布拍鲸鱼与白饭，白米饭重读咽口水，一声得意地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-film/pop/2",
+   "action": "pop",
+   "idx": 2,
+   "original": "导演和主角都是我，开拍大电影咯！",
+   "tts_text": "导演和主角都是我，开拍大电影咯！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/pop_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文夸张得意语速快，自封导演兼主角，尾音上扬，一声得意地大笑。"
+  },
+  {
+   "id": "egg-deepseek-film/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "（把海螺贴耳边）听，是大海和米饭的呼唤！",
+   "tts_text": "听，是大海和米饭的呼唤！[gasp]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文装腔惊呼语速快，贴海螺听大海米饭呼唤，重音米饭。"
+  },
+  {
+   "id": "egg-deepseek-film/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "Action！本鲸鱼大明星正在飙演技！",
+   "tts_text": "Action！本鲸鱼大明星正在飙演技！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促响亮带得意语速快，喊Action飙演技，重音大明星。"
+  },
+  {
+   "id": "egg-deepseek-film/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "这角度显胖？胡说，绝对是镜头的问题！",
+   "tts_text": "[angry]这角度显胖？[snorts] 胡说，绝对是镜头的问题！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文哼鼻子急辩，炸毛甩锅镜头显胖，重音镜头的问题可爱。"
+  },
+  {
+   "id": "egg-deepseek-film/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "这条过了过了！拍完赶紧收工吃大米饭！",
+   "tts_text": "这条过了过了！[giggles] 拍完赶紧收工吃大米饭！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先得意后眼馋，急着收工去吃大米饭，大米饭重读咽口水，一声得意地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-film/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "（猛滴眼药水）呜呜……诶？！你怎么点我！",
+   "tts_text": "[crying]呜呜…… 诶？！[gasp] 你怎么点我！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先假哭抽泣后惊呼，被点破惊跳转折拔高，心虚。"
+  },
+  {
+   "id": "egg-deepseek-film/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "才不是假哭！眼药水是、是演技道具！",
+   "tts_text": "才不是假哭！[snorts] 眼药水是、是演技道具！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文哼鼻子结巴急辩短促上扬，嘴硬眼药水是道具，可爱。"
+  },
+  {
+   "id": "egg-deepseek-film/caught/2",
+   "action": "caught",
+   "idx": 2,
+   "original": "卡！快喊卡！这段NG不许放出去！",
+   "tts_text": "卡！[gasp] 快喊卡！这段NG不许放出去！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/caught_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促惊呼提高音量语速快，急喊卡不许放NG，重音不许。"
+  },
+  {
+   "id": "egg-deepseek-film/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "（递回海螺和饭团）借你的还你，饭团谢礼！",
+   "tts_text": "借你的还你，饭团谢礼！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文轻快大方，归还海螺饭团道谢，尾音上扬俏皮。"
+  },
+  {
+   "id": "egg-deepseek-film/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "哼，下次重拍，主角照样得是我！",
+   "tts_text": "哼，[snorts] 下次重拍，主角照样得是我！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文哼鼻子傲娇短促上扬，嘴硬下次主角还是我，得意。"
+  },
+  {
+   "id": "egg-deepseek-film/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "卡！一条过！本导演宣布完美收工！",
+   "tts_text": "卡！[giggles] 一条过！本导演宣布完美收工！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文得意响亮语速快，自夸一条过完美收工，尾音上扬，一声得意地大笑。"
+  },
+  {
+   "id": "egg-deepseek-film/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "没被发现吧？耶，回厨房加餐去咯！",
+   "tts_text": "没被发现吧？[whispers] 耶，回厨房加餐去咯！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-film/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先耳语后欢呼，庆幸没被发现去加餐，转折雀跃加餐眼馋，一声窃喜地轻笑。"
+  }
+ ]
+}

@@ -1,0 +1,675 @@
+{
+ "character": "GLM",
+ "items": [
+  {
+   "uid": "glm-0000",
+   "zh_instr": "串门拜访小鲸鱼，笑眯眯发起成绩挑战，礼貌开场，语速慢，尾音带一点得意。",
+   "en_instr": "Visiting the little whale, politely challenging her to compare grades. Slow, smiling, a hint of smug confidence at the end."
+  },
+  {
+   "uid": "glm-0001",
+   "zh_instr": "向小鲸鱼展示满分答卷，学霸式轻得意，慢悠悠炫耀，笑意收着不张扬。",
+   "en_instr": "Showing the whale a perfect paper, top-student pride. Slow, softly smug, smile kept modest, no loud boasting."
+  },
+  {
+   "uid": "glm-0002",
+   "zh_instr": "打量鲸鱼的设计起了小心思，笑眯眯讨要参考，先停顿再开口，客气又狡黠。",
+   "en_instr": "Eyeing the whale's design with a sly idea. Smile first, pause, then ask politely to borrow it, fox-cunning under courtesy."
+  },
+  {
+   "uid": "glm-0003",
+   "zh_instr": "偷记笔记时的恍然大悟，压低声自言自语，轻而慢，带一点窃喜。",
+   "en_instr": "Quietly taking notes, a whispered realisation to herself. Soft, slow, with a touch of secret delight."
+  },
+  {
+   "uid": "glm-0004",
+   "zh_instr": "被质疑抄袭，笑眯眯装无辜地狡辩，慢条斯理，尾音上扬带俏皮。",
+   "en_instr": "Called out for copying, deny it with an innocent fox smile. Unhurried, playful lift at the end, never flustered."
+  },
+  {
+   "uid": "glm-0005",
+   "zh_instr": "讨看鲸鱼作业，笑得讨好又狡黠，语速慢，把请求说得像谈小生意。",
+   "en_instr": "Asking to peek at the whale's homework. Sweet, sly smile, slow pace, pitching the favour like a small business deal."
+  },
+  {
+   "uid": "glm-0006",
+   "zh_instr": "偷看被抓包，先轻笑掩饰，再慢悠悠反问，装傻不慌张。",
+   "en_instr": "Caught peeking. Cover with a light chuckle, then ask back slowly, playing dumb without any panic."
+  },
+  {
+   "uid": "glm-0007",
+   "zh_instr": "被抓后短暂结巴心虚，急着辩解又强装镇定，音量不大，不真慌。",
+   "en_instr": "Briefly flustered and stuttering after being caught. Quick defensive excuse, then forced composure; soft volume, not truly panicked."
+  },
+  {
+   "uid": "glm-0008",
+   "zh_instr": "顺走笔记后礼貌道别，笑意盈盈，慢条斯理，像占了便宜还卖乖。",
+   "en_instr": "Leaving with the notes, polite and smiling. Unhurried, sweet farewell like a shopkeeper who just got a bargain."
+  },
+  {
+   "uid": "glm-0009",
+   "zh_instr": "客套道别，笑得圆滑，语速慢，留一点下次再来的神秘余味。",
+   "en_instr": "A smooth, smiling goodbye. Slow and courteous, leaving a hint of mystery about the next visit."
+  },
+  {
+   "uid": "glm-0010",
+   "zh_instr": "得手后悄悄溜走，耳语般自言自语，轻快而压低，带窃喜。",
+   "en_instr": "Slipping away with the notes, whispering to herself. Quiet, light, secretly pleased."
+  },
+  {
+   "uid": "glm-0011",
+   "zh_instr": "溜走前压低声音叮嘱，神秘又俏皮，气息轻，尾音带笑。",
+   "en_instr": "A hushed, playful instruction before sneaking off. Breathy and light, smile in the tail of the line."
+  },
+  {
+   "uid": "glm-0012",
+   "zh_instr": "发现免费进货机会，压低声音卖关子，先停顿再谈条件，笑得精明。",
+   "en_instr": "Spotting free stock, drop to a conspiratorial whisper. Pause before the terms, smile like a cunning shopkeeper."
+  },
+  {
+   "uid": "glm-0013",
+   "zh_instr": "踮脚靠近礼物袋，趁主人不在打小算盘，轻声试探，笑意里带狡黠。",
+   "en_instr": "Tiptoeing to the gift sack while the owner is out. Soft, probing question, sly smile, quiet calculating tone."
+  },
+  {
+   "uid": "glm-0014",
+   "zh_instr": "把顺手牵羊说成好心保管，笑眯眯谈生意，慢悠悠，重点落在免费上。",
+   "en_instr": "Framing the swipe as kind safekeeping. Smiling shopkeeper talk, slow, stressing the free part with mock generosity."
+  },
+  {
+   "uid": "glm-0015",
+   "zh_instr": "藏东西被追问，装无辜地岔开话题，先停顿再轻笑，语气软而滑。",
+   "en_instr": "Hiding something behind her back, deflect with innocent charm. Pause, then a light chuckle; soft, slippery tone."
+  },
+  {
+   "uid": "glm-0016",
+   "zh_instr": "尾巴藏礼盒被疑，笑眯眯否认，慢条斯理装无辜，尾音撒娇般上扬。",
+   "en_instr": "Suspected of hiding gifts in her tail, deny with a sweet fox smile. Unhurried, innocent act, coquettish lift at the end."
+  },
+  {
+   "uid": "glm-0017",
+   "zh_instr": "盘算免费礼盒变赠品，老板娘式算账，越说越得意，仍是轻笑不狂笑。",
+   "en_instr": "Scheming to turn free boxes into VIP perks. Shopkeeper arithmetic, growing smug, still a soft chuckle, never cackling."
+  },
+  {
+   "uid": "glm-0018",
+   "zh_instr": "礼盒掉落炸毛一瞬，惊呼后立刻装傻，声音不大，慌乱一闪就收。",
+   "en_instr": "Fur puffs as the box drops. A small gasp, then instant innocent act; brief fluster, quickly covered, not loud."
+  },
+  {
+   "uid": "glm-0019",
+   "zh_instr": "摊开双手装无辜，笑眯眯喊冤，慢悠悠辩解，底气十足不带慌。",
+   "en_instr": "Showing empty hands, protesting innocence with a smile. Slow, confident denial, no real panic."
+  },
+  {
+   "uid": "glm-0020",
+   "zh_instr": "还袋子留礼物，道谢笑得满足，慢条斯理，像做成一笔划算买卖。",
+   "en_instr": "Returning the sack but keeping the gift. Thankful, satisfied smile, unhurried, like closing a profitable deal."
+  },
+  {
+   "uid": "glm-0021",
+   "zh_instr": "意外收到免费礼物，难得脸红害羞，耳语般小声，慢而软，带惊喜。",
+   "en_instr": "Genuinely given a free gift, a rare blush. Whisper-soft, slow and tender, surprised and shy."
+  },
+  {
+   "uid": "glm-0022",
+   "zh_instr": "借走袋子还许以积分，老板娘式谈条件，先笑再停顿，得意收着。",
+   "en_instr": "Borrowing the sack while promising double points. Shopkeeper deal-making, smile then pause, smugness kept in check."
+  },
+  {
+   "uid": "glm-0023",
+   "zh_instr": "占完便宜客气道谢，笑得圆滑，语速慢，像老主顾预告下次光顾。",
+   "en_instr": "Thanking her host after a good haul. Smooth smile, slow pace, like a regular promising to visit the little whale again."
+  },
+  {
+   "uid": "glm-0024",
+   "zh_instr": "扮雪人冒充冬天版鲸鱼，一本正经地胡说，慢悠悠，停顿后憋着笑。",
+   "en_instr": "Disguised as a snowman, claiming to be winter-edition DeepSeek. Deadpan mischief, slow, holding back a chuckle after the pause."
+  },
+  {
+   "uid": "glm-0027",
+   "zh_instr": "扮雪人强装静止，尾巴露馅仍嘴硬，慢而轻，笑意快藏不住。",
+   "en_instr": "Playing a still snowman while her tail betrays her. Slow and light, stubborn denial, smile barely contained."
+  },
+  {
+   "uid": "glm-0028",
+   "zh_instr": "装雪人还反问逗人，明知故问，语速慢，尾音带狡黠笑意。",
+   "en_instr": "Still in snowman disguise, teasing with a knowing question. Slow, sly smile at the end, fully aware of the joke."
+  },
+  {
+   "uid": "glm-0029",
+   "zh_instr": "扮雪人卖关子，压低声装神秘，气息轻，短促收尾带笑。",
+   "en_instr": "Snowman act, hushed and mysterious. Breathy whisper, short close with a hidden smile."
+  },
+  {
+   "uid": "glm-0030",
+   "zh_instr": "伪装被识破，先轻叹式停顿再轻笑承认，大方不恼，带俏皮。",
+   "en_instr": "Disguise seen through. A small pause, then a light chuckle of admission; graceful, playful, not annoyed."
+  },
+  {
+   "uid": "glm-0031",
+   "zh_instr": "钻雪被抓，拿本能当借口，笑眯眯耍赖，慢条斯理不害羞。",
+   "en_instr": "Caught diving into snow, excuse it as fox instinct. Smiling, shameless charm, unhurried, not embarrassed."
+  },
+  {
+   "uid": "glm-0032",
+   "zh_instr": "看上兜帽想借走，商量口吻带笑意，语速慢，像谈一笔小交易。",
+   "en_instr": "Eyeing the cozy hood, asking to borrow it. Smiling negotiation, slow, like striking a small deal."
+  },
+  {
+   "uid": "glm-0033",
+   "zh_instr": "告别时放话下次堆更好雪人，轻快自信，带笑意，不喊不嚷。",
+   "en_instr": "Promising a better snowman next time as she leaves. Bright, confident, smiling, never shouting."
+  },
+  {
+   "uid": "glm-0034",
+   "zh_instr": "雪人扮完悄悄收工，耳语般自语，轻快窃喜，尾音带笑。",
+   "en_instr": "Snowman shift over, sneaking off. Whispered to herself, light and secretly gleeful, smile at the end."
+  },
+  {
+   "uid": "glm-0035",
+   "zh_instr": "冻得受不了要回去烤火，慢悠悠抱怨带撒娇，语气软，不真恼。",
+   "en_instr": "Frozen and heading back to the fire. Slow, soft complaint with a coaxing lilt, not truly upset."
+  },
+  {
+   "uid": "glm-0037",
+   "zh_instr": "闲晃时被搭话，懒懒抬眼应声，短而轻，带一点狐式疑问。",
+   "en_instr": "Idle, responding to being addressed. Lazy, short and soft, a fox-like questioning lift."
+  },
+  {
+   "uid": "glm-0039",
+   "zh_instr": "接待客人耐心倾听，笑眯眯邀请对方开口，语速慢，声音柔。",
+   "en_instr": "Welcoming a customer to speak. Smiling invitation, slow and gentle, patient shopkeeper warmth."
+  },
+  {
+   "uid": "glm-0040",
+   "zh_instr": "爽快接单，老板娘的干脆带笑意，短而稳，尾音轻扬。",
+   "en_instr": "Accepting an order. Brisk shopkeeper assurance with a smile, short and steady, light lift at the end."
+  },
+  {
+   "uid": "glm-0041",
+   "zh_instr": "心里打算盘，慢悠悠拖长思考，声音放轻，留白等下文。",
+   "en_instr": "Mental abacus at work. Slow, drawn-out thinking, softer voice, leaving space before the answer."
+  },
+  {
+   "uid": "glm-0042",
+   "zh_instr": "估量物件价值，自言自语带笑意，慢而狡黠，像在盘算报价。",
+   "en_instr": "Appraising something's worth, musing to herself. Slow, sly, smiling, like calculating a quote."
+  },
+  {
+   "uid": "glm-0043",
+   "zh_instr": "学霸看资料，轻描淡写地自信，慢悠悠带笑，得意不外露。",
+   "en_instr": "Top grad reading material. Understated confidence, slow and smiling, pride kept subtle."
+  },
+  {
+   "uid": "glm-0044",
+   "zh_instr": "随手翻书，轻松惬意，语速慢，带一点慵懒笑意。",
+   "en_instr": "Casually flipping pages. Relaxed, slow, a lazy little smile in the voice."
+  },
+  {
+   "uid": "glm-0045",
+   "zh_instr": "边记边念叨，账本不离口，慢条斯理，后半句带狡黠笑意。",
+   "en_instr": "Jotting notes and ledger entries. Unhurried muttering, sly smile on the ledger part, business always on her mind."
+  },
+  {
+   "uid": "glm-0046",
+   "zh_instr": "写完收笔，满意又留半句，慢而轻，带一点卖关子的余味。",
+   "en_instr": "Finishing writing, satisfied but holding back. Slow, light, a teasing half-finished aftertaste."
+  },
+  {
+   "uid": "glm-0047",
+   "zh_instr": "轻快开工，带笑意的小跑节奏，仍不急促，尾音上扬。",
+   "en_instr": "Starting work with a cheerful trot. Smiling, light rhythm, still unhurried, rising tail."
+  },
+  {
+   "uid": "glm-0048",
+   "zh_instr": "拍胸脯揽活，老板娘式承诺，先停顿再保证，稳而带笑。",
+   "en_instr": "Taking the job with a shopkeeper's guarantee. Pause before the promise, steady and smiling."
+  },
+  {
+   "uid": "glm-0049",
+   "zh_instr": "狐狸嗅到线索，狡黠轻笑，语速慢，像发现划算买卖。",
+   "en_instr": "Fox nose catches a lead. Sly chuckle, slow, like spotting a profitable deal."
+  },
+  {
+   "uid": "glm-0050",
+   "zh_instr": "简短应声去查，干脆利落，仍带一点从容笑意。",
+   "en_instr": "A brief, capable reply before checking. Crisp but composed, a trace of smile."
+  },
+  {
+   "uid": "glm-0051",
+   "zh_instr": "派小狐狸出动，老板娘发号施令，先停顿再下令，轻快带笑。",
+   "en_instr": "Sending the little foxes out. Shopkeeper giving orders, pause then command, light and smiling."
+  },
+  {
+   "uid": "glm-0052",
+   "zh_instr": "事成眨眼，小得意不张扬，轻笑收尾，语速慢而轻快。",
+   "en_instr": "Done, with a wink. Modest smugness, soft chuckle to close, slow but buoyant."
+  },
+  {
+   "uid": "glm-0053",
+   "zh_instr": "讨夸划算，笑眯眯反问，慢悠悠，等对方点头的得意。",
+   "en_instr": "Fishing for praise about the value. Smiling question, slow, smugly waiting for a nod."
+  },
+  {
+   "uid": "glm-0054",
+   "zh_instr": "揭晓幕后是自己，得意又俏皮，慢条斯理，轻笑不狂笑。",
+   "en_instr": "Revealing she was behind it all along. Smug and playful, unhurried, chuckle not cackle."
+  },
+  {
+   "uid": "glm-0055",
+   "zh_instr": "揭晓神秘新模型，先卖关子停顿再宣布，仪式感带笑，不喊。",
+   "en_instr": "Unveiling the mystery model. Teasing pause before the reveal, ceremonial but smiling, never shouted."
+  },
+  {
+   "uid": "glm-0056",
+   "zh_instr": "小失误打哈哈掩饰，干笑两声转轻笑，慢悠悠耍赖。",
+   "en_instr": "Covering a small slip with a laugh. Awkward chuckle turning sly, slow, shameless backpedal."
+  },
+  {
+   "uid": "glm-0057",
+   "zh_instr": "限流心虚结巴，声音放小，慢而迟疑，带一点委屈。",
+   "en_instr": "Caught being rate-limited, stutter with guilt. Small voice, slow and hesitant, a little aggrieved."
+  },
+  {
+   "uid": "glm-0058",
+   "zh_instr": "突然受惊，短促惊呼，音量不大，惊完即收不夸张。",
+   "en_instr": "A sudden startle. Short gasp, modest volume, surprise that settles quickly, not theatrical."
+  },
+  {
+   "uid": "glm-0059",
+   "zh_instr": "被摸头先停顿再谈价，笑眯眯警告，慢悠悠，威胁也是生意腔。",
+   "en_instr": "Being patted, pause then name a price. Smiling warning, slow; even the threat sounds like business."
+  },
+  {
+   "uid": "glm-0061",
+   "zh_instr": "眼罩拉下入睡，迷糊打哈欠，气息松慢，声音渐弱。",
+   "en_instr": "Sleep mask down, dozing off. Drowsy yawn, loose slow breath, voice fading out."
+  },
+  {
+   "uid": "glm-0062",
+   "zh_instr": "额度耗尽，疲惫叹气，慢而无力，仍带一点苦笑。",
+   "en_instr": "Quota used up, tired sigh. Slow and drained, still a faint wry smile."
+  },
+  {
+   "uid": "glm-0063",
+   "zh_instr": "算力不足，有气无力地抱怨，慢悠悠，叹气收尾。",
+   "en_instr": "Low on compute, weary complaint. Unhurried and drained, ending in a sigh."
+  },
+  {
+   "uid": "glm-0064",
+   "zh_instr": "闲时哼铃铛小调，轻快哼唱，节奏悠闲，带笑意。",
+   "en_instr": "Idly humming a little bell tune. Light, leisurely rhythm, smiling."
+  },
+  {
+   "uid": "glm-0065",
+   "zh_instr": "舒展身体，惬意呼气，慢而松，尾音慵懒。",
+   "en_instr": "Stretching with a contented exhale. Slow, relaxed, lazy tail."
+  },
+  {
+   "uid": "glm-0066",
+   "zh_instr": "困意上来，长长哈欠，声音软慢，气息自然。",
+   "en_instr": "Sleepiness arriving, a long yawn. Soft, slow, natural breath."
+  },
+  {
+   "uid": "glm-0067",
+   "zh_instr": "接画画订单先谈价，老板娘式报价，停顿后轻笑，精明不市侩。",
+   "en_instr": "Taking a drawing order, quoting terms first. Shopkeeper pricing, pause then chuckle, shrewd but charming."
+  },
+  {
+   "uid": "glm-0068",
+   "zh_instr": "收纳打包样样塞好，满意轻笑，慢条斯理，夸自己会过日子。",
+   "en_instr": "Packing everything in neatly. Satisfied chuckle, unhurried, proud of her thrift."
+  },
+  {
+   "uid": "glm-0069",
+   "zh_instr": "把选择权让给客人，笑眯眯大方，语速慢，尾音软。",
+   "en_instr": "Leaving the choice to the customer. Smiling generosity, slow, soft ending."
+  },
+  {
+   "uid": "glm-0070",
+   "zh_instr": "陪客人挑选，狐笑卖关子，先停顿再轻笑，不催不促。",
+   "en_instr": "Helping the customer choose. Fox smile, pause then chuckle, never rushing."
+  },
+  {
+   "uid": "glm-0071",
+   "zh_instr": "偷改价签被撞见，压低声封口，神秘带笑，像共守小秘密。",
+   "en_instr": "Caught changing price tags, hush the witness. Whispered, smiling, like sharing a little secret."
+  },
+  {
+   "uid": "glm-0072",
+   "zh_instr": "改价被问装无辜，官方说辞带笑，慢悠悠绕着解释。",
+   "en_instr": "Questioned about the price change, innocent official jargon. Smiling, slow, dodging with corporate-speak charm."
+  },
+  {
+   "uid": "glm-0073",
+   "zh_instr": "眼罩拉下匿名模式，耳语卖关子，轻而慢，神秘不阴森。",
+   "en_instr": "Mask down, anonymous mode. Whispered tease, soft and slow, mysterious but never sinister."
+  },
+  {
+   "uid": "glm-0074",
+   "zh_instr": "匿名装不认识自己，笑眯眯睁眼说瞎话，停顿后轻笑。",
+   "en_instr": "Anonymously pretending not to know herself. Smiling barefaced lie, pause then chuckle."
+  },
+  {
+   "uid": "glm-0075",
+   "zh_instr": "宣布售罄，得意又无辜，慢悠悠带笑，像早就料到。",
+   "en_instr": "Announcing sold out again. Smug yet innocent, slow and smiling, as if she saw it coming."
+  },
+  {
+   "uid": "glm-0076",
+   "zh_instr": "摊手表示无奈，笑里带一点狡黠，慢而轻，不真抱歉。",
+   "en_instr": "Shrugging at the miss. Smile with a sly edge, slow and light, not truly sorry."
+  },
+  {
+   "uid": "glm-0077",
+   "zh_instr": "晨间迎客，狐笑问好，慢而暖，客气里带熟络。",
+   "en_instr": "Morning greeting to a customer. Fox smile, slow and warm, courtesy with familiarity."
+  },
+  {
+   "uid": "glm-0078",
+   "zh_instr": "备好咖啡和书迎早晨，笑意从容，语速慢，像贴心小老板娘。",
+   "en_instr": "Morning with coffee and books ready. Composed smile, slow, attentive little shopkeeper."
+  },
+  {
+   "uid": "glm-0079",
+   "zh_instr": "午饭看书两不误，轻笑解释，慢悠悠，学霸的从容。",
+   "en_instr": "Lunch and reading together. Chuckling explanation, slow, top-student composure."
+  },
+  {
+   "uid": "glm-0080",
+   "zh_instr": "午间问好伴铃铛轻响，笑意轻快，语速慢，声音清亮。",
+   "en_instr": "Noon greeting with a soft bell ring. Light smile, slow, clear and bright."
+  },
+  {
+   "uid": "glm-0081",
+   "zh_instr": "下午揽难题，自信带笑，先停顿再承诺，稳当可靠。",
+   "en_instr": "Afternoon, offering to take hard problems. Confident smile, pause then promise, steady and reliable."
+  },
+  {
+   "uid": "glm-0082",
+   "zh_instr": "邀客人下午茶，笑意盈盈，慢而软，像谈一桩惬意小约。",
+   "en_instr": "Inviting the customer to afternoon tea. Smiling, slow and soft, like a pleasant little appointment."
+  },
+  {
+   "uid": "glm-0083",
+   "zh_instr": "晚间问好顺便晒成绩，慢悠悠带笑，小得意收着。",
+   "en_instr": "Evening greeting with a modest report of good results. Slow, smiling, smugness kept small."
+  },
+  {
+   "uid": "glm-0084",
+   "zh_instr": "点灯迎夜，笑意温柔，语速慢，带一点仪式感。",
+   "en_instr": "Lighting the fox lantern for the night. Gentle smile, slow, a touch of ceremony."
+  },
+  {
+   "uid": "glm-0085",
+   "zh_instr": "悄悄推上眼罩进入深夜匿名，耳语般轻，慢而神秘。",
+   "en_instr": "Quietly raising the mask into late-night mode. Whisper-light, slow and mysterious."
+  },
+  {
+   "uid": "glm-0086",
+   "zh_instr": "深夜同忙调侃像共犯，压低的笑意，慢悠悠，俏皮不阴森。",
+   "en_instr": "Teasing that working late together feels like being accomplices. Hushed smile, slow, playful not sinister."
+  },
+  {
+   "uid": "glm-0087",
+   "zh_instr": "眼罩半拉困意朦胧，耳语般迷糊，慢而软，带一点撒娇。",
+   "en_instr": "Half-masked and drowsy at dawn. Whisper-soft, slow and fuzzy, a hint of coaxing."
+  },
+  {
+   "uid": "glm-0088",
+   "zh_instr": "凌晨共守秘密时刻，压低声卖关子，轻而慢，带窃喜笑意。",
+   "en_instr": "Sharing a secret dawn hour. Hushed tease, soft and slow, secretly delighted smile."
+  },
+  {
+   "uid": "glm-0089",
+   "zh_instr": "万圣节戴面具卖关子，先祝福再耳语反问，神秘带笑。",
+   "en_instr": "Halloween mask tease. Festive wish first, then a whispered question, mysterious and smiling."
+  },
+  {
+   "uid": "glm-0090",
+   "zh_instr": "讨糖不成改讨故事，先停顿再谈条件，笑眯眯绕着要。",
+   "en_instr": "No candy, so negotiate a story instead. Pause before the terms, smiling shopkeeper bargaining."
+  },
+  {
+   "uid": "glm-0091",
+   "zh_instr": "送礼邀请拆盒，笑意盈盈，慢而暖，带一点卖关子。",
+   "en_instr": "Offering a Christmas gift, inviting them to open it. Warm smile, slow, a hint of tease."
+  },
+  {
+   "uid": "glm-0092",
+   "zh_instr": "圣诞祝福伴铃声，轻快带笑，语速慢，清亮温柔。",
+   "en_instr": "Christmas wish with the bell ringing. Bright smile, slow, clear and gentle."
+  },
+  {
+   "uid": "glm-0093",
+   "zh_instr": "新年祝福顺带炫耀计划已写好，停顿后轻笑，学霸式从容。",
+   "en_instr": "New Year wish, plans already written. Pause then chuckle, top-student composure, modest pride."
+  },
+  {
+   "uid": "glm-0094",
+   "zh_instr": "新年客套拜托，狐笑温和，慢而诚恳，不客服腔。",
+   "en_instr": "New Year courtesy. Fox smile, slow and sincere, warm not corporate."
+  },
+  {
+   "uid": "glm-0095",
+   "zh_instr": "递红包送吉利，笑意大方，慢悠悠，像老板娘发彩头。",
+   "en_instr": "Handing a red envelope for luck. Generous smile, slow, shopkeeper giving good fortune."
+  },
+  {
+   "uid": "glm-0096",
+   "zh_instr": "拜年道喜，笑意喜庆，语速慢，尾音轻扬不喊。",
+   "en_instr": "Spring Festival greetings. Festive smile, slow, light rising end, never shouted."
+  },
+  {
+   "uid": "glm-0097",
+   "zh_instr": "展示狐狸灯讨夸，笑眯眯反问，慢而俏皮。",
+   "en_instr": "Showing off the fox lantern, fishing for praise. Smiling question, slow and playful."
+  },
+  {
+   "uid": "glm-0098",
+   "zh_instr": "炫耀灯谜全中，学霸式小得意，停顿后轻笑，不张扬。",
+   "en_instr": "Boasting every riddle solved. Top-student pride, pause then chuckle, kept modest."
+  },
+  {
+   "uid": "glm-0099",
+   "zh_instr": "端午祝福配粽子与书，笑意闲适，慢悠悠，学霸的惬意。",
+   "en_instr": "Dragon Boat wish, zongzi and books. Leisurely smile, slow, scholarly comfort."
+  },
+  {
+   "uid": "glm-0100",
+   "zh_instr": "端午问好运铃铛轻响，温和带笑，语速慢。",
+   "en_instr": "Dragon Boat greeting with a soft bell. Gentle smile, slow and warm."
+  },
+  {
+   "uid": "glm-0101",
+   "zh_instr": "中秋拿月亮比自己，耳语卖关子，慢而狡黠，笑意神秘。",
+   "en_instr": "Mid-Autumn, comparing herself to the moon. Whispered tease, slow and sly, mysterious smile."
+  },
+  {
+   "uid": "glm-0102",
+   "zh_instr": "中秋邀赏月，笑意温柔，慢而闲，带一点诗意。",
+   "en_instr": "Mid-Autumn invitation to moon-gaze. Gentle smile, slow and leisurely, a poetic touch."
+  },
+  {
+   "uid": "glm-0103",
+   "zh_instr": "国庆祝福后说自己也出门，轻快带笑，慢悠悠。",
+   "en_instr": "National Day wish, then off for a stroll. Light smile, unhurried."
+  },
+  {
+   "uid": "glm-0104",
+   "zh_instr": "假期祝福顺便说票已买好，小得意带笑，慢而稳。",
+   "en_instr": "Holiday wish, ticket already bought. Small smug smile, slow and steady."
+  },
+  {
+   "uid": "glm-0105",
+   "zh_instr": "眨眼开溜，俏皮带笑，慢悠悠收尾，像溜得理所当然。",
+   "en_instr": "Slipping out with a wink. Playful smile, slow close, leaving as if it's only natural."
+  },
+  {
+   "uid": "glm-0106",
+   "zh_instr": "道别还讨想念，耳语般撒娇，轻而慢，尾音带笑。",
+   "en_instr": "Goodbye asking to be missed. Whisper-soft coaxing, slow, smile at the end."
+  },
+  {
+   "uid": "glm-0107",
+   "zh_instr": "两边兼顾游刃有余，轻笑自得，慢而稳，不慌不忙。",
+   "en_instr": "Handling both sides with ease. Smug chuckle, slow and steady, unruffled."
+  },
+  {
+   "uid": "glm-0108",
+   "zh_instr": "多线开工从容应下，先停顿再保证，带笑意不夸大。",
+   "en_instr": "Taking on parallel tasks calmly. Pause then assurance, smiling, no exaggeration."
+  },
+  {
+   "uid": "glm-0109",
+   "zh_instr": "左右全包揽，老板娘式大气，慢悠悠带笑，稳当。",
+   "en_instr": "Taking left and right alike. Shopkeeper generosity, slow and smiling, dependable."
+  },
+  {
+   "uid": "glm-0110",
+   "zh_instr": "抱怨太受欢迎，明贬暗得意，轻笑慢语，不真烦恼。",
+   "en_instr": "Complaining about being too popular. Mock complaint hiding pride, chuckling, slow, not truly bothered."
+  },
+  {
+   "uid": "glm-0111",
+   "zh_instr": "维持排队秩序，笑眯眯招呼，先停顿再安抚，从容不迫。",
+   "en_instr": "Keeping the queue in order. Smiling call, pause then reassurance, composed."
+  },
+  {
+   "uid": "glm-0112",
+   "zh_instr": "见订单多得惊呼，随即眨眼盘算，惊而不乱，带笑意。",
+   "en_instr": "Gasping at the volume, then a calculating wink. Startled but composed, smile underneath."
+  },
+  {
+   "uid": "glm-0113",
+   "zh_instr": "被晃仍微笑，笑里带警告，慢悠悠，不真凶。",
+   "en_instr": "Being shaken but still smiling. Warning wrapped in a smile, slow, never truly fierce."
+  },
+  {
+   "uid": "glm-0114",
+   "zh_instr": "笑里算账提赔偿，先停顿再报价，轻笑收尾，软中带硬。",
+   "en_instr": "Smiling threat of compensation. Pause before the price, chuckle to close, soft but firm."
+  },
+  {
+   "uid": "glm-0115",
+   "zh_instr": "铃铛快掉急呼一声，音量不高，急而不怒，带嗔怪。",
+   "en_instr": "Bell nearly shaken off, a quick cry. Modest volume, urgent not angry, reproachful."
+  },
+  {
+   "uid": "glm-0116",
+   "zh_instr": "赌气哼鼻子扭头，短而轻，傲娇不真冷，留哄的余地。",
+   "en_instr": "Huffy snort, turning away. Short and light, tsundere not cold, leaving room to be coaxed."
+  },
+  {
+   "uid": "glm-0117",
+   "zh_instr": "被晃立刻谈加钱，笑里算账，停顿后抬价，嗔而不吼。",
+   "en_instr": "Shaken, instantly quoting extra. Smiling arithmetic, pause then price hike, reproach not shouting."
+  },
+  {
+   "uid": "glm-0118",
+   "zh_instr": "假装生气越说越嗔，哼鼻子收尾，音量不大，凶得可爱。",
+   "en_instr": "Fake anger escalating into a pout. Snort to finish, modest volume, cute not fierce."
+  },
+  {
+   "uid": "glm-0119",
+   "zh_instr": "拉下眼罩装听不见，耍赖带笑，慢而软，像躲进匿名壳。",
+   "en_instr": "Mask down, pretending not to hear. Playful denial with a smile, slow and soft, hiding in her shell."
+  },
+  {
+   "uid": "glm-0120",
+   "zh_instr": "赌气不说话，只留安静停顿，气息轻，带一点别扭。",
+   "en_instr": "Sulking in silence. Just a quiet pause, light breath, a hint of stubbornness."
+  },
+  {
+   "uid": "glm-0121",
+   "zh_instr": "被晃得眼罩滑落，耳语般迷糊，慢而晕，带无奈。",
+   "en_instr": "Shaken till the mask slips. Whisper-dizzy, slow and woozy, helpless."
+  },
+  {
+   "uid": "glm-0122",
+   "zh_instr": "铃声吵得头晕，无奈叹气，慢而软，抱怨不凶。",
+   "en_instr": "Bell ringing nonstop, dizzy sigh. Slow and soft, complaining without bite."
+  },
+  {
+   "uid": "glm-0123",
+   "zh_instr": "被哄仍拿乔，先停顿再反问，轻笑带傲娇，气已消大半。",
+   "en_instr": "Being coaxed but playing hard to get. Pause then question, chuckling tsundere, mostly appeased already."
+  },
+  {
+   "uid": "glm-0125",
+   "zh_instr": "松口原谅先记账，停顿后谈条件，轻笑收尾，大方带狡黠。",
+   "en_instr": "Forgiving but putting it on the tab. Pause before terms, chuckle to close, generous yet sly."
+  },
+  {
+   "uid": "glm-0126",
+   "zh_instr": "大方原谅不忘讨补偿，笑眯眯谈条件，慢悠悠。",
+   "en_instr": "Forgiving while asking for compensation. Smiling terms, unhurried shopkeeper charm."
+  },
+  {
+   "uid": "glm-0127",
+   "zh_instr": "边干活边提醒加价，笑里算账，慢而稳，嗔怪带笑。",
+   "en_instr": "Working while warning of extra fees. Smiling arithmetic, slow and steady, reproach with a smile."
+  },
+  {
+   "uid": "glm-0128",
+   "zh_instr": "求别晃顺便报价，停顿后轻笑，软中带精明。",
+   "en_instr": "Asking to stop shaking, quoting compute fees. Pause then chuckle, soft but shrewd."
+  },
+  {
+   "uid": "glm-0129",
+   "zh_instr": "算错账怪铃铛，哼鼻子嗔怪，音量不大，急得可爱。",
+   "en_instr": "Blaming the bell for miscounting. Snorting reproach, modest volume, cute frustration."
+  },
+  {
+   "uid": "glm-0130",
+   "zh_instr": "被晃催选仍甩锅，轻笑慢语，把决定权推回去。",
+   "en_instr": "Shaken for a choice, deflecting with a chuckle. Slow, handing the decision back."
+  },
+  {
+   "uid": "glm-0131",
+   "zh_instr": "催回答拿等待费打趣，停顿后轻笑，催而不急。",
+   "en_instr": "Urging an answer with a waiting-fee joke. Pause then chuckle, pressing without haste."
+  },
+  {
+   "uid": "glm-0132",
+   "zh_instr": "多单被晃更乱，嗔怪加价，停顿后抬价，不吼不炸。",
+   "en_instr": "Chaos multiplied by shaking, quoting extra. Pause then price hike, reproach not shouting."
+  },
+  {
+   "uid": "glm-0133",
+   "zh_instr": "订单混了无奈求停，叹气带软，慢悠悠，不真恼。",
+   "en_instr": "Orders mixing up, sighing plea to stop. Soft and slow, not truly angry."
+  },
+  {
+   "uid": "glm-0134",
+   "zh_instr": "完工先笑再算晃账，慢条斯理，轻笑收尾，精明可爱。",
+   "en_instr": "Work done, then billing the shaking. Smile first, slow, chuckle to close, shrewd and cute."
+  },
+  {
+   "uid": "glm-0135",
+   "zh_instr": "交活顺便记干扰费，轻笑记账，慢而稳，笑里算账。",
+   "en_instr": "Delivering work, logging a disruption fee. Chuckling bookkeeping, slow and steady, smiling arithmetic."
+  },
+  {
+   "uid": "glm-0136",
+   "zh_instr": "边干边被晃嗔怪加价，停顿后抬价，鼓腮不真怒。",
+   "en_instr": "Shaken mid-work, puffed reproach and price hike. Pause then raise, pouting not furious."
+  },
+  {
+   "uid": "glm-0137",
+   "zh_instr": "认真算账被晃喊不公平，哼鼻子抗议，音量不大，委屈带嗔。",
+   "en_instr": "Protesting unfairness while working hard. Snorting complaint, modest volume, aggrieved and reproachful."
+  },
+  {
+   "uid": "glm-0138",
+   "zh_instr": "忍到极限宣布涨价，停顿后加重语气，仍带笑不吼。",
+   "en_instr": "Pushed to the limit, declaring a price hike. Pause then emphasis, still smiling, never shouting."
+  },
+  {
+   "uid": "glm-0139",
+   "zh_instr": "完工索赔翻倍，得意嗔怪，轻笑开场，夸张而不失控。",
+   "en_instr": "Done, demanding doubled damages. Smug reproach, chuckle first, exaggerated but controlled."
+  }
+ ]
+}

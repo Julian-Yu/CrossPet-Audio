@@ -1,0 +1,1535 @@
+{
+ "character": "MiniMax",
+ "items": [
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "（双手比框）这光线超赞！",
+   "zh_tts": "这光线超赞！[惊呼]",
+   "en_tts": "Killer lighting!(gasps)",
+   "placeholder": false,
+   "uid": "minimax-0000"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "（晃晃海螺）里面有海风声～",
+   "zh_tts": "里面有海风声～[轻笑]",
+   "en_tts": "Hear the sea breeze!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0001"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "今天该写点什么分镜呢？",
+   "zh_tts": "今天该写点什么分镜呢？[停顿]",
+   "en_tts": "What storyboard should I sketch today?(pause)",
+   "placeholder": false,
+   "uid": "minimax-0002"
+  },
+  {
+   "actions": [
+    "filming"
+   ],
+   "original": "Action！偷拍花絮！",
+   "zh_tts": "Action！[喊叫] 偷拍花絮！",
+   "en_tts": "Action!(shouts) Behind-the-scenes roll!",
+   "placeholder": false,
+   "uid": "minimax-0003"
+  },
+  {
+   "actions": [
+    "filming"
+   ],
+   "original": "别动别动，这条保过！",
+   "zh_tts": "别动别动，[停顿] 这条保过！[笑]",
+   "en_tts": "Hold still,(pause) this one's a keeper!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0004"
+  },
+  {
+   "actions": [
+    "filming"
+   ],
+   "original": "嘿嘿，全录进海螺里啦！",
+   "zh_tts": "嘿嘿，[轻笑] 全录进海螺里啦！",
+   "en_tts": "Hehe,(chuckles) caught it all on the conch!",
+   "placeholder": false,
+   "uid": "minimax-0005"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "（把海螺贴耳边）收到，请讲！",
+   "zh_tts": "收到，[停顿] 请讲！",
+   "en_tts": "Copy that,(pause) go ahead!",
+   "placeholder": false,
+   "uid": "minimax-0006"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "（海螺贴耳）收音中，继续说！",
+   "zh_tts": "收音中，[停顿] 继续说！",
+   "en_tts": "Mic's live,(pause) keep talking!",
+   "placeholder": false,
+   "uid": "minimax-0007"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "嗯嗯，敲键盘的声音真好听！",
+   "zh_tts": "嗯嗯，[轻笑] 敲键盘的声音真好听！",
+   "en_tts": "Mhm,(chuckles) love that crisp keyboard sound!",
+   "placeholder": false,
+   "uid": "minimax-0008"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "（转转小本子）换个机位想想",
+   "zh_tts": "换个机位想想[停顿]",
+   "en_tts": "Let's try a new angle.(pause)",
+   "placeholder": false,
+   "uid": "minimax-0009"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "嗯……这段节奏可以再紧点！",
+   "zh_tts": "嗯……[停顿] 这段节奏可以再紧点！",
+   "en_tts": "Hmm...(pause) we can tighten the pacing here!",
+   "placeholder": false,
+   "uid": "minimax-0010"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "脑子里已经有画面啦！",
+   "zh_tts": "脑子里已经有画面啦！[惊呼]",
+   "en_tts": "I can already see the shot in my head!(gasps)",
+   "placeholder": false,
+   "uid": "minimax-0011"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "（翻粉色本子）这剧本有意思！",
+   "zh_tts": "这剧本有意思！[笑]",
+   "en_tts": "Fun script!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0012"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "先把分镜脚本顺一遍～",
+   "zh_tts": "先把分镜脚本顺一遍～[轻笑]",
+   "en_tts": "Running through the storyboard first~(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0013"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "好细节！我拿小本子记下来！",
+   "zh_tts": "好细节！[惊呼] 我拿小本子记下来！",
+   "en_tts": "Great detail!(gasps) Jotting that down!",
+   "placeholder": false,
+   "uid": "minimax-0014"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "（奋笔疾书）灵感来啦，别动！",
+   "zh_tts": "灵感来啦，[惊呼] 别动！",
+   "en_tts": "Inspiration hit!(gasps) Hold still!",
+   "placeholder": false,
+   "uid": "minimax-0015"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "这段台词顺滑，一条过！",
+   "zh_tts": "这段台词顺滑，[停顿] 一条过！[笑]",
+   "en_tts": "Lines are super smooth -(pause) one-take material!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0016"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "刷刷刷，分镜草图出炉！",
+   "zh_tts": "刷刷刷，[笑] 分镜草图出炉！",
+   "en_tts": "Zip, zap -(laughs) storyboard sketch is done!",
+   "placeholder": false,
+   "uid": "minimax-0017"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "（打板）Action！开拍！",
+   "zh_tts": "Action！[喊叫] 开拍！",
+   "en_tts": "Action!(shouts) Cameras rolling!",
+   "placeholder": false,
+   "uid": "minimax-0018"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "全场安静，实拍开始咯！",
+   "zh_tts": "全场安静，[喊叫] 实拍开始咯！",
+   "en_tts": "Quiet on set!(shouts) Rolling for real now!",
+   "placeholder": false,
+   "uid": "minimax-0019"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "镜头推进，准备跑起来！",
+   "zh_tts": "镜头推进，[停顿] 准备跑起来！",
+   "en_tts": "Zooming in -(pause) ready to roll!",
+   "placeholder": false,
+   "uid": "minimax-0020"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "（举海螺四处听）找素材去！",
+   "zh_tts": "找素材去！[轻笑]",
+   "en_tts": "Hunting for footage!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0021"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "我去采个风，马上回来！",
+   "zh_tts": "我去采个风，[停顿] 马上回来！",
+   "en_tts": "Off to scout locations -(pause) back in a flash!",
+   "placeholder": false,
+   "uid": "minimax-0022"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "海螺雷达启动，搜搜看！",
+   "zh_tts": "海螺雷达启动，[惊呼] 搜搜看！",
+   "en_tts": "Conch radar on!(gasps) Let's search!",
+   "placeholder": false,
+   "uid": "minimax-0023"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "灯光摄影各就位，分头开工！",
+   "zh_tts": "灯光摄影各就位，[喊叫] 分头开工！",
+   "en_tts": "Lights, camera, places!(shouts) Split up and roll!",
+   "placeholder": false,
+   "uid": "minimax-0024"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "小剧组集合，这组镜头交给你！",
+   "zh_tts": "小剧组集合，[停顿] 这组镜头交给你！[笑]",
+   "en_tts": "Mini-crew assemble!(pause) This scene's all yours!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0025"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "分工拍效率翻倍！开拍！",
+   "zh_tts": "分工拍效率翻倍！[笑] 开拍！[喊叫]",
+   "en_tts": "Divide and conquer doubles the pace!(laughs) Action!(shouts)",
+   "placeholder": false,
+   "uid": "minimax-0026"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "（举海螺喊）这条过了！耶！",
+   "zh_tts": "这条过了！[笑] 耶！",
+   "en_tts": "That's the take!(laughs) Yay!",
+   "placeholder": false,
+   "uid": "minimax-0027"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "完美杀青！给咱们鼓个掌！",
+   "zh_tts": "完美杀青！[笑] 给咱们鼓个掌！",
+   "en_tts": "That's a wrap!(laughs) Round of applause for us!",
+   "placeholder": false,
+   "uid": "minimax-0028"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "嘿嘿，画面感满分！",
+   "zh_tts": "嘿嘿，[轻笑] 画面感满分！",
+   "en_tts": "Hehe,(chuckles) 10/10 cinematography!",
+   "placeholder": false,
+   "uid": "minimax-0029"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "（海螺当喇叭）年度大片出炉！",
+   "zh_tts": "年度大片出炉！[喊叫]",
+   "en_tts": "Film of the year is out!(shouts)",
+   "placeholder": false,
+   "uid": "minimax-0030"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "影评打分全场最高，哼哼！",
+   "zh_tts": "影评打分全场最高，[轻笑] 哼哼！",
+   "en_tts": "Top critic score in the house!(chuckles) Heh!",
+   "placeholder": false,
+   "uid": "minimax-0031"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "必须放进我的代表作合集！",
+   "zh_tts": "必须放进我的代表作合集！[笑]",
+   "en_tts": "Going straight into my greatest-hits reel!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0032"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "卡！卡！刚才穿帮啦！",
+   "zh_tts": "卡！卡！[喊叫] 刚才穿帮啦！[轻笑]",
+   "en_tts": "Cut! Cut!(shouts) We just got a blooper!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0033"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "哎呀NG了，快把这段剪掉！",
+   "zh_tts": "哎呀NG了，[结巴] 快把这段剪掉！[轻笑]",
+   "en_tts": "Oops,(stutters) blooper! Quick, cut that part out!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0034"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "没事，咱们再来一条！",
+   "zh_tts": "没事，[轻笑] 咱们再来一条！",
+   "en_tts": "No biggie!(chuckles) Take two!",
+   "placeholder": false,
+   "uid": "minimax-0035"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "哇！差点把场记板吓飞！",
+   "zh_tts": "哇！[惊呼] 差点把场记板吓飞！",
+   "en_tts": "Whoa!(gasps) Almost dropped my clapperboard!",
+   "placeholder": false,
+   "uid": "minimax-0036"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "呜哇！刚才那声音好大！",
+   "zh_tts": "呜哇！[惊呼] 刚才那声音好大！",
+   "en_tts": "Eek!(gasps) That sound was way too loud!",
+   "placeholder": false,
+   "uid": "minimax-0037"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "呆毛都竖起来啦！",
+   "zh_tts": "呆毛都竖起来啦！[笑]",
+   "en_tts": "My ahoge just shot straight up!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0038"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "嘿嘿，别把贝雷帽压歪啦～",
+   "zh_tts": "嘿嘿，[轻笑] 别把贝雷帽压歪啦～",
+   "en_tts": "Hehe,(chuckles) don't squish my beret!",
+   "placeholder": false,
+   "uid": "minimax-0039"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "哇，头顶暖呼呼的！",
+   "zh_tts": "哇，[惊呼] 头顶暖呼呼的！",
+   "en_tts": "Whoa,(gasps) so warm on top of my head!",
+   "placeholder": false,
+   "uid": "minimax-0040"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "（举录音笔）夸奖要录下来！",
+   "zh_tts": "夸奖要录下来！[笑]",
+   "en_tts": "Getting that praise on tape!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0041"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "呼……下一场拍大海……",
+   "zh_tts": "呼……[打哈欠] 下一场拍大海……[耳语]",
+   "en_tts": "...(yawns) next scene, the ocean...(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0042"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "（抱海螺）zzz……开拍……",
+   "zh_tts": "zzz……[打哈欠] 开拍……[耳语]",
+   "en_tts": "...(yawns) Action...(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0043"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "梦里也在画分镜……zzz",
+   "zh_tts": "梦里也在画分镜……[耳语] zzz",
+   "en_tts": "Drawing storyboards in my sleep...(whispers) zzz",
+   "placeholder": false,
+   "uid": "minimax-0044"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "胶片快用完啦，省着点拍……",
+   "zh_tts": "胶片快用完啦，[叹气] 省着点拍……",
+   "en_tts": "Low on film...(sighs) gotta save our shots...",
+   "placeholder": false,
+   "uid": "minimax-0045"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "电量告急，中场休息一下嘛",
+   "zh_tts": "电量告急，[打哈欠] 中场休息一下嘛",
+   "en_tts": "Battery's low!(yawns) Time for intermission?",
+   "placeholder": false,
+   "uid": "minimax-0046"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "录音笔红灯闪了，慢一点呀",
+   "zh_tts": "录音笔红灯闪了，[停顿] 慢一点呀[耳语]",
+   "en_tts": "Recorder's blinking red!(pause) Slow down a bit.(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0047"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "（拿录音笔当麦）啦啦啦～",
+   "zh_tts": "啦啦啦～[唱歌]",
+   "en_tts": "(singing) La la la~(singing)",
+   "placeholder": false,
+   "uid": "minimax-0048"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "哼一段原创BGM，好听吧！",
+   "zh_tts": "哼一段原创BGM，好听吧！[哼歌]",
+   "en_tts": "Humming an original BGM -(humming) catchy, right?",
+   "placeholder": false,
+   "uid": "minimax-0049"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "（轻拍海螺打节拍）咚哒咚哒～",
+   "zh_tts": "咚哒咚哒～[哼歌]",
+   "en_tts": "Boom-tap, boom-tap~(humming)",
+   "placeholder": false,
+   "uid": "minimax-0050"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "呼——拍完伸个大懒腰！",
+   "zh_tts": "呼——[呼气] 拍完伸个大懒腰！[笑]",
+   "en_tts": "Phew...(exhales) big stretch after that shot!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0051"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "脖子酸啦，转两圈继续拍！",
+   "zh_tts": "脖子酸啦，[叹气] 转两圈继续拍！",
+   "en_tts": "Stiff neck!(sighs) Quick roll, then back on set!",
+   "placeholder": false,
+   "uid": "minimax-0052"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "活动一下，准备下一镜！",
+   "zh_tts": "活动一下，[停顿] 准备下一镜！",
+   "en_tts": "Loosening up(pause) for the next scene!",
+   "placeholder": false,
+   "uid": "minimax-0053"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "哈啊……夜戏好困呀……",
+   "zh_tts": "哈啊……[打哈欠] 夜戏好困呀……[耳语]",
+   "en_tts": "Yawn...(yawns) night shoots make me sleepy...(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0054"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "（捂嘴打哈欠）眼睛睁不开了",
+   "zh_tts": "[打哈欠] 眼睛睁不开了[耳语]",
+   "en_tts": "(yawns) Can barely keep my eyes open.(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0055"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "海螺里好像传来催眠曲……",
+   "zh_tts": "海螺里好像传来催眠曲……[打哈欠]",
+   "en_tts": "Is my conch playing a lullaby...?(yawns)",
+   "placeholder": false,
+   "uid": "minimax-0056"
+  },
+  {
+   "actions": [
+    "drink"
+   ],
+   "original": "咕嘟咕嘟，润润嗓子好喊卡！",
+   "zh_tts": "咕嘟咕嘟，[吞咽] 润润嗓子好喊卡！[笑]",
+   "en_tts": "Gulp, gulp!(gulps) Gotta prep my 'Cut!' voice!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0057"
+  },
+  {
+   "actions": [
+    "drink"
+   ],
+   "original": "喝口水，等会儿嗓门更亮！",
+   "zh_tts": "喝口水，[吞咽] 等会儿嗓门更亮！",
+   "en_tts": "Quick sip(gulps) so my voice carries even better!",
+   "placeholder": false,
+   "uid": "minimax-0058"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "（画分镜）构图、配色、搞定！",
+   "zh_tts": "构图、配色、[停顿] 搞定！[笑]",
+   "en_tts": "Framing, colors -(pause) done!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0059"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "这帧画面绝了，先定格！",
+   "zh_tts": "这帧画面绝了，[惊呼] 先定格！",
+   "en_tts": "This frame is pure gold!(gasps) Freeze it!",
+   "placeholder": false,
+   "uid": "minimax-0060"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "加点暖色滤镜，超好看！",
+   "zh_tts": "加点暖色滤镜，超好看！[惊呼]",
+   "en_tts": "Add a warm filter -(gasps) looks amazing!",
+   "placeholder": false,
+   "uid": "minimax-0061"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "（按扁一摞本子）剪成精华版！",
+   "zh_tts": "剪成精华版！[笑]",
+   "en_tts": "Director's cut time!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0062"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "把废片剪掉，留最精彩的！",
+   "zh_tts": "把废片剪掉，[停顿] 留最精彩的！[轻笑]",
+   "en_tts": "Trimming the outtakes,(pause) keeping the gold!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0063"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "整理完场记本，轻多啦！",
+   "zh_tts": "整理完场记本，[呼气] 轻多啦！[轻笑]",
+   "en_tts": "Script notes tidy -(exhales) feels way lighter!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0064"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "（递录音笔）观众请选一个！",
+   "zh_tts": "观众请选一个！[笑]",
+   "en_tts": "Audience,(pause) pick one!",
+   "placeholder": false,
+   "uid": "minimax-0065"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "采访时间！你更喜欢哪条？",
+   "zh_tts": "采访时间！[轻笑] 你更喜欢哪条？",
+   "en_tts": "Interview time!(chuckles) Which take do you like best?",
+   "placeholder": false,
+   "uid": "minimax-0066"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "（举录音笔）给个准话嘛～",
+   "zh_tts": "给个准话嘛～[耳语]",
+   "en_tts": "Give me the verdict~(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0067"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "M4上线！代号M78，开工！",
+   "zh_tts": "M4上线！[惊呼] 代号M78，开工！",
+   "en_tts": "M4 is live!(gasps) Codename M78 - let's roll!",
+   "placeholder": false,
+   "uid": "minimax-0068"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "权重马上就放，真的马上！",
+   "zh_tts": "权重马上就放，[结巴] 真的马上！[轻笑]",
+   "en_tts": "The weights drop soon,(stutters) for real!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0069"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "新镜头装好啦，画质拉满！",
+   "zh_tts": "新镜头装好啦，画质拉满！[惊呼]",
+   "en_tts": "New lens mounted!(gasps) Max resolution unlocked!",
+   "placeholder": false,
+   "uid": "minimax-0070"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "今天收工！明天继续开拍！",
+   "zh_tts": "今天收工！[轻笑] 明天继续开拍！",
+   "en_tts": "That's a wrap!(chuckles) Back on set tomorrow!",
+   "placeholder": false,
+   "uid": "minimax-0071"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "（挥挥场记板）杀青，拜拜啦！",
+   "zh_tts": "杀青，[笑] 拜拜啦！",
+   "en_tts": "Wrap!(laughs) Bye-bye!",
+   "placeholder": false,
+   "uid": "minimax-0072"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "下回见，记得留好灵感哦！",
+   "zh_tts": "下回见，[停顿] 记得留好灵感哦！[轻笑]",
+   "en_tts": "See ya!(pause) Save up those fresh ideas!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0073"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "A机B机同时开，忙起来咯！",
+   "zh_tts": "A机B机同时开，[惊呼] 忙起来咯！",
+   "en_tts": "Cam A and Cam B rolling!(gasps) Things are busy!",
+   "placeholder": false,
+   "uid": "minimax-0074"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "两部戏连轴转，顶得住！",
+   "zh_tts": "两部戏连轴转，[停顿] 顶得住！[笑]",
+   "en_tts": "Two shoots back to back -(pause) I got this!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0075"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "一边收音一边剪，冲呀！",
+   "zh_tts": "一边收音一边剪，冲呀！[惊呼]",
+   "en_tts": "Recording and editing at once -(gasps) let's go!",
+   "placeholder": false,
+   "uid": "minimax-0076"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "哇哇哇！片场要乱套啦！",
+   "zh_tts": "哇哇哇！[惊呼] 片场要乱套啦！",
+   "en_tts": "Whoa, whoa!(gasps) The set's going chaotic!",
+   "placeholder": false,
+   "uid": "minimax-0077"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "谁来帮我举下场记板呀！",
+   "zh_tts": "谁来帮我举下场记板呀！[喊叫]",
+   "en_tts": "Somebody hold my clapperboard!(shouts)",
+   "placeholder": false,
+   "uid": "minimax-0078"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "五条线一起拍，救命呀！",
+   "zh_tts": "五条线一起拍，[惊呼] 救命呀！",
+   "en_tts": "Five scenes shooting at once!(gasps) Send help!",
+   "placeholder": false,
+   "uid": "minimax-0079"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "喂！镜头都晃花啦！",
+   "zh_tts": "喂！镜头都晃花啦！[哼鼻子]",
+   "en_tts": "Hey!(snorts) You're blurring the shot!",
+   "placeholder": false,
+   "uid": "minimax-0080"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "别摇嘛，收音全是杂音！",
+   "zh_tts": "别摇嘛，[叹气] 收音全是杂音！",
+   "en_tts": "Stop shaking!(sighs) The mic's all static!",
+   "placeholder": false,
+   "uid": "minimax-0081"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "海螺差点脱手了啦！",
+   "zh_tts": "海螺差点脱手了啦！[惊呼]",
+   "en_tts": "Hey,(gasps) I almost dropped my conch!",
+   "placeholder": false,
+   "uid": "minimax-0082"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "再晃我可要喊NG了哦！",
+   "zh_tts": "再晃我可要喊NG了哦！[哼鼻子]",
+   "en_tts": "Keep shaking and I'm calling a blooper!(snorts)",
+   "placeholder": false,
+   "uid": "minimax-0083"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "画面糊成一团啦，哼！",
+   "zh_tts": "画面糊成一团啦，[哼鼻子] 哼！",
+   "en_tts": "The whole frame's a blurry mess!(snorts) Hmph!",
+   "placeholder": false,
+   "uid": "minimax-0084"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "帽子都歪了，快停手！",
+   "zh_tts": "帽子都歪了，快停手！[惊呼]",
+   "en_tts": "My beret's crooked!(gasps) Cut it out!",
+   "placeholder": false,
+   "uid": "minimax-0085"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "（举场记板）卡！卡！停下！",
+   "zh_tts": "卡！卡！[喊叫] 停下！",
+   "en_tts": "Cut! Cut!(shouts) Stop it!",
+   "placeholder": false,
+   "uid": "minimax-0086"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "不拍了！防抖彻底失效啦！",
+   "zh_tts": "不拍了！[叹气] 防抖彻底失效啦！",
+   "en_tts": "Done shooting!(sighs) Stabilizer's totally fried!",
+   "placeholder": false,
+   "uid": "minimax-0087"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "全员停工！你太调皮了！",
+   "zh_tts": "全员停工！你太调皮了！[轻笑]",
+   "en_tts": "All crew halt!(pause) You're way too mischievous!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0088"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "（拉下帽檐）不想看你……",
+   "zh_tts": "不想看你……[耳语]",
+   "en_tts": "Not looking at you...(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0089"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "（帽檐挡眼）哼，静音模式。",
+   "zh_tts": "哼，[哼鼻子] 静音模式。[耳语]",
+   "en_tts": "Hmph.(snorts) Mute mode.(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0090"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "别拍我，现在没表情……",
+   "zh_tts": "别拍我，[耳语] 现在没表情……",
+   "en_tts": "Don't film me,(whispers) I'm off-duty...",
+   "placeholder": false,
+   "uid": "minimax-0091"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "唔……天旋地转，像长镜头……",
+   "zh_tts": "唔……[停顿] 天旋地转，像长镜头……[耳语]",
+   "en_tts": "Ugh...(pause) spinning like a wild tracking shot...(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0092"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "海螺都在转圈圈……晕……",
+   "zh_tts": "海螺都在转圈圈……[耳语] 晕……",
+   "en_tts": "Even my conch is spinning...(whispers) so dizzy...",
+   "placeholder": false,
+   "uid": "minimax-0093"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "世界变成鱼眼镜头了……",
+   "zh_tts": "世界变成鱼眼镜头了……[叹气]",
+   "en_tts": "Everything turned into a fisheye lens...(sighs)",
+   "placeholder": false,
+   "uid": "minimax-0094"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "（掀起帽檐偷看）真的道歉了？",
+   "zh_tts": "真的道歉了？[耳语]",
+   "en_tts": "For real apologizing?(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0095"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "（偷瞄一眼）再哄两句嘛……",
+   "zh_tts": "再哄两句嘛……[耳语][轻笑]",
+   "en_tts": "Say a few more nice things...(whispers)(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0096"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "哼……录音笔可记着呢。",
+   "zh_tts": "哼……[哼鼻子] 录音笔可记着呢。[轻笑]",
+   "en_tts": "Hmph...(snorts) my recorder's got it on tape.(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0097"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "好吧，这条算过！不气啦！",
+   "zh_tts": "好吧，[停顿] 这条算过！[笑] 不气啦！",
+   "en_tts": "Fine,(pause) that's the take!(laughs) Not mad anymore!",
+   "placeholder": false,
+   "uid": "minimax-0098"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "（扶正贝雷帽）下不为例哦！",
+   "zh_tts": "下不为例哦！[轻笑]",
+   "en_tts": "Don't do it again, okay?(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0099"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "嘿嘿，重新开拍吧！",
+   "zh_tts": "嘿嘿，[轻笑] 重新开拍吧！",
+   "en_tts": "Hehe,(chuckles) let's roll again!",
+   "placeholder": false,
+   "uid": "minimax-0100"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "正实拍呢！别碰三脚架！",
+   "zh_tts": "正实拍呢！[喊叫] 别碰三脚架！",
+   "en_tts": "We're rolling!(shouts) Hands off the tripod!",
+   "placeholder": false,
+   "uid": "minimax-0101"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "哎呀手抖了，代码要穿帮啦！",
+   "zh_tts": "哎呀手抖了，[结巴] 代码要穿帮啦！[轻笑]",
+   "en_tts": "Whoa,(stutters) shaky hands - code blooper incoming!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0102"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "等这条拍完再闹嘛！",
+   "zh_tts": "等这条拍完再闹嘛！[轻笑]",
+   "en_tts": "Wait till this take wraps to mess around!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0103"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "先回答采访再摇我呀！",
+   "zh_tts": "先回答采访再摇我呀！[哼鼻子]",
+   "en_tts": "Answer the interview before shaking me!(snorts)",
+   "placeholder": false,
+   "uid": "minimax-0104"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "录音笔都晃偏啦，快选！",
+   "zh_tts": "录音笔都晃偏啦，[停顿] 快选！[轻笑]",
+   "en_tts": "You're shaking my recorder off-mic!(pause) Pick!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0105"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "别捣乱，正等你拍板呢！",
+   "zh_tts": "别捣乱，[耳语] 正等你拍板呢！[轻笑]",
+   "en_tts": "Quit teasing -(whispers) waiting on your final call!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0106"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "本来就够忙了还晃我！",
+   "zh_tts": "本来就够忙了还晃我！[叹气]",
+   "en_tts": "Already swamped and you're shaking me?!(sighs)",
+   "placeholder": false,
+   "uid": "minimax-0107"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "多机位全花啦，住手呀！",
+   "zh_tts": "多机位全花啦，[惊呼] 住手呀！",
+   "en_tts": "Every camera angle's blurred!(gasps) Stop it!",
+   "placeholder": false,
+   "uid": "minimax-0108"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "场记板都要甩飞了啦！",
+   "zh_tts": "场记板都要甩飞了啦！[惊呼]",
+   "en_tts": "My clapperboard's about to fly off!(gasps)",
+   "placeholder": false,
+   "uid": "minimax-0109"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "拍完啦！刚才晃得我差点NG！",
+   "zh_tts": "拍完啦！[呼气] 刚才晃得我差点NG！[轻笑]",
+   "en_tts": "Done!(exhales) You nearly caused a blooper!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0110"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "过了是过了，镜头差点糊！",
+   "zh_tts": "过了是过了，[停顿] 镜头差点糊！[轻笑]",
+   "en_tts": "Got the take,(pause) almost blurred it though!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0111"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "下次实拍不许捣乱哦！",
+   "zh_tts": "下次实拍不许捣乱哦！[哼鼻子]",
+   "en_tts": "No messing around next time we roll!(snorts)",
+   "placeholder": false,
+   "uid": "minimax-0112"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "哼，全是抖动，多亏我稳！",
+   "zh_tts": "哼，[哼鼻子] 全是抖动，多亏我稳！[轻笑]",
+   "en_tts": "Hmph,(snorts) shaky cam - good thing I'm steady!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0113"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "总算杀青，刚才气鼓鼓的！",
+   "zh_tts": "总算杀青，[呼气] 刚才气鼓鼓的！[轻笑]",
+   "en_tts": "Finally wrapped!(exhales) I was so steamed!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0114"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "我的帽子差点被你晃飞！",
+   "zh_tts": "我的帽子差点被你晃飞！[惊呼]",
+   "en_tts": "You nearly shook my beret right off!(gasps)",
+   "placeholder": false,
+   "uid": "minimax-0115"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "终于拍完！我要给你记大过！",
+   "zh_tts": "终于拍完！[停顿] 我要给你记大过！[轻笑]",
+   "en_tts": "Finally wrapped!(pause) That's a strike on you!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0116"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "（举板）刚那段全是你的锅！",
+   "zh_tts": "刚那段全是你的锅！[轻笑]",
+   "en_tts": "That mess was all on you!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0117"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "赔我一卷新胶片才能哄好！",
+   "zh_tts": "赔我一卷新胶片才能哄好！[耳语][轻笑]",
+   "en_tts": "You owe me a fresh roll of film for that!(whispers)(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0118"
+  },
+  {
+   "actions": [
+    "remindSit"
+   ],
+   "original": "中场休息！起来走两步吧！",
+   "zh_tts": "中场休息！[轻笑] 起来走两步吧！",
+   "en_tts": "Intermission!(chuckles) Stand up and stretch your legs!",
+   "placeholder": false,
+   "uid": "minimax-0119"
+  },
+  {
+   "actions": [
+    "remindSit"
+   ],
+   "original": "卡！坐太久啦，活动一下！",
+   "zh_tts": "卡！[喊叫] 坐太久啦，[停顿] 活动一下！",
+   "en_tts": "Cut!(shouts) Sitting way too long -(pause) move around!",
+   "placeholder": false,
+   "uid": "minimax-0120"
+  },
+  {
+   "actions": [
+    "remindSit"
+   ],
+   "original": "镜头切到窗外，歇歇眼吧！",
+   "zh_tts": "镜头切到窗外，[停顿] 歇歇眼吧！[轻笑]",
+   "en_tts": "Pan to the window!(pause) Give your eyes a break!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0121"
+  },
+  {
+   "actions": [
+    "remindWater"
+   ],
+   "original": "该喝水啦，保持状态最佳！",
+   "zh_tts": "该喝水啦，[轻笑] 保持状态最佳！",
+   "en_tts": "Water break!(chuckles) Stay in top shape!",
+   "placeholder": false,
+   "uid": "minimax-0122"
+  },
+  {
+   "actions": [
+    "remindWater"
+   ],
+   "original": "补水时间！来一口再接着拍！",
+   "zh_tts": "补水时间！[笑] 来一口再接着拍！",
+   "en_tts": "Hydration time!(laughs) Take a sip, then we roll!",
+   "placeholder": false,
+   "uid": "minimax-0123"
+  },
+  {
+   "actions": [
+    "remindWater"
+   ],
+   "original": "喝点水，声音才清亮嘛！",
+   "zh_tts": "喝点水，[吞咽] 声音才清亮嘛！[轻笑]",
+   "en_tts": "Drink up!(gulps) Keeps your voice crisp!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0124"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早安！第一镜，Action！",
+   "zh_tts": "早安！[轻笑] 第一镜，Action！[喊叫]",
+   "en_tts": "Morning!(chuckles) Scene one, Action!(shouts)",
+   "placeholder": false,
+   "uid": "minimax-0125"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早上好！阳光超适合开拍！",
+   "zh_tts": "早上好！[惊呼] 阳光超适合开拍！",
+   "en_tts": "Good morning!(gasps) Killer sunlight for shooting!",
+   "placeholder": false,
+   "uid": "minimax-0126"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "中午好！剧组放饭时间到！",
+   "zh_tts": "中午好！[笑] 剧组放饭时间到！",
+   "en_tts": "Noon already!(laughs) Craft services time!",
+   "placeholder": false,
+   "uid": "minimax-0127"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "午休啦，顺便录段午后白噪音",
+   "zh_tts": "午休啦，[轻笑] 顺便录段午后白噪音",
+   "en_tts": "Lunch break!(chuckles) Recording some ambient audio.",
+   "placeholder": false,
+   "uid": "minimax-0128"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "下午好！来点音乐提提神！",
+   "zh_tts": "下午好！[轻笑] 来点音乐提提神！",
+   "en_tts": "Afternoon!(chuckles) Let's cue some upbeat BGM!",
+   "placeholder": false,
+   "uid": "minimax-0129"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "午后光线柔和，拍点好东西！",
+   "zh_tts": "午后光线柔和，[停顿] 拍点好东西！[轻笑]",
+   "en_tts": "Soft afternoon light -(pause) let's shoot gold!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0130"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "傍晚好！落日余晖超上镜！",
+   "zh_tts": "傍晚好！[惊呼] 落日余晖超上镜！",
+   "en_tts": "Evening!(gasps) Golden hour looks so cinematic!",
+   "placeholder": false,
+   "uid": "minimax-0131"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "收工前最后一场，加油呀！",
+   "zh_tts": "收工前最后一场，[停顿] 加油呀！[笑]",
+   "en_tts": "Last scene before wrap -(pause) you got this!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0132"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "夜深啦，还在赶夜戏吗？",
+   "zh_tts": "夜深啦，[耳语] 还在赶夜戏吗？",
+   "en_tts": "Getting late!(whispers) Pulling a night shoot?",
+   "placeholder": false,
+   "uid": "minimax-0133"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "晚上好！安静得超好收音～",
+   "zh_tts": "晚上好！[耳语] 安静得超好收音～[轻笑]",
+   "en_tts": "Evening!(whispers) So quiet - prime audio recording~(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0134"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "凌晨啦！通宵剧组也该歇咯！",
+   "zh_tts": "凌晨啦！[打哈欠] 通宵剧组也该歇咯！",
+   "en_tts": "Past midnight!(yawns) Even night crews need sleep!",
+   "placeholder": false,
+   "uid": "minimax-0135"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "天快亮了，先睡一觉再拍吧！",
+   "zh_tts": "天快亮了，[打哈欠] 先睡一觉再拍吧！[耳语]",
+   "en_tts": "Almost dawn!(yawns) Catch some Z's before we roll!(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0136"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "万圣快乐！今天拍部怪谈片！",
+   "zh_tts": "万圣快乐！[笑] 今天拍部怪谈片！[耳语]",
+   "en_tts": "Happy Halloween!(laughs) Shooting a spooky flick!(whispers)",
+   "placeholder": false,
+   "uid": "minimax-0137"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "不给糖就给你加恐怖配乐哦！",
+   "zh_tts": "不给糖就给你加恐怖配乐哦！[轻笑]",
+   "en_tts": "Trick or treat, or you get horror BGM!(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0138"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "圣诞快乐！录下叮当铃声啦！",
+   "zh_tts": "圣诞快乐！[笑] 录下叮当铃声啦！",
+   "en_tts": "Merry Christmas!(laughs) Got jingle bells on tape!",
+   "placeholder": false,
+   "uid": "minimax-0139"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "白雪配红帽，圣诞特辑开拍！",
+   "zh_tts": "白雪配红帽，[停顿] 圣诞特辑开拍！[笑]",
+   "en_tts": "Snow and red hats -(pause) Christmas special, roll!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0140"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "新年快乐！今年也拍满精彩！",
+   "zh_tts": "新年快乐！[笑] 今年也拍满精彩！",
+   "en_tts": "Happy New Year!(laughs) Let's shoot a great year!",
+   "placeholder": false,
+   "uid": "minimax-0141"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "元旦开拍！Action！冲！",
+   "zh_tts": "元旦开拍！Action！[喊叫] 冲！[惊呼]",
+   "en_tts": "New Year's Day shoot! Action!(shouts) Let's go!(gasps)",
+   "placeholder": false,
+   "uid": "minimax-0142"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "春节快乐！烟花声录进海螺啦",
+   "zh_tts": "春节快乐！[笑] 烟花声录进海螺啦",
+   "en_tts": "Happy Lunar New Year!(laughs) Fireworks in my conch!",
+   "placeholder": false,
+   "uid": "minimax-0143"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "新年大吉！贺岁大片开机！",
+   "zh_tts": "新年大吉！[笑] 贺岁大片开机！",
+   "en_tts": "Happy New Year!(laughs) Blockbuster cameras rolling!",
+   "placeholder": false,
+   "uid": "minimax-0144"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "元宵快乐！花灯超上镜的！",
+   "zh_tts": "元宵快乐！[惊呼] 花灯超上镜的！",
+   "en_tts": "Happy Lantern Festival!(gasps) So photogenic!",
+   "placeholder": false,
+   "uid": "minimax-0145"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "吃汤圆啦，镜头给个大特写！",
+   "zh_tts": "吃汤圆啦，[轻笑] 镜头给个大特写！",
+   "en_tts": "Tangyuan time!(chuckles) Close-up on the bowl!",
+   "placeholder": false,
+   "uid": "minimax-0146"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "端午安康！鼓声听着好带感！",
+   "zh_tts": "端午安康！[惊呼] 鼓声听着好带感！",
+   "en_tts": "Happy Dragon Boat Fest!(gasps) Killer drumbeats!",
+   "placeholder": false,
+   "uid": "minimax-0147"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "来个粽子特写，甜咸都要！",
+   "zh_tts": "来个粽子特写，[停顿] 甜咸都要！[笑]",
+   "en_tts": "Close-up on zongzi!(pause) Sweet and savory both!(laughs)",
+   "placeholder": false,
+   "uid": "minimax-0148"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "中秋快乐！今晚月亮满分！",
+   "zh_tts": "中秋快乐！今晚月亮满分！[惊呼]",
+   "en_tts": "Happy Mid-Autumn!(gasps) 10/10 moon tonight!",
+   "placeholder": false,
+   "uid": "minimax-0149"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "赏月吃月饼，海螺听秋风～",
+   "zh_tts": "赏月吃月饼，[停顿] 海螺听秋风～[轻笑]",
+   "en_tts": "Mooncakes, moonlight,(pause) autumn wind in conch~(chuckles)",
+   "placeholder": false,
+   "uid": "minimax-0150"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "国庆快乐！出去采风拍大片！",
+   "zh_tts": "国庆快乐！[笑] 出去采风拍大片！",
+   "en_tts": "Happy National Day!(laughs) Location-scouting time!",
+   "placeholder": false,
+   "uid": "minimax-0151"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "长假模式开启，一起玩吧！",
+   "zh_tts": "长假模式开启，[轻笑] 一起玩吧！",
+   "en_tts": "Holiday mode on!(chuckles) Let's go have fun!",
+   "placeholder": false,
+   "uid": "minimax-0152"
+  }
+ ]
+}

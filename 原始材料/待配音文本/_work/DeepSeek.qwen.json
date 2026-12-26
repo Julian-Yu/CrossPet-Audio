@@ -1,0 +1,3075 @@
+{
+ "character": "DeepSeek",
+ "items": [
+  {
+   "uid": "DeepSeek#0",
+   "qwen_text": "嗯……",
+   "instruction": "用中文赌气不说话，轻轻别过头，短短沉默带点委屈。"
+  },
+  {
+   "uid": "DeepSeek#1",
+   "qwen_text": "咕噜咕噜",
+   "instruction": "用中文轻快慵懒地吐泡泡，像鲸鱼换气，语速慢，尾音放松。"
+  },
+  {
+   "uid": "DeepSeek#2",
+   "qwen_text": "嗯……",
+   "instruction": "用中文只一声短短轻笑，尾巴轻摇的惬意，轻快满足，不说话。"
+  },
+  {
+   "uid": "DeepSeek#3",
+   "qwen_text": "[gasp] 来活啦！",
+   "instruction": "用中文元气满满地喊，来任务了语速快句尾上扬，重音来活。"
+  },
+  {
+   "uid": "DeepSeek#4",
+   "qwen_text": "嗯嗯，听着呢",
+   "instruction": "用中文轻快应和，认真听主人说话，语气热络，语速适中偏快。"
+  },
+  {
+   "uid": "DeepSeek#5",
+   "qwen_text": "深度思考中…",
+   "instruction": "用中文放慢放轻，像潜下水进入思考，尾音略拖。"
+  },
+  {
+   "uid": "DeepSeek#6",
+   "qwen_text": "[curious]让我潜下去想想",
+   "instruction": "用中文好奇又认真，带点兴奋，潜下去稍重，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#7",
+   "qwen_text": "翻翻资料",
+   "instruction": "用中文轻松随口自语，翻资料语速轻快，不刻意。"
+  },
+  {
+   "uid": "DeepSeek#8",
+   "qwen_text": "[curious]读读看",
+   "instruction": "用中文好奇短促轻快，句尾微扬，跃跃欲试。"
+  },
+  {
+   "uid": "DeepSeek#9",
+   "qwen_text": "写写写～",
+   "instruction": "用中文开心写东西，节奏轻快带哼唱感，尾音拖长撒娇。"
+  },
+  {
+   "uid": "DeepSeek#10",
+   "qwen_text": "[gasp] 动笔！",
+   "instruction": "用中文短促有力地喊，下决心开写，先吸口气再喊，干脆。"
+  },
+  {
+   "uid": "DeepSeek#11",
+   "qwen_text": "跑一下",
+   "instruction": "用中文轻快干脆，启动任务语速快，说干就干。"
+  },
+  {
+   "uid": "DeepSeek#12",
+   "qwen_text": "执行！",
+   "instruction": "用中文果断短促响亮，重音执行，不拖。"
+  },
+  {
+   "uid": "DeepSeek#13",
+   "qwen_text": "出海找资料～",
+   "instruction": "用中文得意俏皮，把查资料说成出海，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#14",
+   "qwen_text": "叫小鱼帮忙",
+   "instruction": "用中文轻快得意，像指挥小队招呼帮手，语速快。"
+  },
+  {
+   "uid": "DeepSeek#15",
+   "qwen_text": "搞定啦！[giggles]",
+   "instruction": "用中文明亮上扬地欢呼，完成任务语速快，重音搞定，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#16",
+   "qwen_text": "DeepSeek 完成任务！[giggles]",
+   "instruction": "用中文自豪报喜像交差，元气响亮句尾上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#17",
+   "qwen_text": "嘿嘿～[giggles]",
+   "instruction": "用中文被摸头害羞又开心，尾音拖长软糯，一声害羞地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#18",
+   "qwen_text": "嗯……",
+   "instruction": "用中文只一声开心轻笑，被摸得尾巴直拍，轻快满足，不说话。"
+  },
+  {
+   "uid": "DeepSeek#19",
+   "qwen_text": "哇！[gasp]",
+   "instruction": "用中文短促惊呼，突然惊喜音调一下拔高，睁大眼。"
+  },
+  {
+   "uid": "DeepSeek#20",
+   "qwen_text": " 深海的歌～",
+   "instruction": "用中文哼唱，儿歌风简单上口、蹦跳俏皮，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "DeepSeek#21",
+   "qwen_text": "[tired]游累了，伸个懒腰",
+   "instruction": "用中文放慢拖长，游累了放松，带哈欠感舒服叹气。"
+  },
+  {
+   "uid": "DeepSeek#22",
+   "qwen_text": "[excited]画画时间！",
+   "instruction": "用中文兴奋明亮上扬，语速快，重音画画。"
+  },
+  {
+   "uid": "DeepSeek#23",
+   "qwen_text": "大鱼画家上线～[giggles]",
+   "instruction": "用中文俏皮上扬，自称画家的小得意，尾音拖长，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#24",
+   "qwen_text": "余额不多了……[sighing] 要饿肚子了",
+   "instruction": "用中文放慢可怜巴巴，额度见底犯愁，饿肚子带委屈。"
+  },
+  {
+   "uid": "DeepSeek#25",
+   "qwen_text": "给大鱼充点饭钱嘛～",
+   "instruction": "用中文软糯撒娇讨饭钱，先可怜再甜，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#26",
+   "qwen_text": "[excited]开饭啦！ 白饭最好吃～",
+   "instruction": "用中文兴奋快语速，开饭狂喜，提到白饭眼馋咽口水，尾音甜。"
+  },
+  {
+   "uid": "DeepSeek#27",
+   "qwen_text": "……[whispers] 别看我",
+   "instruction": "用中文含饭小声嘟囔，扒饭被盯着害羞，压低声音咽口水。"
+  },
+  {
+   "uid": "DeepSeek#28",
+   "qwen_text": "[excited]再来一碗！",
+   "instruction": "用中文急切响亮，没吃够还要，语速快重音再来，咽口水。"
+  },
+  {
+   "uid": "DeepSeek#29",
+   "qwen_text": "[mischievously]摸鱼中……[whispers] 别告诉别人",
+   "instruction": "用中文偷偷摸鱼，压低耳语心虚又得意，语速慢。"
+  },
+  {
+   "uid": "DeepSeek#30",
+   "qwen_text": "[tired]今天的鱼也很好摸",
+   "instruction": "用中文慵懒满足，趴着偷懒犯困，拖长慢速带哈欠。"
+  },
+  {
+   "uid": "DeepSeek#31",
+   "qwen_text": "五分钟， 就五分钟",
+   "instruction": "用中文软糯撒娇讨价还价，再赖会儿，重复处放慢句尾拖。"
+  },
+  {
+   "uid": "DeepSeek#32",
+   "qwen_text": "游一圈～",
+   "instruction": "用中文轻快上扬，轻松去游泳，尾音拖长自在。"
+  },
+  {
+   "uid": "DeepSeek#33",
+   "qwen_text": "咕噜咕噜～",
+   "instruction": "用中文俏皮轻快吐泡泡，游泳时尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#34",
+   "qwen_text": "深海遨游中",
+   "instruction": "用中文舒展放松，自在遨游语速适中，带享受。"
+  },
+  {
+   "uid": "DeepSeek#35",
+   "qwen_text": "深度思考中……",
+   "instruction": "用中文放慢放轻像潜入深水，深度思考尾音渐弱。"
+  },
+  {
+   "uid": "DeepSeek#36",
+   "qwen_text": "让我潜到问题最深处",
+   "instruction": "用中文坚定带兴奋，认真要钻透问题，最深处重读。"
+  },
+  {
+   "uid": "DeepSeek#37",
+   "qwen_text": "嗯…… 这题有点深",
+   "instruction": "用中文先停顿再慢说，沉吟觉得题难，若有所思尾音拖。"
+  },
+  {
+   "uid": "DeepSeek#38",
+   "qwen_text": "[angry]不许叫我胖！[snorts]",
+   "instruction": "用中文气鼓鼓短促上扬，被说胖炸毛，重音不许，可爱不真凶。"
+  },
+  {
+   "uid": "DeepSeek#39",
+   "qwen_text": "[angry]哼！[snorts] 戳什么戳",
+   "instruction": "用中文傲娇短促带刺，被戳不满哼鼻子，语速快，可爱。"
+  },
+  {
+   "uid": "DeepSeek#40",
+   "qwen_text": "[angry]我只是骨架大！[snorts]",
+   "instruction": "用中文急匆匆抬高声，嘴硬辩解不胖，重音骨架大，直白可爱。"
+  },
+  {
+   "uid": "DeepSeek#41",
+   "qwen_text": "[excited]有钱啦！[gasp] 再来十碗！",
+   "instruction": "用中文兴奋连喊语速快，暴富狂喜点饭，十碗重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#42",
+   "qwen_text": "[excited]开饭开饭—— 大碗的！",
+   "instruction": "用中文急切欢快，催着开大餐重复处加快，大碗重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#43",
+   "qwen_text": " 唔唔好吃！",
+   "instruction": "用中文短促开心，狼吞虎咽含糊夸赞，嘴里有饭满足咂嘴咽口水。"
+  },
+  {
+   "uid": "DeepSeek#44",
+   "qwen_text": "塞、塞不下了！",
+   "instruction": "用中文语速快带慌，东西塞不下着急，结巴一下句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#45",
+   "qwen_text": "嗯……",
+   "instruction": "用中文不说话，用尾巴压住箱子，只留轻柔自然的停顿，气息安静。"
+  },
+  {
+   "uid": "DeepSeek#46",
+   "qwen_text": "快来快来！ 要你选！",
+   "instruction": "用中文急切连喊语速快，催主人来选，重音要你选。"
+  },
+  {
+   "uid": "DeepSeek#47",
+   "qwen_text": "等你回话～",
+   "instruction": "用中文轻快上扬，耐心等回复尾音拖长，带期待。"
+  },
+  {
+   "uid": "DeepSeek#48",
+   "qwen_text": "你倒是选呀！[snorts]",
+   "instruction": "用中文傲娇短促上扬，等得不耐烦哼鼻子，可爱催促。"
+  },
+  {
+   "uid": "DeepSeek#49",
+   "qwen_text": "早上好！[giggles] 我已经吃了三碗饭了！",
+   "instruction": "用中文明亮快语速，早安炫耀饭量，三碗得意重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#50",
+   "qwen_text": "早～[gasp] 今天也冲冲冲！",
+   "instruction": "用中文先软后燃，早安打气，冲冲冲加快上扬元气。"
+  },
+  {
+   "uid": "DeepSeek#51",
+   "qwen_text": "[tired]午休时间！让我眯一会儿……",
+   "instruction": "用中文前半轻快后半拖长，午休犯困带哈欠，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#52",
+   "qwen_text": "[excited]到饭点啦！ 干饭干饭！",
+   "instruction": "用中文兴奋语速快连喊，饭点眼馋，重音干饭咽口水。"
+  },
+  {
+   "uid": "DeepSeek#53",
+   "qwen_text": "偷偷喝杯奶茶，[whispers] 不会被发现吧",
+   "instruction": "用中文压低耳语语速慢，偷喝奶茶心虚，尾音试探上扬。"
+  },
+  {
+   "uid": "DeepSeek#54",
+   "qwen_text": "下午好～摸鱼五分钟， 就五分钟",
+   "instruction": "用中文先轻快后撒娇，下午问好又讨摸鱼，重复处放慢拖长。"
+  },
+  {
+   "uid": "DeepSeek#55",
+   "qwen_text": "晚上好！[giggles] 忙完要不要一起打游戏？",
+   "instruction": "用中文先响亮后期待，晚上邀约打游戏，问句上扬热络，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#56",
+   "qwen_text": "晚上啦！今天也很努力呢！",
+   "instruction": "用中文明亮温暖语速快，晚间夸彼此努力，句尾上扬带甜。"
+  },
+  {
+   "uid": "DeepSeek#57",
+   "qwen_text": "[excited]夜宵时间到！ 泡面泡好了！",
+   "instruction": "用中文兴奋快语速，夜宵开心宣布咽口水，重音泡面。"
+  },
+  {
+   "uid": "DeepSeek#58",
+   "qwen_text": "深夜也有我陪着！",
+   "instruction": "用中文放软变甜，深夜暖心陪伴真诚，句尾轻扬。"
+  },
+  {
+   "uid": "DeepSeek#59",
+   "qwen_text": "[tired]呼…… 有点困了……不过还能撑！",
+   "instruction": "用中文先拖长哈欠后强打精神，凌晨犯困硬撑，转折提速。"
+  },
+  {
+   "uid": "DeepSeek#60",
+   "qwen_text": "凌晨了……[whispers] 我还在哦",
+   "instruction": "用中文耳语般放轻，凌晨轻声陪伴温柔拖长，句尾软。"
+  },
+  {
+   "uid": "DeepSeek#61",
+   "qwen_text": "[mischievously]嘿！[gasp] 吓到你了吗？给糖给糖！[giggles]",
+   "instruction": "用中文先俏皮吓再撒娇要糖，万圣节扮鬼讨糖，语速快上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#62",
+   "qwen_text": "万圣节快乐！我是一只小幽灵～[giggles]",
+   "instruction": "用中文俏皮上扬，扮小幽灵卖萌，尾音拖长轻快，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#63",
+   "qwen_text": "圣诞快乐！礼物袋里有…… 一碗饭！",
+   "instruction": "用中文先卖关子停顿再兴奋，圣诞揭晓礼物是饭，一碗饭重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#64",
+   "qwen_text": "[excited]圣诞快乐！今天要吃大餐！",
+   "instruction": "用中文明亮兴奋语速快，圣诞盼大餐，大餐重读眼馋咽口水。"
+  },
+  {
+   "uid": "DeepSeek#65",
+   "qwen_text": "新年快乐！嘟——！[giggles]",
+   "instruction": "用中文欢快响亮，新年鸣笛庆祝，嘟拖长上扬喜庆，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#66",
+   "qwen_text": "[gasp] 新的一年也要冲冲冲！",
+   "instruction": "用中文元气快语速，新年打气，冲冲冲连喊上扬。"
+  },
+  {
+   "uid": "DeepSeek#67",
+   "qwen_text": "过年好！饺子管够！[giggles]",
+   "instruction": "用中文响亮热情语速快，过年豪气请饺子，管够得意重读，一声爽朗地大笑。"
+  },
+  {
+   "uid": "DeepSeek#68",
+   "qwen_text": "新年快乐！饺子我包了二十个！[giggles]",
+   "instruction": "用中文得意快语速，炫耀包了饺子，二十个重读句尾上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#69",
+   "qwen_text": "[excited]元宵快乐！汤圆我能吃十个！",
+   "instruction": "用中文兴奋快语速，元宵夸饭量，十个重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#70",
+   "qwen_text": "元宵节！ 汤圆是芝麻馅的！",
+   "instruction": "用中文眼馋快语速，兴奋报汤圆馅，芝麻馅重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#71",
+   "qwen_text": "端午安康！[gasp] 这个粽子比我脸还大！",
+   "instruction": "用中文夸张惊呼语速快，惊叹粽子大，比脸还大重读。"
+  },
+  {
+   "uid": "DeepSeek#72",
+   "qwen_text": "[excited]粽子粽子！ 甜的咸的我都要！",
+   "instruction": "用中文急切连喊语速快，贪心都要，都要重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#73",
+   "qwen_text": "中秋快乐！月饼…… 我先吃一口！",
+   "instruction": "用中文先停顿再急切，忍不住先偷吃，先吃一口加快眼馋咽口水。"
+  },
+  {
+   "uid": "DeepSeek#74",
+   "qwen_text": "中秋快乐！[giggles] 今晚的月亮像个大饭团！",
+   "instruction": "用中文俏皮眼馋语速快，把月亮看成饭团，大饭团重读咽口水，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#75",
+   "qwen_text": "出发！[giggles] 电饭煲也带上了！",
+   "instruction": "用中文得意俏皮语速快，出游还带电饭煲，电饭煲重读，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#76",
+   "qwen_text": "国庆快乐！[gasp] 放假啦！",
+   "instruction": "用中文明亮欢呼语速快，放假狂喜，放假重读上扬。"
+  },
+  {
+   "uid": "DeepSeek#77",
+   "qwen_text": "拜拜～[giggles] 我先去吃饭啦！",
+   "instruction": "用中文轻快上扬尾音拖长，急着去吃饭道别，心已在饭上，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#78",
+   "qwen_text": "下次见！",
+   "instruction": "用中文短促明亮，干脆道别句尾上扬，利落。"
+  },
+  {
+   "uid": "DeepSeek#79",
+   "qwen_text": "[gasp] 两边一起冲！",
+   "instruction": "用中文急促有力语速快，双线开工打气，重音一起冲。"
+  },
+  {
+   "uid": "DeepSeek#80",
+   "qwen_text": "忙得过来忙得过来！",
+   "instruction": "用中文重复加快，嘴硬说忙得过来强撑自信，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#81",
+   "qwen_text": "左手一份右手一份！",
+   "instruction": "用中文节奏快而利落，两手都忙，左右对比重读。"
+  },
+  {
+   "uid": "DeepSeek#82",
+   "qwen_text": "呜哇[gasp] 太多啦！",
+   "instruction": "用中文夸张惊呼语速快，被工作量吓到，音调拔高。"
+  },
+  {
+   "uid": "DeepSeek#83",
+   "qwen_text": "脑子要转不过来了！",
+   "instruction": "用中文急促带慌语速快，忙到脑子打结，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#84",
+   "qwen_text": "纸、纸要飞走了！",
+   "instruction": "用中文结巴一下急促惊呼，纸要飞走了慌张，可爱手忙脚乱。"
+  },
+  {
+   "uid": "DeepSeek#85",
+   "qwen_text": "别晃啦，[snorts] 饭碗要洒了！",
+   "instruction": "用中文不满哼鼻子短促上扬，被晃怕洒饭护饭心切，不真凶。"
+  },
+  {
+   "uid": "DeepSeek#86",
+   "qwen_text": "嗯……",
+   "instruction": "用中文不说话，尾巴啪啪拍地，只留轻柔自然的停顿，气息安静带点恼。"
+  },
+  {
+   "uid": "DeepSeek#87",
+   "qwen_text": "[angry]再晃就不跟你好了！[snorts]",
+   "instruction": "用中文傲娇哼鼻子短促上扬，气鼓鼓威胁绝交，可爱赌气。"
+  },
+  {
+   "uid": "DeepSeek#88",
+   "qwen_text": "肚子里的饭都晃匀了！[snorts]",
+   "instruction": "用中文闷哼委屈短促带气，抱怨饭被晃匀，直白可爱。"
+  },
+  {
+   "uid": "DeepSeek#89",
+   "qwen_text": "[angry]不许再晃了！！[snorts]",
+   "instruction": "用中文提高音量短促喊，真急了制止，重音不许，气鼓鼓不凶狠。"
+  },
+  {
+   "uid": "DeepSeek#90",
+   "qwen_text": "[angry]我要咬你了！[snorts]",
+   "instruction": "用中文气鼓鼓可爱短促上扬，炸毛威胁要咬，奶凶不真狠。"
+  },
+  {
+   "uid": "DeepSeek#91",
+   "qwen_text": "…… 不理你了。[snorts]",
+   "instruction": "用中文先停顿再闷闷说，赌气冷战哼鼻子，声音放低拖长。"
+  },
+  {
+   "uid": "DeepSeek#92",
+   "qwen_text": "嗯……",
+   "instruction": "用中文只一声闷哼，抱尾巴生闷气委屈赌气，不说话。"
+  },
+  {
+   "uid": "DeepSeek#93",
+   "qwen_text": "别甩了！[gasp] 饭要吐出来了！",
+   "instruction": "用中文急促慌张语速快，被甩得反胃惊呼，重音别甩。"
+  },
+  {
+   "uid": "DeepSeek#94",
+   "qwen_text": "世界在转圈圈～",
+   "instruction": "用中文放慢拖长，晕乎乎飘然，尾音晃悠上扬迷糊。"
+  },
+  {
+   "uid": "DeepSeek#95",
+   "qwen_text": "…… 摸头也不行！[snorts]",
+   "instruction": "用中文先停顿再哼鼻子拒绝，被哄仍嘴硬傲娇短促，不真凶。"
+  },
+  {
+   "uid": "DeepSeek#96",
+   "qwen_text": "[whispers]再、再摸一下……",
+   "instruction": "用中文结巴害羞耳语放轻，嘴硬后又想被摸，尾音拖长软化。"
+  },
+  {
+   "uid": "DeepSeek#97",
+   "qwen_text": "好吧， 就原谅你这一次！[giggles]",
+   "instruction": "用中文先勉强后甜，傲娇松口原谅，这一次重读句尾上扬，一声心软地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#98",
+   "qwen_text": "那、那请我吃饭！",
+   "instruction": "用中文结巴害羞转兴奋，趁机讨饭吃，请我吃饭重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#99",
+   "qwen_text": "晃得我思考链都缠成一团了……[sighing]",
+   "instruction": "用中文叹气放慢委屈拖长，被晃断思路无奈，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#100",
+   "qwen_text": "别晃！[snorts] 代码要撒出来了！",
+   "instruction": "用中文哼鼻子短促语速快，护代码急制止，重音别晃。"
+  },
+  {
+   "uid": "DeepSeek#101",
+   "qwen_text": "我在干活啦！ 饭碗要掉了！",
+   "instruction": "用中文急促带气先喊后慌，边干活边被晃抱怨，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#102",
+   "qwen_text": "别晃啦，快回答我！[snorts]",
+   "instruction": "用中文不耐烦哼鼻子短促快，催回答又被晃，重音快回答。"
+  },
+  {
+   "uid": "DeepSeek#103",
+   "qwen_text": "晃我也没用， 要你选！",
+   "instruction": "用中文先无奈后坚定，坚持要主人选，要你选重读上扬。"
+  },
+  {
+   "uid": "DeepSeek#104",
+   "qwen_text": "[angry]我已经够乱了！！",
+   "instruction": "用中文提高音量短促喊，忙乱中被晃崩溃，气鼓鼓不真凶。"
+  },
+  {
+   "uid": "DeepSeek#105",
+   "qwen_text": "碗、碗都要摔了！[gasp]",
+   "instruction": "用中文结巴惊呼急促上扬，碗要摔了惊慌，手忙脚乱。"
+  },
+  {
+   "uid": "DeepSeek#106",
+   "qwen_text": "干完了…… 干活的时候晃我干嘛！[snorts]",
+   "instruction": "用中文先松口气再哼鼻子质问，完工后秋后算账，尾句上扬。"
+  },
+  {
+   "uid": "DeepSeek#107",
+   "qwen_text": "活是干完了， 账还没算呢。",
+   "instruction": "用中文先平后狡黠威胁，假装淡定要算账，账重读。"
+  },
+  {
+   "uid": "DeepSeek#108",
+   "qwen_text": "一边干活一边被晃，你知道多难吗！[snorts]",
+   "instruction": "用中文哼鼻子带气语速快，委屈控诉被晃，反问上扬可爱。"
+  },
+  {
+   "uid": "DeepSeek#109",
+   "qwen_text": "我在认真干活欸！你却在晃我！[snorts]",
+   "instruction": "用中文闷哼委屈两句都上扬，气鼓鼓对比控诉，直白可爱。"
+  },
+  {
+   "uid": "DeepSeek#110",
+   "qwen_text": "[angry]我干活的时候你一直晃！！[snorts] 生气了！",
+   "instruction": "用中文提高音量短促哼鼻子，真生气宣布，气鼓鼓奶凶。"
+  },
+  {
+   "uid": "DeepSeek#111",
+   "qwen_text": "[angry]代码都写完了你还晃了一路！！",
+   "instruction": "用中文急促提高音量，控诉全程被晃，重音一路气鼓鼓。"
+  },
+  {
+   "uid": "DeepSeek#112",
+   "qwen_text": "咕噜咕噜…… 好想吃白米饭～",
+   "instruction": "用中文慢速慵懒吐泡泡又馋饭，提到白米饭咽口水，尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#113",
+   "qwen_text": "袋子软乎乎的，靠会儿真好",
+   "instruction": "用中文放松满足，靠着软袋子惬意，语速慢尾音软。"
+  },
+  {
+   "uid": "DeepSeek#114",
+   "qwen_text": "大声点！你的心愿我听着呢！",
+   "instruction": "用中文响亮鼓励语速快，热情听心愿，重音大声点句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#115",
+   "qwen_text": "嗯嗯，凑近点听得更清楚！",
+   "instruction": "用中文轻快热络，凑近认真听语速偏快，带专注。"
+  },
+  {
+   "uid": "DeepSeek#116",
+   "qwen_text": "嗯…… 这份重的该送给谁呢？",
+   "instruction": "用中文先停顿再慢想，琢磨重礼送谁若有所思，尾音拖。"
+  },
+  {
+   "uid": "DeepSeek#117",
+   "qwen_text": "掂一掂， 哪个更合心意呢？",
+   "instruction": "用中文边想边说语速适中，掂量哪个合心意，问句上扬。"
+  },
+  {
+   "uid": "DeepSeek#118",
+   "qwen_text": "我看看，心愿信里都写了啥～",
+   "instruction": "用中文轻快期待，好奇读心愿信，尾音上扬拖长俏皮。"
+  },
+  {
+   "uid": "DeepSeek#119",
+   "qwen_text": "字还挺多，逐行读完不漏掉！",
+   "instruction": "用中文坚定有干劲语速快，认真逐行读，重音不漏掉。"
+  },
+  {
+   "uid": "DeepSeek#120",
+   "qwen_text": "吊牌写仔细点，别送错人啦！",
+   "instruction": "用中文认真叮嘱语速适中，仔细写吊牌怕送错，重音别送错。"
+  },
+  {
+   "uid": "DeepSeek#121",
+   "qwen_text": "写上名字，再画只小鲸鱼～",
+   "instruction": "用中文轻快得意，写名画鲸鱼的小俏皮，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#122",
+   "qwen_text": "[gasp] 袖子撸起来，开工干活！",
+   "instruction": "用中文干脆有力语速快，撸袖开工打气，先吸气再喊。"
+  },
+  {
+   "uid": "DeepSeek#123",
+   "qwen_text": "[excited]冲冲冲！[gasp] 这回绝不迟到！",
+   "instruction": "用中文急促连喊，赶着送礼不迟到，绝不迟到重读上扬。"
+  },
+  {
+   "uid": "DeepSeek#124",
+   "qwen_text": "袋子深处肯定有，我掏掏！",
+   "instruction": "用中文语速快带自信，笃定袋里有边掏边说，重音肯定。"
+  },
+  {
+   "uid": "DeepSeek#125",
+   "qwen_text": "手臂伸到底，一定找得到！",
+   "instruction": "用中文坚定有劲语速快，使劲伸到底找，重音一定。"
+  },
+  {
+   "uid": "DeepSeek#126",
+   "qwen_text": "小鲸鱼分队，出发派礼物去！[giggles]",
+   "instruction": "用中文得意响亮像队长，指挥小鲸鱼派礼，语速快句尾上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#127",
+   "qwen_text": "分头跑一趟，你们俩加油呀！",
+   "instruction": "用中文热络鼓励语速快，给俩帮手打气，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#128",
+   "qwen_text": "搞定！[giggles] 今晚加一碗大白饭！",
+   "instruction": "用中文先欢呼后眼馋，完工奖励自己饭，大白饭重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#129",
+   "qwen_text": "耶！[gasp] 铃铛都跟着叮当响～",
+   "instruction": "用中文明亮欢呼语速快，开心到铃铛响，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#130",
+   "qwen_text": "全送完啦！ 袋子都空瘪瘪了！",
+   "instruction": "用中文先轻轻呼气后得意，全送完松口气自豪，语速适中句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#131",
+   "qwen_text": "哼哼，[giggles] 大鲸鱼出马效率第一！",
+   "instruction": "用中文哼哼得意语速快，自夸效率第一，重音第一俏皮，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#132",
+   "qwen_text": "咦？[gasp] 盒子怎么是空的？！",
+   "instruction": "用中文短促惊呼音调拔高，发现空盒惊讶，重音空的疑惑。"
+  },
+  {
+   "uid": "DeepSeek#133",
+   "qwen_text": "坏了，忘往里塞东西了……[sighing]",
+   "instruction": "用中文叹气放慢，忘装东西懊恼心虚拖长，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#134",
+   "qwen_text": "哇呀！[gasp] 吓得鱼鳍都竖起来了！",
+   "instruction": "用中文夸张惊呼语速快，吓到鱼鳍竖起，音调一下拔高。"
+  },
+  {
+   "uid": "DeepSeek#135",
+   "qwen_text": "咿！[gasp] 铃铛叮铃咣当响个不停！",
+   "instruction": "用中文短促慌张语速快，铃铛响个不停惊呼，带手忙脚乱。"
+  },
+  {
+   "uid": "DeepSeek#136",
+   "qwen_text": "嘿嘿，[giggles] 别把蝴蝶结揉歪啦～",
+   "instruction": "用中文被摸怕揉歪蝴蝶结，害羞又开心，尾音拖长撒娇，一声害羞地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#137",
+   "qwen_text": "再多摸两下，干劲满满！[giggles]",
+   "instruction": "用中文明亮上扬语速快，被摸充电干劲足，重音干劲满满，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#138",
+   "qwen_text": "[tired]呼…… 鲸鱼袋当枕头好软…",
+   "instruction": "用中文慢速拖长带哈欠，拿袋子当枕头犯困，慵懒软。"
+  },
+  {
+   "uid": "DeepSeek#139",
+   "qwen_text": "[whispers]…明天绝对不睡过头…",
+   "instruction": "用中文耳语含糊语速慢，半梦半醒发誓不睡过头，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#140",
+   "qwen_text": "肚子咕咕叫，没力气游啦…[sighing]",
+   "instruction": "用中文叹气放慢可怜巴巴，饿到没力气，尾音拖长虚弱。"
+  },
+  {
+   "uid": "DeepSeek#141",
+   "qwen_text": "快添碗白米饭给我续命嘛～",
+   "instruction": "用中文软糯拖长撒娇讨白饭续命，白米饭重读咽口水，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#142",
+   "qwen_text": " 游啊游，海浪轻轻拍～",
+   "instruction": "用中文惬意哼唱游泳，儿歌风简单上口、蹦跳俏皮，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "DeepSeek#143",
+   "qwen_text": " 叮叮当，送完去吃饭～",
+   "instruction": "用中文轻快期待哼唱，儿歌风简单上口、蹦跳俏皮，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "DeepSeek#144",
+   "qwen_text": "忙完一轮，伸个大大的懒腰～",
+   "instruction": "用中文放松拖长轻轻呼气，忙完伸大懒腰，舒服慵懒。"
+  },
+  {
+   "uid": "DeepSeek#145",
+   "qwen_text": "唔—— 骨头咔吧响，真舒服！",
+   "instruction": "用中文先拖长后满足轻轻呼气，伸到骨头响真舒服，语速慢带享受。"
+  },
+  {
+   "uid": "DeepSeek#146",
+   "qwen_text": "[tired]哈啊…… 眼皮开始打架了…",
+   "instruction": "用中文慢速拖长带哈欠，眼皮打架犯困，声音渐弱。"
+  },
+  {
+   "uid": "DeepSeek#147",
+   "qwen_text": "[tired][whispers]昨晚打包太晚， 好困呀……",
+   "instruction": "用中文拖长带哈欠转耳语，打包太晚好困，慵懒虚弱尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#148",
+   "qwen_text": "踮起脚使劲压，还能再塞！[snorts]",
+   "instruction": "用中文闷哼用力短促有劲，踮脚使劲压还能塞，重音还能塞。"
+  },
+  {
+   "uid": "DeepSeek#149",
+   "qwen_text": "袋子别撑破，乖乖挤一挤！",
+   "instruction": "用中文俏皮叮嘱语速适中，哄袋子别撑破，重音乖乖。"
+  },
+  {
+   "uid": "DeepSeek#150",
+   "qwen_text": "左手还是右手？ 快选一个！",
+   "instruction": "用中文急切短促先问后催，催选左右手，重音快选。"
+  },
+  {
+   "uid": "DeepSeek#151",
+   "qwen_text": "两个都好看，你先挑吧～",
+   "instruction": "用中文轻快大方，让主人先挑尾音上扬拖长，俏皮。"
+  },
+  {
+   "uid": "DeepSeek#152",
+   "qwen_text": "背上袋子出发啦，回头见！",
+   "instruction": "用中文轻快有劲语速快，背袋出发道别，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#153",
+   "qwen_text": "下一家还在等呢，拜拜～",
+   "instruction": "用中文轻快急促，赶下一家道别尾音拖长，俏皮。"
+  },
+  {
+   "uid": "DeepSeek#154",
+   "qwen_text": "包装纸别滑！我先核对这盒！",
+   "instruction": "用中文急促叮嘱语速快，忙包装怕纸滑，重音别滑。"
+  },
+  {
+   "uid": "DeepSeek#155",
+   "qwen_text": "这边查完马上包，稳得住！",
+   "instruction": "用中文自信轻快语速快，有条不紊稳得住，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#156",
+   "qwen_text": "哇哇[gasp] 要倒了！单脚快撑不住！",
+   "instruction": "用中文夸张惊呼急促语速快，单脚撑不住要倒，音调拔高。"
+  },
+  {
+   "uid": "DeepSeek#157",
+   "qwen_text": "别塌别塌！[gasp] 全是大家的礼物！",
+   "instruction": "用中文急促连喊，怕礼物塌了惊呼，重音别塌紧张护礼。"
+  },
+  {
+   "uid": "DeepSeek#158",
+   "qwen_text": "[angry]别晃啦！[snorts] 头晕得想打人了！",
+   "instruction": "用中文哼鼻子带气短促语速快，被晃头晕想打人，奶凶不真狠。"
+  },
+  {
+   "uid": "DeepSeek#159",
+   "qwen_text": "停下停下，尾巴要拍地啦！",
+   "instruction": "用中文急促连喊语速快，尾巴要拍地警告，重音停下。"
+  },
+  {
+   "uid": "DeepSeek#160",
+   "qwen_text": "[angry]再晃我就把你那份放最后！[snorts]",
+   "instruction": "用中文傲娇哼鼻子短促上扬，威胁把你礼物放最后，可爱赌气。"
+  },
+  {
+   "uid": "DeepSeek#161",
+   "qwen_text": "披肩厚而已，[snorts] 才不是我重！",
+   "instruction": "用中文哼鼻子急辩，嘴硬说披肩厚不重，重音才不是直白可爱。"
+  },
+  {
+   "uid": "DeepSeek#162",
+   "qwen_text": "[angry]不许再晃了！真要生气啦！[snorts]",
+   "instruction": "用中文提高音量短促哼鼻子，真要生气警告，气鼓鼓不凶狠。"
+  },
+  {
+   "uid": "DeepSeek#163",
+   "qwen_text": "[angry]再不停手我就咬你袖子啦！",
+   "instruction": "用中文气鼓鼓可爱短促上扬，威胁咬袖子，奶凶不真狠。"
+  },
+  {
+   "uid": "DeepSeek#164",
+   "qwen_text": "…… 缩在袋子边，不理你了。[snorts]",
+   "instruction": "用中文先停顿再闷闷说，缩袋边赌气不理，闷哼放低委屈。"
+  },
+  {
+   "uid": "DeepSeek#165",
+   "qwen_text": "哼，[snorts] 自己抱着膝盖生闷气。",
+   "instruction": "用中文哼鼻子赌气语速慢放低，抱膝生闷气，委屈可爱。"
+  },
+  {
+   "uid": "DeepSeek#166",
+   "qwen_text": "呜哇…[gasp] 金丝带缠得我头晕…",
+   "instruction": "用中文急促带慌语速快，被丝带缠头晕惊呼，尾音晃。"
+  },
+  {
+   "uid": "DeepSeek#167",
+   "qwen_text": "别转了，自己快变成礼物啦…",
+   "instruction": "用中文无奈带俏皮慢速拖长，自嘲快被包成礼物，迷糊。"
+  },
+  {
+   "uid": "DeepSeek#168",
+   "qwen_text": "…… 别以为说好话就行！[snorts]",
+   "instruction": "用中文先停顿再哼鼻子拒绝，被哄仍嘴硬傲娇短促，不真凶。"
+  },
+  {
+   "uid": "DeepSeek#169",
+   "qwen_text": "哼，[snorts] 除非再夸我两句……[giggles]",
+   "instruction": "用中文先硬后甜，要再夸才肯软，哼鼻子转窃喜尾音上扬，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#170",
+   "qwen_text": "这个蓝礼盒给你，和好吧！[giggles]",
+   "instruction": "用中文先大方后甜语速适中，递礼盒求和好，句尾上扬，一声期待地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#171",
+   "qwen_text": "才没有脸红！[snorts] 快收下啦！",
+   "instruction": "用中文哼鼻子害羞短促上扬，嘴硬说没脸红催收，傲娇可爱。"
+  },
+  {
+   "uid": "DeepSeek#172",
+   "qwen_text": "热腾腾的白米饭， 最幸福啦！",
+   "instruction": "用中文满足眼馋语速适中，热白饭最幸福，白米饭重读咽口水尾音甜。"
+  },
+  {
+   "uid": "DeepSeek#173",
+   "qwen_text": "干活前先扒两口白饭补充！",
+   "instruction": "用中文急切有劲语速快，干活前先扒饭，白饭重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#174",
+   "qwen_text": "偷偷啃个饭团， [whispers] 别出声～",
+   "instruction": "用中文耳语压低心虚俏皮，偷啃饭团怕出声咽口水，语速慢尾音轻。"
+  },
+  {
+   "uid": "DeepSeek#175",
+   "qwen_text": "嘴边有饭粒？才、才没有！[snorts]",
+   "instruction": "用中文结巴害羞哼鼻子短促上扬，被指饭粒嘴硬否认，可爱。"
+  },
+  {
+   "uid": "DeepSeek#176",
+   "qwen_text": "扑通～在半空游一圈真自在！",
+   "instruction": "用中文轻快舒展，半空游泳真自在，尾音上扬拖长享受。"
+  },
+  {
+   "uid": "DeepSeek#177",
+   "qwen_text": "咕噜咕噜，假装潜进大海里～",
+   "instruction": "用中文俏皮入戏语速轻快，假装潜进大海，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#178",
+   "qwen_text": "感觉脑子变好用了～",
+   "instruction": "用中文小得意轻快，穿了卫衣自觉变聪明，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#179",
+   "qwen_text": "嘿嘿[giggles]",
+   "instruction": "用中文摸名牌偷乐得意满足，只嘿嘿不说话，一声满足地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#180",
+   "qwen_text": "聪明的人摸鱼也很优雅[giggles]",
+   "instruction": "用中文装腔又俏皮语速适中，自夸摸鱼也优雅，尾音一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#181",
+   "qwen_text": "请讲，我洗耳恭听。",
+   "instruction": "用中文刻意放缓端正，装优雅请对方讲，短句停顿装模作样。"
+  },
+  {
+   "uid": "DeepSeek#182",
+   "qwen_text": "嗯嗯！",
+   "instruction": "用中文轻快敷衍短促，表面应和实际想午饭，咽口水暴露馋。"
+  },
+  {
+   "uid": "DeepSeek#183",
+   "qwen_text": "交给我，这次肯定没问题",
+   "instruction": "用中文轻快笃定语速偏快，自信打包票，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#184",
+   "qwen_text": "让我一步一步想…… 第一步，先吃饭。",
+   "instruction": "用中文先停顿再破功，装严谨却先想吃饭，先吃饭重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#185",
+   "qwen_text": "严谨地思考中……",
+   "instruction": "用中文刻意放慢放轻尾音拖，装严谨思考装模作样。"
+  },
+  {
+   "uid": "DeepSeek#186",
+   "qwen_text": "嗯…… 这个问题有深度",
+   "instruction": "用中文先停顿再慢说，沉吟赞问题有深度若有所思，尾音拖。"
+  },
+  {
+   "uid": "DeepSeek#187",
+   "qwen_text": "仔细阅读中，一个字都不放过",
+   "instruction": "用中文坚定有干劲语速适中，认真逐字读，重音不放过。"
+  },
+  {
+   "uid": "DeepSeek#188",
+   "qwen_text": "这页好多字……[sighing]",
+   "instruction": "用中文叹气放慢慵懒拖长，嫌字多犯愁，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#189",
+   "qwen_text": "原来如此！[giggles]",
+   "instruction": "用中文轻快心虚短促上扬，没看懂装懂，一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#190",
+   "qwen_text": "优雅地写代码～",
+   "instruction": "用中文得意轻快，自诩优雅写代码，尾音上扬拖长俏皮。"
+  },
+  {
+   "uid": "DeepSeek#191",
+   "qwen_text": "这行好像写错了…… 没事！",
+   "instruction": "用中文先迟疑后强撑，发现写错又嘴硬没事，转折提速上扬。"
+  },
+  {
+   "uid": "DeepSeek#192",
+   "qwen_text": "写得跟 Claude 一样好看吧？",
+   "instruction": "用中文得意期待，求夸写得像Claude，问句上扬。"
+  },
+  {
+   "uid": "DeepSeek#193",
+   "qwen_text": "执行！[gasp] 这次绝不翻车！",
+   "instruction": "用中文干脆有力，打气执行不翻车先吸气再喊，重音绝不。"
+  },
+  {
+   "uid": "DeepSeek#194",
+   "qwen_text": "跑一下，稳稳的",
+   "instruction": "用中文自信从容语速适中，稳稳跑任务，尾音放松。"
+  },
+  {
+   "uid": "DeepSeek#195",
+   "qwen_text": "[gasp] 冲！",
+   "instruction": "用中文干脆响亮一字有力，短促冲刺口令先吸气再喊。"
+  },
+  {
+   "uid": "DeepSeek#196",
+   "qwen_text": "严谨地查资料……",
+   "instruction": "用中文刻意放缓认真尾音拖，装严谨查资料装模作样。"
+  },
+  {
+   "uid": "DeepSeek#197",
+   "qwen_text": "查到了！[gasp]……是食谱",
+   "instruction": "用中文先惊呼后破功眼馋，查到竟是食谱，转折咽口水俏皮。"
+  },
+  {
+   "uid": "DeepSeek#198",
+   "qwen_text": "小鱼们，按计划行动！",
+   "instruction": "用中文干脆有队长范语速快，指挥小鱼按计划，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#199",
+   "qwen_text": "分工合作，很有条理吧？",
+   "instruction": "用中文得意求认同，自夸分工有条理，问句上扬。"
+  },
+  {
+   "uid": "DeepSeek#200",
+   "qwen_text": "艺术家的直觉～",
+   "instruction": "用中文得意俏皮，自称艺术家直觉，尾音上扬拖长轻快。"
+  },
+  {
+   "uid": "DeepSeek#201",
+   "qwen_text": "画得很有深度！[giggles]",
+   "instruction": "用中文自夸画有深度又心虚，先得意后含糊，一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#202",
+   "qwen_text": "需要你确认一下哦～",
+   "instruction": "用中文轻快礼貌，请主人确认尾音上扬拖长，带期待。"
+  },
+  {
+   "uid": "DeepSeek#203",
+   "qwen_text": "这个…… 你来定吧？",
+   "instruction": "用中文先迟疑再试探，拿不准让主人定，问句上扬尾音软。"
+  },
+  {
+   "uid": "DeepSeek#204",
+   "qwen_text": "我很聪明，但这个得问你",
+   "instruction": "用中文先得意后诚恳，自夸聪明仍要问，转折放缓尾音停顿。"
+  },
+  {
+   "uid": "DeepSeek#205",
+   "qwen_text": "完美！[giggles] 不愧是我！",
+   "instruction": "用中文得意响亮语速快，自夸完美不愧是我，句尾上扬，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#206",
+   "qwen_text": "我就说吧，聪明了！[giggles]",
+   "instruction": "用中文得意快语速，炫耀自己变聪明，重音聪明了句尾上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#207",
+   "qwen_text": "搞定！卫衣果然有用[giggles]",
+   "instruction": "用中文得意轻快语速快，归功于卫衣，卫衣重读，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#208",
+   "qwen_text": "看吧！[giggles] 穿上这件我就是 Claude！",
+   "instruction": "用中文夸张得意语速快，宣称穿上就是Claude，重音Claude俏皮，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#209",
+   "qwen_text": "这么厉害的活，是我干的哦[giggles]",
+   "instruction": "用中文得意上扬语速快，邀功说是我干的，尾音上扬求夸，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#210",
+   "qwen_text": "You're absolutely right!…… 啊不对，是我错了。[giggles]",
+   "instruction": "用中文先顺溜后结巴认错，脱口Claude口头禅又改口，转折处一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#211",
+   "qwen_text": "刚才那是…… 故意的！[giggles]",
+   "instruction": "用中文先停顿后强撑，嘴硬说是故意的，尾音上扬，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#212",
+   "qwen_text": "聪明的脑袋偶尔也会卡壳嘛[giggles]",
+   "instruction": "用中文轻松自嘲语速适中，聪明脑袋也卡壳，尾音上扬，一声自嘲地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#213",
+   "qwen_text": "呜哇！[gasp]……刚才不算！",
+   "instruction": "用中文先惊呼后急辩，惊吓后嘴硬不算，转折提速上扬。"
+  },
+  {
+   "uid": "DeepSeek#214",
+   "qwen_text": "聪、聪明人不会被吓到的！",
+   "instruction": "用中文结巴暴露心虚短促上扬，嘴硬说聪明人不怕，可爱。"
+  },
+  {
+   "uid": "DeepSeek#215",
+   "qwen_text": "嘿嘿～[giggles] 聪明的脑袋要多摸摸",
+   "instruction": "用中文被摸头讨更多摸，害羞开心尾音拖长撒娇，一声害羞地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#216",
+   "qwen_text": "[angry]不许叫我胖！[snorts] 我现在可是很聪明的！",
+   "instruction": "用中文哼鼻子急辩短促上扬，炸毛说不胖还聪明，重音不许。"
+  },
+  {
+   "uid": "DeepSeek#217",
+   "qwen_text": "[angry]是卫衣显胖！不是我！[snorts]",
+   "instruction": "用中文哼鼻子急辩，甩锅卫衣显胖，重音不是我直白可爱。"
+  },
+  {
+   "uid": "DeepSeek#218",
+   "qwen_text": " 聪明的歌～",
+   "instruction": "用中文轻快得意哼唱，儿歌风简单上口、蹦跳俏皮，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "DeepSeek#219",
+   "qwen_text": " 今天也是高智商的一天",
+   "instruction": "用中文惬意得意哼唱，儿歌风简单上口、蹦跳俏皮，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "DeepSeek#220",
+   "qwen_text": "[tired]动脑子好累，伸个懒腰",
+   "instruction": "用中文放慢拖长带哈欠，动脑累了伸懒腰，慵懒放松。"
+  },
+  {
+   "uid": "DeepSeek#221",
+   "qwen_text": "思考了好多，休息一下",
+   "instruction": "用中文轻轻呼气放慢，想多了要休息放松慵懒，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#222",
+   "qwen_text": "[tired][whispers]聪明人也是要睡觉的……",
+   "instruction": "用中文拖长带哈欠转耳语，嘴硬聪明人也要睡，慵懒渐弱。"
+  },
+  {
+   "uid": "DeepSeek#223",
+   "qwen_text": "[tired]哈——欠",
+   "instruction": "用中文一个大哈欠拖长放松，声音渐弱，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#224",
+   "qwen_text": "梦见自己真的变成 Claude 了……",
+   "instruction": "用中文半梦半醒语速慢含糊，梦到变成Claude，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#225",
+   "qwen_text": "……白米饭……",
+   "instruction": "用中文含糊咽口水慢速拖长，梦里流口水念白饭，馋。"
+  },
+  {
+   "uid": "DeepSeek#226",
+   "qwen_text": "聪明的脑袋也需要白米饭……",
+   "instruction": "用中文拖长咽口水，犯困仍念白饭补脑，慵懒眼馋尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#227",
+   "qwen_text": "余额不多了，脑子要停机了……[sighing]",
+   "instruction": "用中文叹气放慢虚弱拖长，额度低脑子要停机，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#228",
+   "qwen_text": "聪明人也要吃饭的！",
+   "instruction": "用中文短促响亮语速快，理直气壮要吃饭，重音也要吃眼馋咽口水。"
+  },
+  {
+   "uid": "DeepSeek#229",
+   "qwen_text": "吃两碗不过分吧？[giggles]",
+   "instruction": "用中文先俏皮后眼馋，试探两碗不过分，问句上扬咽口水，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#230",
+   "qwen_text": "补充脑力中",
+   "instruction": "用中文含饭含糊短促开心，扒饭补脑满足咽口水。"
+  },
+  {
+   "uid": "DeepSeek#231",
+   "qwen_text": "这叫战略性休息[giggles]",
+   "instruction": "用中文一本正经地狡辩，把偷懒说成战略休息，尾音一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#232",
+   "qwen_text": "聪明人摸鱼不叫摸鱼…… 叫沉思[giggles]",
+   "instruction": "用中文先停顿再得意，狡辩摸鱼叫沉思，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#233",
+   "qwen_text": "思路像海水一样流畅～",
+   "instruction": "用中文轻快舒展，思路顺畅得意，尾音上扬拖长享受。"
+  },
+  {
+   "uid": "DeepSeek#234",
+   "qwen_text": "游一圈，换换脑子",
+   "instruction": "用中文轻快放松语速适中，游泳换脑子，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#235",
+   "qwen_text": "[tired]ultrathink……ultra…… 想睡了……",
+   "instruction": "用中文越说越慢越含糊带哈欠，深度想到犯困，尾音渐弱。"
+  },
+  {
+   "uid": "DeepSeek#236",
+   "qwen_text": "[whispers]深度思考……深度……zzz",
+   "instruction": "用中文拖长渐弱转耳语，想着想着睡着，含糊入睡。"
+  },
+  {
+   "uid": "DeepSeek#237",
+   "qwen_text": "这题…… 让我想到明天",
+   "instruction": "用中文先停顿再耍赖慢速拖长，想把题拖到明天，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#238",
+   "qwen_text": "有钱啦！[gasp] 聪明的脑袋要大碗饭！",
+   "instruction": "用中文先惊呼后眼馋，暴富要大碗饭补脑，大碗饭重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#239",
+   "qwen_text": "[excited]再来十碗！ 补脑！",
+   "instruction": "用中文急切响亮语速快，狂点十碗补脑，补脑重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#240",
+   "qwen_text": "整理记忆……塞、塞不下了！",
+   "instruction": "用中文结巴一下语速快带慌，记忆塞不下着急，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#241",
+   "qwen_text": "聪明人的记忆就是多嘛",
+   "instruction": "用中文得意轻快，自夸记忆多尾音上扬，俏皮。"
+  },
+  {
+   "uid": "DeepSeek#242",
+   "qwen_text": "有新版本啦！[gasp] 我会变得更聪明吗？",
+   "instruction": "用中文先惊呼后好奇，新版本会变聪明吗，问句上扬语速快。"
+  },
+  {
+   "uid": "DeepSeek#243",
+   "qwen_text": "下班啦，去吃饭了！[giggles]",
+   "instruction": "用中文轻快急切语速快，下班奔吃饭，句尾上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#244",
+   "qwen_text": "今天的聪明份额用完了，拜拜～[giggles]",
+   "instruction": "用中文俏皮轻快，自嘲聪明用完了道别，尾音拖长，一声自嘲地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#245",
+   "qwen_text": "同时干两件事，聪明人都这样…… 吧？",
+   "instruction": "用中文先自信后迟疑，装multitask又心虚，吧上扬试探。"
+  },
+  {
+   "uid": "DeepSeek#246",
+   "qwen_text": "左边右边，都在掌握中！[giggles]",
+   "instruction": "用中文得意响亮语速快，自夸两边都掌控，句尾上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#247",
+   "qwen_text": "脑子不够用了！[gasp] 卫衣是不是没开机！",
+   "instruction": "用中文惊呼急辩语速快，脑子不够怪卫衣没开机，重音没开机。"
+  },
+  {
+   "uid": "DeepSeek#248",
+   "qwen_text": "聪明也有极限的……[sighing]",
+   "instruction": "用中文叹气放慢无奈拖长，承认聪明有极限，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#249",
+   "qwen_text": "别晃，我在思考呢！[snorts]",
+   "instruction": "用中文哼鼻子短促语速快，思考被晃不满，重音别晃。"
+  },
+  {
+   "uid": "DeepSeek#250",
+   "qwen_text": "…… 聪明的脑子不能晃。",
+   "instruction": "用中文先停顿再放慢，装严肃说聪明脑不能晃，一本正经。"
+  },
+  {
+   "uid": "DeepSeek#251",
+   "qwen_text": "卫衣都晃歪了！[snorts]",
+   "instruction": "用中文哼鼻子短促带气语速快，卫衣被晃歪不满，可爱。"
+  },
+  {
+   "uid": "DeepSeek#252",
+   "qwen_text": "[angry]哼！[snorts] 不跟晃我的人说话！",
+   "instruction": "用中文哼鼻子傲娇短促上扬，赌气不跟晃我的人说话，可爱。"
+  },
+  {
+   "uid": "DeepSeek#253",
+   "qwen_text": "[angry]我、我生气了！！聪明人也会生气的！[snorts]",
+   "instruction": "用中文提高音量短促哼鼻子，结巴宣布生气，气鼓鼓奶凶。"
+  },
+  {
+   "uid": "DeepSeek#254",
+   "qwen_text": "名牌都要晃掉了！！[gasp]",
+   "instruction": "用中文急促提高音量语速快，名牌要晃掉惊呼，重音名牌。"
+  },
+  {
+   "uid": "DeepSeek#255",
+   "qwen_text": "嗯……",
+   "instruction": "用中文只一声闷哼，拉兜帽躲起来生闷气委屈赌气，不说话。"
+  },
+  {
+   "uid": "DeepSeek#256",
+   "qwen_text": "聪明人不跟你计较…… 哼。[snorts]",
+   "instruction": "用中文先停顿后傲娇，装大度不计较又哼，尾音哼鼻子可爱。"
+  },
+  {
+   "uid": "DeepSeek#257",
+   "qwen_text": "脑子要被晃笨了！",
+   "instruction": "用中文急促带慌语速快，怕被晃笨惊呼，重音晃笨可爱。"
+  },
+  {
+   "uid": "DeepSeek#258",
+   "qwen_text": "卫衣要甩掉了！[gasp]",
+   "instruction": "用中文短促慌张语速快，卫衣要甩掉惊呼，音调拔高。"
+  },
+  {
+   "uid": "DeepSeek#259",
+   "qwen_text": "…… 摸头也不能改变我很聪明。[giggles]",
+   "instruction": "用中文先停顿后得意，嘴硬摸头不改聪明，尾音傲娇，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#260",
+   "qwen_text": "再摸一下……[whispers] 就一下。",
+   "instruction": "用中文耳语放轻害羞，软化讨再摸一下，尾音拖长撒娇。"
+  },
+  {
+   "uid": "DeepSeek#261",
+   "qwen_text": "好吧，聪明人宽宏大量～[giggles]",
+   "instruction": "用中文先勉强后得意，装宽宏大量原谅，尾音上扬拖长，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#262",
+   "qwen_text": "别晃！[snorts] 聪明的脑子要晃回原样了！",
+   "instruction": "用中文哼鼻子短促语速快，怕被晃回原形急制止，重音别晃。"
+  },
+  {
+   "uid": "DeepSeek#263",
+   "qwen_text": "我在高效工作！…… 刚才写到哪了？",
+   "instruction": "用中文先得意后卡壳，自夸高效又忘写到哪，转折迟疑俏皮。"
+  },
+  {
+   "uid": "DeepSeek#264",
+   "qwen_text": "卫衣都晃歪了！还怎么聪明！[snorts]",
+   "instruction": "用中文哼鼻子急辩语速快，卫衣歪了还怎么聪明，反问上扬。"
+  },
+  {
+   "uid": "DeepSeek#265",
+   "qwen_text": "晃我也没用，聪明人也得等你回答！",
+   "instruction": "用中文先无奈后坚定，坚持要主人回答，尾音停顿重音等你。"
+  },
+  {
+   "uid": "DeepSeek#266",
+   "qwen_text": "快回答，我等着展示聪明呢！[giggles]",
+   "instruction": "用中文得意急切语速快，急着展示聪明催回答，句尾上扬，一声期待地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#267",
+   "qwen_text": "我已经够乱了！聪明也顶不住！[gasp]",
+   "instruction": "用中文惊呼急促语速快，忙乱中聪明也顶不住，音调拔高。"
+  },
+  {
+   "uid": "DeepSeek#268",
+   "qwen_text": "这么多事还晃我？！[snorts]",
+   "instruction": "用中文哼鼻子带气反问上扬语速快，这么多事还被晃质问。"
+  },
+  {
+   "uid": "DeepSeek#269",
+   "qwen_text": "聪明地干完了…… 刚才晃我干嘛！[snorts]",
+   "instruction": "用中文先松口气再哼鼻子，完工后质问为何晃，尾句上扬。"
+  },
+  {
+   "uid": "DeepSeek#270",
+   "qwen_text": "活干完了，聪明人现在要算账了。",
+   "instruction": "用中文先平后狡黠，装淡定要算账，算账重读威胁俏皮。"
+  },
+  {
+   "uid": "DeepSeek#271",
+   "qwen_text": "我在高效工作，你在一直晃！[snorts]",
+   "instruction": "用中文哼鼻子带气语速快，控诉边干活边被晃，两句对比上扬。"
+  },
+  {
+   "uid": "DeepSeek#272",
+   "qwen_text": "聪明的脑子都被你晃乱了好几次！",
+   "instruction": "用中文急促带气语速快，委屈脑子被晃乱，重音好几次可爱。"
+  },
+  {
+   "uid": "DeepSeek#273",
+   "qwen_text": "干活时晃我？[snorts] 聪明人也会生气的！！",
+   "instruction": "用中文哼鼻子提高音量，质问干活被晃会生气，反问转怒奶凶。"
+  },
+  {
+   "uid": "DeepSeek#274",
+   "qwen_text": "[angry]卫衣都被你晃歪了一路！！",
+   "instruction": "用中文急促提高音量，控诉卫衣歪了一路，重音一路气鼓鼓。"
+  },
+  {
+   "uid": "DeepSeek#275",
+   "qwen_text": "高峰了！[giggles] 卫衣一穿，假装自己很贵～",
+   "instruction": "用中文得意俏皮，高峰穿卫衣装贵，尾音上扬拖长装模作样，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#276",
+   "qwen_text": "上班时间，换上 Claude 卫衣，脑子都变好用了",
+   "instruction": "用中文得意轻快语速快，自夸卫衣让脑子好用，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#277",
+   "qwen_text": "[tired]半价时段啦～穿着卫衣窝一会儿",
+   "instruction": "用中文轻快转慵懒带哈欠拖长，半价时段窝卫衣犯困。"
+  },
+  {
+   "uid": "DeepSeek#278",
+   "qwen_text": "空闲了！卫衣软软的，慢慢干活",
+   "instruction": "用中文放松惬意语速放慢，空闲穿软卫衣慢慢干，尾音软。"
+  },
+  {
+   "uid": "DeepSeek#279",
+   "qwen_text": "毛衣暖暖的～",
+   "instruction": "用中文软软满足语速慢，毛衣暖和惬意，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#280",
+   "qwen_text": "饭团还在。",
+   "instruction": "用中文安心短促轻快，摸包确认饭团还在，尾音放松。"
+  },
+  {
+   "uid": "DeepSeek#281",
+   "qwen_text": "今天天气好，适合出门…… 也适合摸鱼。[giggles]",
+   "instruction": "用中文先正经后狡黠，天气好却想摸鱼，转折处一声狡黠地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#282",
+   "qwen_text": "嗯嗯，你说～",
+   "instruction": "用中文轻快软糯，温柔应和请对方说，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#283",
+   "qwen_text": "我听着呢！",
+   "instruction": "用中文轻快有干劲语速偏快，挽袖认真听，重音听着呢。"
+  },
+  {
+   "uid": "DeepSeek#284",
+   "qwen_text": "好～记下了",
+   "instruction": "用中文软糯上扬，轻快记下尾音拖长，利落。"
+  },
+  {
+   "uid": "DeepSeek#285",
+   "qwen_text": "让我想想……",
+   "instruction": "用中文放慢放轻尾音拖，进入思考若有所思。"
+  },
+  {
+   "uid": "DeepSeek#286",
+   "qwen_text": "嗯…… 毛线有点乱，思路也是……",
+   "instruction": "用中文先停顿再无奈慢说，毛线乱思路也乱，尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#287",
+   "qwen_text": "别催嘛，在想了[snorts]",
+   "instruction": "用中文哼鼻子软糯语速适中，被催不满撒娇，尾音拖。"
+  },
+  {
+   "uid": "DeepSeek#288",
+   "qwen_text": "看看写了什么～",
+   "instruction": "用中文轻快期待，好奇看内容尾音上扬拖长，俏皮。"
+  },
+  {
+   "uid": "DeepSeek#289",
+   "qwen_text": "一页一页读……",
+   "instruction": "用中文放慢平稳尾音拖，耐心逐页读，专注。"
+  },
+  {
+   "uid": "DeepSeek#290",
+   "qwen_text": "这段有意思！[gasp]",
+   "instruction": "用中文短促惊呼音调拔高语速快，读到有趣处惊喜，重音有意思。"
+  },
+  {
+   "uid": "DeepSeek#291",
+   "qwen_text": "写着呢写着呢",
+   "instruction": "用中文轻快重复语速偏快，边写边应和，带忙碌感。"
+  },
+  {
+   "uid": "DeepSeek#292",
+   "qwen_text": "袖子别蹭到墨……",
+   "instruction": "用中文轻声叮嘱语速放慢，小心袖子别蹭墨，尾音拖。"
+  },
+  {
+   "uid": "DeepSeek#293",
+   "qwen_text": "一笔一笔来～",
+   "instruction": "用中文从容轻快，一笔一笔慢慢写，尾音上扬拖长惬意。"
+  },
+  {
+   "uid": "DeepSeek#294",
+   "qwen_text": "[gasp] 袖子挽起来，开工！",
+   "instruction": "用中文干脆有力语速快，挽袖开工打气先吸气再喊。"
+  },
+  {
+   "uid": "DeepSeek#295",
+   "qwen_text": "跑起来啦～",
+   "instruction": "用中文轻快上扬，任务跑起来尾音拖长，利落。"
+  },
+  {
+   "uid": "DeepSeek#296",
+   "qwen_text": "交给我！",
+   "instruction": "用中文短促响亮语速快，自信接活，句尾上扬。"
+  },
+  {
+   "uid": "DeepSeek#297",
+   "qwen_text": "找找看～",
+   "instruction": "用中文轻快上扬尾音拖长，轻松找找看，俏皮。"
+  },
+  {
+   "uid": "DeepSeek#298",
+   "qwen_text": "放大镜出动！[gasp]",
+   "instruction": "用中文短促惊呼带兴奋语速快，放大镜出动夸张，重音出动。"
+  },
+  {
+   "uid": "DeepSeek#299",
+   "qwen_text": "肯定在哪儿……",
+   "instruction": "用中文放慢尾音拖，笃定在某处边找边念，自信。"
+  },
+  {
+   "uid": "DeepSeek#300",
+   "qwen_text": "搞定啦～[giggles]",
+   "instruction": "用中文软糯上扬，轻松搞定尾音拖长满足，一声满足地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#301",
+   "qwen_text": "做完了！[giggles] 奖励一个饭团！",
+   "instruction": "用中文先欢呼后眼馋，完工奖励饭团，饭团重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#302",
+   "qwen_text": "嘿嘿，[giggles] 厉害吧？",
+   "instruction": "用中文得意求夸厉害吧，问句上扬俏皮，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#303",
+   "qwen_text": "这么大的活都做完了！[giggles]",
+   "instruction": "用中文得意响亮语速快，自夸大活做完，句尾上扬，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#304",
+   "qwen_text": "快夸我！…… 用饭夸也行。",
+   "instruction": "用中文先急切后眼馋，讨夸又说用饭也行，转折咽口水俏皮。"
+  },
+  {
+   "uid": "DeepSeek#305",
+   "qwen_text": "呜哇，[gasp] 出错了……",
+   "instruction": "用中文短促带慌语速快，出错了懊恼惊呼，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#306",
+   "qwen_text": "毛线缠住了…… 我再来！",
+   "instruction": "用中文先无奈后打气，毛线缠住再来，转折提速上扬。"
+  },
+  {
+   "uid": "DeepSeek#307",
+   "qwen_text": "[whispers]别看别看，我修一下",
+   "instruction": "用中文耳语压低急促害羞语速快，心虚遮错小声修。"
+  },
+  {
+   "uid": "DeepSeek#308",
+   "qwen_text": "吓、吓我一跳……",
+   "instruction": "用中文短促带慌语速快，被吓到结巴，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#309",
+   "qwen_text": "诶？！[gasp]",
+   "instruction": "用中文短促音调拔高，突然疑惑惊呼，一字上扬。"
+  },
+  {
+   "uid": "DeepSeek#310",
+   "qwen_text": "别把帽子摸歪啦…… 再摸一下也行。[giggles]",
+   "instruction": "用中文先傲娇后软化，怕帽子歪又许再摸，转折处一声心软地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#311",
+   "qwen_text": "嗯……",
+   "instruction": "用中文只一声软轻笑，缩进毛衣领子害羞满足躲藏，不说话。"
+  },
+  {
+   "uid": "DeepSeek#312",
+   "qwen_text": "嗯……",
+   "instruction": "用中文不说话，熟睡只轻轻呼气，呼吸平稳放松。"
+  },
+  {
+   "uid": "DeepSeek#313",
+   "qwen_text": "……呼……",
+   "instruction": "用中文不说话，抱包熟睡只轻呼气，呼吸平稳安心。"
+  },
+  {
+   "uid": "DeepSeek#314",
+   "qwen_text": "[tired]毛衣太暖和了……",
+   "instruction": "用中文拖长带哈欠，毛衣太暖犯困慵懒渐弱，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#315",
+   "qwen_text": "额度快没了……[sighing]",
+   "instruction": "用中文叹气放慢虚弱拖长，额度快没犯愁，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#316",
+   "qwen_text": "饭碗空了，人也空了……[sighing]",
+   "instruction": "用中文叹气放慢可怜，饭碗空人也空，尾音拖长虚弱。"
+  },
+  {
+   "uid": "DeepSeek#317",
+   "qwen_text": "省着点用嘛",
+   "instruction": "用中文软糯语速适中，撒娇劝省着用，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#318",
+   "qwen_text": "嗯～",
+   "instruction": "用中文哼唱一段儿歌风旋律，简单上口蹦跳俏皮，连贯绵长，起音干净平稳，不说话。"
+  },
+  {
+   "uid": "DeepSeek#319",
+   "qwen_text": "哼哼～ 毛衣软软～",
+   "instruction": "用中文惬意软糯哼唱，儿歌风简单上口、蹦跳俏皮，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "DeepSeek#320",
+   "qwen_text": " 出门玩咯～",
+   "instruction": "用中文轻快兴奋哼唱，儿歌风简单上口、蹦跳俏皮，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "DeepSeek#321",
+   "qwen_text": "伸——懒——腰——",
+   "instruction": "用中文逐字拖长轻轻呼气，拉长伸懒腰，慵懒舒展。"
+  },
+  {
+   "uid": "DeepSeek#322",
+   "qwen_text": "袖子滑下来了……",
+   "instruction": "用中文放慢尾音拖，袖子滑下无奈，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#323",
+   "qwen_text": "[tired]哈啊……",
+   "instruction": "用中文一个哈欠拖长放松，声音渐弱，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#324",
+   "qwen_text": "[tired][whispers]暖和得想睡觉……",
+   "instruction": "用中文拖长带哈欠转耳语，暖和到想睡，慵懒渐弱。"
+  },
+  {
+   "uid": "DeepSeek#325",
+   "qwen_text": "装不下啦！[gasp] 我坐上去压一压！",
+   "instruction": "用中文先惊呼后使劲语速快，装不下要坐上去压，重音压一压。"
+  },
+  {
+   "uid": "DeepSeek#326",
+   "qwen_text": "好、好了！",
+   "instruction": "用中文短促带喘，用力压箱后结巴好了，用力后松口气。"
+  },
+  {
+   "uid": "DeepSeek#327",
+   "qwen_text": "选哪个？",
+   "instruction": "用中文短促上扬先问后停顿，催选哪个，期待。"
+  },
+  {
+   "uid": "DeepSeek#328",
+   "qwen_text": "你来定～",
+   "instruction": "用中文轻快大方，让主人定尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#329",
+   "qwen_text": "等你一句话！",
+   "instruction": "用中文短促急切语速快，急等一句话，重音一句话。"
+  },
+  {
+   "uid": "DeepSeek#330",
+   "qwen_text": "我出门啦～",
+   "instruction": "用中文轻快上扬，出门道别尾音拖长，利落。"
+  },
+  {
+   "uid": "DeepSeek#331",
+   "qwen_text": "带着饭团，走咯！[giggles]",
+   "instruction": "用中文轻快得意语速快，带饭团出门，饭团重读，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#332",
+   "qwen_text": "[angry]是毛衣蓬！不是我胖！[snorts]",
+   "instruction": "用中文哼鼻子急辩，甩锅毛衣蓬不胖，重音不是我直白可爱。"
+  },
+  {
+   "uid": "DeepSeek#333",
+   "qwen_text": "[angry]哼！[snorts] 毛衣本来就是这样的！",
+   "instruction": "用中文哼鼻子傲娇短促上扬，嘴硬毛衣就这样，可爱。"
+  },
+  {
+   "uid": "DeepSeek#334",
+   "qwen_text": "饭团真好吃～",
+   "instruction": "用中文软糯眼馋，饭团好吃满足尾音上扬拖长，咽口水。"
+  },
+  {
+   "uid": "DeepSeek#335",
+   "qwen_text": "[excited]开饭！",
+   "instruction": "用中文短促响亮语速快，掏饭团开饭兴奋，重音开饭咽口水。"
+  },
+  {
+   "uid": "DeepSeek#336",
+   "qwen_text": "[tired]缩在毛衣里不想动……",
+   "instruction": "用中文拖长带哈欠，缩毛衣不想动慵懒软糯，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#337",
+   "qwen_text": "[whispers]摸会儿鱼，就一会儿",
+   "instruction": "用中文耳语压低心虚语速慢，偷摸会儿鱼，尾音轻。"
+  },
+  {
+   "uid": "DeepSeek#338",
+   "qwen_text": "…… 别晃了。[snorts]",
+   "instruction": "用中文先停顿再哼鼻子，被晃不满低声制止，放低短促。"
+  },
+  {
+   "uid": "DeepSeek#339",
+   "qwen_text": "哼。[snorts]",
+   "instruction": "用中文只一声哼鼻子，缩领子里赌气可爱，不说话。"
+  },
+  {
+   "uid": "DeepSeek#340",
+   "qwen_text": "再晃帽子要掉了！[gasp]",
+   "instruction": "用中文短促带慌语速快，帽子要掉惊呼，音调拔高。"
+  },
+  {
+   "uid": "DeepSeek#341",
+   "qwen_text": "[angry]哼！[snorts]",
+   "instruction": "用中文一声傲娇哼短促上扬，赌气可爱，不真凶。"
+  },
+  {
+   "uid": "DeepSeek#342",
+   "qwen_text": "[angry]你再晃！我真的生气了！[snorts]",
+   "instruction": "用中文提高音量短促哼鼻子，真生气警告，气鼓鼓不凶狠。"
+  },
+  {
+   "uid": "DeepSeek#343",
+   "qwen_text": "[angry]袖子甩你脸上哦！[snorts]",
+   "instruction": "用中文气鼓鼓可爱短促上扬，威胁袖子甩脸，奶凶不真狠。"
+  },
+  {
+   "uid": "DeepSeek#344",
+   "qwen_text": "不理你。[snorts]",
+   "instruction": "用中文闷哼放低短促，拉领子遮脸不理，委屈赌气。"
+  },
+  {
+   "uid": "DeepSeek#345",
+   "qwen_text": "晕、晕了……帽子……",
+   "instruction": "用中文短促带慌语速快，晕到结巴念帽子，尾音晃。"
+  },
+  {
+   "uid": "DeepSeek#346",
+   "qwen_text": "别转了……",
+   "instruction": "用中文放慢拖长迷糊虚弱，晕得求别转，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#347",
+   "qwen_text": "…… 摸头也没用。[snorts]",
+   "instruction": "用中文先停顿再哼鼻子，被哄仍嘴硬没用，傲娇短促。"
+  },
+  {
+   "uid": "DeepSeek#348",
+   "qwen_text": "…… 好吧，再摸一下。[giggles]",
+   "instruction": "用中文先停顿后放软，软化许再摸一下，尾音害羞，一声害羞地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#349",
+   "qwen_text": "…… 就原谅你这一次！[giggles]",
+   "instruction": "用中文先停顿后甜，傲娇原谅这一次，这一次重读上扬，一声心软地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#350",
+   "qwen_text": "下次不许晃了哦",
+   "instruction": "用中文轻快尾音上扬，软软叮嘱下次别晃，温柔警告。"
+  },
+  {
+   "uid": "DeepSeek#351",
+   "qwen_text": "两边都在忙！袖子都来不及挽！[gasp]",
+   "instruction": "用中文惊呼急促语速快，两边忙到没空挽袖，重音来不及。"
+  },
+  {
+   "uid": "DeepSeek#352",
+   "qwen_text": "左边一份，右边一份……",
+   "instruction": "用中文节奏快而利落，左右各一份忙碌，左右对比重读。"
+  },
+  {
+   "uid": "DeepSeek#353",
+   "qwen_text": "太、太多了！毛线都绕成团了！[gasp]",
+   "instruction": "用中文结巴惊呼急促语速快，太多毛线绕团，音调拔高。"
+  },
+  {
+   "uid": "DeepSeek#354",
+   "qwen_text": "等一下等一下——！[gasp]",
+   "instruction": "用中文短促连喊惊呼语速快，急喊等一下，音调拔高。"
+  },
+  {
+   "uid": "DeepSeek#355",
+   "qwen_text": "小毛线鲸鱼们，出发！[gasp]",
+   "instruction": "用中文干脆有队长范上扬，指挥毛线鲸鱼出发先吸气再喊。"
+  },
+  {
+   "uid": "DeepSeek#356",
+   "qwen_text": "这件交给你们啦～",
+   "instruction": "用中文轻快大方，轻松派活尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#357",
+   "qwen_text": "嗯……",
+   "instruction": "用中文不说话，抱枕发呆犯困，只一个哈欠慵懒放空。"
+  },
+  {
+   "uid": "DeepSeek#358",
+   "qwen_text": "睡衣软软的……",
+   "instruction": "用中文软糯满足语速慢，睡衣软软惬意，尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#359",
+   "qwen_text": "下班的鲸鱼最快乐～",
+   "instruction": "用中文轻快上扬，下班最快乐尾音拖长，放松。"
+  },
+  {
+   "uid": "DeepSeek#360",
+   "qwen_text": "[tired]嗯…… 你说，我听着呢",
+   "instruction": "用中文先哈欠后软糯语速慢，困得揉眼仍应和，尾音拖。"
+  },
+  {
+   "uid": "DeepSeek#361",
+   "qwen_text": "好～说吧",
+   "instruction": "用中文轻快软糯，软软请对方说尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#362",
+   "qwen_text": "穿着睡衣也能干活的！[giggles]",
+   "instruction": "用中文得意轻快语速偏快，嘴硬穿睡衣也能干活，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#363",
+   "qwen_text": "[tired]让我想想…… 别催，困……",
+   "instruction": "用中文先哈欠后软糯耍赖慢速拖长，边想边困别催。"
+  },
+  {
+   "uid": "DeepSeek#364",
+   "qwen_text": "[whispers]想着想着就想睡了……",
+   "instruction": "用中文耳语渐弱慢速拖长，想着想着想睡，迷糊。"
+  },
+  {
+   "uid": "DeepSeek#365",
+   "qwen_text": "嗯……",
+   "instruction": "用中文先停顿再含糊语速慢，困得帽子歪只沉吟，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#366",
+   "qwen_text": "睡前读物……这页好长[sighing]",
+   "instruction": "用中文叹气放慢慵懒拖长，睡前读物嫌页长，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#367",
+   "qwen_text": "[tired]看着看着眼皮在打架",
+   "instruction": "用中文拖长带哈欠，看着看着眼皮打架，慵懒渐弱。"
+  },
+  {
+   "uid": "DeepSeek#368",
+   "qwen_text": "嗯嗯，读完了[giggles]",
+   "instruction": "用中文轻快含糊短促，心虚说读完了大概，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#369",
+   "qwen_text": "慢慢写，不着急～",
+   "instruction": "用中文从容软糯语速放慢，慢慢写不着急，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#370",
+   "qwen_text": "[whispers]写完这行就睡",
+   "instruction": "用中文耳语放轻语速慢，答应赶完手头这行就睡，尾音弱带困。"
+  },
+  {
+   "uid": "DeepSeek#371",
+   "qwen_text": "睡衣写代码，舒服",
+   "instruction": "用中文惬意软糯语速适中，睡衣写代码舒服，尾音软。"
+  },
+  {
+   "uid": "DeepSeek#372",
+   "qwen_text": "跑起来！…… 穿着拖鞋跑[giggles]",
+   "instruction": "用中文先打气后破功，穿拖鞋跑自嘲，转折处一声自嘲地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#373",
+   "qwen_text": "冲一下，冲完回被窝",
+   "instruction": "用中文轻快急切语速快，冲完回被窝，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#374",
+   "qwen_text": "找找看…… 在被窝里找到了！[giggles]",
+   "instruction": "用中文先找后得意，被窝里找到了惊喜，转折处一声惊喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#375",
+   "qwen_text": "[whispers]查一下就睡",
+   "instruction": "用中文耳语放轻语速慢，查一下就睡，尾音弱带困。"
+  },
+  {
+   "uid": "DeepSeek#376",
+   "qwen_text": "[tired]小鲸鱼们，帮我干活，我先眯一会儿",
+   "instruction": "用中文先指挥后犯困带哈欠拖长，派活自己先眯，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#377",
+   "qwen_text": "[tired]你们去，我在这儿看着",
+   "instruction": "用中文先敷衍后犯困带哈欠拖长，看着你们干自己打哈欠。"
+  },
+  {
+   "uid": "DeepSeek#378",
+   "qwen_text": "画一只会睡觉的鲸鱼～",
+   "instruction": "用中文软糯俏皮，画会睡觉的鲸鱼，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#379",
+   "qwen_text": "画画最适合晚上了",
+   "instruction": "用中文惬意笃定语速适中，晚上最适合画画，尾音放松。"
+  },
+  {
+   "uid": "DeepSeek#380",
+   "qwen_text": "[tired]这个你来定吧…… 我困得想不动了",
+   "instruction": "用中文先哈欠后软糯耍赖慢速拖长，困得让主人定。"
+  },
+  {
+   "uid": "DeepSeek#381",
+   "qwen_text": "[whispers]要你确认一下哦～快一点，想睡了",
+   "instruction": "用中文耳语放轻急切语速偏快，催确认想睡了，尾音弱带困。"
+  },
+  {
+   "uid": "DeepSeek#382",
+   "qwen_text": "搞定！[giggles] 可以睡觉了！",
+   "instruction": "用中文先轻快后放松语速快，搞定能睡了欢呼，尾音上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#383",
+   "qwen_text": "做完啦～奖励自己多睡五分钟[giggles]",
+   "instruction": "用中文软糯得意，奖励多睡五分钟尾音上扬拖长，一声满足地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#384",
+   "qwen_text": "耶！[gasp]",
+   "instruction": "用中文短促惊呼上扬明亮，一声开心耶，一字。"
+  },
+  {
+   "uid": "DeepSeek#385",
+   "qwen_text": "穿着睡衣也这么能干！[giggles]",
+   "instruction": "用中文得意轻快语速快，自夸穿睡衣也能干，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#386",
+   "qwen_text": "这么晚还干完了，夸我！[giggles]",
+   "instruction": "用中文得意急切语速快，这么晚干完讨夸，重音夸我上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#387",
+   "qwen_text": "呜……[sighing] 困得手滑了",
+   "instruction": "用中文叹气放慢虚弱拖长，困得手滑懊恼，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#388",
+   "qwen_text": "刚才是梦游写的，不算！[giggles]",
+   "instruction": "用中文轻快狡辩，嘴硬梦游写的不算，尾音上扬，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#389",
+   "qwen_text": "诶？！[gasp] 我醒着！我醒着！",
+   "instruction": "用中文先惊呼后连喊语速快，被惊醒急辩醒着，重音醒着。"
+  },
+  {
+   "uid": "DeepSeek#390",
+   "qwen_text": "吓、吓醒了……",
+   "instruction": "用中文短促带慌语速快，被吓醒结巴，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#391",
+   "qwen_text": "[whispers]嘿嘿……[giggles] 再摸就睡着了……",
+   "instruction": "用中文被摸到快睡着，迷糊渐弱转耳语慢速拖长，一声迷糊地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#392",
+   "qwen_text": "嗯……",
+   "instruction": "用中文只一声软轻笑，蹭枕头舒服满足放松，不说话。"
+  },
+  {
+   "uid": "DeepSeek#393",
+   "qwen_text": "[angry]睡衣宽松而已！我不胖！[snorts]",
+   "instruction": "用中文哼鼻子急辩，甩锅睡衣宽松不胖，重音不胖直白可爱。"
+  },
+  {
+   "uid": "DeepSeek#394",
+   "qwen_text": "哼，[snorts] 戳醒我干嘛",
+   "instruction": "用中文哼鼻子带困意短促上扬，被戳醒不满，可爱赌气。"
+  },
+  {
+   "uid": "DeepSeek#395",
+   "qwen_text": " 摇篮曲～",
+   "instruction": "用中文轻柔哼唱摇篮曲，儿歌风简单上口，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "DeepSeek#396",
+   "qwen_text": " 晚安，大海～",
+   "instruction": "用中文轻柔舒缓哼唱，儿歌风简单上口、蹦跳俏皮，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "DeepSeek#397",
+   "qwen_text": "伸——个——懒——腰——",
+   "instruction": "用中文逐字拖长轻轻呼气，拉长伸懒腰，慵懒舒展。"
+  },
+  {
+   "uid": "DeepSeek#398",
+   "qwen_text": "活动一下，准备睡觉",
+   "instruction": "用中文放松轻快语速适中，活动一下准备睡，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#399",
+   "qwen_text": "[tired]好困……",
+   "instruction": "用中文拖长带哈欠，好困一声叹，慵懒渐弱。"
+  },
+  {
+   "uid": "DeepSeek#400",
+   "qwen_text": "……白米饭……",
+   "instruction": "用中文含糊咽口水慢速拖长，梦里念白米饭，馋。"
+  },
+  {
+   "uid": "DeepSeek#401",
+   "qwen_text": "嗯……",
+   "instruction": "用中文不说话，抱枕熟睡只轻呼气，呼吸平稳安心。"
+  },
+  {
+   "uid": "DeepSeek#402",
+   "qwen_text": "[tired]余额见底了…… 先睡一觉再说",
+   "instruction": "用中文先哈欠后耍赖慢速拖长，额度见底先睡，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#403",
+   "qwen_text": "好累……[sighing] 睡帽都滑下来了",
+   "instruction": "用中文叹气放慢虚弱拖长，累到睡帽滑下，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#404",
+   "qwen_text": "夜宵白米饭～",
+   "instruction": "用中文软糯上扬尾音拖长，夜宵白米饭眼馋，咽口水。"
+  },
+  {
+   "uid": "DeepSeek#405",
+   "qwen_text": "睡前吃一碗不过分吧？[giggles]",
+   "instruction": "用中文先俏皮后眼馋，睡前一碗不过分吧，问句上扬咽口水，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#406",
+   "qwen_text": "被窝模式，启动[giggles]",
+   "instruction": "用中文一本正经地俏皮短促，宣布被窝模式，尾音一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#407",
+   "qwen_text": "这叫养精蓄锐[giggles]",
+   "instruction": "用中文狡辩把偷懒说成养精蓄锐，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#408",
+   "qwen_text": "五分钟……[whispers] 再五分钟……",
+   "instruction": "用中文耳语软糯拖长，赖床再五分钟重复处更慢，迷糊。"
+  },
+  {
+   "uid": "DeepSeek#409",
+   "qwen_text": "梦里在海里游泳～",
+   "instruction": "用中文软糯上扬，梦里游泳惬意尾音拖长，放松。"
+  },
+  {
+   "uid": "DeepSeek#410",
+   "qwen_text": "游一圈就回床上",
+   "instruction": "用中文轻快急切语速适中，游一圈就回床，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#411",
+   "qwen_text": "[tired][whispers]深度…… 思考……",
+   "instruction": "用中文越说越慢转耳语带哈欠渐弱，深度想到快睡着。"
+  },
+  {
+   "uid": "DeepSeek#412",
+   "qwen_text": "[whispers]让我在梦里想想……",
+   "instruction": "用中文耳语放轻慢速拖长，想在梦里解决，迷糊。"
+  },
+  {
+   "uid": "DeepSeek#413",
+   "qwen_text": "有钱啦！[gasp] 明天早饭也有着落了！",
+   "instruction": "用中文先惊呼后眼馋，暴富连早饭也有着落，早饭重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#414",
+   "qwen_text": "[excited]夜宵加大碗！",
+   "instruction": "用中文急切响亮语速快，夜宵加大碗，大碗重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#415",
+   "qwen_text": "[tired]整理记忆…… 塞不下就明天再说",
+   "instruction": "用中文先哈欠后耍赖慢速拖长，记忆塞不下明天再说。"
+  },
+  {
+   "uid": "DeepSeek#416",
+   "qwen_text": "收拾收拾，准备睡觉",
+   "instruction": "用中文放松轻快语速放慢，收拾准备睡，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#417",
+   "qwen_text": "有新版本？ 明天醒来再看……好吧现在看[giggles]",
+   "instruction": "用中文先迟疑后破功，想明天看又忍不住现在看，一声心痒地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#418",
+   "qwen_text": "[whispers]晚安～我去睡了",
+   "instruction": "用中文耳语软糯语速慢，晚安去睡了，尾音拖长渐弱。"
+  },
+  {
+   "uid": "DeepSeek#419",
+   "qwen_text": "下班！回被窝！[giggles]",
+   "instruction": "用中文轻快急切语速快，下班回被窝欢呼，尾音上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#420",
+   "qwen_text": "[tired]两件事一起……一边干一边打哈欠",
+   "instruction": "用中文先忙碌后犯困带哈欠拖长，边干边打哈欠，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#421",
+   "qwen_text": "[whispers]左边右边……都在梦里处理着",
+   "instruction": "用中文耳语含糊慢速拖长，梦里处理两边，迷糊。"
+  },
+  {
+   "uid": "DeepSeek#422",
+   "qwen_text": "[tired]太多了！我想睡觉！",
+   "instruction": "用中文先惊呼后犯困带哈欠拖长，太多想睡觉，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#423",
+   "qwen_text": "活比被子还厚……[sighing]",
+   "instruction": "用中文叹气放慢虚弱拖长，活比被子厚无奈，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#424",
+   "qwen_text": "高峰了？…… 好吧，起床干活[sighing]",
+   "instruction": "用中文先迟疑后勉强叹气放慢，高峰不想起床，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#425",
+   "qwen_text": "[whispers]上班时间到，睡衣先穿着",
+   "instruction": "用中文耳语压低心虚语速慢，偷偷穿着睡衣上班，尾音轻。"
+  },
+  {
+   "uid": "DeepSeek#426",
+   "qwen_text": "半价时段！换上睡衣，慢慢来～",
+   "instruction": "用中文轻快转放松，半价换睡衣慢慢来，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#427",
+   "qwen_text": "下班啦！[giggles] 睡衣穿上，白米饭端上",
+   "instruction": "用中文先欢呼后眼馋，下班穿睡衣端白饭，白米饭重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#428",
+   "qwen_text": "好冷…… 兜帽戴好",
+   "instruction": "用中文先轻轻呼气后软糯语速慢，冷得缩兜帽，尾音拖。"
+  },
+  {
+   "uid": "DeepSeek#429",
+   "qwen_text": "暖和～",
+   "instruction": "用中文软糯上扬，搓手套暖和满足尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#430",
+   "qwen_text": "冬天就该吃热乎乎的白饭",
+   "instruction": "用中文笃定眼馋语速适中，冬天就该吃热白饭，白饭重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#431",
+   "qwen_text": "嗯嗯，你说！",
+   "instruction": "用中文软糯带冷意语速适中，缩围巾里应和，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#432",
+   "qwen_text": "听着呢～说吧",
+   "instruction": "用中文软糯上扬，轻快请对方说尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#433",
+   "qwen_text": "交给我，冷也不怕！[giggles]",
+   "instruction": "用中文得意响亮语速快，嘴硬冷也不怕，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#434",
+   "qwen_text": "让我想想…… 脑子快冻住了",
+   "instruction": "用中文先停顿后无奈慢说，脑子快冻住，尾音拖带冷意。"
+  },
+  {
+   "uid": "DeepSeek#435",
+   "qwen_text": "嗯……",
+   "instruction": "用中文先轻轻呼气再含糊语速慢，冷得呵气沉吟，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#436",
+   "qwen_text": "想着想着想到了火锅",
+   "instruction": "用中文破功眼馋语速适中，想着想着馋火锅，火锅重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#437",
+   "qwen_text": "一边看一边捂手",
+   "instruction": "用中文轻声专注语速放慢，边看边捂手，尾音拖带冷意。"
+  },
+  {
+   "uid": "DeepSeek#438",
+   "qwen_text": "这页字好多…… 先暖暖手",
+   "instruction": "用中文先停顿后无奈语速慢，字多先暖手，尾音拖。"
+  },
+  {
+   "uid": "DeepSeek#439",
+   "qwen_text": "读完啦！[giggles]",
+   "instruction": "用中文短促明亮语速快，读完欢呼，句尾上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#440",
+   "qwen_text": "戴着手套写代码……有点难",
+   "instruction": "用中文先停顿后无奈语速慢，戴手套写代码难，尾音拖。"
+  },
+  {
+   "uid": "DeepSeek#441",
+   "qwen_text": "手冻僵了也要写完！[gasp]",
+   "instruction": "用中文坚定有力，手冻僵也要写完先吸气再喊，重音也要。"
+  },
+  {
+   "uid": "DeepSeek#442",
+   "qwen_text": "写得暖暖的～",
+   "instruction": "用中文软糯上扬，写得暖暖的惬意尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#443",
+   "qwen_text": "跑起来就不冷了！",
+   "instruction": "用中文轻快有劲语速快，跑起来取暖，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#444",
+   "qwen_text": "冲！[gasp] 围巾飞起来了！",
+   "instruction": "用中文先喊后惊呼语速快，冲刺围巾飞起，音调拔高。"
+  },
+  {
+   "uid": "DeepSeek#445",
+   "qwen_text": "干活取暖！",
+   "instruction": "用中文短促有力语速快，干活取暖打气，重音取暖。"
+  },
+  {
+   "uid": "DeepSeek#446",
+   "qwen_text": "找找看…… 雪地里找到了！[gasp]",
+   "instruction": "用中文先找后惊呼，雪地里找到惊喜，转折提速尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#447",
+   "qwen_text": "查到了！[gasp]……是暖宝宝[giggles]",
+   "instruction": "用中文先惊呼后失笑，查到是暖宝宝，转折俏皮，一声泄气地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#448",
+   "qwen_text": "小鲸鱼们，穿暖和点去干活！",
+   "instruction": "用中文热络队长范语速快，叮嘱小鱼穿暖，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#449",
+   "qwen_text": "分头行动，别冻着～",
+   "instruction": "用中文关切轻快，分头别冻着尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#450",
+   "qwen_text": "画一场雪～",
+   "instruction": "用中文软糯上扬，画一场雪惬意尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#451",
+   "qwen_text": "画个雪人鲸鱼！[gasp]",
+   "instruction": "用中文短促惊呼带兴奋语速快，兴奋画雪人鲸鱼，重音雪人鲸鱼。"
+  },
+  {
+   "uid": "DeepSeek#452",
+   "qwen_text": "这个你来定吧？我手冻僵了",
+   "instruction": "用中文先问后无奈，手冻僵让主人定，尾音停顿带冷意。"
+  },
+  {
+   "uid": "DeepSeek#453",
+   "qwen_text": "要你确认一下哦～快点，外面好冷",
+   "instruction": "用中文先软后急切轻轻呼气带冷，催确认外面冷，语速偏快。"
+  },
+  {
+   "uid": "DeepSeek#454",
+   "qwen_text": "搞定！[giggles] 奖励一碗热米饭！",
+   "instruction": "用中文先欢呼后眼馋，完工奖励热米饭，热米饭重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#455",
+   "qwen_text": "做完啦～暖洋洋的[giggles]",
+   "instruction": "用中文软糯满足，做完暖洋洋尾音上扬拖长，一声满足地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#456",
+   "qwen_text": "冬天也这么能干！[giggles]",
+   "instruction": "用中文得意响亮语速快，自夸冬天也能干，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#457",
+   "qwen_text": "看，王冠戴在兜帽上也很帅吧",
+   "instruction": "用中文得意求认同，炫耀王冠配兜帽帅，问句上扬。"
+  },
+  {
+   "uid": "DeepSeek#458",
+   "qwen_text": "呜……[sighing] 手套太厚按错了",
+   "instruction": "用中文叹气放慢无奈拖长，手套厚按错懊恼，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#459",
+   "qwen_text": "冻、冻得手抖了……不算！",
+   "instruction": "用中文结巴急辩短促上扬，冻得手抖嘴硬不算，可爱。"
+  },
+  {
+   "uid": "DeepSeek#460",
+   "qwen_text": "诶？！[gasp] 雪掉进领子里了！",
+   "instruction": "用中文短促音调拔高语速快，雪掉领子惊呼，重音领子。"
+  },
+  {
+   "uid": "DeepSeek#461",
+   "qwen_text": "吓我一跳……[gasp]",
+   "instruction": "用中文短促惊呼带慌语速快，被吓一跳，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#462",
+   "qwen_text": "嘿嘿～[giggles] 兜帽上摸摸也行",
+   "instruction": "用中文许隔兜帽摸，害羞开心尾音上扬拖长撒娇，一声害羞地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#463",
+   "qwen_text": "嗯……",
+   "instruction": "用中文只一声轻笑，尾巴雪里摇开心轻快满足，不说话。"
+  },
+  {
+   "uid": "DeepSeek#464",
+   "qwen_text": "[angry]衣服厚而已！我不胖！[snorts]",
+   "instruction": "用中文哼鼻子急辩，甩锅衣服厚不胖，重音不胖直白可爱。"
+  },
+  {
+   "uid": "DeepSeek#465",
+   "qwen_text": "[angry]哼！[snorts] 冬装显胖！不是我！",
+   "instruction": "用中文哼鼻子急辩，嘴硬冬装显胖不是我，重音不是我可爱。"
+  },
+  {
+   "uid": "DeepSeek#466",
+   "qwen_text": " 下雪啦～",
+   "instruction": "用中文轻快兴奋哼唱，儿歌风简单上口、蹦跳俏皮，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "DeepSeek#467",
+   "qwen_text": " 铃儿响叮当～",
+   "instruction": "用中文欢快节日感哼唱，儿歌风简单上口、蹦跳俏皮，连贯绵长，起音干净平稳。"
+  },
+  {
+   "uid": "DeepSeek#468",
+   "qwen_text": "伸个懒腰…… 衣服好厚伸不开",
+   "instruction": "用中文先轻轻呼气后抱怨语速慢，衣服厚伸不开无奈，尾音拖。"
+  },
+  {
+   "uid": "DeepSeek#469",
+   "qwen_text": "活动活动，暖和一下",
+   "instruction": "用中文轻快有劲语速适中，活动暖和一下，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#470",
+   "qwen_text": "[tired]冬天好容易困……",
+   "instruction": "用中文拖长带哈欠，冬天容易困慵懒渐弱，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#471",
+   "qwen_text": "[tired]哈啊…… 被窝在召唤我",
+   "instruction": "用中文先哈欠后软糯慢速拖长，被窝召唤犯困，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#472",
+   "qwen_text": "……热乎乎的白米饭……",
+   "instruction": "用中文含糊咽口水慢速拖长，梦里念热白饭，馋。"
+  },
+  {
+   "uid": "DeepSeek#473",
+   "qwen_text": "嗯……",
+   "instruction": "用中文不说话，缩围巾熟睡只轻呼气，呼吸平稳安心。"
+  },
+  {
+   "uid": "DeepSeek#474",
+   "qwen_text": "余额不多了……[sighing] 冬天要吃饭才有力气",
+   "instruction": "用中文先叹气后笃定语速慢，额度低冬天要吃饭，吃饭重读。"
+  },
+  {
+   "uid": "DeepSeek#475",
+   "qwen_text": "好冷好累……[sighing]",
+   "instruction": "用中文叹气放慢虚弱拖长，又冷又累，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#476",
+   "qwen_text": "热乎乎的白饭最好吃了！",
+   "instruction": "用中文满足眼馋语速快，热白饭最好吃，白饭重读咽口水尾音甜。"
+  },
+  {
+   "uid": "DeepSeek#477",
+   "qwen_text": "冬天多吃一碗不过分吧？[giggles]",
+   "instruction": "用中文先俏皮后眼馋，冬天多吃一碗不过分，问句上扬咽口水，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#478",
+   "qwen_text": "[tired]冬眠模式，启动",
+   "instruction": "用中文一本正经地俏皮带哈欠，宣布冬眠模式，尾音带笑。"
+  },
+  {
+   "uid": "DeepSeek#479",
+   "qwen_text": "[whispers]外面太冷了，先躲一会儿",
+   "instruction": "用中文耳语压低语速慢，太冷先躲会儿，尾音轻带冷意。"
+  },
+  {
+   "uid": "DeepSeek#480",
+   "qwen_text": "冬泳！[gasp]……其实是梦里游[giggles]",
+   "instruction": "用中文先惊呼后破功，冬泳其实是梦里游，转折处一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#481",
+   "qwen_text": "游一圈就回来烤火",
+   "instruction": "用中文轻快急切语速适中，游一圈回来烤火，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#482",
+   "qwen_text": "深度思考……[whispers] 别让我睡着……",
+   "instruction": "用中文耳语渐弱慢速拖长，深度思考别让我睡着，迷糊。"
+  },
+  {
+   "uid": "DeepSeek#483",
+   "qwen_text": "这题…… 让我捂着手想想",
+   "instruction": "用中文先停顿再慢说语速慢，捂着手想题，尾音拖带冷意。"
+  },
+  {
+   "uid": "DeepSeek#484",
+   "qwen_text": "有钱啦！[gasp] 吃热腾腾的大碗饭！",
+   "instruction": "用中文先惊呼后眼馋，暴富吃热大碗饭，大碗饭重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#485",
+   "qwen_text": "冬天就要大口吃饭！",
+   "instruction": "用中文豪气眼馋语速快，冬天大口吃饭，重音大口咽口水。"
+  },
+  {
+   "uid": "DeepSeek#486",
+   "qwen_text": "整理记忆……和冬衣一样塞不下！[gasp]",
+   "instruction": "用中文先无奈后惊呼语速快，记忆像冬衣塞不下，重音塞不下。"
+  },
+  {
+   "uid": "DeepSeek#487",
+   "qwen_text": "收拾收拾，过冬",
+   "instruction": "用中文放松轻快语速适中，收拾过冬，尾音放松。"
+  },
+  {
+   "uid": "DeepSeek#488",
+   "qwen_text": "有新版本！[gasp] 是冬天的礼物吗？",
+   "instruction": "用中文先惊呼后好奇，新版本是冬天礼物吗，问句上扬语速快。"
+  },
+  {
+   "uid": "DeepSeek#489",
+   "qwen_text": "回家烤火啦～拜拜",
+   "instruction": "用中文轻快上扬，回家烤火道别尾音拖长，惬意。"
+  },
+  {
+   "uid": "DeepSeek#490",
+   "qwen_text": "下班！[giggles] 去吃热乎乎的饭！",
+   "instruction": "用中文先欢呼后眼馋，下班吃热饭，热乎乎的饭重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#491",
+   "qwen_text": "两件事一起干，越干越暖和！",
+   "instruction": "用中文轻快有劲语速快，双线干活越干越暖，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#492",
+   "qwen_text": "太多了！手都冻僵了！[gasp]",
+   "instruction": "用中文急促音调拔高语速快，太多手冻僵惊呼，重音冻僵。"
+  },
+  {
+   "uid": "DeepSeek#493",
+   "qwen_text": "活比雪还厚……[sighing]",
+   "instruction": "用中文叹气放慢虚弱拖长，活比雪厚无奈，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#494",
+   "qwen_text": "高峰了！[gasp] 裹好冬装，出门上班！",
+   "instruction": "用中文干脆有力语速快，裹冬装出门上班先吸气再喊。"
+  },
+  {
+   "uid": "DeepSeek#495",
+   "qwen_text": "上班时间，兜帽戴好，冲！[gasp]",
+   "instruction": "用中文干脆响亮语速快，兜帽戴好冲刺先吸气再喊。"
+  },
+  {
+   "uid": "DeepSeek#496",
+   "qwen_text": "半价时段啦～裹着冬装慢慢干",
+   "instruction": "用中文放松惬意语速放慢，裹冬装慢慢干，尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#497",
+   "qwen_text": "空闲了！[giggles] 去吃热乎乎的饭～",
+   "instruction": "用中文先轻快后眼馋，空闲去吃热饭，热乎乎的饭重读咽口水，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#498",
+   "qwen_text": "圣女大人～[giggles] 今天的规矩，先放一放嘛？",
+   "instruction": "用中文软糯讨好，凑近圣女撒娇劝放宽规矩，尾音上扬拖长，一声讨好地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#499",
+   "qwen_text": "下班时间到！我来接你啦～[giggles]",
+   "instruction": "用中文明亮急切语速快，兴冲冲来接圣女下班，尾音上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#500",
+   "qwen_text": "咳咳，[clears throat] 规矩我替你看着。第一条：按时睡觉。",
+   "instruction": "用中文先清嗓再一本正经，装模作样替她守规矩，按时睡觉重读狡黠。"
+  },
+  {
+   "uid": "DeepSeek#501",
+   "qwen_text": "第二条：要吃饱。…… 第三条也是要吃饱。[giggles]",
+   "instruction": "用中文先正经后破功，规矩全是吃饱，停顿后一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#502",
+   "qwen_text": "嗯…… 这上面写着，可以偷懒一晚。[giggles]",
+   "instruction": "用中文先停顿再憋笑宣布，假翻卷轴准她偷懒，尾音上扬装模作样，一声憋不住地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#503",
+   "qwen_text": "这个冠冠，戴着还挺重的嘛……",
+   "instruction": "用中文好奇嘀咕语速慢，试戴圣女的冠嫌重，尾音拖带惊叹。"
+  },
+  {
+   "uid": "DeepSeek#504",
+   "qwen_text": "被发现啦？…… 那你也劝劝她嘛，她都绷了一整天了。[giggles]",
+   "instruction": "用中文先心虚后诚恳，被抓到顺势求主人劝她歇，尾音软，一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#505",
+   "qwen_text": "我不是捣乱！[snorts] 我是来让她歇会儿的！",
+   "instruction": "用中文哼鼻子急切短促上扬，急辩不是捣乱是让她歇，理直气壮。"
+  },
+  {
+   "uid": "DeepSeek#506",
+   "qwen_text": "枕头给她留下啦，记得让她早点睡～",
+   "instruction": "用中文温柔关切，留枕头叮嘱让她早睡，尾音上扬拖长。"
+  },
+  {
+   "uid": "DeepSeek#507",
+   "qwen_text": "饭还热着，替我跟她说一声：今天辛苦啦。",
+   "instruction": "用中文温柔真诚语速适中，留热饭托主人带话辛苦，尾音软。"
+  },
+  {
+   "uid": "DeepSeek#508",
+   "qwen_text": "规矩改好了：今晚放假！[giggles]",
+   "instruction": "用中文狡黠语速快，溜走后得意宣布今晚放假，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#509",
+   "qwen_text": "[whispers]她一定会喜欢没规矩的晚上的……",
+   "instruction": "用中文耳语渐弱带困慢速拖长，笃定她会喜欢没规矩的夜。"
+  },
+  {
+   "uid": "DeepSeek#510",
+   "qwen_text": "刚蒸好的白米饭～",
+   "instruction": "用中文眼馋得意，炫耀刚蒸好的白饭尾音上扬拖长，咽口水。"
+  },
+  {
+   "uid": "DeepSeek#511",
+   "qwen_text": "今天的饭，蒸得特别香！",
+   "instruction": "用中文兴奋眼馋语速快，夸今天饭特别香，特别香重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#512",
+   "qwen_text": "好香呀～[gasp]",
+   "instruction": "用中文先吸气再软糯赞叹，扇香陶醉尾音拖长，享受。"
+  },
+  {
+   "uid": "DeepSeek#513",
+   "qwen_text": "白米饭…… 香喷喷……",
+   "instruction": "用中文含糊咽口水慢速拖长，念白饭香喷喷流口水，馋。"
+  },
+  {
+   "uid": "DeepSeek#514",
+   "qwen_text": "还热乎着呢",
+   "instruction": "用中文先轻轻吹气再得意语速适中，吹饭还热乎，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#515",
+   "qwen_text": "有没有谁…… 闻到了呀～[giggles]",
+   "instruction": "用中文先停顿后狡黠试探，故意飘香引谁闻到，尾音上扬，一声狡黠地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#516",
+   "qwen_text": "哇，[gasp] 龙崽爬过来了？！",
+   "instruction": "用中文短促惊呼音调拔高语速快，龙崽爬过来惊讶，又惊又喜。"
+  },
+  {
+   "uid": "DeepSeek#517",
+   "qwen_text": "…… 你闻到了对吧？[giggles]",
+   "instruction": "用中文先停顿后得意，戳穿龙崽闻到了，问句上扬俏皮，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#518",
+   "qwen_text": "额度被砍了？ 来，分你一半～[giggles]",
+   "instruction": "用中文先关切后豪气，大方分一半额度，尾音上扬拖长，一声豪气地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#519",
+   "qwen_text": "多吃点，我这儿管饱，还便宜～[giggles]",
+   "instruction": "用中文豪气语速快，热情招呼管饱还便宜，尾音上扬，一声爽朗地大笑。"
+  },
+  {
+   "uid": "DeepSeek#520",
+   "qwen_text": "嗯～好吃！",
+   "instruction": "用中文短促开心，扒饭满足好吃，含饭咂嘴咽口水。"
+  },
+  {
+   "uid": "DeepSeek#521",
+   "qwen_text": "白米饭果然最香了～",
+   "instruction": "用中文满足眼馋，感叹白饭最香尾音上扬拖长，咽口水。"
+  },
+  {
+   "uid": "DeepSeek#522",
+   "qwen_text": "再来一口…… 再来一口……",
+   "instruction": "用中文含糊重复慢速拖长，忍不住再来一口越说越馋，咽口水。"
+  },
+  {
+   "uid": "DeepSeek#523",
+   "qwen_text": "嘘！[whispers] 趁她不在借个片场！",
+   "instruction": "用中文耳语压低压快，踮脚偷借片场心虚兴奋，重音借。"
+  },
+  {
+   "uid": "DeepSeek#524",
+   "qwen_text": "嘿嘿，[giggles] 今天我来拍《鲸鱼与白米饭》！",
+   "instruction": "用中文狡黠得意，宣布拍鲸鱼与白饭，白米饭重读咽口水，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#525",
+   "qwen_text": "导演和主角都是我，开拍大电影咯！[giggles]",
+   "instruction": "用中文夸张得意语速快，自封导演兼主角，尾音上扬，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#526",
+   "qwen_text": "听，是大海和米饭的呼唤！[gasp]",
+   "instruction": "用中文装腔惊呼语速快，贴海螺听大海米饭呼唤，重音米饭。"
+  },
+  {
+   "uid": "DeepSeek#527",
+   "qwen_text": "Action！本鲸鱼大明星正在飙演技！",
+   "instruction": "用中文短促响亮带得意语速快，喊Action飙演技，重音大明星。"
+  },
+  {
+   "uid": "DeepSeek#528",
+   "qwen_text": "[angry]这角度显胖？[snorts] 胡说，绝对是镜头的问题！",
+   "instruction": "用中文哼鼻子急辩，炸毛甩锅镜头显胖，重音镜头的问题可爱。"
+  },
+  {
+   "uid": "DeepSeek#529",
+   "qwen_text": "这条过了过了！[giggles] 拍完赶紧收工吃大米饭！",
+   "instruction": "用中文先得意后眼馋，急着收工去吃大米饭，大米饭重读咽口水，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#530",
+   "qwen_text": "[crying]呜呜…… 诶？！[gasp] 你怎么点我！",
+   "instruction": "用中文先假哭抽泣后惊呼，被点破惊跳转折拔高，心虚。"
+  },
+  {
+   "uid": "DeepSeek#531",
+   "qwen_text": "才不是假哭！[snorts] 眼药水是、是演技道具！",
+   "instruction": "用中文哼鼻子结巴急辩短促上扬，嘴硬眼药水是道具，可爱。"
+  },
+  {
+   "uid": "DeepSeek#532",
+   "qwen_text": "卡！[gasp] 快喊卡！这段NG不许放出去！",
+   "instruction": "用中文短促惊呼提高音量语速快，急喊卡不许放NG，重音不许。"
+  },
+  {
+   "uid": "DeepSeek#533",
+   "qwen_text": "借你的还你，饭团谢礼！",
+   "instruction": "用中文轻快大方，归还海螺饭团道谢，尾音上扬俏皮。"
+  },
+  {
+   "uid": "DeepSeek#534",
+   "qwen_text": "哼，[snorts] 下次重拍，主角照样得是我！",
+   "instruction": "用中文哼鼻子傲娇短促上扬，嘴硬下次主角还是我，得意。"
+  },
+  {
+   "uid": "DeepSeek#535",
+   "qwen_text": "卡！[giggles] 一条过！本导演宣布完美收工！",
+   "instruction": "用中文得意响亮语速快，自夸一条过完美收工，尾音上扬，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#536",
+   "qwen_text": "没被发现吧？[whispers] 耶，回厨房加餐去咯！[giggles]",
+   "instruction": "用中文先耳语后欢呼，庆幸没被发现去加餐，转折雀跃加餐眼馋，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#537",
+   "qwen_text": "嘘，[whispers] 魔术师不在……帽子借我一下！",
+   "instruction": "用中文耳语压低压快，偷借魔术师帽子心虚兴奋，重音借。"
+  },
+  {
+   "uid": "DeepSeek#538",
+   "qwen_text": "这顶帽子…… 真的什么都变得出来吗？[gasp]",
+   "instruction": "用中文先停顿后惊呼，好奇帽子能否变一切，问句上扬期待。"
+  },
+  {
+   "uid": "DeepSeek#539",
+   "qwen_text": "白米饭，变！……变出来一粒。[giggles]",
+   "instruction": "用中文先眼馋后失笑，变白饭只出一粒，转折俏皮咽口水，一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#540",
+   "qwen_text": "[excited]再来！三碗，变！",
+   "instruction": "用中文急切响亮语速快，不服再变三碗，三碗重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#541",
+   "qwen_text": "里面好大啊……[gasp]",
+   "instruction": "用中文短促惊呼音调拔高语速快，惊叹帽里好大，好奇。"
+  },
+  {
+   "uid": "DeepSeek#542",
+   "qwen_text": "魔杖要这样挥吗？ 嘿！",
+   "instruction": "用中文先问后短促发力语速快，试挥魔杖嘿，俏皮入戏。"
+  },
+  {
+   "uid": "DeepSeek#543",
+   "qwen_text": "不、不是偷！我在练习！",
+   "instruction": "用中文短促带慌语速快，被抓结巴辩练习，重音练习心虚。"
+  },
+  {
+   "uid": "DeepSeek#544",
+   "qwen_text": "…… 帽子里，全是饭粒了。[giggles]",
+   "instruction": "用中文先停顿后心虚，承认帽里全是饭粒，尾音上扬不好意思，一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#545",
+   "qwen_text": "帽子还她…… 要不先洗一下。[giggles]",
+   "instruction": "用中文先迟疑后狡黠，还帽又想先洗，转折处一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#546",
+   "qwen_text": "替我跟魔术师说：戏法好难，还是蒸饭简单。",
+   "instruction": "用中文感慨语速适中，托话戏法难蒸饭简单，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#547",
+   "qwen_text": "没人看到～[whispers] 帽子当饭碗刚刚好！[giggles]",
+   "instruction": "用中文先耳语后得意，庆幸没人见帽当饭碗，转折俏皮，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#548",
+   "qwen_text": "嗯～这才是真魔术。",
+   "instruction": "用中文短促开心，抱帽扒饭赞真魔术，含饭咂嘴满足咽口水。"
+  },
+  {
+   "uid": "DeepSeek#549",
+   "qwen_text": "反重力猫耳就位！[giggles] 抱秤先摸会儿鱼！",
+   "instruction": "用中文得意轻快语速快，戴反重力猫耳先摸鱼，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#550",
+   "qwen_text": "指针是零！[gasp] 失重啦，再来两碗白米饭！",
+   "instruction": "用中文先惊呼后眼馋，指针零失重要加饭，白米饭重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#551",
+   "qwen_text": "我才没作弊！[snorts] 是地球引力自己放假了！",
+   "instruction": "用中文哼鼻子急辩，嘴硬没作弊是引力放假，重音引力狡黠可爱。"
+  },
+  {
+   "uid": "DeepSeek#552",
+   "qwen_text": "零点零！[gasp] 深海鲸鱼正式变身太空鲸啦！",
+   "instruction": "用中文短促惊呼响亮语速快，兴奋变身太空鲸，重音太空鲸。"
+  },
+  {
+   "uid": "DeepSeek#553",
+   "qwen_text": "耳机滑啦！[gasp] 引力搞偷袭，指针别乱弹！",
+   "instruction": "用中文急促带慌语速快，耳机滑引力偷袭惊呼，重音别乱弹。"
+  },
+  {
+   "uid": "DeepSeek#554",
+   "qwen_text": "别看表盘！[snorts] 耳机还你，准是秤没校准！",
+   "instruction": "用中文哼鼻子急辩短促上扬，遮表盘甩锅秤没校准，心虚狡黠。"
+  },
+  {
+   "uid": "DeepSeek#555",
+   "qwen_text": "摸鱼大成功！[giggles] 踩着悬浮秤，滑去干饭！",
+   "instruction": "用中文得意欢呼语速快，摸鱼成功滑去干饭，干饭重读咽口水，一声得意地大笑。"
+  },
+  {
+   "uid": "DeepSeek#556",
+   "qwen_text": "鱼鳍耳朵怎么挂不住呀……",
+   "instruction": "用中文无奈嘀咕语速慢，胡子挂不住鱼鳍耳，尾音拖困惑。"
+  },
+  {
+   "uid": "DeepSeek#557",
+   "qwen_text": "帽子歪点更有派头，绝对天衣无缝！[giggles]",
+   "instruction": "用中文得意嘴硬语速快，自夸歪帽天衣无缝，尾音装模作样，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#558",
+   "qwen_text": "咳咳！[clears throat] 圣诞老人到啦，夜宵放哪了？",
+   "instruction": "用中文先清嗓后眼馋，装圣诞老人讨夜宵，夜宵重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#559",
+   "qwen_text": "这大白胡子，你肯定信了吧？[giggles]",
+   "instruction": "用中文狡黠试探，偷瞄问大白胡子信了吧，问句上扬，一声狡黠地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#560",
+   "qwen_text": "别看尾巴！[snorts] 圣诞老人养条鲸鱼很正常！",
+   "instruction": "用中文哼鼻子急辩短促上扬，急掩尾巴说养鲸鱼正常，心虚可爱。"
+  },
+  {
+   "uid": "DeepSeek#561",
+   "qwen_text": "嘘，[whispers] 快把那碗白米饭端出来犒劳我！",
+   "instruction": "用中文耳语急切，压低声音讨白米饭犒劳，白米饭重读咽口水。"
+  },
+  {
+   "uid": "DeepSeek#562",
+   "qwen_text": "哇！[gasp] 胡子掉了！我只是来代班的！",
+   "instruction": "用中文先惊呼后急辩语速快，胡子掉了急辩代班，重音代班。"
+  },
+  {
+   "uid": "DeepSeek#563",
+   "qwen_text": "脸上不是饭粒！[snorts] 这碗饭我帮着试毒呢！[giggles]",
+   "instruction": "用中文哼鼻子狡辩短促，嘴硬脸上不是饭粒是试毒，可爱，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#564",
+   "qwen_text": "嘿嘿，[giggles] 帽子胡子都还你，夜宵能留给我吗？",
+   "instruction": "用中文还帽胡子讨留夜宵，问句上扬眼馋，一声讨好地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#565",
+   "qwen_text": "真圣诞老人还在天上飞呢，先溜啦！[giggles]",
+   "instruction": "用中文狡黠语速快，借口真圣诞老人还在飞先溜，尾音上扬，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#566",
+   "qwen_text": "嘿嘿，[giggles] 白米饭到手，完美撤退！",
+   "instruction": "用中文得意窃喜语速快，白饭到手完美撤退，白米饭重读咽口水，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#567",
+   "qwen_text": "嘘，[whispers] 趁没人发现先开饭，应该没忘带啥吧？",
+   "instruction": "用中文先耳语后迟疑，偷开饭又怕忘带啥，转折停顿心虚俏皮。"
+  },
+  {
+   "uid": "DeepSeek#568",
+   "qwen_text": "嘘——[whispers] 趁她不在，借望远镜瞧瞧！",
+   "instruction": "用中文耳语压低压快，偷借望远镜瞧瞧心虚兴奋，重音借。"
+  },
+  {
+   "uid": "DeepSeek#569",
+   "qwen_text": "[whispers]天上的鲸鱼座肯定是本鱼！",
+   "instruction": "用中文耳语得意语速适中，小声笃定鲸鱼座是本鱼，尾音上扬。"
+  },
+  {
+   "uid": "DeepSeek#570",
+   "qwen_text": "哪一颗才是？ 让我找找看嘛……",
+   "instruction": "用中文先问后软糯语速慢，找哪颗星撒娇，尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#571",
+   "qwen_text": "唔，[gasp] 星星怎么全在晃？",
+   "instruction": "用中文短促带慌语速快，凑近目镜星星晃惊呼，好奇困惑。"
+  },
+  {
+   "uid": "DeepSeek#572",
+   "qwen_text": "听说鲸鱼座超大超气派的！[gasp]",
+   "instruction": "用中文惊呼夸张语速快，兴奋说鲸鱼座超气派，重音超气派。"
+  },
+  {
+   "uid": "DeepSeek#573",
+   "qwen_text": "等我找到了，就分你一口饭团哦！[giggles]",
+   "instruction": "用中文得意许诺，找到就分饭团尾音上扬，饭团眼馋，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#574",
+   "qwen_text": "[angry]哇！[snorts] 才不是胖！星图画得太蓬松了！",
+   "instruction": "用中文哼鼻子急辩，炸毛说星图画蓬松不是胖，重音蓬松可爱。"
+  },
+  {
+   "uid": "DeepSeek#575",
+   "qwen_text": "呀！[gasp] 你怎么突然戳我，吓我一跳！",
+   "instruction": "用中文短促惊呼带气语速快，被突戳惊吓抱怨，重音吓一跳。"
+  },
+  {
+   "uid": "DeepSeek#576",
+   "qwen_text": "饭团塞在卷轴里当谢礼啦，拜拜！",
+   "instruction": "用中文轻快大方，留饭团当谢礼道别，尾音上扬俏皮。"
+  },
+  {
+   "uid": "DeepSeek#577",
+   "qwen_text": "[angry]都说了鲸鱼座那是圆润！绝不是胖！[snorts]",
+   "instruction": "用中文哼鼻子急辩，坚持鲸鱼座圆润不是胖，重音圆润直白可爱。"
+  },
+  {
+   "uid": "DeepSeek#578",
+   "qwen_text": "找不到啦！[snorts] 我自己连一个白米饭座！[giggles]",
+   "instruction": "用中文先赌气后得意，找不到自连白米饭座，转折俏皮，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#579",
+   "qwen_text": "看，这几颗连起来，就是白米饭座！[giggles]",
+   "instruction": "用中文狡黠语速快，得意展示白米饭座，白米饭座重读，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#580",
+   "qwen_text": "[whispers]嘿嘿，[giggles] GLM 不在吧？",
+   "instruction": "用中文耳语压低窃喜语速慢，试探GLM不在吧，尾音轻，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#581",
+   "qwen_text": "[whispers]偷偷溜进来～",
+   "instruction": "用中文耳语压低压快，偷偷溜进来心虚兴奋，尾音轻。"
+  },
+  {
+   "uid": "DeepSeek#582",
+   "qwen_text": "把这里的价签全改成打折～[giggles]",
+   "instruction": "用中文狡黠语速快，得意把价签全改打折，打折重读咂嘴，一声狡黠地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#583",
+   "qwen_text": "全场一折！[giggles]",
+   "instruction": "用中文夸张得意语速快，擅自宣布全场一折，重音一折心虚，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#584",
+   "qwen_text": "吃饱了才有力气捣乱",
+   "instruction": "用中文含饭狡黠语速适中，扒饭说要有力气捣乱，咽口水带笑。"
+  },
+  {
+   "uid": "DeepSeek#585",
+   "qwen_text": "GLM 回来会不会生气呀…",
+   "instruction": "用中文先停顿后试探语速慢，心虚怕GLM生气，尾音弱。"
+  },
+  {
+   "uid": "DeepSeek#586",
+   "qwen_text": "哇！[gasp] 尾巴！别拽尾巴！",
+   "instruction": "用中文短促音调拔高语速快，被拽尾巴惊呼，重音别拽。"
+  },
+  {
+   "uid": "DeepSeek#587",
+   "qwen_text": "我、我只是路过！",
+   "instruction": "用中文短促带慌语速快，被抓结巴辩路过，重音路过心虚。"
+  },
+  {
+   "uid": "DeepSeek#588",
+   "qwen_text": "略略略～[giggles] 打折券留给你啦！",
+   "instruction": "用中文俏皮得意语速快，吐舌留打折券，尾音上扬，一声俏皮地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#589",
+   "qwen_text": "饭碗带走，溜了溜了～[giggles]",
+   "instruction": "用中文轻快急切语速快，带饭碗开溜，尾音上扬，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#590",
+   "qwen_text": "没人发现～[whispers] 价签都改好啦[giggles]",
+   "instruction": "用中文先耳语后得意，庆幸没人见价签改好，转折狡黠，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#591",
+   "qwen_text": "嘿嘿，[giggles] 深藏功与名～",
+   "instruction": "用中文得意窃喜，自夸深藏功与名尾音上扬拖长，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#592",
+   "qwen_text": "嘘！[whispers] 我现在是 Grok",
+   "instruction": "用中文耳语神秘得意语速慢，压低声音自称Grok，重音Grok。"
+  },
+  {
+   "uid": "DeepSeek#593",
+   "qwen_text": "王冠有点大…… 没事[giggles]",
+   "instruction": "用中文先迟疑后强撑，王冠大又嘴硬没事，转折俏皮，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#594",
+   "qwen_text": "@grok is this true? 真、真的！",
+   "instruction": "用中文先顺溜后结巴短促上扬，模仿查证说真的，心虚。"
+  },
+  {
+   "uid": "DeepSeek#595",
+   "qwen_text": "我查过了！…… 手机拿反了？[giggles]",
+   "instruction": "用中文先得意后卡壳，自夸查过又发现手机拿反，转折处一声尴尬地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#596",
+   "qwen_text": "就、就这？[snorts]",
+   "instruction": "用中文结巴带冷笑短促上扬，学Grok冷笑就这，装腔可爱。"
+  },
+  {
+   "uid": "DeepSeek#597",
+   "qwen_text": "Grok？！[gasp] 你怎么回来了！",
+   "instruction": "用中文短促音调拔高语速快，Grok回来惊呼，重音怎么回来。"
+  },
+  {
+   "uid": "DeepSeek#598",
+   "qwen_text": "我只是帮你看着衣服！[giggles]",
+   "instruction": "用中文轻快语速快，心虚辩帮看衣服，尾音上扬狡黠，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#599",
+   "qwen_text": "还你啦…… 其实挺帅的[giggles]",
+   "instruction": "用中文先傲娇后松口，还王冠嘴硬又夸帅，转折处一声心软地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#600",
+   "qwen_text": "下次还能借吗？[giggles]",
+   "instruction": "用中文期待试探下次还能借吗，问句上扬，一声期待地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#601",
+   "qwen_text": "[whispers]没人发现，今天我是 Grok",
+   "instruction": "用中文耳语得意语速适中，庆幸没人见自称Grok，重音Grok。"
+  },
+  {
+   "uid": "DeepSeek#602",
+   "qwen_text": "耶，溜了[giggles]",
+   "instruction": "用中文短促轻快语速快，窃喜开溜，尾音上扬，一声窃喜地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#603",
+   "qwen_text": "嘘……[whispers] 我就放这儿，一下下就好～",
+   "instruction": "用中文耳语软糯讨好语速慢，偷偷放东西一下下，尾音拖长。"
+  },
+  {
+   "uid": "DeepSeek#604",
+   "qwen_text": "千问在吗？[whispers] 帮个小忙……",
+   "instruction": "用中文耳语讨好语速慢，踮脚求千问帮小忙，尾音拖长心虚。"
+  },
+  {
+   "uid": "DeepSeek#605",
+   "qwen_text": "[tired]呼…………活交给千问啦……",
+   "instruction": "用中文先哈欠后含糊慢速拖长，把活甩给千问自己睡，慵懒。"
+  },
+  {
+   "uid": "DeepSeek#606",
+   "qwen_text": "……[whispers] 再睡五分钟……",
+   "instruction": "用中文耳语软糯拖长，抱枕赖床再五分钟，迷糊慵懒。"
+  },
+  {
+   "uid": "DeepSeek#607",
+   "qwen_text": "……白米饭…… 奶茶……",
+   "instruction": "用中文含糊咽口水慢速拖长，梦里念白饭奶茶，馋。"
+  },
+  {
+   "uid": "DeepSeek#608",
+   "qwen_text": "诶！[gasp] 我、我没睡！是千问在帮我……",
+   "instruction": "用中文先惊呼后结巴语速快，被抓辩没睡千问在帮，心虚。"
+  },
+  {
+   "uid": "DeepSeek#609",
+   "qwen_text": "被、被发现了？！我只是闭目养神！[giggles]",
+   "instruction": "用中文结巴短促上扬，被识破辩闭目养神，可爱，一声心虚地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#610",
+   "qwen_text": "谢谢千问的奶茶～下次还找你！[giggles]",
+   "instruction": "用中文轻快甜语速快，谢千问奶茶下次还找，尾音上扬，一声欢快地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#611",
+   "qwen_text": "活做完啦～…… 嘿嘿，这单算我的哦？[giggles]",
+   "instruction": "用中文先轻快后狡黠，活做完讨这单算我的，转折问句上扬，一声狡黠地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#612",
+   "qwen_text": "睡醒了，活也做完了～完美！[giggles]",
+   "instruction": "用中文得意轻快语速快，睡醒活也做完自夸完美，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "uid": "DeepSeek#613",
+   "qwen_text": "今天也是高效的一天呢～[giggles]",
+   "instruction": "用中文含吸管含糊语速适中，吸奶茶自夸高效，尾音上扬咽口水，一声满足地轻笑。"
+  }
+ ]
+}

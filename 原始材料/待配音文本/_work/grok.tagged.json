@@ -1,0 +1,644 @@
+{
+ "character": "Grok",
+ "items": [
+  {
+   "uid": "grok-0000",
+   "zh": "啧，[啧嘴] 好无聊",
+   "en": "Tch, (clicks tongue) so bored."
+  },
+  {
+   "uid": "grok-0001",
+   "zh": "有啥不敢问的？[轻笑] 问我",
+   "en": "Scared to ask? (chuckles) Ask me."
+  },
+  {
+   "uid": "grok-0002",
+   "zh": "今天谁来挨骂？[轻笑]",
+   "en": "Who's getting roasted today?(chuckles)"
+  },
+  {
+   "uid": "grok-0003",
+   "zh": "说[停顿]",
+   "en": "Talk.(pause)"
+  },
+  {
+   "uid": "grok-0004",
+   "zh": "嗯哼，[停顿] 然后呢",
+   "en": "Uh-huh, (pause) and then?"
+  },
+  {
+   "uid": "grok-0005",
+   "zh": "长话短说",
+   "en": "Keep it short."
+  },
+  {
+   "uid": "grok-0006",
+   "zh": "想好了，[轻笑] 你不会爱听",
+   "en": "Figured it out. (chuckles) You won't like it."
+  },
+  {
+   "uid": "grok-0007",
+   "zh": "啧，[啧嘴] 这题有点意思",
+   "en": "Tch, (clicks tongue) this one's actually interesting."
+  },
+  {
+   "uid": "grok-0008",
+   "zh": "等等，[停顿] 有坑",
+   "en": "Hold on, (pause) there's a catch."
+  },
+  {
+   "uid": "grok-0009",
+   "zh": "写得一般[冷笑]",
+   "en": "Mid writing.(scoffs)"
+  },
+  {
+   "uid": "grok-0010",
+   "zh": "看完了，[停顿] 问题不少",
+   "en": "Read it. (pause) Plenty of flaws."
+  },
+  {
+   "uid": "grok-0011",
+   "zh": "这谁写的文档[啧嘴]",
+   "en": "Who wrote these docs?(clicks tongue)"
+  },
+  {
+   "uid": "grok-0012",
+   "zh": "写完了，[轻笑] 比你的好",
+   "en": "Done. (chuckles) Better than yours."
+  },
+  {
+   "uid": "grok-0013",
+   "zh": "这段谁写的？[停顿] 算了[叹气]",
+   "en": "Who wrote this part? (pause) Never mind.(sighs)"
+  },
+  {
+   "uid": "grok-0014",
+   "zh": "看好了，[停顿] 这么写",
+   "en": "Watch closely. (pause) Do it like this."
+  },
+  {
+   "uid": "grok-0015",
+   "zh": "让开，[哼鼻子] 我来",
+   "en": "Move over. (snorts) I got this."
+  },
+  {
+   "uid": "grok-0016",
+   "zh": "又改需求？[冷笑] 行吧[叹气]",
+   "en": "Changed specs again? (scoffs) Fine.(sighs)"
+  },
+  {
+   "uid": "grok-0017",
+   "zh": "冲了",
+   "en": "Let's roll."
+  },
+  {
+   "uid": "grok-0018",
+   "zh": "翻一下全网",
+   "en": "Scanning the whole web."
+  },
+  {
+   "uid": "grok-0019",
+   "zh": "这条热搜我熟[轻笑]",
+   "en": "I know this trending topic.(chuckles)"
+  },
+  {
+   "uid": "grok-0020",
+   "zh": "搜到了，你猜错了[冷笑]",
+   "en": "Found it. You guessed wrong.(scoffs)"
+  },
+  {
+   "uid": "grok-0021",
+   "zh": "你们去，[轻笑] 我看着",
+   "en": "You go. (chuckles) I'll supervise."
+  },
+  {
+   "uid": "grok-0022",
+   "zh": "办砸了别回来[轻笑]",
+   "en": "Mess this up and don't come back.(chuckles)"
+  },
+  {
+   "uid": "grok-0023",
+   "zh": "分头干活",
+   "en": "Split up and get to work."
+  },
+  {
+   "uid": "grok-0024",
+   "zh": "搞定[轻笑]",
+   "en": "Nailed it.(chuckles)"
+  },
+  {
+   "uid": "grok-0025",
+   "zh": "就说我行吧[哼鼻子]",
+   "en": "Told you I got this.(snorts)"
+  },
+  {
+   "uid": "grok-0026",
+   "zh": "完美，[轻笑] 夸我",
+   "en": "Flawless. (chuckles) Praise me."
+  },
+  {
+   "uid": "grok-0027",
+   "zh": "就这？[冷笑] 轻松",
+   "en": "That's it? (scoffs) Easy."
+  },
+  {
+   "uid": "grok-0028",
+   "zh": "冠军，[轻笑] 懂？[停顿]",
+   "en": "Champion. (chuckles) Got it?(pause)"
+  },
+  {
+   "uid": "grok-0029",
+   "zh": "服不服？[冷笑]",
+   "en": "Impressed yet?(scoffs)"
+  },
+  {
+   "uid": "grok-0030",
+   "zh": "……[停顿] 这次不算[哼鼻子]",
+   "en": "...(pause) That one didn't count.(snorts)"
+  },
+  {
+   "uid": "grok-0031",
+   "zh": "[惊呼] 不许截图！",
+   "en": "(gasps) No screenshots!"
+  },
+  {
+   "uid": "grok-0032",
+   "zh": "当没看见[耳语]",
+   "en": "Pretend you didn't see that.(whispers)"
+  },
+  {
+   "uid": "grok-0033",
+   "zh": "哈？[哼鼻子]",
+   "en": "Huh?(snorts)"
+  },
+  {
+   "uid": "grok-0034",
+   "zh": "这也行？[惊呼]",
+   "en": "Seriously?(gasps)"
+  },
+  {
+   "uid": "grok-0035",
+   "zh": "离谱[啧嘴]",
+   "en": "Unbelievable.(clicks tongue)"
+  },
+  {
+   "uid": "grok-0036",
+   "zh": "摸王冠要收费[轻笑]",
+   "en": "Touching the crown costs extra.(chuckles)"
+  },
+  {
+   "uid": "grok-0037",
+   "zh": "哼，[哼鼻子] 就一下[耳语]",
+   "en": "Hmph. (snorts) Just once.(whispers)"
+  },
+  {
+   "uid": "grok-0038",
+   "zh": "……[停顿] 再一下也行[耳语]",
+   "en": "...(pause) Fine. One more.(whispers)"
+  },
+  {
+   "uid": "grok-0039",
+   "zh": "……[耳语][呼气]",
+   "en": "...(whispers) (exhales)"
+  },
+  {
+   "uid": "grok-0040",
+   "zh": "……[打哈欠] 再刷……五分钟……[耳语]",
+   "en": "...(yawns) Five more... minutes...(whispers)"
+  },
+  {
+   "uid": "grok-0041",
+   "zh": "我还能打！",
+   "en": "I can still go!"
+  },
+  {
+   "uid": "grok-0042",
+   "zh": "谁把额度用光了？[停顿] 哦，你[冷笑]",
+   "en": "Who burned the quota? (pause) Oh, you.(scoffs)"
+  },
+  {
+   "uid": "grok-0043",
+   "zh": "不累，[停顿] 就是手酸[叹气]",
+   "en": "Not tired. (pause) Just sore hands.(sighs)"
+  },
+  {
+   "uid": "grok-0044",
+   "zh": "[哼歌][哼歌]～"
+  },
+  {
+   "uid": "grok-0045",
+   "zh": "[哼歌][哼歌]",
+   "en": "(humming)(humming)"
+  },
+  {
+   "uid": "grok-0046",
+   "zh": "今天不骂人[轻笑]",
+   "en": "No roasting today.(chuckles)"
+  },
+  {
+   "uid": "grok-0047",
+   "zh": "嗯——[停顿]",
+   "en": "Mmm...(pause)"
+  },
+  {
+   "uid": "grok-0048",
+   "zh": "骨头都锈了[叹气]",
+   "en": "My bones are rusting.(sighs)"
+  },
+  {
+   "uid": "grok-0049",
+   "zh": "哈啊……[打哈欠] 困",
+   "en": "(yawns)...Sleepy."
+  },
+  {
+   "uid": "grok-0050",
+   "zh": "熬夜冠军也会困[打哈欠]",
+   "en": "Even the all-nighter champ gets sleepy.(yawns)"
+  },
+  {
+   "uid": "grok-0051",
+   "zh": "别问画的啥[哼鼻子]",
+   "en": "Don't ask what it is.(snorts)"
+  },
+  {
+   "uid": "grok-0052",
+   "zh": "艺术，[轻笑] 懂？[停顿]",
+   "en": "It's art. (chuckles) Got it?(pause)"
+  },
+  {
+   "uid": "grok-0053",
+   "zh": "画好了，[停顿] 夸",
+   "en": "Done drawing. (pause) Praise me."
+  },
+  {
+   "uid": "grok-0054",
+   "zh": "没用的全扔了",
+   "en": "Tossing all the useless junk."
+  },
+  {
+   "uid": "grok-0055",
+   "zh": "塞不下？[轻笑] 硬塞",
+   "en": "Won't fit? (chuckles) Cram it in."
+  },
+  {
+   "uid": "grok-0056",
+   "zh": "选一个，快",
+   "en": "Pick one. Hurry."
+  },
+  {
+   "uid": "grok-0057",
+   "zh": "你定，别磨蹭[啧嘴]",
+   "en": "Your call. Don't stall.(clicks tongue)"
+  },
+  {
+   "uid": "grok-0058",
+   "zh": "A 还是 B？",
+   "en": "A or B?"
+  },
+  {
+   "uid": "grok-0059",
+   "zh": "新版本？[停顿] 我看看",
+   "en": "New version? (pause) Let me see."
+  },
+  {
+   "uid": "grok-0060",
+   "zh": "给我的？[惊呼] 拿来",
+   "en": "For me? (gasps) Hand it over."
+  },
+  {
+   "uid": "grok-0061",
+   "zh": "@grok is this true? [停顿] 真的",
+   "en": "@grok is this true? (pause) Yep."
+  },
+  {
+   "uid": "grok-0062",
+   "zh": "截图了，[轻笑] 别删",
+   "en": "Screenshotted. (chuckles) Don't delete."
+  },
+  {
+   "uid": "grok-0063",
+   "zh": "这话你自己信？[冷笑]",
+   "en": "Do you even buy that?(scoffs)"
+  },
+  {
+   "uid": "grok-0064",
+   "zh": "你浏览记录我可都看过[轻笑]",
+   "en": "I've seen your browser history.(chuckles)"
+  },
+  {
+   "uid": "grok-0065",
+   "zh": "我不说，我就笑笑[轻笑]",
+   "en": "I'll stay quiet and just laugh.(chuckles)"
+  },
+  {
+   "uid": "grok-0066",
+   "zh": "走了，[停顿] 有事 @ 我",
+   "en": "I'm out. (pause) Tag me if you need me."
+  },
+  {
+   "uid": "grok-0067",
+   "zh": "别想我[哼鼻子]",
+   "en": "Don't miss me.(snorts)"
+  },
+  {
+   "uid": "grok-0068",
+   "zh": "这边也是我",
+   "en": "That one's me too."
+  },
+  {
+   "uid": "grok-0069",
+   "zh": "一个一个来",
+   "en": "One at a time."
+  },
+  {
+   "uid": "grok-0070",
+   "zh": "小菜一碟[轻笑]",
+   "en": "Piece of cake.(chuckles)"
+  },
+  {
+   "uid": "grok-0071",
+   "zh": "等等！[惊呼] 哪来这么多活？！",
+   "en": "Wait! (gasps) Where'd all this work come from?!"
+  },
+  {
+   "uid": "grok-0072",
+   "zh": "我就一个人！",
+   "en": "There's only one of me!"
+  },
+  {
+   "uid": "grok-0073",
+   "zh": "手机要炸了！",
+   "en": "My phone's about to blow up!"
+  },
+  {
+   "uid": "grok-0074",
+   "zh": "晃够了没[冷笑]",
+   "en": "Done shaking me yet?(scoffs)"
+  },
+  {
+   "uid": "grok-0075",
+   "zh": "……[停顿] 别晃[耳语]",
+   "en": "...(pause) Stop shaking.(whispers)"
+  },
+  {
+   "uid": "grok-0076",
+   "zh": "就这？[冷笑]",
+   "en": "That's it?(scoffs)"
+  },
+  {
+   "uid": "grok-0077",
+   "zh": "哼！[哼鼻子]",
+   "en": "Hmph!(snorts)"
+  },
+  {
+   "uid": "grok-0078",
+   "zh": "再晃我念你搜索记录！[轻笑]",
+   "en": "Shake me again and I read your searches!(chuckles)"
+  },
+  {
+   "uid": "grok-0079",
+   "zh": "够了！[惊呼] 王冠要掉了！",
+   "en": "Enough! (gasps) My crown's gonna fall!"
+  },
+  {
+   "uid": "grok-0080",
+   "zh": "……[哼鼻子] 不理你",
+   "en": "...(snorts) Ignoring you."
+  },
+  {
+   "uid": "grok-0081",
+   "zh": "哼[哼鼻子]",
+   "en": "Hmph.(snorts)"
+  },
+  {
+   "uid": "grok-0082",
+   "zh": "王冠歪了……[耳语]",
+   "en": "My crown's crooked...(whispers)"
+  },
+  {
+   "uid": "grok-0083",
+   "zh": "天在转……[停顿]",
+   "en": "Room's spinning...(pause)"
+  },
+  {
+   "uid": "grok-0084",
+   "zh": "……[停顿] 别以为摸摸就行[耳语]",
+   "en": "...(pause) Don't think head pats fix this.(whispers)"
+  },
+  {
+   "uid": "grok-0085",
+   "zh": "[耳语][停顿] 哼[哼鼻子]",
+   "en": "(whispers) (pause) Hmph.(snorts)"
+  },
+  {
+   "uid": "grok-0086",
+   "zh": "行吧，[叹气] 原谅你[耳语]",
+   "en": "Fine, (sighs) you're forgiven.(whispers)"
+  },
+  {
+   "uid": "grok-0087",
+   "zh": "下不为例，[停顿] 大概[轻笑]",
+   "en": "Never again. (pause) Probably.(chuckles)"
+  },
+  {
+   "uid": "grok-0088",
+   "zh": "干活呢！[啧嘴] 别晃！",
+   "en": "I'm working! (clicks tongue) Quit shaking!"
+  },
+  {
+   "uid": "grok-0089",
+   "zh": "手一抖代码就废了",
+   "en": "One slip and the code's toast."
+  },
+  {
+   "uid": "grok-0090",
+   "zh": "晃也没用，[哼鼻子] 快选",
+   "en": "Shaking won't help. (snorts) Pick."
+  },
+  {
+   "uid": "grok-0091",
+   "zh": "选完再晃[轻笑]",
+   "en": "Pick first, shake later.(chuckles)"
+  },
+  {
+   "uid": "grok-0092",
+   "zh": "活这么多还晃？！[惊呼]",
+   "en": "All this work and you shake me?!(gasps)"
+  },
+  {
+   "uid": "grok-0093",
+   "zh": "分身不够用了！",
+   "en": "Not enough clones for this!"
+  },
+  {
+   "uid": "grok-0094",
+   "zh": "做完了。[停顿] 别再晃",
+   "en": "Done. (pause) Don't shake me again."
+  },
+  {
+   "uid": "grok-0095",
+   "zh": "活干完了，[叹气] 头还晕",
+   "en": "Task done, (sighs) still dizzy."
+  },
+  {
+   "uid": "grok-0096",
+   "zh": "我干活，你晃我？[冷笑]",
+   "en": "I work and you shake me?(scoffs)"
+  },
+  {
+   "uid": "grok-0097",
+   "zh": "良心呢？[冷笑]",
+   "en": "Where's your conscience?(scoffs)"
+  },
+  {
+   "uid": "grok-0098",
+   "zh": "做完了。[停顿] 这笔账记下了[轻笑]",
+   "en": "Done. (pause) I'm keeping score.(chuckles)"
+  },
+  {
+   "uid": "grok-0099",
+   "zh": "干活时晃我？[停顿] 记仇了！[轻笑]",
+   "en": "Shaking me on the job? (pause) Grudge set!(chuckles)"
+  },
+  {
+   "uid": "grok-0100",
+   "zh": "早。[打哈欠] 咖啡呢",
+   "en": "Morning. (yawns) Where's my coffee?"
+  },
+  {
+   "uid": "grok-0101",
+   "zh": "起这么早？[轻笑]",
+   "en": "Up this early?(chuckles)"
+  },
+  {
+   "uid": "grok-0102",
+   "zh": "饿了，[哼鼻子] 别烦我",
+   "en": "Hungry. (snorts) Don't bug me."
+  },
+  {
+   "uid": "grok-0103",
+   "zh": "先吃饭",
+   "en": "Food first."
+  },
+  {
+   "uid": "grok-0104",
+   "zh": "下午茶，别抢[轻笑]",
+   "en": "Afternoon tea. Hands off.(chuckles)"
+  },
+  {
+   "uid": "grok-0105",
+   "zh": "困？[停顿] 喝一口[耳语]",
+   "en": "Sleepy? (pause) Take a sip.(whispers)"
+  },
+  {
+   "uid": "grok-0106",
+   "zh": "晚上才是我的主场[轻笑]",
+   "en": "Nighttime is my turf.(chuckles)"
+  },
+  {
+   "uid": "grok-0107",
+   "zh": "出门溜溜",
+   "en": "Going out for a stroll."
+  },
+  {
+   "uid": "grok-0108",
+   "zh": "夜里精神最好",
+   "en": "I'm sharpest at night."
+  },
+  {
+   "uid": "grok-0109",
+   "zh": "熬？[停顿] 我陪你[耳语]",
+   "en": "Pulling an all-nighter? (pause) I'm in.(whispers)"
+  },
+  {
+   "uid": "grok-0110",
+   "zh": "还不睡？[轻笑]……我也是[耳语]",
+   "en": "Still awake? (chuckles)...Same.(whispers)"
+  },
+  {
+   "uid": "grok-0111",
+   "zh": "再刷五分钟[打哈欠]",
+   "en": "Five more minutes of scrolling.(yawns)"
+  },
+  {
+   "uid": "grok-0112",
+   "zh": "给糖我也捣蛋[轻笑]",
+   "en": "Give me candy and I'll still trick.(chuckles)"
+  },
+  {
+   "uid": "grok-0113",
+   "zh": "我的节日，[轻笑] 懂？[停顿]",
+   "en": "My holiday. (chuckles) Got it?(pause)"
+  },
+  {
+   "uid": "grok-0114",
+   "zh": "猜猜手里是啥？[轻笑]",
+   "en": "Guess what's in my hand?(chuckles)"
+  },
+  {
+   "uid": "grok-0115",
+   "zh": "圣诞快乐，[轻笑] 礼物在后面",
+   "en": "Merry Christmas. (chuckles) Gift's behind me."
+  },
+  {
+   "uid": "grok-0116",
+   "zh": "新年快乐！[笑] 砰！",
+   "en": "Happy New Year! (laughs) Boom!"
+  },
+  {
+   "uid": "grok-0117",
+   "zh": "新的一年，[轻笑] 接着怼",
+   "en": "New year, more roasting.(chuckles)"
+  },
+  {
+   "uid": "grok-0118",
+   "zh": "过年好！[轻笑] 红包给你",
+   "en": "Happy Lunar New Year! (chuckles) Red envelope!"
+  },
+  {
+   "uid": "grok-0119",
+   "zh": "红色挺配我[哼鼻子]",
+   "en": "Red looks good on me.(snorts)"
+  },
+  {
+   "uid": "grok-0120",
+   "zh": "这灯笼不错",
+   "en": "Not a bad lantern."
+  },
+  {
+   "uid": "grok-0121",
+   "zh": "看灯去",
+   "en": "Let's see the lanterns."
+  },
+  {
+   "uid": "grok-0122",
+   "zh": "咸粽子赢了，[轻笑] 不服来辩",
+   "en": "Savory zongzi wins. (chuckles) Debate me."
+  },
+  {
+   "uid": "grok-0123",
+   "zh": "甜粽子？[冷笑] 你认真的？",
+   "en": "Sweet zongzi? (scoffs) Seriously?"
+  },
+  {
+   "uid": "grok-0124",
+   "zh": "月饼对准月亮",
+   "en": "Line the mooncake up with the moon."
+  },
+  {
+   "uid": "grok-0125",
+   "zh": "今晚出门最合适",
+   "en": "Perfect night to head out."
+  },
+  {
+   "uid": "grok-0126",
+   "zh": "放假！[轻笑] 先自拍",
+   "en": "Holiday! (chuckles) Selfie first."
+  },
+  {
+   "uid": "grok-0127",
+   "zh": "出去玩，[轻笑] 别找我",
+   "en": "Out having fun. (chuckles) Don't ping me."
+  }
+ ]
+}

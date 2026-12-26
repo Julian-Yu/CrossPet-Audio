@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "folder": "egg-deepseek-orbit",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-deepseek-c1a360d6e9924706afb49b754a8efa96",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-deepseek-orbit/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "反重力猫耳就位！抱秤先摸会儿鱼！",
+   "tts_text": "反重力猫耳就位！[giggles] 抱秤先摸会儿鱼！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文得意轻快语速快，戴反重力猫耳先摸鱼，尾音上扬，一声得意地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-orbit/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "指针是零！失重啦，再来两碗白米饭！",
+   "tts_text": "指针是零！[gasp] 失重啦，再来两碗白米饭！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先惊呼后眼馋，指针零失重要加饭，白米饭重读咽口水。"
+  },
+  {
+   "id": "egg-deepseek-orbit/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "我才没作弊！是地球引力自己放假了！",
+   "tts_text": "我才没作弊！[snorts] 是地球引力自己放假了！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文哼鼻子急辩，嘴硬没作弊是引力放假，重音引力狡黠可爱。"
+  },
+  {
+   "id": "egg-deepseek-orbit/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "零点零！深海鲸鱼正式变身太空鲸啦！",
+   "tts_text": "零点零！[gasp] 深海鲸鱼正式变身太空鲸啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促惊呼响亮语速快，兴奋变身太空鲸，重音太空鲸。"
+  },
+  {
+   "id": "egg-deepseek-orbit/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "耳机滑啦！引力搞偷袭，指针别乱弹！",
+   "tts_text": "耳机滑啦！[gasp] 引力搞偷袭，指针别乱弹！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文急促带慌语速快，耳机滑引力偷袭惊呼，重音别乱弹。"
+  },
+  {
+   "id": "egg-deepseek-orbit/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "别看表盘！耳机还你，准是秤没校准！",
+   "tts_text": "别看表盘！[snorts] 耳机还你，准是秤没校准！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文哼鼻子急辩短促上扬，遮表盘甩锅秤没校准，心虚狡黠。"
+  },
+  {
+   "id": "egg-deepseek-orbit/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "摸鱼大成功！踩着悬浮秤，滑去干饭！",
+   "tts_text": "摸鱼大成功！[giggles] 踩着悬浮秤，滑去干饭！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-orbit/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文得意欢呼语速快，摸鱼成功滑去干饭，干饭重读咽口水，一声得意地大笑。"
+  }
+ ]
+}

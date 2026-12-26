@@ -1,0 +1,170 @@
+{
+ "folder": "egg-kimi-jingle",
+ "character": "Kimi",
+ "voice_id": "voc_B7SvGgLdoZsaYh4L_skSL9My",
+ "source": "characters/egg-kimi-jingle/character.json",
+ "note": "角色按 name 字段判定（彩蛋 folder 名可能与角色不同）；en 条目来自 en-lines.js 翻译映射；{xxx} 为运行时变量，保留原样",
+ "entries": [
+  {
+   "id": "egg-kimi-jingle/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "红格围巾配小铃铛，一摇就是前奏呀！",
+   "tts_text": "红格围巾配小铃铛，一摇就是前奏呀！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "兴奋介绍新装扮的音乐妙用，语速快、语调上扬，像发现新乐器般惊喜。"
+  },
+  {
+   "id": "egg-kimi-jingle/pop/0:en",
+   "action": "pop",
+   "idx": 0,
+   "original": "Plaid scarf and bells—instant prelude!",
+   "tts_text": "Plaid scarf and bells—instant prelude!",
+   "lang": "en",
+   "file": "../../音频/egg-kimi-jingle/pop_0_en.wav",
+   "status": "ready",
+   "zh_source": "红格围巾配小铃铛，一摇就是前奏呀！",
+   "instructions": "Excitedly showing how her outfit makes music; fast, rising pitch, delighted as if discovering a new instrument."
+  },
+  {
+   "id": "egg-kimi-jingle/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "铃铛系在弓尖，月光和雪花都能和声！",
+   "tts_text": "铃铛系在弓尖，[停顿] 月光和雪花都能和声！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "梦幻地描述音乐奇想，前半句轻快，停顿后放慢拖长，语气陶醉向往。"
+  },
+  {
+   "id": "egg-kimi-jingle/pretend/0:en",
+   "action": "pretend",
+   "idx": 0,
+   "original": "Bell on my bow tip—moonlight in harmony!",
+   "tts_text": "Bell on my bow tip—(pause) moonlight in harmony!",
+   "lang": "en",
+   "file": "../../音频/egg-kimi-jingle/pretend_0_en.wav",
+   "status": "ready",
+   "zh_source": "铃铛系在弓尖，月光和雪花都能和声！",
+   "instructions": "Dreamily describing a musical fantasy: brisk first half, then slowing after the pause into a wistful, enchanted tone."
+  },
+  {
+   "id": "egg-kimi-jingle/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "悄悄开场圣诞独奏，雪夜正好当指挥！",
+   "tts_text": "[耳语] 悄悄开场圣诞独奏，雪夜正好当指挥！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "分享秘密计划般耳语，轻而急切，气息感强，后半句稍扬带梦幻笑意。"
+  },
+  {
+   "id": "egg-kimi-jingle/pretend/1:en",
+   "action": "pretend",
+   "idx": 1,
+   "original": "Secret Christmas solo! Let snow conduct.",
+   "tts_text": "(whispers) Secret Christmas solo! Let snow conduct.",
+   "lang": "en",
+   "file": "../../音频/egg-kimi-jingle/pretend_1_en.wav",
+   "status": "ready",
+   "zh_source": "悄悄开场圣诞独奏，雪夜正好当指挥！",
+   "instructions": "Whispering a secret plan to the user; soft but eager, breathy, with a dreamy lift at the end."
+  },
+  {
+   "id": "egg-kimi-jingle/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "借颗铃铛配琴弓，连风都踩着圆舞曲！",
+   "tts_text": "借颗铃铛配琴弓，连风都踩着圆舞曲！[笑]",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "越说越兴奋的奇想，语速快、音调逐句上扬，末尾开心笑出来。"
+  },
+  {
+   "id": "egg-kimi-jingle/pretend/2:en",
+   "action": "pretend",
+   "idx": 2,
+   "original": "Bow plus bell—even the wind's waltzing!",
+   "tts_text": "Bow plus bell—even the wind's waltzing! (laughs)",
+   "lang": "en",
+   "file": "../../音频/egg-kimi-jingle/pretend_2_en.wav",
+   "status": "ready",
+   "zh_source": "借颗铃铛配琴弓，连风都踩着圆舞曲！",
+   "instructions": "A fantasy growing more exciting as she talks; quick pace, rising pitch, bursting into a happy laugh."
+  },
+  {
+   "id": "egg-kimi-jingle/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "坏了捂不住！这铃铛自己唱上高音啦！",
+   "tts_text": "坏了捂不住！[惊呼] 这铃铛自己唱上高音啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "捂不住铃铛的慌张惊呼，语速快、音调高，又急又好笑，不带真怒。"
+  },
+  {
+   "id": "egg-kimi-jingle/caught/0:en",
+   "action": "caught",
+   "idx": 0,
+   "original": "Can't muffle it! This bell wants a solo!",
+   "tts_text": "Can't muffle it! (gasps) This bell wants a solo!",
+   "lang": "en",
+   "file": "../../音频/egg-kimi-jingle/caught_0_en.wav",
+   "status": "ready",
+   "zh_source": "坏了捂不住！这铃铛自己唱上高音啦！",
+   "instructions": "Flustered gasp as the bell won't be muffled; fast, high-pitched, panicked but amused, never truly angry."
+  },
+  {
+   "id": "egg-kimi-jingle/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "铃铛还回去啦，谢谢聆听，认真谢幕！",
+   "tts_text": "铃铛还回去啦，谢谢聆听，认真谢幕！[笑]",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "像正式谢幕般明快宣布，语速偏快、字字清晰，末尾灿烂大笑。"
+  },
+  {
+   "id": "egg-kimi-jingle/bye/0:en",
+   "action": "bye",
+   "idx": 0,
+   "original": "Bell's back on the scarf! Taking my bow!",
+   "tts_text": "Bell's back on the scarf! Taking my bow! (laughs)",
+   "lang": "en",
+   "file": "../../音频/egg-kimi-jingle/bye_0_en.wav",
+   "status": "ready",
+   "zh_source": "铃铛还回去啦，谢谢聆听，认真谢幕！",
+   "instructions": "A bright, formal curtain-call announcement; quick and clearly enunciated, ending in a radiant laugh."
+  },
+  {
+   "id": "egg-kimi-jingle/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "围巾裹铃全静音，踮脚回月亮写新曲！",
+   "tts_text": "围巾裹铃全静音，[耳语] 踮脚回月亮写新曲！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "踮脚溜走的耳语，极轻极快，气息感强，末尾带梦幻的雀跃。"
+  },
+  {
+   "id": "egg-kimi-jingle/escape/0:en",
+   "action": "escape",
+   "idx": 0,
+   "original": "All muffled! Tiptoeing back to the moon!",
+   "tts_text": "All muffled! (whispers) Tiptoeing back to the moon!",
+   "lang": "en",
+   "file": "../../音频/egg-kimi-jingle/escape_0_en.wav",
+   "status": "ready",
+   "zh_source": "围巾裹铃全静音，踮脚回月亮写新曲！",
+   "instructions": "Tiptoeing away in a whisper: very soft and quick, breathy, with a dreamy skip of excitement at the end."
+  }
+ ]
+}

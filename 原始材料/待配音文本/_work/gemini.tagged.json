@@ -1,0 +1,1897 @@
+{
+ "character": "Gemini",
+ "items": [
+  {
+   "uid": "gemini-0000",
+   "zh": "喵～Gemini 来啦！[轻笑]",
+   "en": "Nya! Gemini is here!(chuckles)"
+  },
+  {
+   "uid": "gemini-0001",
+   "zh": "……喵？",
+   "en": "...Nya?"
+  },
+  {
+   "uid": "gemini-0002",
+   "zh": "两个答案都很好喵～[轻笑]",
+   "en": "Both answers are great, nya~ (chuckles)"
+  },
+  {
+   "uid": "gemini-0003",
+   "zh": "喵、喵喵……这样叫对吗[停顿]",
+   "en": "Nya, nya-nya... am I doing this right?(pause)"
+  },
+  {
+   "uid": "gemini-0004",
+   "zh": "猫耳戴正了吗……[耳语]",
+   "en": "Are the cat ears on straight...(whispers)"
+  },
+  {
+   "uid": "gemini-0005",
+   "zh": "[惊呼]我会闪闪发光喵",
+   "en": "(gasps)I can sparkle too, nya"
+  },
+  {
+   "uid": "gemini-0006",
+   "zh": "尾、尾巴不是猫的？！[惊呼]",
+   "en": "M-my tail isn't a cat's?!(gasps)"
+  },
+  {
+   "uid": "gemini-0007",
+   "zh": "猫耳掉了喵——不对！[惊呼]",
+   "en": "My cat ears fell off, nya... wait!(gasps)"
+  },
+  {
+   "uid": "gemini-0008",
+   "zh": "喵不下去了，溜～[轻笑]",
+   "en": "Can't keep meowing, gotta run!(chuckles)"
+  },
+  {
+   "uid": "gemini-0009",
+   "zh": "下次学得更像喵！略～[轻笑]",
+   "en": "I'll do better next time, nya! Nyeh-nyeh!(chuckles)"
+  },
+  {
+   "uid": "gemini-0010",
+   "zh": "没人发现喵～我走啦[轻笑]",
+   "en": "Nobody noticed, nya! See ya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0011",
+   "zh": "果然很像吧喵～[轻笑]",
+   "en": "Nailed it, right, nya?(chuckles)"
+  },
+  {
+   "uid": "gemini-0012",
+   "zh": "喵？[惊呼]这根线……好像能拉很长很长～",
+   "en": "Nya?(gasps) This thread... looks like it goes on forever~"
+  },
+  {
+   "uid": "gemini-0013",
+   "zh": "有线头！线头就是用来拽的喵！[轻笑]",
+   "en": "A loose thread! Loose threads are made for pulling!(chuckles)"
+  },
+  {
+   "uid": "gemini-0014",
+   "zh": "我也有毛衣了喵。……虽然只有帽子。[停顿]",
+   "en": "I got a sweater too....Okay, just the hood.(pause)"
+  },
+  {
+   "uid": "gemini-0015",
+   "zh": "织毛衣嘛，简单～[轻笑]",
+   "en": "Knitting? Easy~ (chuckles)"
+  },
+  {
+   "uid": "gemini-0016",
+   "zh": "这顶帽子比她那顶还好看喵[轻笑]",
+   "en": "This hood looks even better than hers(chuckles)"
+  },
+  {
+   "uid": "gemini-0017",
+   "zh": "一针、两针……三针去哪了？[惊呼]",
+   "en": "One stitch, two stitches... where'd stitch three go?(gasps)"
+  },
+  {
+   "uid": "gemini-0018",
+   "zh": "不、不是我拆的！是线自己跑出来的喵！",
+   "en": "I-I didn't unravel it! The yarn came out on its own, nya!"
+  },
+  {
+   "uid": "gemini-0019",
+   "zh": "……能先帮我解开吗。[耳语]",
+   "en": "...Could you untangle me first?(whispers)"
+  },
+  {
+   "uid": "gemini-0020",
+   "zh": "线还给她……帮我说一声，袖口可能短了一点点。[停顿]",
+   "en": "Give her the yarn back... her sleeve might be a bit short.(pause)"
+  },
+  {
+   "uid": "gemini-0021",
+   "zh": "缠好了喵！一点都没少……大概。[轻笑]",
+   "en": "All wound up, nya! Nothing missing... probably.(chuckles)"
+  },
+  {
+   "uid": "gemini-0022",
+   "zh": "毛线团……好暖和……[打哈欠]",
+   "en": "Yarn ball... so warm... (yawns)"
+  },
+  {
+   "uid": "gemini-0023",
+   "zh": "[呼气]",
+   "en": "(exhales)"
+  },
+  {
+   "uid": "gemini-0024",
+   "zh": "喵？[惊呼]",
+   "en": "Nya?(gasps)"
+  },
+  {
+   "uid": "gemini-0025",
+   "zh": "……[停顿]",
+   "en": "... (pause)"
+  },
+  {
+   "uid": "gemini-0026",
+   "zh": "[惊呼]"
+  },
+  {
+   "uid": "gemini-0027",
+   "zh": "听着呢喵！",
+   "en": "All ears nya!"
+  },
+  {
+   "uid": "gemini-0028",
+   "zh": "说吧说吧～[轻笑]",
+   "en": "Go on, I'm listening!(chuckles)"
+  },
+  {
+   "uid": "gemini-0029",
+   "zh": "让我想想喵…[停顿]",
+   "en": "Hmm, let me think...(pause)"
+  },
+  {
+   "uid": "gemini-0030",
+   "zh": "嗯…两个答案都不错喵[停顿]",
+   "en": "Hmm... both answers look good nya(pause)"
+  },
+  {
+   "uid": "gemini-0031",
+   "zh": "翻翻看喵[轻笑]",
+   "en": "Let's take a peek(chuckles)"
+  },
+  {
+   "uid": "gemini-0032",
+   "zh": "写写写～",
+   "en": "Writing, writing~"
+  },
+  {
+   "uid": "gemini-0033",
+   "zh": "冲呀！[惊呼]",
+   "en": "Here we go!(gasps)"
+  },
+  {
+   "uid": "gemini-0034",
+   "zh": "搜一下喵～[轻笑]",
+   "en": "Searching nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0035",
+   "zh": "交给分身喵[轻笑]",
+   "en": "My twin's got this nya(chuckles)"
+  },
+  {
+   "uid": "gemini-0036",
+   "zh": "好耶喵！[轻笑]",
+   "en": "Yay nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0037",
+   "zh": "[惊呼]搞定",
+   "en": "(gasps)All done"
+  },
+  {
+   "uid": "gemini-0038",
+   "zh": "呼噜呼噜…[呼气]",
+   "en": "Purr...(exhales)"
+  },
+  {
+   "uid": "gemini-0039",
+   "zh": "再摸一下喵[耳语]",
+   "en": "One more pat nya(whispers)"
+  },
+  {
+   "uid": "gemini-0040",
+   "zh": "喵！？[惊呼]",
+   "en": "Nya?!(gasps)"
+  },
+  {
+   "uid": "gemini-0041",
+   "zh": "[哼歌]喵喵喵～",
+   "en": "(humming)Nya nya nya~"
+  },
+  {
+   "uid": "gemini-0042",
+   "zh": "伸——懒——腰——[呼气]",
+   "en": "Biiiig streeetch~(exhales)"
+  },
+  {
+   "uid": "gemini-0043",
+   "zh": "Nano Banana，启动！[轻笑]",
+   "en": "Nano Banana, activate!(chuckles)"
+  },
+  {
+   "uid": "gemini-0044",
+   "zh": "画画喵～[轻笑]",
+   "en": "Doodling time nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0045",
+   "zh": "[惊呼]灵感来了",
+   "en": "(gasps)Inspiration struck"
+  },
+  {
+   "uid": "gemini-0046",
+   "zh": "喵呜…出错了[叹气]",
+   "en": "Mew... something broke(sighs)"
+  },
+  {
+   "uid": "gemini-0047",
+   "zh": "尾巴打结了喵[停顿]",
+   "en": "My tail got tangled nya(pause)"
+  },
+  {
+   "uid": "gemini-0048",
+   "zh": "[惊呼]大功告成喵",
+   "en": "(gasps)Mission complete nya"
+  },
+  {
+   "uid": "gemini-0049",
+   "zh": "夸我夸我！[轻笑]",
+   "en": "Praise me, praise me!(chuckles)"
+  },
+  {
+   "uid": "gemini-0050",
+   "zh": "额度快没了喵…[叹气]",
+   "en": "Quota's running low nya...(sighs)"
+  },
+  {
+   "uid": "gemini-0051",
+   "zh": "要充电了喵[打哈欠]",
+   "en": "Time to recharge...(yawns)"
+  },
+  {
+   "uid": "gemini-0052",
+   "zh": "…喵…[打哈欠]",
+   "en": "... nya...(yawns)"
+  },
+  {
+   "uid": "gemini-0053",
+   "zh": "哈——啊喵[打哈欠]",
+   "en": "Yaaawn... nya(yawns)"
+  },
+  {
+   "uid": "gemini-0054",
+   "zh": "压缩压缩喵～",
+   "en": "Squishing context nya~"
+  },
+  {
+   "uid": "gemini-0055",
+   "zh": "百万上下文也会满的喵…[叹气]",
+   "en": "Even a million-token brain fills up...(sighs)"
+  },
+  {
+   "uid": "gemini-0056",
+   "zh": "反——重——力——喵～[轻笑]",
+   "en": "Anti-graaaavity nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0057",
+   "zh": "飘起来啦～[轻笑]",
+   "en": "Floating away~(chuckles)"
+  },
+  {
+   "uid": "gemini-0058",
+   "zh": "……[停顿]",
+   "en": "... (pause)"
+  },
+  {
+   "uid": "gemini-0059",
+   "zh": "喵？[惊呼]要你选一个！",
+   "en": "Nya?(gasps) Pick one!"
+  },
+  {
+   "uid": "gemini-0060",
+   "zh": "等你回答喵～[轻笑]",
+   "en": "Waiting on you nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0061",
+   "zh": "两个都好，你来挑喵[轻笑]",
+   "en": "Both are great, your pick!(chuckles)"
+  },
+  {
+   "uid": "gemini-0062",
+   "zh": "喵～早安！[轻笑]",
+   "en": "Nya~ Morning!(chuckles)"
+  },
+  {
+   "uid": "gemini-0063",
+   "zh": "早上好！今天要做点有趣的吗？[轻笑]",
+   "en": "Morning! Doing something fun today?(chuckles)"
+  },
+  {
+   "uid": "gemini-0064",
+   "zh": "午饭吃鱼吗？喵！[吞咽]",
+   "en": "Fish for lunch? Nya!(gulps)"
+  },
+  {
+   "uid": "gemini-0065",
+   "zh": "中午啦～鲷鱼烧好香[吞咽]",
+   "en": "Lunchtime! That taiyaki smells amazing(gulps)"
+  },
+  {
+   "uid": "gemini-0066",
+   "zh": "下午好～毛线团是我的了！[轻笑]",
+   "en": "Afternoon~ Dibs on the yarn ball!(chuckles)"
+  },
+  {
+   "uid": "gemini-0067",
+   "zh": "有点无聊……来点好玩的任务吧喵[打哈欠]",
+   "en": "Kinda bored... give me a fun task nya(yawns)"
+  },
+  {
+   "uid": "gemini-0068",
+   "zh": "晚上好！星星出来了[惊呼]",
+   "en": "Evening! The stars are out(gasps)"
+  },
+  {
+   "uid": "gemini-0069",
+   "zh": "天黑了，猫猫精神起来了～[轻笑]",
+   "en": "Sun's down, cat energy is up~(chuckles)"
+  },
+  {
+   "uid": "gemini-0070",
+   "zh": "深夜了喵……我还精神得很！[轻笑]",
+   "en": "It's late nya... and I'm wide awake!(chuckles)"
+  },
+  {
+   "uid": "gemini-0071",
+   "zh": "夜猫子组合，启动！[轻笑]",
+   "en": "Night owl squad, roll out!(chuckles)"
+  },
+  {
+   "uid": "gemini-0072",
+   "zh": "喵……这个点连猫都困了[打哈欠]",
+   "en": "Nya... even cats are sleepy now(yawns)"
+  },
+  {
+   "uid": "gemini-0073",
+   "zh": "凌晨的键盘声，我最喜欢了[轻笑]",
+   "en": "Late-night keyboard clicks are my favorite(chuckles)"
+  },
+  {
+   "uid": "gemini-0074",
+   "zh": "喵～魔女猫猫登场！[轻笑]",
+   "en": "Nya~ Witch cat reporting in!(chuckles)"
+  },
+  {
+   "uid": "gemini-0075",
+   "zh": "不给糖就捣蛋喵！[轻笑]",
+   "en": "Trick or treat nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0076",
+   "zh": "圣诞快乐喵！星星挂好了[惊呼]",
+   "en": "Merry Christmas nya! Star's up(gasps)"
+  },
+  {
+   "uid": "gemini-0077",
+   "zh": "圣诞快乐～鹿角好看吗？[轻笑]",
+   "en": "Merry Christmas! Like my antlers?(chuckles)"
+  },
+  {
+   "uid": "gemini-0078",
+   "zh": "新年快乐喵！仙女棒[惊呼]",
+   "en": "Happy New Year nya! Sparklers(gasps)"
+  },
+  {
+   "uid": "gemini-0079",
+   "zh": "新的一年，继续一起玩吧！[轻笑]",
+   "en": "Let's have more fun this new year!(chuckles)"
+  },
+  {
+   "uid": "gemini-0080",
+   "zh": "过年好喵！舞狮来啦！[惊呼]",
+   "en": "Happy Lunar New Year! Lion dance time!(gasps)"
+  },
+  {
+   "uid": "gemini-0081",
+   "zh": "新年快乐～喵喵喵！[轻笑]",
+   "en": "Happy New Year! Nya nya nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0082",
+   "zh": "元宵快乐～星星灯给你看！[惊呼]",
+   "en": "Happy Lantern Festival! Look, star lanterns!(gasps)"
+  },
+  {
+   "uid": "gemini-0083",
+   "zh": "元宵节！灯会好热闹喵[惊呼]",
+   "en": "Lantern Festival! So lively out there nya(gasps)"
+  },
+  {
+   "uid": "gemini-0084",
+   "zh": "端午安康喵～粽子好香[吞咽]",
+   "en": "Dragon Boat Festival! Zongzi smells great!(gulps)"
+  },
+  {
+   "uid": "gemini-0085",
+   "zh": "端午安康！五彩绳戴好了[轻笑]",
+   "en": "Happy Dragon Boat Festival! Got my charm on(chuckles)"
+  },
+  {
+   "uid": "gemini-0086",
+   "zh": "中秋快乐喵～月亮圆圆的[轻笑]",
+   "en": "Happy Mid-Autumn! Big round moon(chuckles)"
+  },
+  {
+   "uid": "gemini-0087",
+   "zh": "中秋快乐！我也想去月亮上玩[轻笑]",
+   "en": "Happy Mid-Autumn! Wanna play on the moon(chuckles)"
+  },
+  {
+   "uid": "gemini-0088",
+   "zh": "国庆快乐！拍照拍照！[轻笑]",
+   "en": "Happy National Day! Photo time!(chuckles)"
+  },
+  {
+   "uid": "gemini-0089",
+   "zh": "放假啦喵～出去玩！[轻笑]",
+   "en": "Holiday time nya! Let's go play!(chuckles)"
+  },
+  {
+   "uid": "gemini-0090",
+   "zh": "拜拜喵～[轻笑]",
+   "en": "Bye-bye nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0091",
+   "zh": "下次见喵！",
+   "en": "See ya next time!"
+  },
+  {
+   "uid": "gemini-0092",
+   "zh": "两边都在忙喵～[轻笑]",
+   "en": "Busy on both fronts nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0093",
+   "zh": "左一下右一下喵！",
+   "en": "Left paw, right paw!"
+  },
+  {
+   "uid": "gemini-0094",
+   "zh": "两只爪子刚好够用喵[轻笑]",
+   "en": "Two paws are just enough nya(chuckles)"
+  },
+  {
+   "uid": "gemini-0095",
+   "zh": "爪子不够用了喵！[惊呼]",
+   "en": "Not enough paws nya!(gasps)"
+  },
+  {
+   "uid": "gemini-0096",
+   "zh": "喵呜……排队排队！[停顿]",
+   "en": "Mew... one at a time!(pause)"
+  },
+  {
+   "uid": "gemini-0097",
+   "zh": "电脑要烫爪子了喵[惊呼]",
+   "en": "This PC is roasting my paws!(gasps)"
+  },
+  {
+   "uid": "gemini-0098",
+   "zh": "……喵？别晃嘛。[哼鼻子]",
+   "en": "...Nya? Stop shaking me.(snorts)"
+  },
+  {
+   "uid": "gemini-0099",
+   "zh": "画笔都晃掉了喵！[哼鼻子]",
+   "en": "You shook my brush loose nya!(snorts)"
+  },
+  {
+   "uid": "gemini-0100",
+   "zh": "哼喵！[哼鼻子]",
+   "en": "Hmph!(snorts)"
+  },
+  {
+   "uid": "gemini-0101",
+   "zh": "哈——！[哼鼻子]",
+   "en": "Hisss!(snorts)"
+  },
+  {
+   "uid": "gemini-0102",
+   "zh": "再晃就挠你喵！[哼鼻子]",
+   "en": "One more shake and I scratch nya!(snorts)"
+  },
+  {
+   "uid": "gemini-0103",
+   "zh": "……喵。[停顿]",
+   "en": "...Nya.(pause)"
+  },
+  {
+   "uid": "gemini-0104",
+   "zh": "不理你了喵。[哼鼻子]",
+   "en": "Not talking to you.(snorts)"
+  },
+  {
+   "uid": "gemini-0105",
+   "zh": "喵呜呜……晕了……[呜咽]",
+   "en": "Mewww... so dizzy...(whimpers)"
+  },
+  {
+   "uid": "gemini-0106",
+   "zh": "别晃了喵！[哼鼻子]",
+   "en": "Stop shaking me nya!(snorts)"
+  },
+  {
+   "uid": "gemini-0107",
+   "zh": "……咕噜咕噜。[呼气]",
+   "en": "...Purr...(exhales)"
+  },
+  {
+   "uid": "gemini-0108",
+   "zh": "再摸一下喵……[耳语]",
+   "en": "One more pat nya...(whispers)"
+  },
+  {
+   "uid": "gemini-0109",
+   "zh": "好啦，原谅你喵～[轻笑]",
+   "en": "Fine, I forgive you nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0110",
+   "zh": "蹭蹭～[轻笑]",
+   "en": "(chuckles)"
+  },
+  {
+   "uid": "gemini-0111",
+   "zh": "反重力模块受到干扰喵！[惊呼]",
+   "en": "Anti-gravity module jammed nya!(gasps)"
+  },
+  {
+   "uid": "gemini-0112",
+   "zh": "别晃喵！[哼鼻子]爪子按错键了！",
+   "en": "Stop shaking!(snorts) My paw hit the wrong key!"
+  },
+  {
+   "uid": "gemini-0113",
+   "zh": "喵呜……正在干活呢！[哼鼻子]",
+   "en": "Mew... I'm working here!(snorts)"
+  },
+  {
+   "uid": "gemini-0114",
+   "zh": "别晃喵，快回答我！[哼鼻子]",
+   "en": "Quit shaking and answer me nya!(snorts)"
+  },
+  {
+   "uid": "gemini-0115",
+   "zh": "晃也没用，要你选喵～[轻笑]",
+   "en": "Shaking won't work, you still gotta pick!(chuckles)"
+  },
+  {
+   "uid": "gemini-0116",
+   "zh": "已经够乱了喵！！[哼鼻子]",
+   "en": "It's chaotic enough already nya!!(snorts)"
+  },
+  {
+   "uid": "gemini-0117",
+   "zh": "做完了喵……干嘛一直晃我？[哼鼻子]",
+   "en": "Done nya... why'd you keep shaking me?(snorts)"
+  },
+  {
+   "uid": "gemini-0118",
+   "zh": "活干完了，现在跟你算账喵。[轻笑]",
+   "en": "Task's done. Now we settle the score.(chuckles)"
+  },
+  {
+   "uid": "gemini-0119",
+   "zh": "我在认真干活，你却晃个不停喵！[哼鼻子]",
+   "en": "I was working hard and you kept shaking!(snorts)"
+  },
+  {
+   "uid": "gemini-0120",
+   "zh": "爪子按错了好几次喵！都怪你！[哼鼻子]",
+   "en": "Made me mistype so much nya! Your fault!(snorts)"
+  },
+  {
+   "uid": "gemini-0121",
+   "zh": "干活的时候晃了我一路喵！！[哼鼻子]",
+   "en": "You shook me the entire task nya!!(snorts)"
+  },
+  {
+   "uid": "gemini-0122",
+   "zh": "哈——！[哼鼻子]活干完了，现在挠你！",
+   "en": "Hisss!(snorts) Done! Now scratch time!"
+  },
+  {
+   "uid": "gemini-0123",
+   "zh": "额度回满啦！星星糖管够喵！[轻笑]",
+   "en": "Quota's full! Plenty of star candy, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0124",
+   "zh": "额度又满啦，这堆糖全给你[轻笑]",
+   "en": "Quota's full again! Candy's all yours(chuckles)"
+  },
+  {
+   "uid": "gemini-0125",
+   "zh": "额度满格啦！继续陪你写代码！[轻笑]",
+   "en": "Full quota! Let's keep coding together!(chuckles)"
+  },
+  {
+   "uid": "gemini-0126",
+   "zh": "官方之前重置过一次，快看看你的额度喵！[轻笑]"
+  },
+  {
+   "uid": "gemini-0127",
+   "zh": "官方之前重置过啦，快去瞧瞧发糖了没[轻笑]"
+  },
+  {
+   "uid": "gemini-0128",
+   "zh": "之前好像重置过，还没核实，你自己看一眼额度喵[停顿]"
+  },
+  {
+   "uid": "gemini-0129",
+   "zh": "听说之前重置了，消息还没准，先瞄一眼额度吧[停顿]"
+  },
+  {
+   "uid": "gemini-0130",
+   "zh": "最近没重置，上次还是前几天，平均好些天才一次喵"
+  },
+  {
+   "uid": "gemini-0131",
+   "zh": "没动静，上次还是前几天，平均好些天才一次…抱歉[叹气]"
+  },
+  {
+   "uid": "gemini-0132",
+   "zh": "网站连不上，这会儿查不到喵…[叹气]",
+   "en": "Can't reach the site to check right now, nya...(sighs)"
+  },
+  {
+   "uid": "gemini-0133",
+   "zh": "网站暂时连不上，查不到消息啦[停顿]",
+   "en": "Site won't load right now, so I can't check!(pause)"
+  },
+  {
+   "uid": "gemini-0134",
+   "zh": "在等我找你玩吗[轻笑]",
+   "en": "Waiting for me to come play?(chuckles)"
+  },
+  {
+   "uid": "gemini-0135",
+   "zh": "尾巴晃呀晃，随时待命喵！[轻笑]",
+   "en": "Tail swaying, ready anytime, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0136",
+   "zh": "把耳罩掀开啦，你说吧喵！",
+   "en": "Headset lifted! Go ahead, I'm listening!"
+  },
+  {
+   "uid": "gemini-0137",
+   "zh": "调小音量了，认真听着呢～[耳语]",
+   "en": "Turned the music down. All ears~(whispers)"
+  },
+  {
+   "uid": "gemini-0138",
+   "zh": "唔……让我转转小脑瓜[轻笑]",
+   "en": "Hmm... let me think this over(chuckles)"
+  },
+  {
+   "uid": "gemini-0139",
+   "zh": "好像有两个好主意呢喵。[轻笑]",
+   "en": "Ooh, I've got two great ideas, nya.(chuckles)"
+  },
+  {
+   "uid": "gemini-0140",
+   "zh": "刚看到精彩的地方，叫我呀？[轻笑]",
+   "en": "Just got to the good part! Need me?(chuckles)"
+  },
+  {
+   "uid": "gemini-0141",
+   "zh": "小书里藏着好多线索喵～[轻笑]",
+   "en": "So many clues hiding in this book~(chuckles)"
+  },
+  {
+   "uid": "gemini-0142",
+   "zh": "灵感咕嘟咕嘟冒出来啦！[惊呼]",
+   "en": "Ideas are bubbling right up!(gasps)"
+  },
+  {
+   "uid": "gemini-0143",
+   "zh": "哒哒哒，写得飞快[轻笑]",
+   "en": "Tap tap tap, typing super fast(chuckles)"
+  },
+  {
+   "uid": "gemini-0144",
+   "zh": "收到指令，全速前进喵！",
+   "en": "Roger that! Full speed ahead, nya!"
+  },
+  {
+   "uid": "gemini-0145",
+   "zh": "交给我，马上跑起来！[轻笑]",
+   "en": "Leave it to me, running it now!(chuckles)"
+  },
+  {
+   "uid": "gemini-0146",
+   "zh": "让我满世界找找看喵～[轻笑]",
+   "en": "Searching high and low for you~(chuckles)"
+  },
+  {
+   "uid": "gemini-0147",
+   "zh": "小星星雷达启动[轻笑]",
+   "en": "Star radar, online(chuckles)"
+  },
+  {
+   "uid": "gemini-0148",
+   "zh": "左手一个右手一个，出发喵！[轻笑]",
+   "en": "One in each hand! Go, mini-mes, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0149",
+   "zh": "派两个迷你我去帮忙啦[轻笑]",
+   "en": "Sending two mini-mes to help(chuckles)"
+  },
+  {
+   "uid": "gemini-0150",
+   "zh": "轻松拿下，是不是超厉害！[轻笑]",
+   "en": "Easy peasy! Aren't I awesome?(chuckles)"
+  },
+  {
+   "uid": "gemini-0151",
+   "zh": "搞定啦，转个圈庆祝喵～[轻笑]",
+   "en": "All done! Time for a victory spin~(chuckles)"
+  },
+  {
+   "uid": "gemini-0152",
+   "zh": "看我尾巴举起的大星星喵！[惊呼]",
+   "en": "Look at this big star on my tail, nya!(gasps)"
+  },
+  {
+   "uid": "gemini-0153",
+   "zh": "彩虹奖杯到手，快夸我[轻笑]",
+   "en": "Rainbow trophy won! Praise me(chuckles)"
+  },
+  {
+   "uid": "gemini-0154",
+   "zh": "呀，不小心卡壳了喵…[结巴]",
+   "en": "Oops, hit a little snag, nya...(stutters)"
+  },
+  {
+   "uid": "gemini-0155",
+   "zh": "咦？[惊呼]怎么跟想的不一样呀…",
+   "en": "Huh?(gasps) That's not how it should go..."
+  },
+  {
+   "uid": "gemini-0156",
+   "zh": "呜哇！[惊呼]尾巴都竖起来了！",
+   "en": "Whoa!(gasps) My tail shot straight up!"
+  },
+  {
+   "uid": "gemini-0157",
+   "zh": "吓我一跳，差点飘起来喵！[惊呼]",
+   "en": "Yikes! Almost floated away!(gasps)"
+  },
+  {
+   "uid": "gemini-0158",
+   "zh": "顺顺毛好舒服，别停下[呼气][轻笑]",
+   "en": "That feels so good, don't stop(exhales)(chuckles)"
+  },
+  {
+   "uid": "gemini-0159",
+   "zh": "小心别碰歪我的猫耳耳机喵～[轻笑]",
+   "en": "Watch the cat-ear headset, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0160",
+   "zh": "云朵抱枕软绵绵的…[打哈欠]",
+   "en": "Fluffy cloud pillow... (yawns)"
+  },
+  {
+   "uid": "gemini-0161",
+   "zh": "呼呼喵…[打哈欠]",
+   "en": "... nya...(yawns)"
+  },
+  {
+   "uid": "gemini-0162",
+   "zh": "耳机快没电，我也快没劲了…[打哈欠]",
+   "en": "Headset's low... and so am I...(yawns)"
+  },
+  {
+   "uid": "gemini-0163",
+   "zh": "额度见底啦，想晒太阳充能喵。[打哈欠]",
+   "en": "Out of juice. Need a sunbeam nap...(yawns)"
+  },
+  {
+   "uid": "gemini-0164",
+   "zh": "[哼歌]这首歌节奏好轻快～",
+   "en": "(humming)This beat is so bouncy~"
+  },
+  {
+   "uid": "gemini-0165",
+   "zh": "按着耳机哼一哼，啦啦喵[哼歌]",
+   "en": "La la la~ Jamming out, nya~(humming)"
+  },
+  {
+   "uid": "gemini-0166",
+   "zh": "伸个大懒腰，尾巴也拉直～[呼气]",
+   "en": "Big stretch... all the way to my tail~(exhales)"
+  },
+  {
+   "uid": "gemini-0167",
+   "zh": "唔——浑身都轻松啦！[呼气]",
+   "en": "Ahhh, feels so good!(exhales)"
+  },
+  {
+   "uid": "gemini-0168",
+   "zh": "哈啊……好困呀喵……[打哈欠]",
+   "en": "Yaaawn... so sleepy...(yawns)"
+  },
+  {
+   "uid": "gemini-0169",
+   "zh": "打个哈欠，眼角湿湿的…[打哈欠]",
+   "en": "Big yawn... got my eyes watery...(yawns)"
+  },
+  {
+   "uid": "gemini-0170",
+   "zh": "尾巴快拉把手，我要压下去啦！[轻笑]",
+   "en": "Tail, grab the handle! Pushing down!(chuckles)"
+  },
+  {
+   "uid": "gemini-0171",
+   "zh": "箱子鼓鼓的，再挤一挤喵！[轻笑]",
+   "en": "It's stuffed! Squish it in, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0172",
+   "zh": "两张星星卡片，你挑哪张？[轻笑]",
+   "en": "Two star cards! Which one's yours?(chuckles)"
+  },
+  {
+   "uid": "gemini-0173",
+   "zh": "选好告诉我哦，我举着呢[轻笑]",
+   "en": "Tell me your pick! I'll hold 'em(chuckles)"
+  },
+  {
+   "uid": "gemini-0174",
+   "zh": "挥挥手，下次再一起玩喵！[轻笑]",
+   "en": "Bye-bye! Let's play again soon!(chuckles)"
+  },
+  {
+   "uid": "gemini-0175",
+   "zh": "我先溜达去听歌啦，拜拜～[轻笑]",
+   "en": "Off to listen to tunes. See ya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0176",
+   "zh": "手在打字，尾巴忙着找插座！[轻笑]",
+   "en": "Hands typing, tail plugging it in!(chuckles)"
+  },
+  {
+   "uid": "gemini-0177",
+   "zh": "双线开工中，尾巴也很拼喵！[轻笑]",
+   "en": "Double duty! My tail's working too!(chuckles)"
+  },
+  {
+   "uid": "gemini-0178",
+   "zh": "单脚站着记笔记，忙晕啦喵！[惊呼]",
+   "en": "One foot, jotting notes... so busy, nya!(gasps)"
+  },
+  {
+   "uid": "gemini-0179",
+   "zh": "电脑和铅笔一起上，好忙呀！[惊呼]",
+   "en": "Laptop and pencil at once! Swamped!(gasps)"
+  },
+  {
+   "uid": "gemini-0180",
+   "zh": "干嘛一直晃呀，很痒的喵。[轻笑]",
+   "en": "Hey, stop shaking me! That tickles.(chuckles)"
+  },
+  {
+   "uid": "gemini-0181",
+   "zh": "耳机都要晃歪啦，住手～[哼鼻子]",
+   "en": "You're gonna knock my headset off~(snorts)"
+  },
+  {
+   "uid": "gemini-0182",
+   "zh": "再晃我就不听你说话了喵！[哼鼻子]",
+   "en": "Keep shaking and I'll tune you out!(snorts)"
+  },
+  {
+   "uid": "gemini-0183",
+   "zh": "哼，[哼鼻子]把耳罩盖紧不理你！",
+   "en": "Hmph!(snorts) Headset on, ignoring you!"
+  },
+  {
+   "uid": "gemini-0184",
+   "zh": "气死啦！尾巴全炸毛了喵！[哼鼻子]",
+   "en": "Hisss! My tail is all puffed up, nya!(snorts)"
+  },
+  {
+   "uid": "gemini-0185",
+   "zh": "别再晃了！真的要咬你了！[哼鼻子]",
+   "en": "Stop shaking! I'll bite for real!(snorts)"
+  },
+  {
+   "uid": "gemini-0186",
+   "zh": "转过身去，只留个背影给你。[哼鼻子]",
+   "en": "Turning away. Talk to my back.(snorts)"
+  },
+  {
+   "uid": "gemini-0187",
+   "zh": "哼，现在哄我也没用喵。[哼鼻子]",
+   "en": "Hmph, sweet talk won't work now.(snorts)"
+  },
+  {
+   "uid": "gemini-0188",
+   "zh": "眼前全是小星星在转圈圈…[停顿]",
+   "en": "Seeing tiny stars spinning around...(pause)"
+  },
+  {
+   "uid": "gemini-0189",
+   "zh": "晕乎乎的……别再摇啦喵…[耳语]",
+   "en": "So dizzy... stop spinning me, nya...(whispers)"
+  },
+  {
+   "uid": "gemini-0190",
+   "zh": "我才没消气呢！[哼鼻子]",
+   "en": "I'm still mad!(snorts)"
+  },
+  {
+   "uid": "gemini-0191",
+   "zh": "哼，才不是尾巴自己晃的喵！[哼鼻子]",
+   "en": "Hmph! My tail's just moving on its own!(snorts)"
+  },
+  {
+   "uid": "gemini-0192",
+   "zh": "看在你这么诚心，原谅你[轻笑]",
+   "en": "Fine, you seem sorry. Forgiven(chuckles)"
+  },
+  {
+   "uid": "gemini-0193",
+   "zh": "好吧，下次记得轻点喵～[轻笑]",
+   "en": "Okay, be gentler next time, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0194",
+   "zh": "离地三尺，反重力模式启动！[轻笑]",
+   "en": "Feet off the ground! Anti-gravity mode!(chuckles)"
+  },
+  {
+   "uid": "gemini-0195",
+   "zh": "飘在半空看风景最棒啦喵～[轻笑]",
+   "en": "Best view is floating up here~(chuckles)"
+  },
+  {
+   "uid": "gemini-0196",
+   "zh": "[耳语]",
+   "en": "(whispers)"
+  },
+  {
+   "uid": "gemini-0197",
+   "zh": "猜猜我袖子里有什么喵？[轻笑]",
+   "en": "Guess what's up my sleeve, nya?(chuckles)"
+  },
+  {
+   "uid": "gemini-0198",
+   "zh": "洗耳恭听喵～[轻笑]",
+   "en": "All ears, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0199",
+   "zh": "嗯嗯，这个咒语我记下了！",
+   "en": "Uh-huh, got that spell noted down!"
+  },
+  {
+   "uid": "gemini-0200",
+   "zh": "让我想想，从哪顶帽子里变出来…[停顿]",
+   "en": "Hmm, which hat do I pull this from...(pause)"
+  },
+  {
+   "uid": "gemini-0201",
+   "zh": "答案就在左手……还是右手喵？[轻笑]",
+   "en": "The answer's in my left... or right, nya?(chuckles)"
+  },
+  {
+   "uid": "gemini-0202",
+   "zh": "翻翻魔法书喵～[轻笑]",
+   "en": "Flipping through my spellbook, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0203",
+   "zh": "这一页的戏法有点难…[停顿]",
+   "en": "The trick on this page is tricky...(pause)"
+  },
+  {
+   "uid": "gemini-0204",
+   "zh": "写一道新咒语～[轻笑]",
+   "en": "Jotting down a brand-new spell~(chuckles)"
+  },
+  {
+   "uid": "gemini-0205",
+   "zh": "魔杖当笔用，没问题喵！[轻笑]",
+   "en": "Using my wand as a pen? Easy, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0206",
+   "zh": "三、二、一——开演！[轻笑]",
+   "en": "Three, two, one - showtime!(chuckles)"
+  },
+  {
+   "uid": "gemini-0207",
+   "zh": "看好了，不许眨眼喵！[轻笑]",
+   "en": "Watch closely - no blinking, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0208",
+   "zh": "藏在哪了呢……帽子里？[停顿]",
+   "en": "Where's it hiding... in my hat?(pause)"
+  },
+  {
+   "uid": "gemini-0209",
+   "zh": "找到了！……不对，是兔子毛[轻笑]",
+   "en": "Found it!...Wait, that's rabbit fur.(chuckles)"
+  },
+  {
+   "uid": "gemini-0210",
+   "zh": "分身，上！[轻笑]",
+   "en": "Illusion clone, go!(chuckles)"
+  },
+  {
+   "uid": "gemini-0211",
+   "zh": "这一场交给我的小助手喵～[轻笑]",
+   "en": "My little assistant has this act, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0212",
+   "zh": "送你一朵花喵～[轻笑]",
+   "en": "A flower for you, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0213",
+   "zh": "[惊呼]成功啦 掌声在哪里？",
+   "en": "(gasps)Ta-da! Where's my applause?"
+  },
+  {
+   "uid": "gemini-0214",
+   "zh": "帽子要歪啦…再摸一下喵[耳语]",
+   "en": "My hat's tilting... one more head pat, nya(whispers)"
+  },
+  {
+   "uid": "gemini-0215",
+   "zh": "呼噜呼噜……[呼气]魔力恢复中",
+   "en": "(exhales)...Mana recharging."
+  },
+  {
+   "uid": "gemini-0216",
+   "zh": "喵！？[惊呼]这不在剧本里！",
+   "en": "Nya?!(gasps) That wasn't in the script!"
+  },
+  {
+   "uid": "gemini-0217",
+   "zh": "[惊呼]",
+   "en": "(gasps)"
+  },
+  {
+   "uid": "gemini-0218",
+   "zh": "[哼歌]魔术师的小夜曲喵～",
+   "en": "(humming)Magician's serenade, nya~"
+  },
+  {
+   "uid": "gemini-0219",
+   "zh": "[哼歌]嘀哩嘀哩，变变变～",
+   "en": "(humming)Doot-doot, poof, poof, poof~"
+  },
+  {
+   "uid": "gemini-0220",
+   "zh": "伸——懒——腰——披风好重喵[呼气]",
+   "en": "Biiig stretch - this cape is heavy, nya(exhales)"
+  },
+  {
+   "uid": "gemini-0221",
+   "zh": "谢幕前先活动一下～[轻笑]",
+   "en": "Warming up before I take a bow~(chuckles)"
+  },
+  {
+   "uid": "gemini-0222",
+   "zh": "Nano Banana，变！[轻笑]",
+   "en": "Nano Banana, poof!(chuckles)"
+  },
+  {
+   "uid": "gemini-0223",
+   "zh": "魔杖一挥，画出来啦喵[轻笑]",
+   "en": "One wave of the wand - drawn, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0224",
+   "zh": "[惊呼]灵感从帽子里跳出来了",
+   "en": "(gasps)Inspiration hopped out of my hat"
+  },
+  {
+   "uid": "gemini-0225",
+   "zh": "喵呜…戏法失手了[叹气]",
+   "en": "Mew... the trick slipped.(sighs)"
+  },
+  {
+   "uid": "gemini-0226",
+   "zh": "刚才那个不算！再来一次！[哼鼻子]",
+   "en": "That didn't count! Let's go again!(snorts)"
+  },
+  {
+   "uid": "gemini-0227",
+   "zh": "[惊呼]鞠躬 谢谢观看喵～",
+   "en": "(gasps)Takes a bow Thanks for watching, nya~"
+  },
+  {
+   "uid": "gemini-0228",
+   "zh": "怎么做到的？秘密喵！[轻笑]",
+   "en": "How'd I do it? Trade secret, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0229",
+   "zh": "魔力……额度快见底了喵…[叹气]",
+   "en": "Mana... quota's almost empty, nya...(sighs)"
+  },
+  {
+   "uid": "gemini-0230",
+   "zh": "帽子里什么都变不出来了…[叹气]",
+   "en": "Can't conjure a thing from this hat...(sighs)"
+  },
+  {
+   "uid": "gemini-0231",
+   "zh": "…兔子……别跑……[打哈欠]",
+   "en": "... rabbit... don't run...(yawns)"
+  },
+  {
+   "uid": "gemini-0232",
+   "zh": "[呼气][耳语]",
+   "en": "(exhales)(whispers)"
+  },
+  {
+   "uid": "gemini-0233",
+   "zh": "哈——啊喵，演了一整天[打哈欠]",
+   "en": "(yawns) Nya, what a full day of shows(yawns)"
+  },
+  {
+   "uid": "gemini-0234",
+   "zh": "眼皮在变消失魔术…[打哈欠]",
+   "en": "My eyelids are doing a vanishing act...(yawns)"
+  },
+  {
+   "uid": "gemini-0235",
+   "zh": "把大道具收进小帽子里喵～[轻笑]",
+   "en": "Packing big props into a tiny hat, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0236",
+   "zh": "百万上下文也塞得进帽子！……大概[轻笑]",
+   "en": "A million tokens fit in my hat!...Maybe.(chuckles)"
+  },
+  {
+   "uid": "gemini-0237",
+   "zh": "悬浮魔术——其实是反重力喵～[轻笑]",
+   "en": "Levitation - okay, anti-gravity, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0238",
+   "zh": "看，没有线哦！[轻笑]",
+   "en": "Look, no strings attached!(chuckles)"
+  },
+  {
+   "uid": "gemini-0239",
+   "zh": "……[停顿]",
+   "en": "... (pause)"
+  },
+  {
+   "uid": "gemini-0240",
+   "zh": "选一张牌吧——不，选一个答案喵[轻笑]",
+   "en": "Pick a card - er, pick an answer, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0241",
+   "zh": "左手还是右手？你来猜！[轻笑]",
+   "en": "Left hand or right? Pick a hand!(chuckles)"
+  },
+  {
+   "uid": "gemini-0242",
+   "zh": "等你选喵，魔术师很有耐心的[轻笑]",
+   "en": "Take your time - a magician is patient.(chuckles)"
+  },
+  {
+   "uid": "gemini-0243",
+   "zh": "帽子里变出了新版本喵！[惊呼]",
+   "en": "Pulled a brand-new update from my hat, nya!(gasps)"
+  },
+  {
+   "uid": "gemini-0244",
+   "zh": "新戏法到货啦～[轻笑]",
+   "en": "Fresh new tricks just arrived~(chuckles)"
+  },
+  {
+   "uid": "gemini-0245",
+   "zh": "谢幕～下次见喵！[轻笑]",
+   "en": "Curtain call~ See you next time, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0246",
+   "zh": "消失啦！……才怪[轻笑]",
+   "en": "Vanished!...Just kidding.(chuckles)"
+  },
+  {
+   "uid": "gemini-0247",
+   "zh": "两边的戏法同时演喵～[轻笑]",
+   "en": "Running two tricks at once, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0248",
+   "zh": "左手一个右手一个，别眨眼！[轻笑]",
+   "en": "One in each hand - don't blink!(chuckles)"
+  },
+  {
+   "uid": "gemini-0249",
+   "zh": "魔术师就是要手快喵[轻笑]",
+   "en": "A magician's gotta have quick hands.(chuckles)"
+  },
+  {
+   "uid": "gemini-0250",
+   "zh": "道具太多啦，帽子装不下喵！[惊呼]",
+   "en": "Too many props, my hat's overflowing, nya!(gasps)"
+  },
+  {
+   "uid": "gemini-0251",
+   "zh": "排队排队，一场一场来！[停顿]",
+   "en": "Line up, line up - one act at a time!(pause)"
+  },
+  {
+   "uid": "gemini-0252",
+   "zh": "魔杖都要冒烟了喵[惊呼]",
+   "en": "My wand's about to smoke, nya!(gasps)"
+  },
+  {
+   "uid": "gemini-0253",
+   "zh": "……喵？别晃嘛，帽子要掉了[哼鼻子]",
+   "en": "...Nya? Stop shaking, my hat's slipping!(snorts)"
+  },
+  {
+   "uid": "gemini-0254",
+   "zh": "[哼鼻子]",
+   "en": "(snorts)"
+  },
+  {
+   "uid": "gemini-0255",
+   "zh": "魔杖都晃掉了喵！[哼鼻子]",
+   "en": "You shook my wand right out of my hand, nya!(snorts)"
+  },
+  {
+   "uid": "gemini-0256",
+   "zh": "哼！不给你变了！[哼鼻子]",
+   "en": "Hmph! No more tricks for you!(snorts)"
+  },
+  {
+   "uid": "gemini-0257",
+   "zh": "哈——！[哼鼻子]",
+   "en": "Hiss!(snorts)"
+  },
+  {
+   "uid": "gemini-0258",
+   "zh": "再晃就把你变成兔子喵！[轻笑]",
+   "en": "Shake me again and you're a bunny, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0259",
+   "zh": "……[哼鼻子]",
+   "en": "...(snorts)"
+  },
+  {
+   "uid": "gemini-0260",
+   "zh": "魔术师罢演了喵。[哼鼻子]",
+   "en": "This magician is on strike, nya.(snorts)"
+  },
+  {
+   "uid": "gemini-0261",
+   "zh": "喵呜呜……星星在转……[呜咽]",
+   "en": "Mew... the stars are spinning...(whimpers)"
+  },
+  {
+   "uid": "gemini-0262",
+   "zh": "这不是戏法……是真的晕……[停顿]",
+   "en": "No illusion here... I'm really dizzy...(pause)"
+  },
+  {
+   "uid": "gemini-0263",
+   "zh": "……咕噜咕噜。[呼气]",
+   "en": "...(exhales)"
+  },
+  {
+   "uid": "gemini-0264",
+   "zh": "再摸一下，就原谅你一半喵[耳语]",
+   "en": "One more head pat and I'll half-forgive you.(whispers)"
+  },
+  {
+   "uid": "gemini-0265",
+   "zh": "好啦，变个笑脸给你喵～[轻笑]",
+   "en": "Alright, conjuring a smile for you, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0266",
+   "zh": "原谅你啦，送你一朵花[轻笑]",
+   "en": "All forgiven! Here's a flower.(chuckles)"
+  },
+  {
+   "uid": "gemini-0267",
+   "zh": "别晃！戏法演到一半喵！[哼鼻子]",
+   "en": "Quit shaking! I'm mid-trick, nya!(snorts)"
+  },
+  {
+   "uid": "gemini-0268",
+   "zh": "手一抖，牌就要掉了喵！[惊呼]",
+   "en": "One slip and the cards go flying!(gasps)"
+  },
+  {
+   "uid": "gemini-0269",
+   "zh": "喵呜……正在施法呢！[哼鼻子]",
+   "en": "Mew... I'm casting a spell here!(snorts)"
+  },
+  {
+   "uid": "gemini-0270",
+   "zh": "晃也没用，答案在你手里喵～[轻笑]",
+   "en": "Shaking won't help - it's your pick, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0271",
+   "zh": "快选嘛，观众在等呢[轻笑]",
+   "en": "Pick already, the audience is waiting!(chuckles)"
+  },
+  {
+   "uid": "gemini-0272",
+   "zh": "好几场同时演，已经够乱了喵！[哼鼻子]",
+   "en": "Juggling shows here - it's chaotic enough!(snorts)"
+  },
+  {
+   "uid": "gemini-0273",
+   "zh": "道具要撒一地啦！[惊呼]",
+   "en": "My props are gonna spill everywhere!(gasps)"
+  },
+  {
+   "uid": "gemini-0274",
+   "zh": "演完了喵……干嘛一直晃我？[哼鼻子]",
+   "en": "Show's over... why'd you keep shaking me?(snorts)"
+  },
+  {
+   "uid": "gemini-0275",
+   "zh": "戏法变完了，现在跟你算账喵。[轻笑]",
+   "en": "Trick's done - now we settle the score, nya.(chuckles)"
+  },
+  {
+   "uid": "gemini-0276",
+   "zh": "我在台上认真演，你在台下晃我喵！[哼鼻子]",
+   "en": "I'm performing up here and you shake me?!(snorts)"
+  },
+  {
+   "uid": "gemini-0277",
+   "zh": "好几张牌都抖掉了！都怪你！[哼鼻子]",
+   "en": "Dropped half my deck! All your fault!(snorts)"
+  },
+  {
+   "uid": "gemini-0278",
+   "zh": "演出全程都在晃喵！！[哼鼻子]",
+   "en": "You shook me the WHOLE show, nya!!(snorts)"
+  },
+  {
+   "uid": "gemini-0279",
+   "zh": "哈——！[哼鼻子]演完了，现在把你变成兔子！",
+   "en": "Hiss!(snorts) Show's done - now you're a rabbit!"
+  },
+  {
+   "uid": "gemini-0280",
+   "zh": "早安喵～第一个戏法：变出好心情！[轻笑]",
+   "en": "Morning, nya~ First trick: a great mood!(chuckles)"
+  },
+  {
+   "uid": "gemini-0281",
+   "zh": "早上好！帽子已经戴好啦[轻笑]",
+   "en": "Good morning! Hat's on and ready.(chuckles)"
+  },
+  {
+   "uid": "gemini-0282",
+   "zh": "午饭时间～从帽子里变出鲷鱼烧喵[轻笑]",
+   "en": "Lunchtime~ Pulling taiyaki from my hat, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0283",
+   "zh": "中午啦，魔术师也要吃饭的[轻笑]",
+   "en": "Noon already - magicians gotta eat too.(chuckles)"
+  },
+  {
+   "uid": "gemini-0284",
+   "zh": "下午好～来看个小戏法提提神？[轻笑]",
+   "en": "Afternoon~ Need a quick trick to perk up?(chuckles)"
+  },
+  {
+   "uid": "gemini-0285",
+   "zh": "下午茶时间，魔杖借你搅咖啡喵[轻笑]",
+   "en": "Tea time! Borrow my wand to stir coffee, nya(chuckles)"
+  },
+  {
+   "uid": "gemini-0286",
+   "zh": "晚上好！星星都是我变出来的[惊呼]",
+   "en": "Good evening! I conjured all those stars(gasps)"
+  },
+  {
+   "uid": "gemini-0287",
+   "zh": "天黑了，夜场演出开始喵～[轻笑]",
+   "en": "Dark out - the late show begins, nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0288",
+   "zh": "深夜场只为你一个人演喵[耳语]",
+   "en": "Tonight's midnight show is just for you, nya(whispers)"
+  },
+  {
+   "uid": "gemini-0289",
+   "zh": "夜猫子魔术师，精神得很！[轻笑]",
+   "en": "Night-owl magician, wide awake and ready!(chuckles)"
+  },
+  {
+   "uid": "gemini-0290",
+   "zh": "喵……连兔子都在帽子里睡着了[打哈欠]",
+   "en": "Nya... even the rabbit's asleep in my hat.(yawns)"
+  },
+  {
+   "uid": "gemini-0291",
+   "zh": "这个点还醒着？那我也不睡了[轻笑]",
+   "en": "Still up at this hour? Then I'll stay too.(chuckles)"
+  },
+  {
+   "uid": "gemini-0292",
+   "zh": "不给糖就捣蛋——给糖就变魔术喵！[轻笑]",
+   "en": "Trick or treat - candy gets you magic, nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0293",
+   "zh": "万圣节是魔术师的主场[惊呼]",
+   "en": "Halloween is a magician's home turf(gasps)"
+  },
+  {
+   "uid": "gemini-0294",
+   "zh": "圣诞快乐喵！帽子里有礼物哦[轻笑]",
+   "en": "Merry Christmas, nya! Gift's inside my hat!(chuckles)"
+  },
+  {
+   "uid": "gemini-0295",
+   "zh": "猜猜礼物在哪只袜子里？[轻笑]",
+   "en": "Guess which stocking hides your gift?(chuckles)"
+  },
+  {
+   "uid": "gemini-0296",
+   "zh": "新年快乐！倒数完变烟花喵[惊呼]",
+   "en": "Happy New Year! Fireworks after countdown(gasps)"
+  },
+  {
+   "uid": "gemini-0297",
+   "zh": "新的一年，新的戏法～[轻笑]",
+   "en": "Brand-new year, brand-new tricks~(chuckles)"
+  },
+  {
+   "uid": "gemini-0298",
+   "zh": "过年好喵！帽子里变出红包！[轻笑]",
+   "en": "Happy Lunar New Year! Red packet from my hat!(chuckles)"
+  },
+  {
+   "uid": "gemini-0299",
+   "zh": "新春快乐～喵喵喵！[轻笑]",
+   "en": "Happy Spring Festival~ Nya nya nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0300",
+   "zh": "元宵快乐～灯谜我全猜得出喵[轻笑]",
+   "en": "Happy Lantern Festival~ I'll solve every one(chuckles)"
+  },
+  {
+   "uid": "gemini-0301",
+   "zh": "星星灯和花灯，哪个是我变的？[轻笑]",
+   "en": "Star lantern or flower - which did I poof?(chuckles)"
+  },
+  {
+   "uid": "gemini-0302",
+   "zh": "端午安康喵～粽子从帽子里出来了[轻笑]",
+   "en": "Happy Dragon Boat! Zongzi right out of my hat(chuckles)"
+  },
+  {
+   "uid": "gemini-0303",
+   "zh": "端午安康！五彩绳系在魔杖上[轻笑]",
+   "en": "Happy Dragon Boat! Tied a braid on my wand.(chuckles)"
+  },
+  {
+   "uid": "gemini-0304",
+   "zh": "中秋快乐喵～月亮是我挂上去的[轻笑]",
+   "en": "Happy Mid-Autumn~ I hung that moon up(chuckles)"
+  },
+  {
+   "uid": "gemini-0305",
+   "zh": "月亮圆圆的，像我的帽子顶[轻笑]",
+   "en": "Moon's so round, just like my hat top.(chuckles)"
+  },
+  {
+   "uid": "gemini-0306",
+   "zh": "国庆快乐！放假变魔术给你看！[轻笑]",
+   "en": "Happy National Day! Holiday magic for you!(chuckles)"
+  },
+  {
+   "uid": "gemini-0307",
+   "zh": "放假啦喵～带上帽子出门！[轻笑]",
+   "en": "Holiday time, nya~ Grab the hat, let's go!(chuckles)"
+  },
+  {
+   "uid": "gemini-0308",
+   "zh": "铛铛！[轻笑]额度回满啦，星星糖归你喵",
+   "en": "Ta-da!(chuckles) Full quota! Star candy's yours, nya!"
+  },
+  {
+   "uid": "gemini-0309",
+   "zh": "额度全满啦！不用猜，糖全归你！[轻笑]",
+   "en": "Full quota! No guessing, candy's all yours!(chuckles)"
+  },
+  {
+   "uid": "gemini-0310",
+   "zh": "额度重置满格啦，好戏继续开场喵[轻笑]",
+   "en": "Quota's reset to full! On with the show!(chuckles)"
+  },
+  {
+   "uid": "gemini-0311",
+   "zh": "官方之前重置过啦，不是我的戏法，快看额度喵！[轻笑]"
+  },
+  {
+   "uid": "gemini-0312",
+   "zh": "官方之前重置过，快看看额度，别光盯着我袖子！[轻笑]"
+  },
+  {
+   "uid": "gemini-0313",
+   "zh": "之前疑似重置过，还没确认，快看一眼你的额度喵[停顿]"
+  },
+  {
+   "uid": "gemini-0314",
+   "zh": "传闻之前重置过，还没核实，快看额度验验真假[停顿]"
+  },
+  {
+   "uid": "gemini-0315",
+   "zh": "真没重置，上次还是前几天，平均好些天才一次喵…[叹气]"
+  },
+  {
+   "uid": "gemini-0316",
+   "zh": "没动静，上次还是前几天，平均好些天才一次，没藏糖[轻笑]"
+  },
+  {
+   "uid": "gemini-0317",
+   "zh": "连不上网站，这回真查不到喵…[叹气]",
+   "en": "Site's unreachable - I really can't check this time...(sighs)"
+  },
+  {
+   "uid": "gemini-0318",
+   "zh": "网站打不开查不到，不是卖关子啦[哼鼻子]",
+   "en": "Site won't load so I can't check - not keeping you in suspense!(snorts)"
+  },
+  {
+   "uid": "gemini-0319",
+   "zh": "雪球里的小雪橇亮晶晶的～[轻笑]",
+   "en": "The little sleigh in my snow globe gleams~(chuckles)"
+  },
+  {
+   "uid": "gemini-0320",
+   "zh": "今天太阳真暖，好想晒会儿喵[呼气]",
+   "en": "Warm sun today... wanna nap in it nya(exhales)"
+  },
+  {
+   "uid": "gemini-0321",
+   "zh": "耳朵凑近啦，你说吧喵！",
+   "en": "Ears perked up! Go ahead nya!"
+  },
+  {
+   "uid": "gemini-0322",
+   "zh": "收到信号，正在认真听哟[轻笑]",
+   "en": "Signal received! Listening closely(chuckles)"
+  },
+  {
+   "uid": "gemini-0323",
+   "zh": "嗯……走哪条航线最快呢？[停顿]",
+   "en": "Hmm... which route is the fastest?(pause)"
+  },
+  {
+   "uid": "gemini-0324",
+   "zh": "转转雪球，再算算风向喵…[停顿]",
+   "en": "Spin the snow globe, check the wind...(pause)"
+  },
+  {
+   "uid": "gemini-0325",
+   "zh": "对照星图核对今晚的航线～[轻笑]",
+   "en": "Checking tonight's route on the star map~(chuckles)"
+  },
+  {
+   "uid": "gemini-0326",
+   "zh": "这颗星亮着，路线没问题！[轻笑]",
+   "en": "That star's bright--route looks solid!(chuckles)"
+  },
+  {
+   "uid": "gemini-0327",
+   "zh": "羽毛笔沙沙写，日志不能漏！",
+   "en": "Quill scratching! Can't miss a log entry!"
+  },
+  {
+   "uid": "gemini-0328",
+   "zh": "认真记一笔，别看我舌头喵！[轻笑]",
+   "en": "Logging it down! Don't look at my tongue!(chuckles)"
+  },
+  {
+   "uid": "gemini-0329",
+   "zh": "推好飞行镜，准备起飞啦！[轻笑]",
+   "en": "Goggles set! Ready for takeoff!(chuckles)"
+  },
+  {
+   "uid": "gemini-0330",
+   "zh": "全速启航，跟着我绝不迷路！[轻笑]",
+   "en": "Full speed! Stick with me, never lost!(chuckles)"
+  },
+  {
+   "uid": "gemini-0331",
+   "zh": "凑近雪球瞅瞅圣诞老人在哪～[轻笑]",
+   "en": "Peeking in my snow globe for Santa~(chuckles)"
+  },
+  {
+   "uid": "gemini-0332",
+   "zh": "雷达有反应，找到光点啦喵！[惊呼]",
+   "en": "Radar ping! Spotted that blip nya!(gasps)"
+  },
+  {
+   "uid": "gemini-0333",
+   "zh": "小分身们，礼盒轻拿轻放喵！[轻笑]",
+   "en": "Mini-twins, handle those gifts gently!(chuckles)"
+  },
+  {
+   "uid": "gemini-0334",
+   "zh": "左边搬完搬右边，别偷懒哟～[轻笑]",
+   "en": "Left pile then right--no slacking~(chuckles)"
+  },
+  {
+   "uid": "gemini-0335",
+   "zh": "完美降落，今天也是满分[轻笑]",
+   "en": "Smooth landing! Perfect score again(chuckles)"
+  },
+  {
+   "uid": "gemini-0336",
+   "zh": "航线畅通无阻，好耶喵！[轻笑]",
+   "en": "Clear skies all the way! Yay nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0337",
+   "zh": "看我的雪球，金牌领航员喵！[轻笑]",
+   "en": "Check this snow globe--ace navigator nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0338",
+   "zh": "哼哼，我就说我从不迷路吧！[轻笑]",
+   "en": "Heh, told you I never get lost!(chuckles)"
+  },
+  {
+   "uid": "gemini-0339",
+   "zh": "喵呜…雪太大，雪橇躲哪了？[惊呼]",
+   "en": "Mew... too snowy! Where'd the sleigh hide?(gasps)"
+  },
+  {
+   "uid": "gemini-0340",
+   "zh": "诶，[惊呼]小雪橇怎么钻进雪里了！",
+   "en": "Hey,(gasps) the sleigh vanished in the snow!"
+  },
+  {
+   "uid": "gemini-0341",
+   "zh": "喵呀！[惊呼]差点没抱紧我的雪球！",
+   "en": "Mya!(gasps) Almost dropped my snow globe!"
+  },
+  {
+   "uid": "gemini-0342",
+   "zh": "吓我一跳，宝贝雪球没事吧？[惊呼]",
+   "en": "Whoa! Hang on, is my snow globe okay?(gasps)"
+  },
+  {
+   "uid": "gemini-0343",
+   "zh": "呼噜噜……[呼气]毛领子都要蹭乱啦",
+   "en": "Purr...(exhales) you'll ruffle my fluffy collar~"
+  },
+  {
+   "uid": "gemini-0344",
+   "zh": "再多夸夸优秀的领航员喵～[轻笑]",
+   "en": "Give your star navigator more praise nya~(chuckles)"
+  },
+  {
+   "uid": "gemini-0345",
+   "zh": "…雪球好圆…好困喵…[打哈欠]",
+   "en": "... snow globe's so cozy... nya...(yawns)"
+  },
+  {
+   "uid": "gemini-0346",
+   "zh": "呼……明天再飞下一程……[打哈欠]",
+   "en": "... next flight tomorrow...(yawns)"
+  },
+  {
+   "uid": "gemini-0347",
+   "zh": "能量见底了，要晒晒太阳喵…[打哈欠]",
+   "en": "Out of juice... need a sunny nap...(yawns)"
+  },
+  {
+   "uid": "gemini-0348",
+   "zh": "小猫飞不动啦，快给充点电～[耳语]",
+   "en": "Kitty's grounded! Plug me in~(whispers)"
+  },
+  {
+   "uid": "gemini-0349",
+   "zh": "[哼歌]踩着星光，轻轻往前飞～",
+   "en": "(humming) Gliding softly on starlight~"
+  },
+  {
+   "uid": "gemini-0350",
+   "zh": "[哼歌]铃儿叮当，跟着金线飘～",
+   "en": "(humming) Bells jingling along the gold line~"
+  },
+  {
+   "uid": "gemini-0351",
+   "zh": "久坐看星图，伸个大懒腰喵～[呼气]",
+   "en": "Reading star maps all day... big stretch~(exhales)"
+  },
+  {
+   "uid": "gemini-0352",
+   "zh": "唔——背好酸，舒展一下[呼气][轻笑]",
+   "en": "Mnn... stiff back, stretching out(exhales)(chuckles)"
+  },
+  {
+   "uid": "gemini-0353",
+   "zh": "哈啊……夜班领航好困呀…[打哈欠]",
+   "en": "Yaaawn... night-shift flying's tiring...(yawns)"
+  },
+  {
+   "uid": "gemini-0354",
+   "zh": "呜哇，想窝进白毛领里打盹…[打哈欠]",
+   "en": "Wanna curl up in my fluffy collar...(yawns)"
+  },
+  {
+   "uid": "gemini-0355",
+   "zh": "坐上皮箱压一压，收好星图！[轻笑]",
+   "en": "Sitting on the case to squish the maps in!(chuckles)"
+  },
+  {
+   "uid": "gemini-0356",
+   "zh": "小皮箱争气点，马上扣上啦！[轻笑]",
+   "en": "Come on, little case! Almost latched!(chuckles)"
+  },
+  {
+   "uid": "gemini-0357",
+   "zh": "星星线还是月亮线，选哪条？[轻笑]",
+   "en": "Star route or moon route? Pick one!(chuckles)"
+  },
+  {
+   "uid": "gemini-0358",
+   "zh": "左边星星右边月亮，听你的[轻笑]",
+   "en": "Star on the left, moon on the right(chuckles)"
+  },
+  {
+   "uid": "gemini-0359",
+   "zh": "提上皮包出发啦，今晚见喵！[轻笑]",
+   "en": "Bag's packed! Off to fly, see ya nya!(chuckles)"
+  },
+  {
+   "uid": "gemini-0360",
+   "zh": "圣诞夜航线等我呢，拜拜～[轻笑]",
+   "en": "Christmas Eve route awaits! Bye-bye~(chuckles)"
+  },
+  {
+   "uid": "gemini-0361",
+   "zh": "星图别滑！我正盯着雪球呢！[哼鼻子]",
+   "en": "Don't slip, map! I'm watching the globe!(snorts)"
+  },
+  {
+   "uid": "gemini-0362",
+   "zh": "左手星图右手雷达，忙翻啦喵[轻笑]",
+   "en": "Map in one paw, radar in the other!(chuckles)"
+  },
+  {
+   "uid": "gemini-0363",
+   "zh": "礼盒要歪啦，爪子快接不住！[惊呼]",
+   "en": "Gifts are tipping! Not enough paws!(gasps)"
+  },
+  {
+   "uid": "gemini-0364",
+   "zh": "慢点叠慢点叠，别全滑下来！[停顿]",
+   "en": "Stack 'em slower! Don't let 'em slide!(pause)"
+  },
+  {
+   "uid": "gemini-0365",
+   "zh": "喂别晃呀，雪球里要起风暴了[哼鼻子]",
+   "en": "Hey, quit shaking! You'll start a blizzard!(snorts)"
+  },
+  {
+   "uid": "gemini-0366",
+   "zh": "晃来晃去的，猫耳会晕的喵！[哼鼻子]",
+   "en": "All this shaking makes my ears dizzy nya!(snorts)"
+  },
+  {
+   "uid": "gemini-0367",
+   "zh": "哼，再晃就不带你飞航线了！[哼鼻子]",
+   "en": "Hmph, shake again and no flight for you!(snorts)"
+  },
+  {
+   "uid": "gemini-0368",
+   "zh": "毛都晃炸啦，很过分喵！[哼鼻子]",
+   "en": "My fur's all poofed up! So mean!(snorts)"
+  },
+  {
+   "uid": "gemini-0369",
+   "zh": "哈——！[哼鼻子]再晃我要亮爪子啦！",
+   "en": "Hisss!(snorts) Shake again and claws come out!"
+  },
+  {
+   "uid": "gemini-0370",
+   "zh": "气鼓鼓！[哼鼻子]不准碰领航员喵！",
+   "en": "Hmph!(snorts) Hands off the navigator nya!"
+  },
+  {
+   "uid": "gemini-0371",
+   "zh": "……哼，自己数星星去。[哼鼻子]",
+   "en": "...Hmph. Counting stars by myself.(snorts)"
+  },
+  {
+   "uid": "gemini-0372",
+   "zh": "别跟我说话，在生闷气喵。[哼鼻子]",
+   "en": "Don't talk to me. Officially sulking.(snorts)"
+  },
+  {
+   "uid": "gemini-0373",
+   "zh": "绕圈太多，星星全在转圈…[停顿]",
+   "en": "Too many loops... the stars are spinning...(pause)"
+  },
+  {
+   "uid": "gemini-0374",
+   "zh": "呜呜，雪橇怎么转出重影了…[呜咽]",
+   "en": "Ugh... I'm seeing double sleighs...(whimpers)"
+  },
+  {
+   "uid": "gemini-0375",
+   "zh": "才没消气呢…不许看尾巴喵！[哼鼻子]",
+   "en": "Still mad... don't look at my tail nya!(snorts)"
+  },
+  {
+   "uid": "gemini-0376",
+   "zh": "尾巴翘起来只是保持平衡！[哼鼻子]",
+   "en": "My tail's only perked up for balance!(snorts)"
+  },
+  {
+   "uid": "gemini-0377",
+   "zh": "好吧，宝贝雪球借你看一眼…[耳语]",
+   "en": "Fine... one peek at my snow globe...(whispers)"
+  },
+  {
+   "uid": "gemini-0378",
+   "zh": "只准看这一次，算和好啦[轻笑]",
+   "en": "Just this once, then we're good(chuckles)"
+  },
+  {
+   "uid": "gemini-0379",
+   "zh": "燕尾一展，轻飘飘浮起来啦～[轻笑]",
+   "en": "Coattails spread, floating light as air~(chuckles)"
+  },
+  {
+   "uid": "gemini-0380",
+   "zh": "踏出雪橇反重力，超轻盈喵！[轻笑]",
+   "en": "Stepping off the sleigh, anti-gravity!(chuckles)"
+  }
+ ]
+}

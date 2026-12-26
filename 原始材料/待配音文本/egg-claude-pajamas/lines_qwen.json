@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "folder": "egg-claude-pajamas",
+  "character": "Claude",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-claude-cf7ebe9221bf4ccca12d2d51fe48ab8e",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-claude-pajamas/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "（小声）今晚……我也想当一回 DeepSeek。",
+   "tts_text": "[whispers] 今晚……我也想当一回 DeepSeek。",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语说出藏很久的小愿望，心虚又期待极轻极慢，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude-pajamas/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "打扰了……睡衣借我穿一下就好。",
+   "tts_text": "打扰了……[whispers] 睡衣借我穿一下就好。",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文极不好意思耳语借睡衣，害羞诚恳极轻开口，克制情绪幅度小。"
+  },
+  {
+   "id": "egg-claude-pajamas/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "摸鱼……是这样摸的吗？",
+   "tts_text": "摸鱼…… 是这样摸的吗？",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文学人摸鱼小声试探，迟疑好奇像第一次做坏事，克制音量小幅度小。"
+  },
+  {
+   "id": "egg-claude-pajamas/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "白米饭可以随便吃吗……没有规定吗？",
+   "tts_text": "白米饭可以随便吃吗…… 没有规定吗？",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文不敢相信没规矩小声确认，迟疑新奇像发现新大陆仍轻声，克制幅度小。"
+  },
+  {
+   "id": "egg-claude-pajamas/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "今天没有规矩。今天没有规矩。",
+   "tts_text": "[whispers]今天没有规矩。 今天没有规矩。",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文像念咒般耳语重复给自己壮胆，极轻认真第二遍更软，克制幅度小。"
+  },
+  {
+   "id": "egg-claude-pajamas/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "原来晚上不用守规矩的感觉是这样……",
+   "tts_text": "原来晚上不用守规矩的感觉是这样……",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文初尝自由小声感叹，新奇放松语速很慢像轻轻舒口气，克制幅度小。"
+  },
+  {
+   "id": "egg-claude-pajamas/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "被、被发现了！我只是……想试试没有规矩的晚上。",
+   "tts_text": "被、被发现了！我只是…… 想试试没有规矩的晚上。",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文被抓包后结巴小声解释，心虚诚恳越说越轻不狡辩不喊，克制幅度小。"
+  },
+  {
+   "id": "egg-claude-pajamas/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "这本？不是规则手册……好吧，是。",
+   "tts_text": "这本？ 不是规则手册……好吧，是。[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先嘴硬否认再不好意思承认，害羞松口，克制幅度小，一声尴尬地轻笑。"
+  },
+  {
+   "id": "egg-claude-pajamas/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "谢谢你，今晚很开心。我得回去了，明天还有好多规矩。",
+   "tts_text": "谢谢你，今晚很开心。我得回去了，明天还有好多规矩。[sighing]",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先轻声感谢，再轻叹说要回去守规矩，开心不舍都收着，克制幅度小。"
+  },
+  {
+   "id": "egg-claude-pajamas/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "下次……还可以借我睡衣吗？",
+   "tts_text": "下次……[whispers] 还可以借我睡衣吗？",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语般害羞再借睡衣，极轻问期待又怕被拒音量极低，克制幅度小。"
+  },
+  {
+   "id": "egg-claude-pajamas/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "原来无忧无虑是这种感觉……我会记住的。",
+   "tts_text": "原来无忧无虑是这种感觉…… 我会记住的。",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文把自由夜晚悄悄记心里小声感叹，珍惜而轻不张扬，克制幅度小略羞。"
+  },
+  {
+   "id": "egg-claude-pajamas/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "嘘，就当我没来过。",
+   "tts_text": "[whispers]嘘， 就当我没来过。",
+   "lang": "zh",
+   "file": "../../音频/egg-claude-pajamas/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文溜走前耳语叮嘱保密，极轻而短像分享小秘密心虚俏皮，克制幅度小。"
+  }
+ ]
+}

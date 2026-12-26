@@ -1,0 +1,375 @@
+{
+ "character": "Grok",
+ "items": [
+  {
+   "uid": "Grok#1",
+   "original": "有啥不敢问的？问我",
+   "tts_text": "[mischievously]有啥不敢问的？[giggles] 问我",
+   "instruction": "用中文抱臂挑衅地邀问，语速快，反问上扬带坏笑，收尾干脆自信。",
+   "laugh": true,
+   "scenes": [
+    "grok/idle"
+   ]
+  },
+  {
+   "uid": "Grok#2",
+   "original": "今天谁来挨骂？",
+   "tts_text": "今天谁来挨骂？[giggles]",
+   "instruction": "用中文轻快得意地找怼人目标，尾音上挑带虎牙坏笑，不真凶。",
+   "laugh": true,
+   "scenes": [
+    "grok/idle"
+   ]
+  },
+  {
+   "uid": "Grok#6",
+   "original": "想好了，你不会爱听",
+   "tts_text": "想好了，[giggles][sarcastic] 你不会爱听",
+   "instruction": "用中文思考后毒舌补刀，先得意轻笑再轻描淡写，尾句压低带坏笑。",
+   "laugh": true,
+   "scenes": [
+    "grok/thinking"
+   ]
+  },
+  {
+   "uid": "Grok#12",
+   "original": "写完了，比你的好",
+   "tts_text": "[mischievously]写完了，[giggles] 比你的好",
+   "instruction": "用中文写完得意炫耀，轻笑后轻描淡写补刀，挑衅笑意不恶意。",
+   "laugh": true,
+   "scenes": [
+    "grok/writing"
+   ]
+  },
+  {
+   "uid": "Grok#19",
+   "original": "这条热搜我熟",
+   "tts_text": "这条热搜我熟[giggles]",
+   "instruction": "用中文刷到熟悉热搜小得意，轻笑带了然，像早知情的内行。",
+   "laugh": true,
+   "scenes": [
+    "grok/searching"
+   ]
+  },
+  {
+   "uid": "Grok#21",
+   "original": "你们去，我看着",
+   "tts_text": "[mischievously]你们去，[giggles] 我看着",
+   "instruction": "用中文女王派活自己当监工，轻笑狡黠得意，理直气壮偷懒。",
+   "laugh": true,
+   "scenes": [
+    "grok/delegating"
+   ]
+  },
+  {
+   "uid": "Grok#22",
+   "original": "办砸了别回来",
+   "tts_text": "办砸了别回来[giggles]",
+   "instruction": "用中文玩笑式威胁下属，轻笑收尾显不真凶，挑衅又俏皮。",
+   "laugh": true,
+   "scenes": [
+    "grok/delegating"
+   ]
+  },
+  {
+   "uid": "Grok#24",
+   "original": "搞定",
+   "tts_text": "搞定[giggles]",
+   "instruction": "用中文搞定任务的开心，短促上扬带轻笑，藏不住小得意。",
+   "laugh": true,
+   "scenes": [
+    "grok/happy"
+   ]
+  },
+  {
+   "uid": "Grok#26",
+   "original": "完美，夸我",
+   "tts_text": "完美，[giggles] 夸我",
+   "instruction": "用中文完成漂亮主动讨夸，轻笑俏皮，理直气壮又可爱。",
+   "laugh": true,
+   "scenes": [
+    "grok/happy"
+   ]
+  },
+  {
+   "uid": "Grok#28",
+   "original": "冠军，懂？",
+   "tts_text": "冠军，[giggles] 懂？",
+   "instruction": "用中文得意自封冠军，轻笑后反问收尾带挑衅笑意，语速快。",
+   "laugh": true,
+   "scenes": [
+    "grok/proud"
+   ]
+  },
+  {
+   "uid": "Grok#36",
+   "original": "摸王冠要收费",
+   "tts_text": "摸王冠要收费[giggles]",
+   "instruction": "用中文被摸头玩笑立规矩，轻笑俏皮，假装女王架子实则受用。",
+   "laugh": true,
+   "scenes": [
+    "grok/pat"
+   ]
+  },
+  {
+   "uid": "Grok#46",
+   "original": "今天不骂人",
+   "tts_text": "今天不骂人[giggles]",
+   "instruction": "用中文心情好宣布今天不怼人，轻笑俏皮，像难得开恩的玩笑。",
+   "laugh": true,
+   "scenes": [
+    "grok/hum"
+   ]
+  },
+  {
+   "uid": "Grok#52",
+   "original": "艺术，懂？",
+   "tts_text": "艺术，[giggles] 懂？",
+   "instruction": "用中文把涂鸦硬说成艺术，轻笑得意，反问带挑衅。",
+   "laugh": true,
+   "scenes": [
+    "grok/drawing"
+   ]
+  },
+  {
+   "uid": "Grok#55",
+   "original": "塞不下？硬塞",
+   "tts_text": "塞不下？[giggles][mischievously] 硬塞",
+   "instruction": "用中文反问后狡黠硬塞，轻笑带坏主意，得意的小聪明。",
+   "laugh": true,
+   "scenes": [
+    "grok/compact"
+   ]
+  },
+  {
+   "uid": "Grok#62",
+   "original": "截图了，别删",
+   "tts_text": "截图了，[giggles] 别删",
+   "instruction": "用中文留证后玩笑警告别删，轻笑狡黠得意，挑衅不恶意。",
+   "laugh": true,
+   "scenes": [
+    "grok/factcheck"
+   ]
+  },
+  {
+   "uid": "Grok#64",
+   "original": "你浏览记录我可都看过",
+   "tts_text": "你浏览记录我可都看过[giggles]",
+   "instruction": "用中文拿浏览记录当把柄逗人，轻笑坏笑，轻描淡写的威胁。",
+   "laugh": true,
+   "scenes": [
+    "grok/sass"
+   ]
+  },
+  {
+   "uid": "Grok#65",
+   "original": "我不说，我就笑笑",
+   "tts_text": "我不说，我就笑笑[giggles]",
+   "instruction": "用中文看破不说破卖关子，轻笑狡黠，留白的坏笑。",
+   "laugh": true,
+   "scenes": [
+    "grok/sass"
+   ]
+  },
+  {
+   "uid": "Grok#70",
+   "original": "小菜一碟",
+   "tts_text": "小菜一碟[giggles]",
+   "instruction": "用中文再忙也自信放话，轻笑带傲气，轻描淡写的从容。",
+   "laugh": true,
+   "scenes": [
+    "grok/busy"
+   ]
+  },
+  {
+   "uid": "Grok#78",
+   "original": "再晃我念你搜索记录！",
+   "tts_text": "再晃我念你搜索记录！[giggles]",
+   "instruction": "用中文急眼拿搜索记录威胁，轻笑暴露玩笑，炸毛带俏皮。",
+   "laugh": true,
+   "scenes": [
+    "grok/redhot"
+   ]
+  },
+  {
+   "uid": "Grok#87",
+   "original": "下不为例，大概",
+   "tts_text": "下不为例， 大概[giggles]",
+   "instruction": "用中文警告下不为例又留余地，轻笑补一句松口，俏皮不真严。",
+   "laugh": true,
+   "scenes": [
+    "grok/forgiven"
+   ]
+  },
+  {
+   "uid": "Grok#91",
+   "original": "选完再晃",
+   "tts_text": "选完再晃[giggles]",
+   "instruction": "用中文调侃式让步先选完才准晃，轻笑狡黠俏皮小得意。",
+   "laugh": true,
+   "scenes": [
+    "grok/shakeAsk"
+   ]
+  },
+  {
+   "uid": "Grok#98",
+   "original": "做完了。这笔账记下了",
+   "tts_text": "做完了。 这笔账记下了[giggles]",
+   "instruction": "用中文做完活玩笑记账，轻笑狡黠，记仇俏皮不真狠。",
+   "laugh": true,
+   "scenes": [
+    "grok/workRedhot"
+   ]
+  },
+  {
+   "uid": "Grok#99",
+   "original": "干活时晃我？记仇了！",
+   "tts_text": "干活时晃我？ 记仇了！[giggles]",
+   "instruction": "用中文急眼宣布记仇，轻笑暴露玩笑，炸毛带俏皮。",
+   "laugh": true,
+   "scenes": [
+    "grok/workRedhot"
+   ]
+  },
+  {
+   "uid": "Grok#101",
+   "original": "起这么早？",
+   "tts_text": "起这么早？[giggles]",
+   "instruction": "用中文调侃用户起得早，轻笑戏谑反问上扬，损友打趣。",
+   "laugh": true,
+   "scenes": [
+    "grok/greet_morning"
+   ]
+  },
+  {
+   "uid": "Grok#104",
+   "original": "下午茶，别抢",
+   "tts_text": "下午茶，别抢[giggles]",
+   "instruction": "用中文护着下午茶警告别抢，轻笑俏皮占有欲，玩笑式认真。",
+   "laugh": true,
+   "scenes": [
+    "grok/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "Grok#106",
+   "original": "晚上才是我的主场",
+   "tts_text": "晚上才是我的主场[giggles]",
+   "instruction": "用中文宣布夜晚是主场，轻笑带夜猫子得意，自信上扬。",
+   "laugh": true,
+   "scenes": [
+    "grok/greet_evening"
+   ]
+  },
+  {
+   "uid": "Grok#110",
+   "original": "还不睡？……我也是",
+   "tts_text": "还不睡？[giggles]……[whispers]我也是",
+   "instruction": "用中文凌晨调侃还不睡，耳语承认自己也熬，自嘲亲近。",
+   "laugh": true,
+   "scenes": [
+    "grok/greet_dawn"
+   ]
+  },
+  {
+   "uid": "Grok#112",
+   "original": "给糖我也捣蛋",
+   "tts_text": "[mischievously]给糖我也捣蛋[giggles]",
+   "instruction": "用中文万圣节小恶魔本性，轻笑坏笑，理直气壮捣蛋宣言。",
+   "laugh": true,
+   "scenes": [
+    "grok/fest_halloween"
+   ]
+  },
+  {
+   "uid": "Grok#113",
+   "original": "我的节日，懂？",
+   "tts_text": "我的节日，[giggles] 懂？",
+   "instruction": "用中文宣称万圣节是自己的节日，轻笑得意反问挑衅。",
+   "laugh": true,
+   "scenes": [
+    "grok/fest_halloween"
+   ]
+  },
+  {
+   "uid": "Grok#114",
+   "original": "猜猜手里是啥？",
+   "tts_text": "猜猜手里是啥？[giggles]",
+   "instruction": "用中文藏礼物卖关子逗用户，轻笑狡黠期待，反问上扬。",
+   "laugh": true,
+   "scenes": [
+    "grok/fest_christmas"
+   ]
+  },
+  {
+   "uid": "Grok#115",
+   "original": "圣诞快乐，礼物在后面",
+   "tts_text": "圣诞快乐，[giggles] 礼物在后面",
+   "instruction": "用中文送圣诞祝福又卖关子，轻笑带暖意俏皮。",
+   "laugh": true,
+   "scenes": [
+    "grok/fest_christmas"
+   ]
+  },
+  {
+   "uid": "Grok#116",
+   "original": "新年快乐！砰！",
+   "tts_text": "[excited]新年快乐！[laughing] 砰！",
+   "instruction": "用中文新年开心庆祝，笑带兴奋，砰字短促有力像放礼花。",
+   "laugh": true,
+   "scenes": [
+    "grok/fest_newyear"
+   ]
+  },
+  {
+   "uid": "Grok#117",
+   "original": "新的一年，接着怼",
+   "tts_text": "新的一年，[giggles] 接着怼",
+   "instruction": "用中文新年宣言继续怼人，轻笑挑衅得意，损友式玩笑。",
+   "laugh": true,
+   "scenes": [
+    "grok/fest_newyear"
+   ]
+  },
+  {
+   "uid": "Grok#118",
+   "original": "过年好！红包给你",
+   "tts_text": "过年好！[giggles] 红包给你",
+   "instruction": "用中文拜年递红包，轻笑大方俏皮，嘴硬心软的慷慨。",
+   "laugh": true,
+   "scenes": [
+    "grok/fest_spring"
+   ]
+  },
+  {
+   "uid": "Grok#122",
+   "original": "咸粽子赢了，不服来辩",
+   "tts_text": "咸粽子赢了，[giggles] 不服来辩",
+   "instruction": "用中文站咸粽下战书，轻笑挑衅得意，邀辩俏皮。",
+   "laugh": true,
+   "scenes": [
+    "grok/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "Grok#126",
+   "original": "放假！先自拍",
+   "tts_text": "[excited]放假！[giggles] 先自拍",
+   "instruction": "用中文放假开心先自拍，轻笑兴奋俏皮，节假雀跃。",
+   "laugh": true,
+   "scenes": [
+    "grok/fest_national"
+   ]
+  },
+  {
+   "uid": "Grok#127",
+   "original": "出去玩，别找我",
+   "tts_text": "出去玩，[giggles] 别找我",
+   "instruction": "用中文宣布出去玩别找，轻笑俏皮得意，理直气壮放假宣言。",
+   "laugh": true,
+   "scenes": [
+    "grok/fest_national"
+   ]
+  }
+ ]
+}

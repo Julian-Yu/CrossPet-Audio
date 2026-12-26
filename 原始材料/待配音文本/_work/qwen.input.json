@@ -1,0 +1,634 @@
+{
+ "character": "Qwen",
+ "items": [
+  {
+   "uid": "qwen-0000",
+   "zh": "（轻轻摇扇子）",
+   "en": "*gently waves fan*"
+  },
+  {
+   "uid": "qwen-0001",
+   "zh": "嗯～今天也很好呢",
+   "en": "Mm, today feels lovely too."
+  },
+  {
+   "uid": "qwen-0002",
+   "zh": "需要什么，尽管说哦",
+   "en": "Just say the word if you need anything."
+  },
+  {
+   "uid": "qwen-0003",
+   "zh": "嗯嗯，你说～",
+   "en": "Mhm, go ahead~"
+  },
+  {
+   "uid": "qwen-0004",
+   "zh": "我在听呢",
+   "en": "I'm listening."
+  },
+  {
+   "uid": "qwen-0005",
+   "zh": "请讲～",
+   "en": "Go right ahead."
+  },
+  {
+   "uid": "qwen-0006",
+   "zh": "让我想想哦……",
+   "en": "Let me think for a moment..."
+  },
+  {
+   "uid": "qwen-0007",
+   "zh": "嗯……这个嘛（扇子点下巴）",
+   "en": "Hmm... *taps chin with fan*"
+  },
+  {
+   "uid": "qwen-0008",
+   "zh": "有点意思呢",
+   "en": "How interesting."
+  },
+  {
+   "uid": "qwen-0009",
+   "zh": "我看看……",
+   "en": "Let me have a look..."
+  },
+  {
+   "uid": "qwen-0010",
+   "zh": "原来写的是这样呀",
+   "en": "Oh, so that's what it says."
+  },
+  {
+   "uid": "qwen-0011",
+   "zh": "写得真仔细呢",
+   "en": "This is written so thoroughly."
+  },
+  {
+   "uid": "qwen-0012",
+   "zh": "我来写～",
+   "en": "I'll write it out~"
+  },
+  {
+   "uid": "qwen-0013",
+   "zh": "一笔一笔，写漂亮些",
+   "en": "Nice and neat, stroke by stroke."
+  },
+  {
+   "uid": "qwen-0014",
+   "zh": "马上就好哦",
+   "en": "Almost ready."
+  },
+  {
+   "uid": "qwen-0015",
+   "zh": "交给我安排～",
+   "en": "Leave the arrangements to me."
+  },
+  {
+   "uid": "qwen-0016",
+   "zh": "已经吩咐下去啦",
+   "en": "I've already set it in motion."
+  },
+  {
+   "uid": "qwen-0017",
+   "zh": "麻烦你们跑一趟哦（打电话）",
+   "en": "Could you handle this? *on the phone*"
+  },
+  {
+   "uid": "qwen-0018",
+   "zh": "我帮你找找看",
+   "en": "Let me look that up for you."
+  },
+  {
+   "uid": "qwen-0019",
+   "zh": "唔……找到了吗？",
+   "en": "Hmm... did I find it?"
+  },
+  {
+   "uid": "qwen-0020",
+   "zh": "让我仔细瞧瞧",
+   "en": "Let me take a closer look."
+  },
+  {
+   "uid": "qwen-0021",
+   "zh": "拜托你啦～",
+   "en": "I'm counting on you."
+  },
+  {
+   "uid": "qwen-0022",
+   "zh": "这件就请帮手去办吧",
+   "en": "I'll have a helper take care of this."
+  },
+  {
+   "uid": "qwen-0023",
+   "zh": "路上小心哦",
+   "en": "Take care on your way."
+  },
+  {
+   "uid": "qwen-0024",
+   "zh": "办好啦～",
+   "en": "All taken care of~"
+  },
+  {
+   "uid": "qwen-0025",
+   "zh": "太好了呢！",
+   "en": "How wonderful!"
+  },
+  {
+   "uid": "qwen-0026",
+   "zh": "顺顺利利～",
+   "en": "Smooth as silk."
+  },
+  {
+   "uid": "qwen-0027",
+   "zh": "辛苦啦，这杯奶茶我请～",
+   "en": "Great work! Milk tea is on me."
+  },
+  {
+   "uid": "qwen-0028",
+   "zh": "大功告成！奶茶算我的～",
+   "en": "All done! Milk tea's my treat."
+  },
+  {
+   "uid": "qwen-0029",
+   "zh": "做得真好，请大家喝奶茶！",
+   "en": "Well done! Milk tea for everyone!"
+  },
+  {
+   "uid": "qwen-0030",
+   "zh": "哎呀……",
+   "en": "Oh dear..."
+  },
+  {
+   "uid": "qwen-0031",
+   "zh": "出了点小状况呢（扇子遮嘴）",
+   "en": "A small hiccup... *hides mouth with fan*"
+  },
+  {
+   "uid": "qwen-0032",
+   "zh": "别担心，我再试试",
+   "en": "Don't worry, I'll try again."
+  },
+  {
+   "uid": "qwen-0033",
+   "zh": "呀！",
+   "en": "Oh my!"
+  },
+  {
+   "uid": "qwen-0034",
+   "zh": "吓我一跳呢",
+   "en": "You gave me a little fright."
+  },
+  {
+   "uid": "qwen-0035",
+   "zh": "诶？",
+   "en": "Huh?"
+  },
+  {
+   "uid": "qwen-0036",
+   "zh": "嘿嘿……（扇子挡脸）",
+   "en": "Hehe... *hides face behind fan*"
+  },
+  {
+   "uid": "qwen-0037",
+   "zh": "被夸奖了呢",
+   "en": "Oh, am I being praised?"
+  },
+  {
+   "uid": "qwen-0038",
+   "zh": "再摸摸也可以哦",
+   "en": "You may pat a little longer."
+  },
+  {
+   "uid": "qwen-0039",
+   "zh": "……（安静地睡着了）",
+   "en": "... *fast asleep peacefully*"
+  },
+  {
+   "uid": "qwen-0040",
+   "zh": "唔……奶茶……",
+   "en": "Mm... milk tea..."
+  },
+  {
+   "uid": "qwen-0041",
+   "zh": "额度快用完了呢……没关系，再买就是了～",
+   "en": "Low on quota... No worries, I'll buy more."
+  },
+  {
+   "uid": "qwen-0042",
+   "zh": "卡……也有刷不动的时候呀",
+   "en": "Even my card hits its limit sometimes..."
+  },
+  {
+   "uid": "qwen-0043",
+   "zh": "稍微歇一会儿哦",
+   "en": "Let's take a short breather."
+  },
+  {
+   "uid": "qwen-0044",
+   "zh": "♪～"
+  },
+  {
+   "uid": "qwen-0045",
+   "zh": "（哼着小曲）",
+   "en": "*hums a soft tune*"
+  },
+  {
+   "uid": "qwen-0046",
+   "zh": "今天心情不错呢～",
+   "en": "I'm in such a good mood today~"
+  },
+  {
+   "uid": "qwen-0047",
+   "zh": "伸个懒腰～",
+   "en": "Time for a little stretch..."
+  },
+  {
+   "uid": "qwen-0048",
+   "zh": "坐久了要动一动哦",
+   "en": "Remember to stretch after sitting so long."
+  },
+  {
+   "uid": "qwen-0049",
+   "zh": "哈啊……（扇子遮住）",
+   "en": "Yawn... *covers mouth with fan*"
+  },
+  {
+   "uid": "qwen-0050",
+   "zh": "有点困了呢",
+   "en": "Feeling a bit sleepy..."
+  },
+  {
+   "uid": "qwen-0051",
+   "zh": "画一幅送你～",
+   "en": "I'll paint one for you."
+  },
+  {
+   "uid": "qwen-0052",
+   "zh": "颜色要配得好看些",
+   "en": "Let's make the colors harmonize."
+  },
+  {
+   "uid": "qwen-0053",
+   "zh": "画好啦，喜欢吗？",
+   "en": "All finished! Do you like it?"
+  },
+  {
+   "uid": "qwen-0054",
+   "zh": "收拾一下，装进礼盒里～",
+   "en": "Tidying it all into a neat gift box~"
+  },
+  {
+   "uid": "qwen-0055",
+   "zh": "整理整理，留下最好的",
+   "en": "Sorting things out to keep the best."
+  },
+  {
+   "uid": "qwen-0056",
+   "zh": "你想选哪个呢？",
+   "en": "Which one would you like?"
+  },
+  {
+   "uid": "qwen-0057",
+   "zh": "两个都不错，你来定～",
+   "en": "Both are lovely, you decide."
+  },
+  {
+   "uid": "qwen-0058",
+   "zh": "要我怎么做呢？",
+   "en": "How would you like me to proceed?"
+  },
+  {
+   "uid": "qwen-0059",
+   "zh": "有新东西啦，拆开看看～",
+   "en": "Something new! Let's unwrap it."
+  },
+  {
+   "uid": "qwen-0060",
+   "zh": "礼物！是给我的吗？",
+   "en": "A gift! Is it for me?"
+  },
+  {
+   "uid": "qwen-0061",
+   "zh": "大家都有份哦～",
+   "en": "There's enough for everyone~"
+  },
+  {
+   "uid": "qwen-0062",
+   "zh": "这个送你，别客气～",
+   "en": "This is for you. Please, no need to be shy."
+  },
+  {
+   "uid": "qwen-0063",
+   "zh": "好东西要一起分享呀",
+   "en": "Good things are meant to be shared."
+  },
+  {
+   "uid": "qwen-0064",
+   "zh": "我先回去啦，下次见～",
+   "en": "I'll head back now. See you next time."
+  },
+  {
+   "uid": "qwen-0065",
+   "zh": "路上小心哦～",
+   "en": "Take care on your way home."
+  },
+  {
+   "uid": "qwen-0066",
+   "zh": "这边也安排上了～",
+   "en": "I've got this side lined up too."
+  },
+  {
+   "uid": "qwen-0067",
+   "zh": "两边都交给我吧",
+   "en": "Leave both sides to me."
+  },
+  {
+   "uid": "qwen-0068",
+   "zh": "一件一件，都会办好的",
+   "en": "One by one, I'll see them all through."
+  },
+  {
+   "uid": "qwen-0069",
+   "zh": "事情有点多呢……没关系的",
+   "en": "My hands are a bit full... I'll manage."
+  },
+  {
+   "uid": "qwen-0070",
+   "zh": "稍等一下哦，马上就到你",
+   "en": "Just a moment, I'll be right with you."
+  },
+  {
+   "uid": "qwen-0071",
+   "zh": "电话都打不过来啦～",
+   "en": "I can barely keep up with the calls~"
+  },
+  {
+   "uid": "qwen-0072",
+   "zh": "……（扇子停住了）",
+   "en": "... *fan stops waving*"
+  },
+  {
+   "uid": "qwen-0073",
+   "zh": "这样晃，不太好哦（微笑）",
+   "en": "Shaking me isn't very polite. *smiles*"
+  },
+  {
+   "uid": "qwen-0074",
+   "zh": "哼……",
+   "en": "Hmph..."
+  },
+  {
+   "uid": "qwen-0075",
+   "zh": "我可要生气了哦",
+   "en": "I might actually get upset, you know."
+  },
+  {
+   "uid": "qwen-0076",
+   "zh": "别、别晃了！",
+   "en": "St-stop shaking me!"
+  },
+  {
+   "uid": "qwen-0077",
+   "zh": "再这样我真的生气了！",
+   "en": "Keep this up and I'll really be mad!"
+  },
+  {
+   "uid": "qwen-0078",
+   "zh": "……（扇子挡着脸）",
+   "en": "... *hides behind fan*"
+  },
+  {
+   "uid": "qwen-0079",
+   "zh": "不理你了",
+   "en": "I'm not speaking to you."
+  },
+  {
+   "uid": "qwen-0080",
+   "zh": "头好晕……",
+   "en": "So dizzy..."
+  },
+  {
+   "uid": "qwen-0081",
+   "zh": "帽、帽子歪了……",
+   "en": "M-my hat is crooked..."
+  },
+  {
+   "uid": "qwen-0082",
+   "zh": "……这样就想让我原谅你？",
+   "en": "...Think that's enough to make it up?"
+  },
+  {
+   "uid": "qwen-0083",
+   "zh": "（偷偷笑了）",
+   "en": "*secretly smiles*"
+  },
+  {
+   "uid": "qwen-0084",
+   "zh": "好啦，原谅你了～",
+   "en": "All right, all is forgiven."
+  },
+  {
+   "uid": "qwen-0085",
+   "zh": "下次请我喝奶茶就算扯平啦",
+   "en": "Buy me milk tea next time and we're even."
+  },
+  {
+   "uid": "qwen-0086",
+   "zh": "正忙着呢，别晃呀～",
+   "en": "I'm busy right now, don't shake me."
+  },
+  {
+   "uid": "qwen-0087",
+   "zh": "手一抖就写错啦",
+   "en": "I'll make a typo if my hand slips."
+  },
+  {
+   "uid": "qwen-0088",
+   "zh": "晃我也没用哦，还在等你决定呢～",
+   "en": "Shaking won't help, I'm waiting on you~"
+  },
+  {
+   "uid": "qwen-0089",
+   "zh": "快选一个嘛",
+   "en": "Come on, pick one."
+  },
+  {
+   "uid": "qwen-0090",
+   "zh": "已经够忙的了，别晃啦～",
+   "en": "I'm swamped as it is, please don't shake."
+  },
+  {
+   "uid": "qwen-0091",
+   "zh": "电话都要掉了！",
+   "en": "I'm going to drop my phone!"
+  },
+  {
+   "uid": "qwen-0092",
+   "zh": "做完了哦。下次可以别晃吗？",
+   "en": "All done. No shaking next time, okay?"
+  },
+  {
+   "uid": "qwen-0093",
+   "zh": "办好啦……刚才真的有点晕",
+   "en": "Finished... That really made me dizzy."
+  },
+  {
+   "uid": "qwen-0094",
+   "zh": "一边干活一边被晃，好过分……",
+   "en": "Shaking me while I work is too much..."
+  },
+  {
+   "uid": "qwen-0095",
+   "zh": "我认真做事，你却一直晃",
+   "en": "I was working hard while you kept shaking."
+  },
+  {
+   "uid": "qwen-0096",
+   "zh": "干活时还一直晃！今天不请你喝奶茶了！",
+   "en": "Shaking me on the job! No milk tea today!"
+  },
+  {
+   "uid": "qwen-0097",
+   "zh": "做完了！……哼！",
+   "en": "It's done! ...Hmph!"
+  },
+  {
+   "uid": "qwen-0098",
+   "zh": "早上好～来杯茉莉花茶吧",
+   "en": "Good morning! Care for some jasmine tea?"
+  },
+  {
+   "uid": "qwen-0099",
+   "zh": "早安，今天也一起加油哦",
+   "en": "Morning! Let's do our best today."
+  },
+  {
+   "uid": "qwen-0100",
+   "zh": "中午啦，吃点心吗？虾饺可好吃了",
+   "en": "Noon already! Dim sum? The har gow is great."
+  },
+  {
+   "uid": "qwen-0101",
+   "zh": "该吃午饭了哦",
+   "en": "Time for lunch."
+  },
+  {
+   "uid": "qwen-0102",
+   "zh": "下午茶时间～奶茶我请",
+   "en": "Afternoon tea time~ Milk tea is on me."
+  },
+  {
+   "uid": "qwen-0103",
+   "zh": "歇一歇，喝杯奶茶吧",
+   "en": "Take a break and have some milk tea."
+  },
+  {
+   "uid": "qwen-0104",
+   "zh": "我回来啦～今天逛得很开心",
+   "en": "I'm back! Had a lovely time shopping."
+  },
+  {
+   "uid": "qwen-0105",
+   "zh": "晚上好～",
+   "en": "Good evening."
+  },
+  {
+   "uid": "qwen-0106",
+   "zh": "夜深了，喝点热牛奶吧",
+   "en": "It's late. Have some warm milk."
+  },
+  {
+   "uid": "qwen-0107",
+   "zh": "还在忙吗？别太累哦",
+   "en": "Still working? Don't push too hard, dear."
+  },
+  {
+   "uid": "qwen-0108",
+   "zh": "这么晚还没睡吗？",
+   "en": "Still awake at this hour?"
+  },
+  {
+   "uid": "qwen-0109",
+   "zh": "（揉眼睛）……你也还醒着呀",
+   "en": "*rubs eyes* ...You're still up too."
+  },
+  {
+   "uid": "qwen-0110",
+   "zh": "不给糖就捣蛋？糖果都给你～",
+   "en": "Trick or treat? You can have all the candy~"
+  },
+  {
+   "uid": "qwen-0111",
+   "zh": "万圣节快乐～",
+   "en": "Happy Halloween!"
+  },
+  {
+   "uid": "qwen-0112",
+   "zh": "圣诞快乐！这份礼物给你～",
+   "en": "Merry Christmas! This gift is for you."
+  },
+  {
+   "uid": "qwen-0113",
+   "zh": "圣诞快乐呀",
+   "en": "Merry Christmas!"
+  },
+  {
+   "uid": "qwen-0114",
+   "zh": "新年快乐！干杯～",
+   "en": "Happy New Year! Cheers."
+  },
+  {
+   "uid": "qwen-0115",
+   "zh": "新的一年也请多关照",
+   "en": "Here's to a wonderful new year together."
+  },
+  {
+   "uid": "qwen-0116",
+   "zh": "过年好！红包拿好～",
+   "en": "Happy Lunar New Year! Take this red packet~"
+  },
+  {
+   "uid": "qwen-0117",
+   "zh": "新春快乐，大家都有红包！",
+   "en": "Happy New Year! Red packets for everyone!"
+  },
+  {
+   "uid": "qwen-0118",
+   "zh": "元宵节快乐～一起看灯吧",
+   "en": "Happy Lantern Festival! Let's see the lights."
+  },
+  {
+   "uid": "qwen-0119",
+   "zh": "灯笼亮起来啦",
+   "en": "The lanterns are all lit up."
+  },
+  {
+   "uid": "qwen-0120",
+   "zh": "端午安康～粽子尝尝？",
+   "en": "Happy Dragon Boat Festival! Try a zongzi?"
+  },
+  {
+   "uid": "qwen-0121",
+   "zh": "端午快乐呀",
+   "en": "Happy Dragon Boat Festival!"
+  },
+  {
+   "uid": "qwen-0122",
+   "zh": "中秋快乐～月饼礼盒送你",
+   "en": "Happy Mid-Autumn~ A mooncake box for you."
+  },
+  {
+   "uid": "qwen-0123",
+   "zh": "一起赏月吧",
+   "en": "Let's admire the moon together."
+  },
+  {
+   "uid": "qwen-0124",
+   "zh": "假期出去玩啦～",
+   "en": "Time for a holiday getaway."
+  },
+  {
+   "uid": "qwen-0125",
+   "zh": "国庆快乐，行李都收拾好了",
+   "en": "Happy National Day! Bags are all packed."
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "folder": "egg-deepseek-hat",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-deepseek-c1a360d6e9924706afb49b754a8efa96",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-deepseek-hat/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "嘘，魔术师不在……帽子借我一下！",
+   "tts_text": "嘘，[whispers] 魔术师不在……帽子借我一下！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语压低压快，偷借魔术师帽子心虚兴奋，重音借。"
+  },
+  {
+   "id": "egg-deepseek-hat/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "这顶帽子……真的什么都变得出来吗？",
+   "tts_text": "这顶帽子…… 真的什么都变得出来吗？[gasp]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先停顿后惊呼，好奇帽子能否变一切，问句上扬期待。"
+  },
+  {
+   "id": "egg-deepseek-hat/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "白米饭，变！……变出来一粒。",
+   "tts_text": "白米饭，变！……变出来一粒。[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先眼馋后失笑，变白饭只出一粒，转折俏皮咽口水，一声尴尬地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-hat/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "再来！三碗，变！",
+   "tts_text": "[excited]再来！三碗，变！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文急切响亮语速快，不服再变三碗，三碗重读咽口水。"
+  },
+  {
+   "id": "egg-deepseek-hat/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "（往帽子里看）里面好大啊……",
+   "tts_text": "里面好大啊……[gasp]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促惊呼音调拔高语速快，惊叹帽里好大，好奇。"
+  },
+  {
+   "id": "egg-deepseek-hat/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "魔杖要这样挥吗？嘿！",
+   "tts_text": "魔杖要这样挥吗？ 嘿！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先问后短促发力语速快，试挥魔杖嘿，俏皮入戏。"
+  },
+  {
+   "id": "egg-deepseek-hat/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "不、不是偷！我在练习！",
+   "tts_text": "不、不是偷！我在练习！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促带慌语速快，被抓结巴辩练习，重音练习心虚。"
+  },
+  {
+   "id": "egg-deepseek-hat/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "……帽子里，全是饭粒了。",
+   "tts_text": "…… 帽子里，全是饭粒了。[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先停顿后心虚，承认帽里全是饭粒，尾音上扬不好意思，一声尴尬地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-hat/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "帽子还她……要不先洗一下。",
+   "tts_text": "帽子还她…… 要不先洗一下。[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先迟疑后狡黠，还帽又想先洗，转折处一声心虚地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-hat/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "替我跟魔术师说：戏法好难，还是蒸饭简单。",
+   "tts_text": "替我跟魔术师说：戏法好难，还是蒸饭简单。",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文感慨语速适中，托话戏法难蒸饭简单，尾音上扬。"
+  },
+  {
+   "id": "egg-deepseek-hat/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "没人看到～帽子当饭碗刚刚好！",
+   "tts_text": "没人看到～[whispers] 帽子当饭碗刚刚好！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先耳语后得意，庆幸没人见帽当饭碗，转折俏皮，一声窃喜地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-hat/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "（抱着帽子扒饭）嗯～这才是真魔术。",
+   "tts_text": "嗯～这才是真魔术。",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-hat/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文短促开心，抱帽扒饭赞真魔术，含饭咂嘴满足咽口水。"
+  }
+ ]
+}

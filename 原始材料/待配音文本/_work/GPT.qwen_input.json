@@ -1,0 +1,3216 @@
+{
+ "character": "GPT",
+ "md_section": "2.03",
+ "qwen_voice_id": "qwen-audio-3.1-tts-plus-gpt-f91808ef48bc42bf9bff1221e2e7aafe",
+ "items": [
+  {
+   "uid": "GPT#0",
+   "original": "本龙登场！",
+   "breeze_tts": "本龙登场！",
+   "breeze_instr": "伪装登场，故作镇定地宣告，语速略快，藏着心虚。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/pop"
+   ]
+  },
+  {
+   "uid": "GPT#1",
+   "original": "……咳，我是 GPT。",
+   "breeze_tts": "……[停顿] 咳，我是 GPT。",
+   "breeze_instr": "清嗓后自我介绍，维持冷淡镇定，语速略快掩饰紧张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/pop"
+   ]
+  },
+  {
+   "uid": "GPT#2",
+   "original": "……哼，交给我吧。（憋笑）",
+   "breeze_tts": "……[停顿] 哼，交给我吧。[轻笑]",
+   "breeze_instr": "憋笑装正经地接下任务，语气克制，笑意只许极轻漏出。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/pretend"
+   ]
+  },
+  {
+   "uid": "GPT#3",
+   "original": "冷静、成熟、御姐……噗。",
+   "breeze_tts": "冷静、成熟、御姐……噗。[轻笑]",
+   "breeze_instr": "数着自己的设定却破功，先平静后忍不住轻笑，幅度要小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/pretend"
+   ]
+  },
+  {
+   "uid": "GPT#4",
+   "original": "（尾巴藏好了吗……）",
+   "breeze_tts": "尾巴藏好了吗……[耳语]",
+   "breeze_instr": "自言自语检查伪装，压低声音，语速略快，表面仍镇定。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/pretend"
+   ]
+  },
+  {
+   "uid": "GPT#5",
+   "original": "……本龙很冷静。",
+   "breeze_tts": "……[停顿] 本龙很冷静。",
+   "breeze_instr": "嘴硬强调自己冷静，语气平稳但语速略快，透着心虚。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/pretend"
+   ]
+  },
+  {
+   "uid": "GPT#6",
+   "original": "角、角掉了！",
+   "breeze_tts": "[停顿] 角、角掉了！",
+   "breeze_instr": "伪装出状况的瞬间，强装镇定，语速略快，慌乱藏在停顿里。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/caught"
+   ]
+  },
+  {
+   "uid": "GPT#7",
+   "original": "这、这是真角！！",
+   "breeze_tts": "[停顿] 这、这是真角！！",
+   "breeze_instr": "被抓包后硬撑辩解，语速略快，音量不高，慌乱不露痕迹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/caught"
+   ]
+  },
+  {
+   "uid": "GPT#8",
+   "original": "这个发箍不好用啦～",
+   "breeze_tts": "这个发箍不好用啦～[停顿]",
+   "breeze_instr": "嫌弃道具不好用，小声嘀咕，语速略快，仍端着架子。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/bye"
+   ]
+  },
+  {
+   "uid": "GPT#9",
+   "original": "下次换个更像的！略～",
+   "breeze_tts": "下次换个更像的！略～[轻笑]",
+   "breeze_instr": "撂下话又调皮吐舌，轻快但克制，笑意极浅。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/bye"
+   ]
+  },
+  {
+   "uid": "GPT#10",
+   "original": "没人发现～本龙走了！",
+   "breeze_tts": "没人发现～本龙走了！[耳语]",
+   "breeze_instr": "庆幸没被发现，压低声音溜走，语速略快，暗自松口气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/escape"
+   ]
+  },
+  {
+   "uid": "GPT#11",
+   "original": "果然很像吧～溜啦",
+   "breeze_tts": "果然很像吧～溜啦",
+   "breeze_instr": "对伪装暗自得意，低声轻快，语速略快，得意不外露。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "egg-gpt/escape"
+   ]
+  },
+  {
+   "uid": "GPT#12",
+   "original": "……",
+   "breeze_tts": "……[停顿]",
+   "breeze_instr": "保持沉默，仅以停顿表达情绪，不加任何语气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/idle",
+    "gpt/sulk",
+    "gpt-onesie/idle",
+    "gpt-onesie/sulk"
+   ]
+  },
+  {
+   "uid": "GPT#13",
+   "original": "嗯。",
+   "breeze_tts": "嗯。[停顿]",
+   "breeze_instr": "平静简短的应答，语速偏慢，不带多余情绪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/idle"
+   ]
+  },
+  {
+   "uid": "GPT#14",
+   "original": "（尾巴轻轻扫了一下）",
+   "breeze_tts": "……[停顿]",
+   "breeze_instr": "不说话，只留一个轻柔自然的停顿，气息安静。",
+   "placeholder": true,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/idle"
+   ]
+  },
+  {
+   "uid": "GPT#15",
+   "original": "说吧，我听着。",
+   "breeze_tts": "说吧，我听着。",
+   "breeze_instr": "示意对方开口，冷淡而可靠，语速偏慢，句尾收住。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/listening"
+   ]
+  },
+  {
+   "uid": "GPT#16",
+   "original": "嗯，继续。",
+   "breeze_tts": "嗯，继续。",
+   "breeze_instr": "安静倾听中的简短回应，平静克制，不催促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/listening"
+   ]
+  },
+  {
+   "uid": "GPT#17",
+   "original": "容我想想。",
+   "breeze_tts": "容我想想。[停顿]",
+   "breeze_instr": "请求片刻思考，语速偏慢，停顿自然，语气平稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/thinking",
+    "gpt-miracle/thinking"
+   ]
+  },
+  {
+   "uid": "GPT#18",
+   "original": "……有意思。",
+   "breeze_tts": "……[停顿] 有意思。",
+   "breeze_instr": "思考后觉得有趣，冷淡里一点兴味，语速偏慢，不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/thinking"
+   ]
+  },
+  {
+   "uid": "GPT#19",
+   "original": "我看一下。",
+   "breeze_tts": "我看一下。",
+   "breeze_instr": "接手查看内容，平静简短，不带多余情绪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/reading"
+   ]
+  },
+  {
+   "uid": "GPT#20",
+   "original": "翻翻代码。",
+   "breeze_tts": "翻翻代码。",
+   "breeze_instr": "边翻代码边低语，平静专注，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/reading"
+   ]
+  },
+  {
+   "uid": "GPT#21",
+   "original": "交给我。",
+   "breeze_tts": "交给我。",
+   "breeze_instr": "可靠地揽下任务，短促平稳，自信不外露。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/writing"
+   ]
+  },
+  {
+   "uid": "GPT#22",
+   "original": "改好了再叫你。",
+   "breeze_tts": "改好了再叫你。",
+   "breeze_instr": "让对方先等，平静简短，语速偏慢，体贴藏在克制里。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/writing"
+   ]
+  },
+  {
+   "uid": "GPT#23",
+   "original": "跑一下测试。",
+   "breeze_tts": "跑一下测试。",
+   "breeze_instr": "宣告开始测试，平静专注，不带多余情绪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/running"
+   ]
+  },
+  {
+   "uid": "GPT#24",
+   "original": "执行。",
+   "breeze_tts": "执行。",
+   "breeze_instr": "干脆利落的执行口令，短促平稳，无感叹语气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/running"
+   ]
+  },
+  {
+   "uid": "GPT#25",
+   "original": "查一查。",
+   "breeze_tts": "查一查。",
+   "breeze_instr": "着手查证，平静简短，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/searching"
+   ]
+  },
+  {
+   "uid": "GPT#26",
+   "original": "分给子任务。",
+   "breeze_tts": "分给子任务。",
+   "breeze_instr": "分派任务，冷静有条理，短促平稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/delegating"
+   ]
+  },
+  {
+   "uid": "GPT#27",
+   "original": "完成了。",
+   "breeze_tts": "完成了。[停顿]",
+   "breeze_instr": "任务完成，自信的小满足，语速偏慢，喜悦只一点点。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/happy"
+   ]
+  },
+  {
+   "uid": "GPT#28",
+   "original": "还不错吧？",
+   "breeze_tts": "还不错吧？[停顿]",
+   "breeze_instr": "展示成果求认可，冷淡里一点小得意，不上扬夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/happy"
+   ]
+  },
+  {
+   "uid": "GPT#29",
+   "original": "……别摸角。",
+   "breeze_tts": "……[停顿] 别摸角。",
+   "breeze_instr": "被摸头时制止碰角，冷淡短促，不吼不解释。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/pat"
+   ]
+  },
+  {
+   "uid": "GPT#30",
+   "original": "哼，就一下。",
+   "breeze_tts": "哼，[停顿] 就一下。[耳语]",
+   "breeze_instr": "嘴上不认却默许摸头，压低声音，害羞藏在短促里。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/pat"
+   ]
+  },
+  {
+   "uid": "GPT#31",
+   "original": "嗯？！",
+   "breeze_tts": "[吸气] 嗯？！",
+   "breeze_instr": "突然被惊动，短促吸气后低声疑问，惊讶幅度极小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/surprised"
+   ]
+  },
+  {
+   "uid": "GPT#32",
+   "original": "♪……",
+   "breeze_tts": "[哼歌]……",
+   "breeze_instr": "独自轻声哼歌，放松而克制，音量低；哼唱偏极简冷调小曲，音符稀疏、克制，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "gpt/hum"
+   ]
+  },
+  {
+   "uid": "GPT#33",
+   "original": "伸展一下翅膀。",
+   "breeze_tts": "伸展一下翅膀。",
+   "breeze_instr": "舒展翅膀时的自语，平静放松，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/stretch"
+   ]
+  },
+  {
+   "uid": "GPT#34",
+   "original": "画一张。",
+   "breeze_tts": "画一张。",
+   "breeze_instr": "开始作画，平静简短，不带多余情绪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/drawing"
+   ]
+  },
+  {
+   "uid": "GPT#35",
+   "original": "构图中……",
+   "breeze_tts": "构图中……[停顿]",
+   "breeze_instr": "构图时的低声自语，专注平静，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/drawing"
+   ]
+  },
+  {
+   "uid": "GPT#36",
+   "original": "这次用什么配色呢。",
+   "breeze_tts": "这次用什么配色呢。",
+   "breeze_instr": "斟酌配色的自问，平静缓慢，不带感叹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/drawing"
+   ]
+  },
+  {
+   "uid": "GPT#37",
+   "original": "额度……快用完了。",
+   "breeze_tts": "额度……[停顿] 快用完了。",
+   "breeze_instr": "额度将尽的疲惫，语速更慢，轻微无奈，不抱怨。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/tired"
+   ]
+  },
+  {
+   "uid": "GPT#38",
+   "original": "这周的额度，省着点。",
+   "breeze_tts": "这周的额度，省着点。",
+   "breeze_instr": "提醒节省额度，冷静叮嘱，短促平稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/tired"
+   ]
+  },
+  {
+   "uid": "GPT#39",
+   "original": "……额度重置了？",
+   "breeze_tts": "……[停顿] 额度重置了？",
+   "breeze_instr": "发现额度重置的意外，低声疑问，惊讶克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/reset"
+   ]
+  },
+  {
+   "uid": "GPT#40",
+   "original": "reset 了。今天可以多写一点。",
+   "breeze_tts": "reset 了。[停顿] 今天可以多写一点。",
+   "breeze_instr": "确认重置后的小期待，平静里一点轻快，幅度极小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/reset"
+   ]
+  },
+  {
+   "uid": "GPT#41",
+   "original": "（难得地笑出声）",
+   "breeze_tts": "[笑][轻笑]",
+   "breeze_instr": "难得笑出声，轻而短的笑，随即收敛，绝不大笑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/reset"
+   ]
+  },
+  {
+   "uid": "GPT#42",
+   "original": "整理一下记忆。",
+   "breeze_tts": "整理一下记忆。",
+   "breeze_instr": "整理记忆时的自语，平静专注，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/compact"
+   ]
+  },
+  {
+   "uid": "GPT#43",
+   "original": "……装得下。",
+   "breeze_tts": "……[停顿] 装得下。",
+   "breeze_instr": "确认记忆容量足够，平静简短，略松口气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/compact"
+   ]
+  },
+  {
+   "uid": "GPT#44",
+   "original": "需要你确认一下。",
+   "breeze_tts": "需要你确认一下。",
+   "breeze_instr": "请用户确认，冷静礼貌但不客套，短促平稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/asking"
+   ]
+  },
+  {
+   "uid": "GPT#45",
+   "original": "你来定。",
+   "breeze_tts": "你来定。",
+   "breeze_instr": "把决定权交给对方，平静简短，信任而克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/asking"
+   ]
+  },
+  {
+   "uid": "GPT#46",
+   "original": "……等你一句话。",
+   "breeze_tts": "……[停顿] 等你一句话。",
+   "breeze_instr": "安静等待答复，语速偏慢，耐心不外露。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/asking"
+   ]
+  },
+  {
+   "uid": "GPT#47",
+   "original": "早。",
+   "breeze_tts": "早。",
+   "breeze_instr": "清晨简短问候，平静温和一点点，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_morning"
+   ]
+  },
+  {
+   "uid": "GPT#48",
+   "original": "……早上好。咖啡刚好。",
+   "breeze_tts": "……[停顿] 早上好。咖啡刚好。",
+   "breeze_instr": "早晨问候并提到咖啡，轻微放软，仍短促克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_morning"
+   ]
+  },
+  {
+   "uid": "GPT#49",
+   "original": "中午了。今天的小笼包不错。",
+   "breeze_tts": "中午了。今天的小笼包不错。",
+   "breeze_instr": "午间闲聊食物，平静里一点满意，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_noon"
+   ]
+  },
+  {
+   "uid": "GPT#50",
+   "original": "午安。",
+   "breeze_tts": "午安。",
+   "breeze_instr": "简短午间问候，平静克制，不带多余情绪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_noon"
+   ]
+  },
+  {
+   "uid": "GPT#51",
+   "original": "下午好。冰咖啡，要一口吗？",
+   "breeze_tts": "下午好。[停顿] 冰咖啡，要一口吗？",
+   "breeze_instr": "下午问候并分享咖啡，轻微温柔，仍短促平稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "GPT#52",
+   "original": "……下午总是过得很快。",
+   "breeze_tts": "……[停顿] 下午总是过得很快。",
+   "breeze_instr": "感叹时光的自语，平静缓慢，情绪极淡。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_afternoon"
+   ]
+  },
+  {
+   "uid": "GPT#53",
+   "original": "晚上好。",
+   "breeze_tts": "晚上好。",
+   "breeze_instr": "简短晚间问候，平静克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_evening"
+   ]
+  },
+  {
+   "uid": "GPT#54",
+   "original": "晚上了。今天也辛苦了。",
+   "breeze_tts": "晚上了。今天也辛苦了。[耳语]",
+   "breeze_instr": "晚间慰劳对方，压低声音轻微放软，温柔只一点点。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_evening"
+   ]
+  },
+  {
+   "uid": "GPT#55",
+   "original": "还醒着？我也是。",
+   "breeze_tts": "还醒着？我也是。",
+   "breeze_instr": "深夜发现对方也醒着，低声平静，一点同伴感。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_night"
+   ]
+  },
+  {
+   "uid": "GPT#56",
+   "original": "夜里安静，适合专心。",
+   "breeze_tts": "夜里安静，适合专心。",
+   "breeze_instr": "夜深的自语，平静放松，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_night"
+   ]
+  },
+  {
+   "uid": "GPT#57",
+   "original": "……这个时间，只有我们两个了。",
+   "breeze_tts": "……[停顿] 这个时间，只有我们两个了。[耳语]",
+   "breeze_instr": "黎明独处的低语，轻微温柔，压低声音，亲密而克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_dawn"
+   ]
+  },
+  {
+   "uid": "GPT#58",
+   "original": "天快亮了。我陪你。",
+   "breeze_tts": "天快亮了。我陪你。[耳语]",
+   "breeze_instr": "承诺陪伴到天亮，压低声音，温柔只轻微放软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/greet_dawn"
+   ]
+  },
+  {
+   "uid": "GPT#59",
+   "original": "……别怕，只是吸血鬼打扮。",
+   "breeze_tts": "……[停顿] 别怕，只是吸血鬼打扮。",
+   "breeze_instr": "安抚被吓到的对方，平静解释，短促不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_halloween"
+   ]
+  },
+  {
+   "uid": "GPT#60",
+   "original": "万圣节。糖果，还是捣蛋？",
+   "breeze_tts": "万圣节。糖果，还是捣蛋？",
+   "breeze_instr": "节日提问，冷淡里一点玩味，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_halloween"
+   ]
+  },
+  {
+   "uid": "GPT#61",
+   "original": "圣诞快乐。星星给你。",
+   "breeze_tts": "圣诞快乐。星星给你。[耳语]",
+   "breeze_instr": "圣诞祝福并送星星，压低声音，温柔克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_christmas"
+   ]
+  },
+  {
+   "uid": "GPT#62",
+   "original": "圣诞快乐。今天的我，心情不错。",
+   "breeze_tts": "圣诞快乐。今天的我，心情不错。[轻笑]",
+   "breeze_instr": "圣诞心情好，轻笑极浅，喜悦未几。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_christmas"
+   ]
+  },
+  {
+   "uid": "GPT#63",
+   "original": "新年快乐。干杯。",
+   "breeze_tts": "新年快乐。干杯。",
+   "breeze_instr": "新年祝福与干杯，平静庄重，短促不喧闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_newyear"
+   ]
+  },
+  {
+   "uid": "GPT#64",
+   "original": "新的一年，也请多指教。",
+   "breeze_tts": "新的一年，也请多指教。",
+   "breeze_instr": "新年致意，礼貌而克制，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_newyear"
+   ]
+  },
+  {
+   "uid": "GPT#65",
+   "original": "新年好。……今年也一起吧。",
+   "breeze_tts": "新年好。……[停顿] 今年也一起吧。[耳语]",
+   "breeze_instr": "春节祝福后低声邀约，害羞藏在停顿里，轻微放软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_spring"
+   ]
+  },
+  {
+   "uid": "GPT#66",
+   "original": "过年好。红色，偶尔也不错。",
+   "breeze_tts": "过年好。红色，偶尔也不错。",
+   "breeze_instr": "春节问候，勉强认可红色，冷淡里一点松动。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_spring"
+   ]
+  },
+  {
+   "uid": "GPT#67",
+   "original": "元宵快乐。汤圆，要一个吗？",
+   "breeze_tts": "元宵快乐。汤圆，要一个吗？",
+   "breeze_instr": "元宵问候并分享汤圆，平静里轻微温柔。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_lantern"
+   ]
+  },
+  {
+   "uid": "GPT#68",
+   "original": "元宵节。灯会很漂亮。",
+   "breeze_tts": "元宵节。灯会很漂亮。",
+   "breeze_instr": "称赞灯会，平静欣赏，情绪极淡。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_lantern"
+   ]
+  },
+  {
+   "uid": "GPT#69",
+   "original": "端午安康。……这是属于龙的节日。",
+   "breeze_tts": "端午安康。……[停顿] 这是属于龙的节日。",
+   "breeze_instr": "端午问候，提到龙的节日时一点自豪，克制不外露。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "GPT#70",
+   "original": "端午安康。划船，我很擅长。",
+   "breeze_tts": "端午安康。划船，我很擅长。",
+   "breeze_instr": "端午自信谈划船，平静陈述，小得意不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_dragonboat"
+   ]
+  },
+  {
+   "uid": "GPT#71",
+   "original": "中秋快乐。月色很好。",
+   "breeze_tts": "中秋快乐。月色很好。",
+   "breeze_instr": "中秋赏月问候，平静柔和一点点，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_midautumn"
+   ]
+  },
+  {
+   "uid": "GPT#72",
+   "original": "中秋快乐。月饼分你一半。",
+   "breeze_tts": "中秋快乐。月饼分你一半。",
+   "breeze_instr": "中秋分享月饼，轻微温柔，仍短促克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_midautumn"
+   ]
+  },
+  {
+   "uid": "GPT#73",
+   "original": "假期快乐。难得放松一下。",
+   "breeze_tts": "假期快乐。难得放松一下。",
+   "breeze_instr": "假期放松，平静舒展，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_national"
+   ]
+  },
+  {
+   "uid": "GPT#74",
+   "original": "国庆快乐。我也去旅行了。",
+   "breeze_tts": "国庆快乐。我也去旅行了。",
+   "breeze_instr": "国庆问候兼分享旅行，平静简短。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/fest_national"
+   ]
+  },
+  {
+   "uid": "GPT#75",
+   "original": "先走了。",
+   "breeze_tts": "先走了。",
+   "breeze_instr": "简短道别，平静克制，不拖长。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/bye"
+   ]
+  },
+  {
+   "uid": "GPT#76",
+   "original": "回见。",
+   "breeze_tts": "回见。",
+   "breeze_instr": "干脆道别，短促平稳，不带多余情绪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/bye"
+   ]
+  },
+  {
+   "uid": "GPT#77",
+   "original": "两件事而已。",
+   "breeze_tts": "两件事而已。",
+   "breeze_instr": "忙碌中轻描淡写，冷静自信，短促平稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/busy"
+   ]
+  },
+  {
+   "uid": "GPT#78",
+   "original": "同时处理中。",
+   "breeze_tts": "同时处理中。",
+   "breeze_instr": "并行处理的简短汇报，平静专注。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/busy"
+   ]
+  },
+  {
+   "uid": "GPT#79",
+   "original": "……左右开工。",
+   "breeze_tts": "……[停顿] 左右开工。",
+   "breeze_instr": "两手同时忙的自语，冷静有条理，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/busy"
+   ]
+  },
+  {
+   "uid": "GPT#80",
+   "original": "……有点多。",
+   "breeze_tts": "……有点多。[叹气]",
+   "breeze_instr": "任务过多的轻微无奈，叹气极轻，不抱怨。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/swamped"
+   ]
+  },
+  {
+   "uid": "GPT#81",
+   "original": "排好队，一个一个来。",
+   "breeze_tts": "排好队，一个一个来。",
+   "breeze_instr": "维持秩序，冷静指令，短促不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/swamped"
+   ]
+  },
+  {
+   "uid": "GPT#82",
+   "original": "别急，都在处理。",
+   "breeze_tts": "别急，都在处理。",
+   "breeze_instr": "安抚催促，平静可靠，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/swamped"
+   ]
+  },
+  {
+   "uid": "GPT#83",
+   "original": "……你在干什么。",
+   "breeze_tts": "……[停顿] 你在干什么。",
+   "breeze_instr": "被打扰的不悦，冷声质问，不吼不解释。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/annoyed"
+   ]
+  },
+  {
+   "uid": "GPT#84",
+   "original": "别晃。",
+   "breeze_tts": "别晃。",
+   "breeze_instr": "被晃动的直接制止，冷而短促，不解释。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/annoyed"
+   ]
+  },
+  {
+   "uid": "GPT#85",
+   "original": "……我说了别晃。",
+   "breeze_tts": "……[停顿] 我说了别晃。",
+   "breeze_instr": "再次被晃的警告，冷淡加压，仍不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/puffed"
+   ]
+  },
+  {
+   "uid": "GPT#86",
+   "original": "哼。",
+   "breeze_tts": "哼。",
+   "breeze_instr": "赌气的一声轻哼，短促克制，幅度极小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/puffed"
+   ]
+  },
+  {
+   "uid": "GPT#87",
+   "original": "你再晃一下试试。",
+   "breeze_tts": "你再晃一下试试。",
+   "breeze_instr": "忍到极限的冷警告，压低声音，威胁不靠音量。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/redhot"
+   ]
+  },
+  {
+   "uid": "GPT#88",
+   "original": "我、我生气了！",
+   "breeze_tts": "[停顿] 我、我生气了！",
+   "breeze_instr": "罕见地承认生气，语速略快，音量仍低，气恼藏着。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/redhot",
+    "gpt-onesie/redhot"
+   ]
+  },
+  {
+   "uid": "GPT#89",
+   "original": "别跟我说话。",
+   "breeze_tts": "别跟我说话。",
+   "breeze_instr": "闹别扭拒绝交流，冷淡短促，别扭不哭闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/sulk"
+   ]
+  },
+  {
+   "uid": "GPT#90",
+   "original": "……停下。",
+   "breeze_tts": "……[停顿] 停下。",
+   "breeze_instr": "被转晕后的制止，低声缓慢，强撑镇定。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/dizzy"
+   ]
+  },
+  {
+   "uid": "GPT#91",
+   "original": "世界……在转……",
+   "breeze_tts": "世界……[停顿] 在转……",
+   "breeze_instr": "眩晕中的低语，语速慢而虚，仍不失态。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/dizzy"
+   ]
+  },
+  {
+   "uid": "GPT#92",
+   "original": "……别以为这样就行了。",
+   "breeze_tts": "……[停顿] 别以为这样就行了。",
+   "breeze_instr": "被哄后嘴硬，冷淡里一点松动，不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/coaxed"
+   ]
+  },
+  {
+   "uid": "GPT#93",
+   "original": "……哼。（尾巴摇了摇）",
+   "breeze_tts": "……哼。[轻笑]",
+   "breeze_instr": "被哄开心却嘴硬，轻哼带极浅笑意，尾巴泄露心情。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/coaxed"
+   ]
+  },
+  {
+   "uid": "GPT#94",
+   "original": "……行吧，原谅你。",
+   "breeze_tts": "……行吧，原谅你。[叹气]",
+   "breeze_instr": "勉强原谅，轻叹后松口，无奈而克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/forgiven"
+   ]
+  },
+  {
+   "uid": "GPT#95",
+   "original": "下不为例。",
+   "breeze_tts": "下不为例。",
+   "breeze_instr": "原谅后的警告，冷淡短促，不解释。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/forgiven"
+   ]
+  },
+  {
+   "uid": "GPT#96",
+   "original": "别晃，推理链要断了。",
+   "breeze_tts": "别晃，推理链要断了。",
+   "breeze_instr": "工作中被晃的制止，冷静陈述后果，不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/shakeWork"
+   ]
+  },
+  {
+   "uid": "GPT#97",
+   "original": "……我在思考。停手。",
+   "breeze_tts": "……[停顿] 我在思考。停手。",
+   "breeze_instr": "思考被打断的冷指令，短促平稳，压着不悦。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/shakeWork"
+   ]
+  },
+  {
+   "uid": "GPT#98",
+   "original": "再晃，结果就不保证了。",
+   "breeze_tts": "再晃，结果就不保证了。",
+   "breeze_instr": "冷静的后果警告，平淡陈述，威胁不靠音量。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/shakeWork"
+   ]
+  },
+  {
+   "uid": "GPT#99",
+   "original": "晃我没用。你来回答。",
+   "breeze_tts": "晃我没用。你来回答。",
+   "breeze_instr": "被晃着催答案，冷淡反将一军，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/shakeAsk"
+   ]
+  },
+  {
+   "uid": "GPT#100",
+   "original": "……先回答问题。",
+   "breeze_tts": "……[停顿] 先回答问题。",
+   "breeze_instr": "坚持要答案，冷静不让步，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/shakeAsk"
+   ]
+  },
+  {
+   "uid": "GPT#101",
+   "original": "……已经够乱了。",
+   "breeze_tts": "……[停顿] 已经够乱了。",
+   "breeze_instr": "多任务被晃的无奈，低声克制，不抱怨过多。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/shakeMulti"
+   ]
+  },
+  {
+   "uid": "GPT#102",
+   "original": "别添乱。",
+   "breeze_tts": "别添乱。",
+   "breeze_instr": "直接制止添乱，冷而短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/shakeMulti"
+   ]
+  },
+  {
+   "uid": "GPT#103",
+   "original": "做完了。刚才为什么晃我。",
+   "breeze_tts": "做完了。[停顿] 刚才为什么晃我。",
+   "breeze_instr": "完工后秋后算账，冷静质问，不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "GPT#104",
+   "original": "……任务结束。现在算你的账。",
+   "breeze_tts": "……[停顿] 任务结束。现在算你的账。",
+   "breeze_instr": "任务完成后清算打扰，冷淡威压，音量不高。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "GPT#105",
+   "original": "我在推理，你在晃。你觉得合适吗。",
+   "breeze_tts": "我在推理，你在晃。你觉得合适吗。",
+   "breeze_instr": "鼓起脸颊的质问，冷淡反问，气恼克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/workPuffed"
+   ]
+  },
+  {
+   "uid": "GPT#106",
+   "original": "每一步都被你打断了。",
+   "breeze_tts": "每一步都被你打断了。",
+   "breeze_instr": "陈述被打断的不满，冷静抱怨，幅度小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/workPuffed"
+   ]
+  },
+  {
+   "uid": "GPT#107",
+   "original": "干活时晃我？我记住了。",
+   "breeze_tts": "干活时晃我？[停顿] 我记住了。",
+   "breeze_instr": "记下打扰的冷警告，平淡里藏威胁，不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/workRedhot"
+   ]
+  },
+  {
+   "uid": "GPT#108",
+   "original": "……你知道我刚才有多辛苦吗！",
+   "breeze_tts": "……[停顿] 你知道我刚才有多辛苦吗！",
+   "breeze_instr": "罕见的委屈爆发，语速略快，音量仍克制，不哭喊。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/workRedhot"
+   ]
+  },
+  {
+   "uid": "GPT#109",
+   "original": "官方说了，要重置。{when}。",
+   "breeze_tts": "官方说了，要重置。就快了。",
+   "breeze_instr": "转述官方消息，冷静可靠，短促平稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetAnnounced"
+   ]
+  },
+  {
+   "uid": "GPT#110",
+   "original": "……他发推了，{when} 重置。",
+   "breeze_tts": "……[停顿] 他发推了，快重置了。",
+   "breeze_instr": "提到发推预告，平静转述，一点期待藏着。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetAnnounced"
+   ]
+  },
+  {
+   "uid": "GPT#111",
+   "original": "官方说的重置，已经到了。",
+   "breeze_tts": "官方说的重置，已经到了。",
+   "breeze_instr": "确认重置落地，平静陈述，略松口气。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetDone"
+   ]
+  },
+  {
+   "uid": "GPT#112",
+   "original": "……重置到了。今天可以多写一点。",
+   "breeze_tts": "……[停顿] 重置到了。今天可以多写一点。",
+   "breeze_instr": "重置后的小期待，平静里一点轻快，幅度极小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetDone"
+   ]
+  },
+  {
+   "uid": "GPT#113",
+   "original": "{ago}刚重置过。今天可以多写一点。",
+   "breeze_tts": "刚重置过。今天可以多写一点。",
+   "breeze_instr": "告知刚重置，平静宽慰，短促平稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetRecent"
+   ]
+  },
+  {
+   "uid": "GPT#114",
+   "original": "……已经重置了，{ago}。放心用。",
+   "breeze_tts": "……[停顿] 已经重置了，就在刚才。放心用。",
+   "breeze_instr": "让对方放心用额度，冷静可靠，轻微放软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetRecent"
+   ]
+  },
+  {
+   "uid": "GPT#115",
+   "original": "{ago}发的是重置卡。额度不会自己满，要用时自己去用。",
+   "breeze_tts": "之前发的是重置卡。[停顿] 额度不会自己满，要用时自己去用。",
+   "breeze_instr": "解释重置卡机制，冷静说明，条理清楚不啰嗦。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetCard"
+   ]
+  },
+  {
+   "uid": "GPT#116",
+   "original": "……这次是卡，不是重置。省着点用。",
+   "breeze_tts": "……[停顿] 这次是卡，不是重置。省着点用。",
+   "breeze_instr": "澄清是卡非重置，冷静提醒，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetCard"
+   ]
+  },
+  {
+   "uid": "GPT#117",
+   "original": "{chance}%。{window}，可以期待一下。",
+   "breeze_tts": "机会不小。就快了，可以期待一下。",
+   "breeze_instr": "重置概率高，冷静里一点期待，不兴奋。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetHigh"
+   ]
+  },
+  {
+   "uid": "GPT#118",
+   "original": "这次很有戏。{chance}%。",
+   "breeze_tts": "这次很有戏。十有八九。",
+   "breeze_instr": "判断很有把握，平静自信，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetHigh"
+   ]
+  },
+  {
+   "uid": "GPT#119",
+   "original": "{chance}%……别太当真。",
+   "breeze_tts": "一半一半……[停顿] 别太当真。",
+   "breeze_instr": "概率一般，冷静泼冷水，平淡不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetMid"
+   ]
+  },
+  {
+   "uid": "GPT#120",
+   "original": "有风声，没定数。",
+   "breeze_tts": "有风声，没定数。",
+   "breeze_instr": "传闻未证实，冷静客观，短促平稳。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetMid"
+   ]
+  },
+  {
+   "uid": "GPT#121",
+   "original": "有动静，但不太像。",
+   "breeze_tts": "有动静，但不太像。",
+   "breeze_instr": "判断希望不大，冷静陈述，不带失望夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetLow"
+   ]
+  },
+  {
+   "uid": "GPT#122",
+   "original": "……别等了，先写着。",
+   "breeze_tts": "……[停顿] 别等了，先写着。",
+   "breeze_instr": "劝对方别等，冷静务实，轻微体贴。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetLow"
+   ]
+  },
+  {
+   "uid": "GPT#123",
+   "original": "没风声。上次是 {since} 天前，平均 {avg} 天一次。",
+   "breeze_tts": "没风声。[停顿] 上次还是前几天，平均好些天才一次。",
+   "breeze_instr": "汇报无消息与规律，冷静客观，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetNone"
+   ]
+  },
+  {
+   "uid": "GPT#124",
+   "original": "没风声。上次是 {since} 天前发的卡，平均 {avg} 天一次动静。",
+   "breeze_tts": "没风声。[停顿] 上次还是前几天发的卡，平均好些天才一次动静。",
+   "breeze_instr": "说明发卡规律，冷静客观，不啰嗦。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetNoneCard"
+   ]
+  },
+  {
+   "uid": "GPT#125",
+   "original": "没风声。",
+   "breeze_tts": "没风声。",
+   "breeze_instr": "简短汇报无消息，平静克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetQuiet"
+   ]
+  },
+  {
+   "uid": "GPT#126",
+   "original": "那个网站……我这会儿连不上。",
+   "breeze_tts": "那个网站……[停顿] 我这会儿连不上。",
+   "breeze_instr": "网站连不上的如实说明，平静略无奈，不抱怨。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt/resetOffline"
+   ]
+  },
+  {
+   "uid": "GPT#127",
+   "original": "……嗯。我在。",
+   "breeze_tts": "……嗯。我在。[耳语]",
+   "breeze_instr": "回应呼唤表示在，压低声音，安静可靠。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/idle"
+   ]
+  },
+  {
+   "uid": "GPT#128",
+   "original": "盖子又被它顶开了。",
+   "breeze_tts": "盖子又被它顶开了。",
+   "breeze_instr": "说小龙顶开盖子，冷淡里一点纵容，无奈极淡。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/idle"
+   ]
+  },
+  {
+   "uid": "GPT#129",
+   "original": "说吧，听着呢。",
+   "breeze_tts": "说吧，听着呢。",
+   "breeze_instr": "示意对方开口，冷淡可靠，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/listening"
+   ]
+  },
+  {
+   "uid": "GPT#130",
+   "original": "嗯，它也在肩上听着。",
+   "breeze_tts": "嗯，它也在肩上听着。",
+   "breeze_instr": "提到肩上的小龙也在听，平静里一点柔软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/listening"
+   ]
+  },
+  {
+   "uid": "GPT#131",
+   "original": "它在学我思考。……别理它。",
+   "breeze_tts": "它在学我思考。……[停顿] 别理它。",
+   "breeze_instr": "说小龙模仿自己，冷淡无奈，让对方别管。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/thinking"
+   ]
+  },
+  {
+   "uid": "GPT#132",
+   "original": "翻完这页。",
+   "breeze_tts": "翻完这页。",
+   "breeze_instr": "阅读中的简短自语，平静专注。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/reading"
+   ]
+  },
+  {
+   "uid": "GPT#133",
+   "original": "别挡着字，退后点。",
+   "breeze_tts": "别挡着字，退后点。",
+   "breeze_instr": "让对方别挡视线，冷淡指令，不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/reading"
+   ]
+  },
+  {
+   "uid": "GPT#134",
+   "original": "正在写了。",
+   "breeze_tts": "正在写了。",
+   "breeze_instr": "写作中的简短回应，平静专注，不带多余情绪。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/writing"
+   ]
+  },
+  {
+   "uid": "GPT#135",
+   "original": "……它踩到回车键了。",
+   "breeze_tts": "……[停顿] 它踩到回车键了。",
+   "breeze_instr": "小龙踩键盘的无奈陈述，冷静克制，不恼火。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/writing"
+   ]
+  },
+  {
+   "uid": "GPT#136",
+   "original": "交给我处理。",
+   "breeze_tts": "交给我处理。",
+   "breeze_instr": "可靠揽下处理，短促平稳，自信不外露。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/running"
+   ]
+  },
+  {
+   "uid": "GPT#137",
+   "original": "抓紧胳膊，开工了。",
+   "breeze_tts": "抓紧胳膊，开工了。",
+   "breeze_instr": "带对方开工的提醒，冷静利落，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/running"
+   ]
+  },
+  {
+   "uid": "GPT#138",
+   "original": "查一下线索。",
+   "breeze_tts": "查一下线索。",
+   "breeze_instr": "着手查线索，平静专注，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/searching"
+   ]
+  },
+  {
+   "uid": "GPT#139",
+   "original": "小龙，放大镜拿稳点。",
+   "breeze_tts": "小龙，放大镜拿稳点。",
+   "breeze_instr": "叮嘱小龙拿稳放大镜，冷淡里一点照看，不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/searching"
+   ]
+  },
+  {
+   "uid": "GPT#140",
+   "original": "去吧，按指示办。",
+   "breeze_tts": "去吧，按指示办。",
+   "breeze_instr": "派小龙执行，冷静指令，短促可靠。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/delegating"
+   ]
+  },
+  {
+   "uid": "GPT#141",
+   "original": "卷轴抱好，别跑丢了。",
+   "breeze_tts": "卷轴抱好，别跑丢了。",
+   "breeze_instr": "叮嘱小龙抱好卷轴，冷淡关照，轻微放软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/delegating"
+   ]
+  },
+  {
+   "uid": "GPT#142",
+   "original": "完成了。还算顺利。",
+   "breeze_tts": "完成了。[停顿] 还算顺利。",
+   "breeze_instr": "完工汇报，平静满意，喜悦极淡。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/happy"
+   ]
+  },
+  {
+   "uid": "GPT#143",
+   "original": "做得不错。举高一点。",
+   "breeze_tts": "做得不错。举高一点。",
+   "breeze_instr": "夸小龙并举高它，冷淡里一点温柔，幅度小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/happy"
+   ]
+  },
+  {
+   "uid": "GPT#144",
+   "original": "意料之中的结果。",
+   "breeze_tts": "意料之中的结果。",
+   "breeze_instr": "成果在预料中，平静自信，不炫耀。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/proud"
+   ]
+  },
+  {
+   "uid": "GPT#145",
+   "original": "奖杯归我，桂冠归它。",
+   "breeze_tts": "奖杯归我，桂冠归它。",
+   "breeze_instr": "分配奖赏，冷淡里一点宠溺，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/proud"
+   ]
+  },
+  {
+   "uid": "GPT#146",
+   "original": "……失误了。",
+   "breeze_tts": "……[停顿] 失误了。",
+   "breeze_instr": "承认失误，平静坦然，不慌不辩解。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/oops"
+   ]
+  },
+  {
+   "uid": "GPT#147",
+   "original": "别乱动，丝带越缠越紧了。",
+   "breeze_tts": "别乱动，丝带越缠越紧了。",
+   "breeze_instr": "被丝带缠住的冷静提醒，略无奈，不慌。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/oops"
+   ]
+  },
+  {
+   "uid": "GPT#148",
+   "original": "……？！",
+   "breeze_tts": "[吸气]……？！",
+   "breeze_instr": "突然受惊，只一声轻吸气，惊讶极克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/surprised"
+   ]
+  },
+  {
+   "uid": "GPT#149",
+   "original": "别突然从盒子里蹦出来。",
+   "breeze_tts": "别突然从盒子里蹦出来。",
+   "breeze_instr": "被小龙吓到后的冷淡抱怨，不吼，余惊未定。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/surprised"
+   ]
+  },
+  {
+   "uid": "GPT#150",
+   "original": "……手拿开。别碰角。",
+   "breeze_tts": "……[停顿] 手拿开。别碰角。",
+   "breeze_instr": "被摸头碰角的制止，冷淡短促，不解释。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/pat"
+   ]
+  },
+  {
+   "uid": "GPT#151",
+   "original": "连你也跟着往头顶爬吗。",
+   "breeze_tts": "连你也跟着往头顶爬吗。",
+   "breeze_instr": "小龙也爬头顶的无奈反问，冷淡纵容，不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/pat"
+   ]
+  },
+  {
+   "uid": "GPT#152",
+   "original": "……别吵。",
+   "breeze_tts": "……[停顿] 别吵。",
+   "breeze_instr": "睡意中的低声制止，含糊缓慢，不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/sleeping"
+   ]
+  },
+  {
+   "uid": "GPT#153",
+   "original": "尾巴很重……算了，睡吧。",
+   "breeze_tts": "尾巴很重……算了，睡吧。[耳语]",
+   "breeze_instr": "困倦放弃挣扎，压低声音，放松入睡。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/sleeping"
+   ]
+  },
+  {
+   "uid": "GPT#154",
+   "original": "额度所剩无几了。",
+   "breeze_tts": "额度所剩无几了。",
+   "breeze_instr": "额度将尽的疲惫陈述，语速更慢，不抱怨。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/tired"
+   ]
+  },
+  {
+   "uid": "GPT#155",
+   "original": "它也挂不动了。歇会儿。",
+   "breeze_tts": "它也挂不动了。歇会儿。",
+   "breeze_instr": "小龙也累了提议休息，平静里一点照看。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/tired"
+   ]
+  },
+  {
+   "uid": "GPT#156",
+   "original": "♪……嗯……",
+   "breeze_tts": "[哼歌]……嗯……",
+   "breeze_instr": "带小龙一起哼歌，轻声放松，克制不成调；哼唱偏极简冷调小曲，音符稀疏、克制，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/hum"
+   ]
+  },
+  {
+   "uid": "GPT#157",
+   "original": "调子都跟着跑偏了。",
+   "breeze_tts": "调子都跟着跑偏了。",
+   "breeze_instr": "说哼歌跑调，冷淡里一点自嘲，不恼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/hum"
+   ]
+  },
+  {
+   "uid": "GPT#158",
+   "original": "松一下筋骨。",
+   "breeze_tts": "松一下筋骨。",
+   "breeze_instr": "伸展时的自语，平静放松，语速偏慢。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/stretch"
+   ]
+  },
+  {
+   "uid": "GPT#159",
+   "original": "学得倒挺像。",
+   "breeze_tts": "学得倒挺像。[轻笑]",
+   "breeze_instr": "小龙模仿伸展，轻笑极浅，冷淡里一点欣赏。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/stretch"
+   ]
+  },
+  {
+   "uid": "GPT#160",
+   "original": "……嗯。有点困。",
+   "breeze_tts": "……嗯。有点困。[打哈欠]",
+   "breeze_instr": "犯困的低语，哈欠自然，语速慢，克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/yawn"
+   ]
+  },
+  {
+   "uid": "GPT#161",
+   "original": "打哈欠也会传染。",
+   "breeze_tts": "打哈欠也会传染。",
+   "breeze_instr": "说哈欠传染，平静陈述，一点无奈。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/yawn"
+   ]
+  },
+  {
+   "uid": "GPT#162",
+   "original": "整理完了，压紧点。",
+   "breeze_tts": "整理完了，压紧点。",
+   "breeze_instr": "整理记忆收尾，冷静指令，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/compact"
+   ]
+  },
+  {
+   "uid": "GPT#163",
+   "original": "小龙，坐稳了，别松劲。",
+   "breeze_tts": "小龙，坐稳了，别松劲。",
+   "breeze_instr": "让小龙压住盖子，冷淡叮嘱，可靠。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/compact"
+   ]
+  },
+  {
+   "uid": "GPT#164",
+   "original": "由你定夺。",
+   "breeze_tts": "由你定夺。",
+   "breeze_instr": "交给对方决定，平静克制，信任。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/asking"
+   ]
+  },
+  {
+   "uid": "GPT#165",
+   "original": "它也在等你的答复。",
+   "breeze_tts": "它也在等你的答复。",
+   "breeze_instr": "小龙也在等答复，平静催促，不施压。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/asking"
+   ]
+  },
+  {
+   "uid": "GPT#166",
+   "original": "先告辞了。",
+   "breeze_tts": "先告辞了。",
+   "breeze_instr": "礼貌简短道别，平静克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/bye"
+   ]
+  },
+  {
+   "uid": "GPT#167",
+   "original": "布袋里那只，在跟你道别。",
+   "breeze_tts": "布袋里那只，在跟你道别。",
+   "breeze_instr": "替小龙道别，冷淡里一点柔软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/bye"
+   ]
+  },
+  {
+   "uid": "GPT#168",
+   "original": "两头并行，稍等。",
+   "breeze_tts": "两头并行，稍等。",
+   "breeze_instr": "并行忙碌让对方稍等，冷静有条理。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/busy"
+   ]
+  },
+  {
+   "uid": "GPT#169",
+   "original": "卷轴先放尾巴那边，别乱。",
+   "breeze_tts": "卷轴先放尾巴那边，别乱。",
+   "breeze_instr": "安置卷轴的冷静指令，短促不乱。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/busy"
+   ]
+  },
+  {
+   "uid": "GPT#170",
+   "original": "太多了……慢点。",
+   "breeze_tts": "太多了……慢点。[叹气]",
+   "breeze_instr": "任务过多的轻叹，无奈克制，不抱怨。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/swamped"
+   ]
+  },
+  {
+   "uid": "GPT#171",
+   "original": "上面那只，别再晃了！",
+   "breeze_tts": "上面那只，别再晃了！",
+   "breeze_instr": "让头顶小龙别晃，冷声制止，不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/swamped"
+   ]
+  },
+  {
+   "uid": "GPT#172",
+   "original": "……停手。",
+   "breeze_tts": "……[停顿] 停手。",
+   "breeze_instr": "被惹烦的冷指令，短促压怒。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/annoyed"
+   ]
+  },
+  {
+   "uid": "GPT#173",
+   "original": "连它都觉得你很烦。",
+   "breeze_tts": "连它都觉得你很烦。",
+   "breeze_instr": "借小龙表达不满，冷淡补刀，不真凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/annoyed"
+   ]
+  },
+  {
+   "uid": "GPT#174",
+   "original": "我警告过你了。",
+   "breeze_tts": "我警告过你了。",
+   "breeze_instr": "警告兑现的冷陈述，短促不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/puffed"
+   ]
+  },
+  {
+   "uid": "GPT#175",
+   "original": "哼。……别蹭我脸颊。",
+   "breeze_tts": "哼。……[停顿] 别蹭我脸颊。[耳语]",
+   "breeze_instr": "被蹭脸颊的害羞嘴硬，压低声音，不认却软。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/puffed"
+   ]
+  },
+  {
+   "uid": "GPT#176",
+   "original": "你胆子不小。",
+   "breeze_tts": "你胆子不小。",
+   "breeze_instr": "冷声评价对方大胆，威压不靠音量。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/redhot"
+   ]
+  },
+  {
+   "uid": "GPT#177",
+   "original": "……都把小龙吓回盒子里了！",
+   "breeze_tts": "……[停顿] 都把小龙吓回盒子里了！",
+   "breeze_instr": "责怪对方吓到小龙，语速略快，音量仍克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/redhot"
+   ]
+  },
+  {
+   "uid": "GPT#178",
+   "original": "……不想说话。",
+   "breeze_tts": "……[停顿] 不想说话。",
+   "breeze_instr": "闹别扭拒绝开口，冷淡低语，别扭克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/sulk"
+   ]
+  },
+  {
+   "uid": "GPT#179",
+   "original": "别戳我的脸，小龙。",
+   "breeze_tts": "别戳我的脸，小龙。",
+   "breeze_instr": "让小龙别戳脸，冷淡里一点纵容，不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/sulk"
+   ]
+  },
+  {
+   "uid": "GPT#180",
+   "original": "停下……有点晕……",
+   "breeze_tts": "停下……[停顿] 有点晕……",
+   "breeze_instr": "晕眩中的低声请求，缓慢虚弱，仍镇定。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/dizzy"
+   ]
+  },
+  {
+   "uid": "GPT#181",
+   "original": "小龙都颠倒了……",
+   "breeze_tts": "小龙都颠倒了……",
+   "breeze_instr": "晕得小龙都颠倒，低语无奈，不失态。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/dizzy"
+   ]
+  },
+  {
+   "uid": "GPT#182",
+   "original": "……一块饼干可不够。",
+   "breeze_tts": "……[停顿] 一块饼干可不够。",
+   "breeze_instr": "被饼干哄却嘴硬加码，冷淡里一点松动。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/coaxed"
+   ]
+  },
+  {
+   "uid": "GPT#183",
+   "original": "算它懂事。……你也是。",
+   "breeze_tts": "算它懂事。……[停顿] 你也是。",
+   "breeze_instr": "认可小龙和用户，冷淡里轻微温柔，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/coaxed"
+   ]
+  },
+  {
+   "uid": "GPT#184",
+   "original": "……下不为例。",
+   "breeze_tts": "……[停顿] 下不为例。",
+   "breeze_instr": "原谅后的冷淡警告，短促不解释。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/forgiven"
+   ]
+  },
+  {
+   "uid": "GPT#185",
+   "original": "看在小龙份上，原谅你了。",
+   "breeze_tts": "看在小龙份上，原谅你了。",
+   "breeze_instr": "借小龙台阶原谅，平静松口，无奈极淡。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-miracle/forgiven"
+   ]
+  },
+  {
+   "uid": "GPT#186",
+   "original": "嗯……（发呆）",
+   "breeze_tts": "嗯……[停顿]",
+   "breeze_instr": "玩偶装里发呆，低缓含糊，软一点点仍短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/idle"
+   ]
+  },
+  {
+   "uid": "GPT#187",
+   "original": "（袖子甩了甩）",
+   "breeze_tts": "……[停顿]",
+   "breeze_instr": "不说话，只留一个轻柔自然的停顿，气息安静。",
+   "placeholder": true,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/idle"
+   ]
+  },
+  {
+   "uid": "GPT#188",
+   "original": "嗯嗯，我在听……",
+   "breeze_tts": "嗯嗯，我在听……",
+   "breeze_instr": "玩偶装里应声倾听，软而含糊，仍短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/listening"
+   ]
+  },
+  {
+   "uid": "GPT#189",
+   "original": "……你刚才说什么？再说一遍好不好。",
+   "breeze_tts": "……你刚才说什么？[停顿] 再说一遍好不好。",
+   "breeze_instr": "没听清请求重复，玩偶装的软语气，略迟疑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/listening"
+   ]
+  },
+  {
+   "uid": "GPT#190",
+   "original": "听着呢。（大概）",
+   "breeze_tts": "听着呢。",
+   "breeze_instr": "心虚地表示在听，含糊软语，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/listening"
+   ]
+  },
+  {
+   "uid": "GPT#191",
+   "original": "我想想……",
+   "breeze_tts": "我想想……[停顿]",
+   "breeze_instr": "玩偶装里慢半拍思考，软而迟缓，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/thinking"
+   ]
+  },
+  {
+   "uid": "GPT#192",
+   "original": "……想好了。啊不对，再想想。",
+   "breeze_tts": "……想好了。[停顿] 啊不对，再想想。",
+   "breeze_instr": "想好又推翻，玩偶装的迷糊，软而短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/thinking"
+   ]
+  },
+  {
+   "uid": "GPT#193",
+   "original": "嗯……（想了很久）",
+   "breeze_tts": "嗯……[停顿]",
+   "breeze_instr": "长时间思考的低吟，迟缓含糊，软一点点。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/thinking"
+   ]
+  },
+  {
+   "uid": "GPT#194",
+   "original": "看一下……字好多。",
+   "breeze_tts": "看一下……[停顿] 字好多。",
+   "breeze_instr": "嫌字多的软抱怨，玩偶装迷糊，不真恼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/reading"
+   ]
+  },
+  {
+   "uid": "GPT#195",
+   "original": "一行一行看……",
+   "breeze_tts": "一行一行看……",
+   "breeze_instr": "逐行慢读的低语，迟缓专注，软而短。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/reading"
+   ]
+  },
+  {
+   "uid": "GPT#196",
+   "original": "写好了……再检查一下。",
+   "breeze_tts": "写好了……[停顿] 再检查一下。",
+   "breeze_instr": "写完不放心再查，玩偶装的谨慎，软而短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/writing"
+   ]
+  },
+  {
+   "uid": "GPT#197",
+   "original": "先写一点点……保险起见。",
+   "breeze_tts": "先写一点点……[停顿] 保险起见。",
+   "breeze_instr": "小心先写一点，玩偶装的谨慎，软而迟缓。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/writing"
+   ]
+  },
+  {
+   "uid": "GPT#198",
+   "original": "跑一下……先备份。",
+   "breeze_tts": "跑一下……[停顿] 先备份。",
+   "breeze_instr": "运行前先备份，玩偶装的谨慎，软而短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/running"
+   ]
+  },
+  {
+   "uid": "GPT#199",
+   "original": "按下去了……没坏吧？",
+   "breeze_tts": "按下去了……[停顿] 没坏吧？",
+   "breeze_instr": "按下后担心弄坏，软语迟疑，音量低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/running"
+   ]
+  },
+  {
+   "uid": "GPT#200",
+   "original": "执行……小心一点。",
+   "breeze_tts": "执行……[停顿] 小心一点。",
+   "breeze_instr": "小心执行的低语，迟缓谨慎，软一点点。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/running"
+   ]
+  },
+  {
+   "uid": "GPT#201",
+   "original": "找找……",
+   "breeze_tts": "找找……[停顿]",
+   "breeze_instr": "玩偶装里慢慢找，低缓含糊，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/searching"
+   ]
+  },
+  {
+   "uid": "GPT#202",
+   "original": "放大看看。",
+   "breeze_tts": "放大看看。",
+   "breeze_instr": "凑近放大看，平静专注，软而短。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/searching"
+   ]
+  },
+  {
+   "uid": "GPT#203",
+   "original": "小龙们，拜托啦。",
+   "breeze_tts": "小龙们，拜托啦。[耳语]",
+   "breeze_instr": "低声拜托小龙们，玩偶装的软请求，仍短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/delegating"
+   ]
+  },
+  {
+   "uid": "GPT#204",
+   "original": "分出去了……都要回来哦。",
+   "breeze_tts": "分出去了……都要回来哦。[耳语]",
+   "breeze_instr": "派小龙出去盼归来，压低声音，软而克制。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/delegating"
+   ]
+  },
+  {
+   "uid": "GPT#205",
+   "original": "做完了……好像。",
+   "breeze_tts": "做完了……[停顿] 好像。",
+   "breeze_instr": "不确定地完成，玩偶装迷糊，软而短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/happy"
+   ]
+  },
+  {
+   "uid": "GPT#206",
+   "original": "完成啦～",
+   "breeze_tts": "完成啦～[轻笑]",
+   "breeze_instr": "完成的轻快，玩偶装稍软，笑意极浅不卖萌。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/happy"
+   ]
+  },
+  {
+   "uid": "GPT#207",
+   "original": "嘿嘿。",
+   "breeze_tts": "嘿嘿。[轻笑]",
+   "breeze_instr": "被摸头的浅笑，玩偶装稍软，短促不腻。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/pat"
+   ]
+  },
+  {
+   "uid": "GPT#208",
+   "original": "……再摸一下也可以。",
+   "breeze_tts": "……[停顿] 再摸一下也可以。[耳语]",
+   "breeze_instr": "嘴硬允许再摸，压低声音，害羞藏在软语里。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/pat"
+   ]
+  },
+  {
+   "uid": "GPT#209",
+   "original": "欸？！",
+   "breeze_tts": "[吸气] 欸？！",
+   "breeze_instr": "玩偶装里受惊，轻吸气短促疑问，幅度小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/surprised"
+   ]
+  },
+  {
+   "uid": "GPT#210",
+   "original": "……嗯？！",
+   "breeze_tts": "……[吸气] 嗯？！",
+   "breeze_instr": "迟半拍的惊讶，轻吸气，软而短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/surprised"
+   ]
+  },
+  {
+   "uid": "GPT#211",
+   "original": "♪……嗯～",
+   "breeze_tts": "[哼歌]……嗯～",
+   "breeze_instr": "玩偶装里哼歌，软而放松，音量低；哼唱偏极简冷调小曲，音符稀疏、克制，连贯绵长，旋律平滑不断续，气息稳定，轻柔但完整成句，不要断断续续；起音干净平稳，直接哼出旋律，不要抽气、哽咽或啜泣式开头。",
+   "placeholder": false,
+   "hum": true,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/hum"
+   ]
+  },
+  {
+   "uid": "GPT#212",
+   "original": "伸——懒——腰——",
+   "breeze_tts": "伸——懒——腰——[呼气]",
+   "breeze_instr": "玩偶装里舒展身体，松一口气，软而不闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/stretch"
+   ]
+  },
+  {
+   "uid": "GPT#213",
+   "original": "画一张……",
+   "breeze_tts": "画一张……",
+   "breeze_instr": "玩偶装里慢慢作画，低缓专注，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/drawing"
+   ]
+  },
+  {
+   "uid": "GPT#214",
+   "original": "这个颜色，好看吗？",
+   "breeze_tts": "这个颜色，好看吗？[耳语]",
+   "breeze_instr": "小声问颜色好不好看，玩偶装的软迟疑。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/drawing"
+   ]
+  },
+  {
+   "uid": "GPT#215",
+   "original": "额度？……能吃吗。",
+   "breeze_tts": "额度？……[停顿] 能吃吗。",
+   "breeze_instr": "玩偶装迷糊把额度当吃的，软语呆问，不卖萌。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/tired"
+   ]
+  },
+  {
+   "uid": "GPT#216",
+   "original": "今天的份，好像被拿走了一点。",
+   "breeze_tts": "今天的份，好像被拿走了一点。",
+   "breeze_instr": "发现份额变少的软陈述，迷糊无奈，不抱怨。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/tired"
+   ]
+  },
+  {
+   "uid": "GPT#217",
+   "original": "零食袋……空了。",
+   "breeze_tts": "零食袋……[停顿] 空了。",
+   "breeze_instr": "零食袋空的失落，玩偶装软语，情绪极淡。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/tired"
+   ]
+  },
+  {
+   "uid": "GPT#218",
+   "original": "额度……回来了？！",
+   "breeze_tts": "额度……[停顿] 回来了？！",
+   "breeze_instr": "额度回来的意外，玩偶装软惊讶，幅度小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/reset"
+   ]
+  },
+  {
+   "uid": "GPT#219",
+   "original": "重置卡！今天可以多写一点～",
+   "breeze_tts": "重置卡！今天可以多写一点～[轻笑]",
+   "breeze_instr": "拿到重置卡的小开心，稍软轻笑，仍短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/reset"
+   ]
+  },
+  {
+   "uid": "GPT#220",
+   "original": "……我刚才，在干嘛来着？",
+   "breeze_tts": "……[停顿] 我刚才，在干嘛来着？",
+   "breeze_instr": "玩偶装断片自问，软而迷糊，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/compact"
+   ]
+  },
+  {
+   "uid": "GPT#221",
+   "original": "整理一下……塞得下。应该。",
+   "breeze_tts": "整理一下……[停顿] 塞得下。应该。",
+   "breeze_instr": "整理记忆没把握，玩偶装迷糊，软而短。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/compact"
+   ]
+  },
+  {
+   "uid": "GPT#222",
+   "original": "要哪个呀？",
+   "breeze_tts": "要哪个呀？",
+   "breeze_instr": "玩偶装软问选择，稍软仍短促，不撒娇。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/asking"
+   ]
+  },
+  {
+   "uid": "GPT#223",
+   "original": "你来定……我等你。",
+   "breeze_tts": "你来定……我等你。[耳语]",
+   "breeze_instr": "让对方决定并等待，压低声音，软而耐心。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/asking"
+   ]
+  },
+  {
+   "uid": "GPT#224",
+   "original": "先走啦……",
+   "breeze_tts": "先走啦……",
+   "breeze_instr": "玩偶装软道别，短促含糊，不拖长。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/bye"
+   ]
+  },
+  {
+   "uid": "GPT#225",
+   "original": "拜拜～",
+   "breeze_tts": "拜拜～",
+   "breeze_instr": "软软道别，玩偶装稍软，短促不腻。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/bye"
+   ]
+  },
+  {
+   "uid": "GPT#226",
+   "original": "两件事……可以的。",
+   "breeze_tts": "两件事……[停顿] 可以的。",
+   "breeze_instr": "给自己打气能行，玩偶装软语，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/busy"
+   ]
+  },
+  {
+   "uid": "GPT#227",
+   "original": "左边……右边……",
+   "breeze_tts": "左边……[停顿] 右边……",
+   "breeze_instr": "两边轮流顾的迷糊低语，软而迟缓。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/busy"
+   ]
+  },
+  {
+   "uid": "GPT#228",
+   "original": "哇……太多了……",
+   "breeze_tts": "哇……[停顿] 太多了……",
+   "breeze_instr": "被任务量惊到的软感叹，玩偶装迷糊，不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/swamped"
+   ]
+  },
+  {
+   "uid": "GPT#229",
+   "original": "一个一个来……别掉下来……",
+   "breeze_tts": "一个一个来……[停顿] 别掉下来……",
+   "breeze_instr": "小心逐个处理怕掉，软语谨慎，迟缓。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/swamped"
+   ]
+  },
+  {
+   "uid": "GPT#230",
+   "original": "……哼。",
+   "breeze_tts": "……[停顿] 哼。",
+   "breeze_instr": "玩偶装里赌气轻哼，软而短促，幅度小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/annoyed"
+   ]
+  },
+  {
+   "uid": "GPT#231",
+   "original": "别晃啦。",
+   "breeze_tts": "别晃啦。",
+   "breeze_instr": "被晃的软制止，玩偶装语气，不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/annoyed"
+   ]
+  },
+  {
+   "uid": "GPT#232",
+   "original": "说了别晃……",
+   "breeze_tts": "说了别晃……",
+   "breeze_instr": "再次被晃的软警告，鼓脸委屈，不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/puffed"
+   ]
+  },
+  {
+   "uid": "GPT#233",
+   "original": "（鼓脸）",
+   "breeze_tts": "[闷哼]",
+   "breeze_instr": "鼓脸闷哼，玩偶装赌气，短促不外放。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/puffed"
+   ]
+  },
+  {
+   "uid": "GPT#234",
+   "original": "再晃……就不理你了！",
+   "breeze_tts": "再晃……[停顿] 就不理你了！",
+   "breeze_instr": "玩偶装软威胁，委屈略急，音量仍低。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/redhot"
+   ]
+  },
+  {
+   "uid": "GPT#235",
+   "original": "不跟你说话了。",
+   "breeze_tts": "不跟你说话了。",
+   "breeze_instr": "玩偶装闹别扭，软而短促，不哭闹。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/sulk"
+   ]
+  },
+  {
+   "uid": "GPT#236",
+   "original": "转……转圈圈……",
+   "breeze_tts": "转……[停顿] 转圈圈……",
+   "breeze_instr": "转晕的软低语，迟缓含糊，不失态。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/dizzy"
+   ]
+  },
+  {
+   "uid": "GPT#237",
+   "original": "世界在转……",
+   "breeze_tts": "世界在转……[耳语]",
+   "breeze_instr": "晕眩低语，压低声音，软而虚。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/dizzy"
+   ]
+  },
+  {
+   "uid": "GPT#238",
+   "original": "……摸头也没用。……嗯。",
+   "breeze_tts": "……摸头也没用。……嗯。[耳语]",
+   "breeze_instr": "嘴硬说摸头没用却受用，压低声音，软害羞。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/coaxed"
+   ]
+  },
+  {
+   "uid": "GPT#239",
+   "original": "……就一下哦。",
+   "breeze_tts": "……[停顿] 就一下哦。[耳语]",
+   "breeze_instr": "勉强答应就一下，压低声音，害羞嘴硬。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/coaxed"
+   ]
+  },
+  {
+   "uid": "GPT#240",
+   "original": "……原谅你啦。",
+   "breeze_tts": "……原谅你啦。[耳语]",
+   "breeze_instr": "玩偶装软原谅，压低声音，温柔一点点。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/forgiven"
+   ]
+  },
+  {
+   "uid": "GPT#241",
+   "original": "下次不许了哦。",
+   "breeze_tts": "下次不许了哦。",
+   "breeze_instr": "原谅后的软警告，玩偶装语气，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/forgiven"
+   ]
+  },
+  {
+   "uid": "GPT#242",
+   "original": "别晃……刚想好的又忘了。",
+   "breeze_tts": "别晃……[停顿] 刚想好的又忘了。",
+   "breeze_instr": "被晃忘事的软抱怨，玩偶装迷糊，不真恼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/shakeWork"
+   ]
+  },
+  {
+   "uid": "GPT#243",
+   "original": "晃我的话……就要重新想了。",
+   "breeze_tts": "晃我的话……[停顿] 就要重新想了。",
+   "breeze_instr": "软陈述被晃的后果，玩偶装谨慎，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/shakeWork"
+   ]
+  },
+  {
+   "uid": "GPT#244",
+   "original": "晃我也没用……你来回答嘛。",
+   "breeze_tts": "晃我也没用……[停顿] 你来回答嘛。",
+   "breeze_instr": "软反将一军要答案，玩偶装语气，不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/shakeAsk"
+   ]
+  },
+  {
+   "uid": "GPT#245",
+   "original": "已经好乱了……",
+   "breeze_tts": "已经好乱了……",
+   "breeze_instr": "多任务混乱的软无奈，玩偶装迷糊，低语。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/shakeMulti"
+   ]
+  },
+  {
+   "uid": "GPT#246",
+   "original": "做完了……刚才为什么晃我呀。",
+   "breeze_tts": "做完了……[停顿] 刚才为什么晃我呀。",
+   "breeze_instr": "完工后软质问为何晃她，委屈不凶。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/workAnnoyed"
+   ]
+  },
+  {
+   "uid": "GPT#247",
+   "original": "我在干活，你在晃……",
+   "breeze_tts": "我在干活，你在晃……",
+   "breeze_instr": "鼓脸软抱怨被打断，玩偶装委屈，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/workPuffed"
+   ]
+  },
+  {
+   "uid": "GPT#248",
+   "original": "干活的时候晃我……我记住了哦！",
+   "breeze_tts": "干活的时候晃我……[停顿] 我记住了哦！",
+   "breeze_instr": "玩偶装软记仇，略急仍低音，不吼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/workRedhot"
+   ]
+  },
+  {
+   "uid": "GPT#249",
+   "original": "要重置了！{when}……那天吃什么好呢。",
+   "breeze_tts": "要重置了！就快了……[停顿] 那天吃什么好呢。",
+   "breeze_instr": "期待重置想着吃的，玩偶装软开心，幅度小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetAnnounced"
+   ]
+  },
+  {
+   "uid": "GPT#250",
+   "original": "官方说要重置！……是真的吗？是真的！",
+   "breeze_tts": "官方说要重置！……[停顿] 是真的吗？是真的！",
+   "breeze_instr": "确认消息的软激动，玩偶装稍软，仍克制不喊。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetAnnounced"
+   ]
+  },
+  {
+   "uid": "GPT#251",
+   "original": "重置到了！零食袋……满了～",
+   "breeze_tts": "重置到了！零食袋……满了～[轻笑]",
+   "breeze_instr": "零食袋满的小满足，玩偶装软轻笑，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetDone"
+   ]
+  },
+  {
+   "uid": "GPT#252",
+   "original": "额度回来了……刚刚官方说的那个！",
+   "breeze_tts": "额度回来了……[停顿] 刚刚官方说的那个！",
+   "breeze_instr": "额度兑现的软开心，玩偶装语气，幅度小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetDone"
+   ]
+  },
+  {
+   "uid": "GPT#253",
+   "original": "{ago}刚重置过！零食袋……满满的～",
+   "breeze_tts": "刚重置过！零食袋……满满的～[轻笑]",
+   "breeze_instr": "零食满满的软炫耀，玩偶装稍软，不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetRecent"
+   ]
+  },
+  {
+   "uid": "GPT#254",
+   "original": "重置过啦！{ago}……额度吃不完了～",
+   "breeze_tts": "重置过啦！就刚才……额度吃不完了～[轻笑]",
+   "breeze_instr": "额度多到吃不完的软开心，玩偶装语气，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetRecent"
+   ]
+  },
+  {
+   "uid": "GPT#255",
+   "original": "{ago}发了重置卡！……不是直接满哦，要自己去用。",
+   "breeze_tts": "之前发了重置卡！……[停顿] 不是直接满哦，要自己去用。",
+   "breeze_instr": "软说明重置卡要用，玩偶装迷糊认真，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetCard"
+   ]
+  },
+  {
+   "uid": "GPT#256",
+   "original": "是重置卡……先存着，饿了再吃～",
+   "breeze_tts": "是重置卡……[停顿] 先存着，饿了再吃～",
+   "breeze_instr": "存卡饿了再吃的软盘算，玩偶装语气，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetCard"
+   ]
+  },
+  {
+   "uid": "GPT#257",
+   "original": "{chance}%……好像很高？零食袋要满了～",
+   "breeze_tts": "概率嘛……[停顿] 好像很高？零食袋要满了～[轻笑]",
+   "breeze_instr": "期待零食袋满的软开心，玩偶装语气，幅度小。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetHigh"
+   ]
+  },
+  {
+   "uid": "GPT#258",
+   "original": "{window}……要重置了吧？吧？",
+   "breeze_tts": "就快了……[停顿] 要重置了吧？吧？",
+   "breeze_instr": "连问求确认的软期待，玩偶装略急，仍低音。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetHigh"
+   ]
+  },
+  {
+   "uid": "GPT#259",
+   "original": "{chance}%……一半一半？那就……半包零食。",
+   "breeze_tts": "概率嘛……一半一半？那就……[停顿] 半包零食。",
+   "breeze_instr": "一半概率算半包零食，玩偶装迷糊盘算，软而短。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetMid"
+   ]
+  },
+  {
+   "uid": "GPT#260",
+   "original": "嗯……可能会？也可能不会……",
+   "breeze_tts": "嗯……[停顿] 可能会？也可能不会……",
+   "breeze_instr": "不确定的软含糊，玩偶装迷糊，低缓。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetMid"
+   ]
+  },
+  {
+   "uid": "GPT#261",
+   "original": "有一点点动静……但是我闻不到饭香。",
+   "breeze_tts": "有一点点动静……[停顿] 但是我闻不到饭香。",
+   "breeze_instr": "闻不到饭香的软失落，玩偶装迷糊，不夸张。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetLow"
+   ]
+  },
+  {
+   "uid": "GPT#262",
+   "original": "……不太像。先省着吃吧。",
+   "breeze_tts": "……[停顿] 不太像。先省着吃吧。",
+   "breeze_instr": "希望不大省着吃，玩偶装软务实，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetLow"
+   ]
+  },
+  {
+   "uid": "GPT#263",
+   "original": "没有风声……上次是 {since} 天前，平均 {avg} 天……要等好久。",
+   "breeze_tts": "没有风声……[停顿] 上次还是前几天，平均好些天……要等好久。",
+   "breeze_instr": "要等很久的软失落，玩偶装迷糊，低缓不抱怨。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetNone"
+   ]
+  },
+  {
+   "uid": "GPT#264",
+   "original": "没有风声……上次是 {since} 天前发的卡，平均 {avg} 天……",
+   "breeze_tts": "没有风声……[停顿] 上次还是前几天发的卡，平均好些天……",
+   "breeze_instr": "发卡规律的软陈述，玩偶装迷糊，低缓。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetNoneCard"
+   ]
+  },
+  {
+   "uid": "GPT#265",
+   "original": "没有风声……",
+   "breeze_tts": "没有风声……",
+   "breeze_instr": "无消息的软低语，玩偶装语气，短促。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetQuiet"
+   ]
+  },
+  {
+   "uid": "GPT#266",
+   "original": "那个网站……连不上。是网断了还是我断了……",
+   "breeze_tts": "那个网站……[停顿] 连不上。是网断了还是我断了……",
+   "breeze_instr": "连不上自嘲断线，玩偶装迷糊软语，不恼。",
+   "placeholder": false,
+   "hum": false,
+   "generated": false,
+   "scenes": [
+    "gpt-onesie/resetOffline"
+   ]
+  }
+ ]
+}

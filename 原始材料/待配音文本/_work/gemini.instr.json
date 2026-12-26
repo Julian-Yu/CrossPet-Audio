@@ -1,0 +1,1895 @@
+{
+ "character": "Gemini",
+ "items": [
+  {
+   "uid": "gemini-0000",
+   "zh_instr": "俏皮登场打招呼，语速偏快、句尾上扬，带一点小得意，像炫耀自己的新扮相。",
+   "en_instr": "Bright, bouncy entrance greeting to her owner; quick pace, rising pitch, a smug little grin, showing off her cat act."
+  },
+  {
+   "uid": "gemini-0001",
+   "zh_instr": "扮演穿帮后心虚地小声试探，语速放慢、音量压低，尾音轻轻上扬，像在装傻确认。",
+   "en_instr": "Guilty little self-check after her cat act slips; very soft, slow, trailing upward, playing dumb."
+  },
+  {
+   "uid": "gemini-0002",
+   "zh_instr": "先一本正经地念稿，平稳略慢，再突然切换成俏皮上扬，带装模作样的小得意，反差要快。",
+   "en_instr": "Deadpan script-reading voice that suddenly flips into playful, rising smugness; keep the switch quick and bright."
+  },
+  {
+   "uid": "gemini-0003",
+   "zh_instr": "小声练习猫叫，前半试探迟疑、语速慢，后半抬头询问，尾音上扬带不确定。",
+   "en_instr": "Quietly practicing cat sounds, unsure; slow and tentative at first, then a rising, uncertain question to her owner."
+  },
+  {
+   "uid": "gemini-0004",
+   "zh_instr": "压低声音自言自语检查扮装，语速慢、音量小，带心虚的紧张，怕被拆穿。",
+   "en_instr": "Whispered self-check of her costume; very low volume, slow pace, nervous and guilty, afraid of being found out."
+  },
+  {
+   "uid": "gemini-0005",
+   "zh_instr": "眼睛发亮地炫耀，先短促惊喜轻呼，再轻快上扬地说出，语速偏快带小得意。",
+   "en_instr": "Eyes-lighting-up brag; a quick delighted gasp first, then fast, rising, smug delivery."
+  },
+  {
+   "uid": "gemini-0006",
+   "zh_instr": "被拆穿瞬间的慌张，开头结巴、语速快而乱，音调拔高，惊呼后急停，心虚又着急。",
+   "en_instr": "Panicked stutter the moment she's caught; fast, messy, pitch spiking, cutting off sharply, flustered and guilty."
+  },
+  {
+   "uid": "gemini-0007",
+   "zh_instr": "先惊慌拔高、语速快，说到一半突然刹住改口，尾音心虚发虚，像急着补救穿帮。",
+   "en_instr": "Alarm spiking fast, then a sudden guilty self-correction; voice thinning at the end, scrambling to cover the slip."
+  },
+  {
+   "uid": "gemini-0008",
+   "zh_instr": "破功后俏皮开溜，语速快、句尾上扬带坏笑，像恶作剧收场赶紧溜走。",
+   "en_instr": "Playful escape after the act breaks; quick pace, rising tail, mischievous grin, fleeing the scene."
+  },
+  {
+   "uid": "gemini-0009",
+   "zh_instr": "不服输地放话加吐舌挑衅，语速快、语调上扬，末尾做鬼脸般的轻快坏笑。",
+   "en_instr": "Sassy promise plus a tongue-out tease; fast, rising pitch, ending in a cheeky, face-pulling grin."
+  },
+  {
+   "uid": "gemini-0010",
+   "zh_instr": "以为没被发现的窃喜，压低声音、语速轻快，句尾上扬带侥幸的小得意。",
+   "en_instr": "Sneaky relief, thinking nobody noticed; lowered voice, light quick pace, rising tail with lucky little smugness."
+  },
+  {
+   "uid": "gemini-0011",
+   "zh_instr": "自我感觉良好的小得意，语速偏快、尾音上扬，带藏不住的坏笑。",
+   "en_instr": "Self-satisfied smugness; slightly fast, rising tail, barely hidden mischievous grin."
+  },
+  {
+   "uid": "gemini-0012",
+   "zh_instr": "好奇发现新玩具，先短促疑问，再放慢拖长、尾音轻飘，越说越兴奋。",
+   "en_instr": "Curious discovery of a new toy; short question first, then slower, drawn-out, floating ending, growing excitement."
+  },
+  {
+   "uid": "gemini-0013",
+   "zh_instr": "理直气壮的捣蛋宣言，语速快、音调上扬，带坏笑，像给恶作剧找借口。",
+   "en_instr": "Righteous mischief declaration; fast pace, rising pitch, wicked grin, excusing her prank."
+  },
+  {
+   "uid": "gemini-0014",
+   "zh_instr": "先得意炫耀，停顿后小声补一句泄气实话，前后反差快，尾音发虚。",
+   "en_instr": "Proud brag, then a deflating honest aside after a pause; quick contrast, voice thinning at the end."
+  },
+  {
+   "uid": "gemini-0015",
+   "zh_instr": "嘴硬装熟练，语气轻快上扬带得意，实际手忙脚乱的心虚藏在尾音里。",
+   "en_instr": "Bluffing expertise while actually fumbling; light, rising, smug tone with a hint of guilt underneath."
+  },
+  {
+   "uid": "gemini-0016",
+   "zh_instr": "攀比式小得意，语速偏快、尾音上扬，带得意坏笑，像炫耀战利品。",
+   "en_instr": "Smug one-upmanship; slightly fast, rising tail, proud grin, showing off her prize."
+  },
+  {
+   "uid": "gemini-0017",
+   "zh_instr": "先认真数数、节奏均匀，突然疑惑拔高，尾音上扬带慌，像发现织错了。",
+   "en_instr": "Steady counting, then sudden confused pitch spike; rising, flustered ending, realizing she messed up."
+  },
+  {
+   "uid": "gemini-0018",
+   "zh_instr": "被抓包后急忙狡辩，开头结巴、语速快，越说越心虚，尾音发虚带讨好。",
+   "en_instr": "Guilty excuse after being caught; opening stutter, fast pace, voice thinning into pleading at the end."
+  },
+  {
+   "uid": "gemini-0019",
+   "zh_instr": "闯祸后小声求助，音量低、语速慢，带不好意思的讨好，尾音轻轻落下。",
+   "en_instr": "Sheepish small request for help after making a mess; low volume, slow pace, apologetic, gentle falling tail."
+  },
+  {
+   "uid": "gemini-0020",
+   "zh_instr": "心虚地托人传话，语速偏慢、音量放低，说到短处时更小声，带歉意和侥幸。",
+   "en_instr": "Guilty message relay; slower, quieter, shrinking further at the embarrassing part, apologetic and hopeful."
+  },
+  {
+   "uid": "gemini-0021",
+   "zh_instr": "先拍胸脯保证、语速快而亮，停顿后尾音突然发虚变小，露出心虚。",
+   "en_instr": "Bold assurance first, fast and bright, then a suddenly small, uncertain tail after the pause."
+  },
+  {
+   "uid": "gemini-0022",
+   "zh_instr": "抱着毛线团犯困，语速越来越慢、音量渐低，拖长音带哈欠，像快睡着的嘟囔。",
+   "en_instr": "Dozing off over a warm yarn ball; pace slowing, volume fading, drawn-out sleepy murmur with a yawn."
+  },
+  {
+   "uid": "gemini-0023",
+   "zh_instr": "只发出满足的呼噜气息，缓慢绵长、音量很轻，像抱着暖毛线团舒服得冒泡，不说任何词。",
+   "en_instr": "Only a soft, contented purring exhale; slow, long, very quiet, curled up warm; no words."
+  },
+  {
+   "uid": "gemini-0024",
+   "zh_instr": "耳朵一竖的短促好奇，音调上扬、轻快短小，像突然注意到什么。",
+   "en_instr": "A short, curious perk of the ears; rising pitch, quick and light, noticing something new."
+  },
+  {
+   "uid": "gemini-0026",
+   "zh_instr": "只发出一声短促惊喜的轻呼，眼睛发亮的感觉，音调上扬、气息轻快，不带词语。",
+   "en_instr": "A single bright little gasp of delight; quick, light, rising, eyes lighting up; no words."
+  },
+  {
+   "uid": "gemini-0027",
+   "zh_instr": "凑近认真听的积极回应，语速偏快、音调明亮上扬，带期待的小兴奋。",
+   "en_instr": "Eager, leaning-in response; slightly fast, bright rising pitch, excited anticipation."
+  },
+  {
+   "uid": "gemini-0028",
+   "zh_instr": "催促对方快说的俏皮期待，语速快、尾音上扬拖长，带笑意。",
+   "en_instr": "Playfully urging her owner to speak; fast pace, rising drawn-out tail, smiling."
+  },
+  {
+   "uid": "gemini-0029",
+   "zh_instr": "歪头思考的自语，语速放慢、音量略低，尾音拖长带迟疑，像在转小脑瓜。",
+   "en_instr": "Head-tilted thinking murmur; slower, slightly quieter, drawn-out hesitant tail."
+  },
+  {
+   "uid": "gemini-0030",
+   "zh_instr": "边想边掂量的自语，语速慢、有停顿，语气认真但尾音带一点俏皮。",
+   "en_instr": "Weighing options aloud; slow with pauses, earnest but with a playful tail."
+  },
+  {
+   "uid": "gemini-0031",
+   "zh_instr": "好奇翻看的轻快自语，语速偏快、音调上扬，带发现新东西的兴奋。",
+   "en_instr": "Curious peeking murmur; slightly fast, rising pitch, excited discovery."
+  },
+  {
+   "uid": "gemini-0032",
+   "zh_instr": "边写边哼的轻快节奏，语速快而跳跃，像给自己打拍子，带小得意。",
+   "en_instr": "Light, bouncy writing chant; quick, skipping rhythm, keeping her own beat, smug."
+  },
+  {
+   "uid": "gemini-0033",
+   "zh_instr": "起跑瞬间的爆发，短促有力、音调上扬，带兴奋的冲劲，不拖长。",
+   "en_instr": "Explosive dash cry; short, forceful, rising pitch, excited momentum, no drag."
+  },
+  {
+   "uid": "gemini-0034",
+   "zh_instr": "领命搜索的轻快回应，语速偏快、尾音上扬，带跃跃欲试的兴奋。",
+   "en_instr": "Cheerful search response; slightly fast, rising tail, eager to try."
+  },
+  {
+   "uid": "gemini-0035",
+   "zh_instr": "甩手派活的小得意，语速轻快、尾音上扬，带坏笑，像使唤分身很熟练。",
+   "en_instr": "Smug delegation; light quick pace, rising tail, wicked grin, bossing her clone."
+  },
+  {
+   "uid": "gemini-0036",
+   "zh_instr": "脱口而出的欢呼，短促明亮、音调高扬，带藏不住的开心。",
+   "en_instr": "Spontaneous cheer; short, bright, high rising pitch, unrestrained joy."
+  },
+  {
+   "uid": "gemini-0037",
+   "zh_instr": "完成瞬间的亮眼宣告，先惊喜轻呼再轻快说出，音调上扬带小得意。",
+   "en_instr": "Triumphant announcement; a quick delighted gasp, then light rising delivery, smug."
+  },
+  {
+   "uid": "gemini-0038",
+   "zh_instr": "被摸得舒服的呼噜，气息绵长放松、音量轻，节奏慢，像眯眼享受。",
+   "en_instr": "Contented purr while being petted; long relaxed breaths, quiet, slow, eyes-closed bliss."
+  },
+  {
+   "uid": "gemini-0039",
+   "zh_instr": "甜面撒娇的小声请求，音量低、语速慢而软，尾音轻轻上扬带黏人。",
+   "en_instr": "Sweet, clingy small request; low volume, slow and soft, gently rising tail."
+  },
+  {
+   "uid": "gemini-0040",
+   "zh_instr": "吓一跳的短促惊叫，音调猛地拔高、气息急，随后愣住般收住。",
+   "en_instr": "Startled short cry; pitch spiking, sharp breath, then freezing mid-sound."
+  },
+  {
+   "uid": "gemini-0041",
+   "zh_instr": "随性哼唱的小调，节奏轻快跳跃、音高起伏，带玩耍的愉悦，不咬字太清。",
+   "en_instr": "Casual humming ditty; bouncy rhythm, playful pitch swings, joyful, loosely articulated."
+  },
+  {
+   "uid": "gemini-0042",
+   "zh_instr": "伸懒腰的拖长音，先拉长再放松呼气，语速极慢、音量渐弱，浑身舒展的惬意。",
+   "en_instr": "Long drawn-out stretch; stretch the vowels, then relax into an exhale, very slow, fading volume."
+  },
+  {
+   "uid": "gemini-0043",
+   "zh_instr": "中二又俏皮的启动口令，短促有力、音调上扬，带得意的坏笑。",
+   "en_instr": "Playful chuunibyou activation command; short, forceful, rising pitch, smug grin."
+  },
+  {
+   "uid": "gemini-0044",
+   "zh_instr": "开工画画的轻快宣布，语速偏快、尾音上扬拖长，带期待的小兴奋。",
+   "en_instr": "Cheerful drawing announcement; slightly fast, rising drawn-out tail, excited anticipation."
+  },
+  {
+   "uid": "gemini-0045",
+   "zh_instr": "灵感乍现的惊喜，先短促轻呼再快速说出，音调上扬、眼睛发亮。",
+   "en_instr": "Sudden inspiration; quick gasp first, then fast rising delivery, eyes lighting up."
+  },
+  {
+   "uid": "gemini-0046",
+   "zh_instr": "出错后的蔫声嘟囔，音量低、语速慢，带叹气般的失落，但不真难过。",
+   "en_instr": "Deflated mumble after an error; low volume, slow pace, sighing disappointment, not truly sad."
+  },
+  {
+   "uid": "gemini-0047",
+   "zh_instr": "窘迫的小声汇报，语速偏慢、有停顿，尾音发虚带不好意思。",
+   "en_instr": "Embarrassed small report; slower with a pause, thin guilty tail."
+  },
+  {
+   "uid": "gemini-0048",
+   "zh_instr": "大功告成的亮眼宣告，先惊喜轻呼，再上扬得意地说出，带小骄傲。",
+   "en_instr": "Proud completion announcement; quick gasp, then rising, smug delivery."
+  },
+  {
+   "uid": "gemini-0049",
+   "zh_instr": "讨夸奖的急切撒娇，语速快、音调上扬，重复处更急更亮，带得意。",
+   "en_instr": "Eager praise-begging; fast, rising pitch, the repeat brighter and more urgent, smug."
+  },
+  {
+   "uid": "gemini-0050",
+   "zh_instr": "电量告急的蔫声提醒，语速慢、音量低，尾音拖长带疲惫的叹气。",
+   "en_instr": "Drained low-quota warning; slow, quiet, drawn-out tired tail with a sigh."
+  },
+  {
+   "uid": "gemini-0051",
+   "zh_instr": "犯困的嘟囔，语速慢、带哈欠的松弛，音量渐低，像快没电。",
+   "en_instr": "Sleepy recharge murmur; slow, yawning looseness, fading volume, running out of battery."
+  },
+  {
+   "uid": "gemini-0052",
+   "zh_instr": "半梦半醒的梦呓，极慢极轻、含糊拖长，像睡着后无意识漏出的猫音。",
+   "en_instr": "Half-asleep sleep-talk; extremely slow and quiet, slurred and drawn-out, unconscious cat sound."
+  },
+  {
+   "uid": "gemini-0053",
+   "zh_instr": "大哈欠的拖长音，先张口拉长再软软收尾，气息松、音量渐弱。",
+   "en_instr": "Big yawn; open long, then soften the ending, loose breath, fading volume."
+  },
+  {
+   "uid": "gemini-0054",
+   "zh_instr": "边压边喊的轻快号子，语速快、节奏跳跃，带用力的俏皮。",
+   "en_instr": "Bouncy squishing chant; fast, skipping rhythm, playful effort."
+  },
+  {
+   "uid": "gemini-0055",
+   "zh_instr": "无奈的小感慨，语速放慢、尾音下落带叹气，像认命地摊爪。",
+   "en_instr": "Wry little lament; slower, falling tail with a sigh, resigned paw-shrug."
+  },
+  {
+   "uid": "gemini-0056",
+   "zh_instr": "拖长音的俏皮宣告，字字拉长、音调飘忽上扬，带失重般的轻快坏笑。",
+   "en_instr": "Drawn-out playful declaration; stretch each syllable, floating rising pitch, weightless mischievous grin."
+  },
+  {
+   "uid": "gemini-0057",
+   "zh_instr": "飘起来的轻盈欢呼，音调上扬、气息轻飘，语速轻快带笑意。",
+   "en_instr": "Airy floating cheer; rising pitch, light breath, quick and smiling."
+  },
+  {
+   "uid": "gemini-0059",
+   "zh_instr": "先短促疑问再催促选择，音调上扬、语速快，带不容耍赖的俏皮。",
+   "en_instr": "Short question, then urging a choice; rising pitch, fast pace, playful insistence."
+  },
+  {
+   "uid": "gemini-0060",
+   "zh_instr": "托腮等答案的俏皮催促，尾音上扬拖长，语速轻快带笑意。",
+   "en_instr": "Chin-in-hand waiting tease; rising drawn-out tail, light quick pace, smiling."
+  },
+  {
+   "uid": "gemini-0061",
+   "zh_instr": "大方递选择的轻快语气，语速偏快、尾音上扬，带看好戏的小坏笑。",
+   "en_instr": "Cheerfully offering the choice; slightly fast, rising tail, wicked grin, watching the show."
+  },
+  {
+   "uid": "gemini-0062",
+   "zh_instr": "清晨元气打招呼，音调明亮上扬、语速轻快，带刚睡醒的甜软笑意。",
+   "en_instr": "Bright morning greeting; rising pitch, light quick pace, sweet sleepy smile."
+  },
+  {
+   "uid": "gemini-0063",
+   "zh_instr": "早安后好奇邀约，前句明亮短促，问句语速加快、尾音上扬，带期待。",
+   "en_instr": "Bright greeting, then curious invite; first part short, question faster and rising, expectant."
+  },
+  {
+   "uid": "gemini-0064",
+   "zh_instr": "想到午饭眼睛发亮，问句上扬急切，带咽口水的馋意，语速偏快。",
+   "en_instr": "Eyes lighting up at lunch; eager rising question, hungry gulp, slightly fast."
+  },
+  {
+   "uid": "gemini-0065",
+   "zh_instr": "被香味吸引的馋嘴感叹，语速先快后放慢陶醉，带吞咽和满足。",
+   "en_instr": "Tempted by the smell; fast then slowing into savoring, with a gulp and satisfaction."
+  },
+  {
+   "uid": "gemini-0066",
+   "zh_instr": "下午打招呼顺势抢玩具，前句轻快后句得意上扬，带坏笑。",
+   "en_instr": "Afternoon greeting plus toy claim; first part light, second smug and rising, wicked grin."
+  },
+  {
+   "uid": "gemini-0067",
+   "zh_instr": "无聊犯懒的嘟囔，语速慢、带哈欠，后半讨任务时稍微提气上扬。",
+   "en_instr": "Bored lazy murmur; slow with a yawn, then perking up slightly to ask for a task."
+  },
+  {
+   "uid": "gemini-0068",
+   "zh_instr": "发现星星的惊喜问候，前句明亮，后句带轻呼、音调上扬发亮。",
+   "en_instr": "Delighted star discovery; bright greeting, then a gasp and rising, shining pitch."
+  },
+  {
+   "uid": "gemini-0069",
+   "zh_instr": "天黑反而来劲的俏皮，语速渐快、音调上扬，带夜猫子的兴奋坏笑。",
+   "en_instr": "Night energizing her; pace quickening, rising pitch, night-owl excited grin."
+  },
+  {
+   "uid": "gemini-0070",
+   "zh_instr": "深夜嘴硬不困，前半放慢装困，后半突然提气上扬，带得意。",
+   "en_instr": "Pretending sleepy, then suddenly perking up; slow first half, bright rising second, smug."
+  },
+  {
+   "uid": "gemini-0071",
+   "zh_instr": "中二又兴奋的组队口令，短促有力、音调上扬，带坏笑。",
+   "en_instr": "Excited team-up command; short, forceful, rising pitch, wicked grin."
+  },
+  {
+   "uid": "gemini-0072",
+   "zh_instr": "凌晨困倦的嘟囔，语速慢、音量低，带哈欠和拖长音。",
+   "en_instr": "Sleepy dawn murmur; slow, quiet, yawning and drawn-out."
+  },
+  {
+   "uid": "gemini-0073",
+   "zh_instr": "安静温柔的偏爱告白，语速放慢、音量放轻，尾音带甜软笑意。",
+   "en_instr": "Quiet, tender confession of fondness; slower, softer, sweet smiling tail."
+  },
+  {
+   "uid": "gemini-0074",
+   "zh_instr": "万圣节扮装登场，音调上扬、语速轻快，带得意的小坏笑。",
+   "en_instr": "Costume entrance; rising pitch, light quick pace, smug little grin."
+  },
+  {
+   "uid": "gemini-0075",
+   "zh_instr": "讨糖的俏皮威胁，语速快、尾音上扬，带捣蛋的坏笑。",
+   "en_instr": "Playful candy demand; fast, rising tail, mischievous grin."
+  },
+  {
+   "uid": "gemini-0076",
+   "zh_instr": "圣诞祝福加亮眼展示，前句明亮欢快，后句带惊喜轻呼、音调上扬。",
+   "en_instr": "Festive greeting plus proud display; bright first part, gasp and rising second."
+  },
+  {
+   "uid": "gemini-0077",
+   "zh_instr": "祝福后得意求夸，问句尾音上扬，语速轻快带小得意。",
+   "en_instr": "Greeting, then showing off for praise; rising question tail, light quick pace, smug."
+  },
+  {
+   "uid": "gemini-0078",
+   "zh_instr": "新年欢呼加兴奋展示，音调高扬、语速快，带惊喜的亮眼感。",
+   "en_instr": "New Year cheer plus excited display; high rising pitch, fast pace, sparkling delight."
+  },
+  {
+   "uid": "gemini-0079",
+   "zh_instr": "真诚又轻快的邀约，语速偏快、音调明亮，尾音带甜软期待。",
+   "en_instr": "Sincere, light invitation; slightly fast, bright pitch, sweet expectant tail."
+  },
+  {
+   "uid": "gemini-0080",
+   "zh_instr": "过年热闹欢呼，短促有力、音调上扬，带看热闹的兴奋。",
+   "en_instr": "Festive excited cheer; short, forceful, rising pitch, watching-the-parade excitement."
+  },
+  {
+   "uid": "gemini-0081",
+   "zh_instr": "拜年加猫叫撒娇，节奏跳跃轻快，尾音上扬带笑意。",
+   "en_instr": "New Year greeting plus cat chant; bouncy light rhythm, rising smiling tail."
+  },
+  {
+   "uid": "gemini-0082",
+   "zh_instr": "献宝般的节日招呼，语速轻快、尾音上扬，带惊喜展示。",
+   "en_instr": "Show-and-tell festival greeting; light quick pace, rising tail, delighted display."
+  },
+  {
+   "uid": "gemini-0083",
+   "zh_instr": "逛灯会的兴奋感叹，语速快、音调上扬，带东张西望的好奇。",
+   "en_instr": "Excited festival exclamation; fast, rising pitch, curious looking-around energy."
+  },
+  {
+   "uid": "gemini-0084",
+   "zh_instr": "节日祝福拐到馋嘴，前半轻快后半放慢陶醉，带吞咽。",
+   "en_instr": "Festival greeting turning hungry; light first half, slowing savoring second, with a gulp."
+  },
+  {
+   "uid": "gemini-0085",
+   "zh_instr": "展示手绳的小得意，语速轻快、尾音上扬，带笑意。",
+   "en_instr": "Proud charm display; light quick pace, rising tail, smiling."
+  },
+  {
+   "uid": "gemini-0086",
+   "zh_instr": "中秋软软的祝福，语速放慢、音调柔和上扬，带赏月的惬意坏笑。",
+   "en_instr": "Soft festival blessing; slower, gentle rising pitch, cozy moon-viewing grin."
+  },
+  {
+   "uid": "gemini-0087",
+   "zh_instr": "祝福后孩子气的向往，语速轻快、尾音上扬，带做梦般的兴奋。",
+   "en_instr": "Blessing plus childlike wish; light quick pace, rising tail, dreamy excitement."
+  },
+  {
+   "uid": "gemini-0088",
+   "zh_instr": "假期兴奋招呼拍照，语速快、节奏跳跃，音调上扬带雀跃。",
+   "en_instr": "Excited holiday photo call; fast, skipping rhythm, rising pitch, bouncing joy."
+  },
+  {
+   "uid": "gemini-0089",
+   "zh_instr": "放假撒欢的提议，语速快、尾音上扬拖长，带迫不及待。",
+   "en_instr": "Eager holiday outing proposal; fast, rising drawn-out tail, can't-wait energy."
+  },
+  {
+   "uid": "gemini-0090",
+   "zh_instr": "轻快软软的告别，尾音上扬拖长，语速轻快带笑意。",
+   "en_instr": "Light, soft farewell; rising drawn-out tail, quick pace, smiling."
+  },
+  {
+   "uid": "gemini-0091",
+   "zh_instr": "干脆明亮的道别，短促上扬、语速轻快，带期待下次。",
+   "en_instr": "Crisp, bright goodbye; short and rising, light quick pace, expecting next time."
+  },
+  {
+   "uid": "gemini-0092",
+   "zh_instr": "两头忙的俏皮汇报，语速快、尾音上扬，带忙并快乐着的小得意。",
+   "en_instr": "Playful busy report; fast, rising tail, happily swamped smugness."
+  },
+  {
+   "uid": "gemini-0093",
+   "zh_instr": "左右开弓的节奏感号子，短促跳跃、重音交替，带干劲。",
+   "en_instr": "Rhythmic left-right work chant; short, bouncy, alternating stress, energetic."
+  },
+  {
+   "uid": "gemini-0094",
+   "zh_instr": "勉强够用的嘴硬得意，语速轻快、尾音上扬，带坏笑。",
+   "en_instr": "Barely-enough bravado; light quick pace, rising tail, wicked grin."
+  },
+  {
+   "uid": "gemini-0095",
+   "zh_instr": "忙到炸的慌张惊呼，语速快、音调拔高，带手忙脚乱的急。",
+   "en_instr": "Overwhelmed panicked gasp; fast, spiking pitch, flailing urgency."
+  },
+  {
+   "uid": "gemini-0096",
+   "zh_instr": "忙晕后努力维持秩序，前半蔫声后半提气催促，节奏先慢后快。",
+   "en_instr": "Dizzy, then trying to restore order; deflated first half, perked-up urging second, slow-to-fast."
+  },
+  {
+   "uid": "gemini-0097",
+   "zh_instr": "夸张的烫爪惊呼，音调拔高、语速快，带又急又好笑。",
+   "en_instr": "Exaggerated hot-paws alarm; spiking pitch, fast pace, urgent and funny."
+  },
+  {
+   "uid": "gemini-0098",
+   "zh_instr": "被晃烦的小声抗议，语速偏慢、尾音下压带哼气，不满但不真凶。",
+   "en_instr": "Mild shaken protest; slower, pressing-down tail with a snort, annoyed but not fierce."
+  },
+  {
+   "uid": "gemini-0099",
+   "zh_instr": "气鼓鼓的告状，语速快、重音落在损失上，带炸毛般的短促哼气。",
+   "en_instr": "Puffed-up complaint; fast, stress on the loss, short hissy snort."
+  },
+  {
+   "uid": "gemini-0100",
+   "zh_instr": "短促的赌气哼声，音量不大但语气冲，尾音短收，像炸毛前的警告。",
+   "en_instr": "Short sulky huff; not loud but sharp, clipped tail, pre-puff warning."
+  },
+  {
+   "uid": "gemini-0101",
+   "zh_instr": "炸毛的短促哈气，爆发一下即收，气息急而短，凶得可爱并不真怒。",
+   "en_instr": "Short hissy puff; one sharp burst then stop, quick breath, cute-fierce not truly angry."
+  },
+  {
+   "uid": "gemini-0102",
+   "zh_instr": "炸毛式威胁，语速快、音调拔高，重音在警告上，凶巴巴却带猫式娇嗔。",
+   "en_instr": "Hissy threat; fast, spiking pitch, stress on the warning, fierce but coquettish."
+  },
+  {
+   "uid": "gemini-0103",
+   "zh_instr": "闹别扭的冷淡短音，音量低、语速慢，尾音平平下落，带不理人的小情绪。",
+   "en_instr": "Cold, sulky short sound; low volume, slow, flat falling tail, giving the cold shoulder."
+  },
+  {
+   "uid": "gemini-0104",
+   "zh_instr": "赌气宣布绝交，语速偏慢、尾音下压带哼气，嘴硬但透着委屈。",
+   "en_instr": "Sulky friendship-break declaration; slower, pressing tail with a snort, stubborn but hurt."
+  },
+  {
+   "uid": "gemini-0105",
+   "zh_instr": "晕乎乎的委屈呜咽，语速慢、音调发飘，尾音拖长带颤，像站不稳。",
+   "en_instr": "Dizzy, plaintive whimper; slow, wobbling pitch, drawn-out trembling tail, unsteady."
+  },
+  {
+   "uid": "gemini-0106",
+   "zh_instr": "晕到急的抗议，短促拔高、带哼气，急但不真凶。",
+   "en_instr": "Dizzy, urgent protest; short and spiking with a snort, urgent not fierce."
+  },
+  {
+   "uid": "gemini-0107",
+   "zh_instr": "被哄舒服了却嘴硬，呼噜气息放松绵长，语气假装不情愿，透着藏不住的受用。",
+   "en_instr": "Purring while pretending not to enjoy it; relaxed long breaths, fake reluctance, leaking contentment."
+  },
+  {
+   "uid": "gemini-0108",
+   "zh_instr": "气消一半的小声讨摸，音量低、语速慢而软，尾音轻轻上扬带黏人。",
+   "en_instr": "Half-calmed, small pat request; low volume, slow and soft, gently rising clingy tail."
+  },
+  {
+   "uid": "gemini-0109",
+   "zh_instr": "大度原谅的轻快宣布，尾音上扬拖长，语速轻快带笑意，像恩赐般小得意。",
+   "en_instr": "Magnanimous forgiveness; rising drawn-out tail, light quick pace, smiling, bestowing a favor."
+  },
+  {
+   "uid": "gemini-0110",
+   "zh_instr": "只发出亲昵蹭蹭时的轻笑气息，轻软短促、带撒娇的愉悦，不说词语。",
+   "en_instr": "Only a soft affectionate chuckle while nuzzling close; light, sweet, brief; no words."
+  },
+  {
+   "uid": "gemini-0111",
+   "zh_instr": "被晃到报警的夸张惊呼，语速快、音调拔高，带又急又俏皮的慌乱。",
+   "en_instr": "Exaggerated shaken alarm; fast, spiking pitch, urgent and playful panic."
+  },
+  {
+   "uid": "gemini-0112",
+   "zh_instr": "边抗议边告状，短促哼气后语速加快，重音在失误上，气鼓鼓不真凶。",
+   "en_instr": "Protest plus complaint; short snort, then faster pace, stress on the mistake, puffed not fierce."
+  },
+  {
+   "uid": "gemini-0113",
+   "zh_instr": "干活被打断的嘟囔抗议，前半蔫声后半提气哼气，带不满的娇嗔。",
+   "en_instr": "Interrupted-work grumble; deflated first half, snorting second, coquettish annoyance."
+  },
+  {
+   "uid": "gemini-0114",
+   "zh_instr": "催促回答的急脾气，语速快、音调上扬带哼气，急但不真凶。",
+   "en_instr": "Urgent answer demand; fast, rising pitch with a snort, urgent not fierce."
+  },
+  {
+   "uid": "gemini-0115",
+   "zh_instr": "看穿小把戏的调侃，语速轻快、尾音上扬，带得意坏笑。",
+   "en_instr": "Teasing, seeing through the trick; light quick pace, rising tail, smug grin."
+  },
+  {
+   "uid": "gemini-0116",
+   "zh_instr": "忙乱到炸的抗议，语速快、音量拔高带哼气，急得跳脚却不真凶。",
+   "en_instr": "Overwhelmed protest; fast, raised volume with a snort, hopping-mad but not fierce."
+  },
+  {
+   "uid": "gemini-0117",
+   "zh_instr": "完工后秋后算账的嘟囔，前半放松后半哼气质问，尾音上扬带不满。",
+   "en_instr": "Post-task grumble; relaxed first half, snorting question second, rising annoyed tail."
+  },
+  {
+   "uid": "gemini-0118",
+   "zh_instr": "慢悠悠的俏皮威胁，语速放慢、尾音上扬带坏笑，像猫盯上猎物。",
+   "en_instr": "Slow, playful menace; slower pace, rising tail with a wicked grin, cat eyeing prey."
+  },
+  {
+   "uid": "gemini-0119",
+   "zh_instr": "气鼓鼓的控诉，语速快、重音在对方的错上，带炸毛般的哼气。",
+   "en_instr": "Puffed-up accusation; fast, stress on the other's fault, hissy snort."
+  },
+  {
+   "uid": "gemini-0120",
+   "zh_instr": "甩锅式告状，语速快、音调拔高，重音在责怪上，气鼓鼓带娇嗔。",
+   "en_instr": "Blame-shifting complaint; fast, spiking pitch, stress on the blame, puffed and coquettish."
+  },
+  {
+   "uid": "gemini-0121",
+   "zh_instr": "忍到极限的爆发控诉，语速快、音量拔高带哼气，凶得可爱并不真怒。",
+   "en_instr": "Bursting accusation at her limit; fast, raised volume with a snort, cute-fierce."
+  },
+  {
+   "uid": "gemini-0122",
+   "zh_instr": "先短促炸毛哈气，再提速放话要挠人，气息急、音调高，凶巴巴透着玩闹。",
+   "en_instr": "Short hissy burst, then faster scratch threat; sharp breath, high pitch, fierce but playful."
+  },
+  {
+   "uid": "gemini-0123",
+   "zh_instr": "额度回满的欢呼加慷慨，语速快、音调明亮上扬，带分享的小得意。",
+   "en_instr": "Full-quota cheer plus generosity; fast, bright rising pitch, sharing smugness."
+  },
+  {
+   "uid": "gemini-0124",
+   "zh_instr": "大方送糖的甜软得意，语速轻快、尾音上扬，带坏笑和宠溺。",
+   "en_instr": "Sweet, smug candy gift; light quick pace, rising tail, grin and fondness."
+  },
+  {
+   "uid": "gemini-0125",
+   "zh_instr": "满血复活的干劲宣布，语速快、音调上扬，带迫不及待的兴奋。",
+   "en_instr": "Recharged, eager declaration; fast, rising pitch, can't-wait excitement."
+  },
+  {
+   "uid": "gemini-0126",
+   "zh_instr": "报喜兼催促的轻快提醒，语速偏快、尾音上扬，带献宝般的小得意。",
+   "en_instr": "Cheerful nudge with good news; slightly fast, rising tail, show-and-tell smugness."
+  },
+  {
+   "uid": "gemini-0127",
+   "zh_instr": "怂恿去看福利的俏皮，语速轻快、尾音上扬，带坏笑和期待。",
+   "en_instr": "Playful nudge to check perks; light quick pace, rising tail, grin and anticipation."
+  },
+  {
+   "uid": "gemini-0128",
+   "zh_instr": "没核实的谨慎提醒，语速放慢、有停顿，语气认真带一点不确定。",
+   "en_instr": "Cautious, unverified reminder; slower with clear pauses, earnest, slightly uncertain."
+  },
+  {
+   "uid": "gemini-0129",
+   "zh_instr": "转述传闻的谨慎，语速偏慢、停顿清楚，尾音放轻带不确定。",
+   "en_instr": "Cautious rumor relay; slower, clear pauses, lighter uncertain tail."
+  },
+  {
+   "uid": "gemini-0130",
+   "zh_instr": "平静播报事实，语速均匀偏慢、音调平稳，尾音带一点猫式软意。",
+   "en_instr": "Calm factual report; even, slightly slow pace, steady pitch, soft cat-like tail."
+  },
+  {
+   "uid": "gemini-0131",
+   "zh_instr": "没好消息的歉意播报，语速慢、音量低，结尾叹气般放轻，带不好意思。",
+   "en_instr": "Apologetic no-news report; slow, quiet, sighing lighter ending, sheepish."
+  },
+  {
+   "uid": "gemini-0132",
+   "zh_instr": "查不了的无奈嘟囔，语速慢、尾音下落带叹气，蔫蔫的不真难过。",
+   "en_instr": "Helpless can't-check murmur; slow, falling tail with a sigh, deflated not sad."
+  },
+  {
+   "uid": "gemini-0133",
+   "zh_instr": "认真解释故障，语速放慢、停顿清楚，语气平和带一点无奈。",
+   "en_instr": "Earnest outage explanation; slower, clear pauses, calm with a hint of helplessness."
+  },
+  {
+   "uid": "gemini-0134",
+   "zh_instr": "歪头逗人的俏皮反问，尾音上扬、语速轻快，带小坏笑。",
+   "en_instr": "Head-tilted teasing question; rising tail, light quick pace, little wicked grin."
+  },
+  {
+   "uid": "gemini-0135",
+   "zh_instr": "待命的轻快自报，语速偏快、音调上扬，带跃跃欲试。",
+   "en_instr": "Cheerful ready report; slightly fast, rising pitch, eager to go."
+  },
+  {
+   "uid": "gemini-0136",
+   "zh_instr": "掀耳罩认真听的积极，语速快、音调明亮，带期待。",
+   "en_instr": "Eager, headset-lifted attention; fast, bright pitch, expectant."
+  },
+  {
+   "uid": "gemini-0137",
+   "zh_instr": "调低音量后的轻声专注，音量低、语速放慢，尾音软软上扬。",
+   "en_instr": "Soft, focused listening after lowering volume; low volume, slower, softly rising tail."
+  },
+  {
+   "uid": "gemini-0138",
+   "zh_instr": "自嘲式思考的俏皮自语，语速放慢、尾音上扬带笑意。",
+   "en_instr": "Playful, self-teasing thinking murmur; slower, rising smiling tail."
+  },
+  {
+   "uid": "gemini-0139",
+   "zh_instr": "想到好点子的暗自得意，语速轻快、尾音上扬，带小坏笑。",
+   "en_instr": "Quietly pleased with her ideas; light quick pace, rising tail, little grin."
+  },
+  {
+   "uid": "gemini-0140",
+   "zh_instr": "被打断看书的俏皮回应，语速轻快、尾音上扬，带一点不舍和调侃。",
+   "en_instr": "Playful interrupted-reading response; light quick pace, rising tail, reluctant teasing."
+  },
+  {
+   "uid": "gemini-0141",
+   "zh_instr": "发现线索的兴奋分享，语速偏快、尾音上扬拖长，带神秘坏笑。",
+   "en_instr": "Excited clue discovery; slightly fast, rising drawn-out tail, mysterious grin."
+  },
+  {
+   "uid": "gemini-0142",
+   "zh_instr": "灵感涌现的惊喜，先轻呼再快速说出，音调上扬发亮。",
+   "en_instr": "Bubbling inspiration; quick gasp, then fast rising delivery, shining pitch."
+  },
+  {
+   "uid": "gemini-0143",
+   "zh_instr": "炫手速的小得意，节奏轻快跳跃、尾音上扬，带坏笑。",
+   "en_instr": "Smug speed-typing brag; light bouncy rhythm, rising tail, grin."
+  },
+  {
+   "uid": "gemini-0144",
+   "zh_instr": "领命出击的干脆，短促有力、音调上扬，带干劲。",
+   "en_instr": "Crisp order acceptance; short, forceful, rising pitch, driven."
+  },
+  {
+   "uid": "gemini-0145",
+   "zh_instr": "拍胸脯接活的自信，语速快、音调明亮，带得意笑意。",
+   "en_instr": "Confident task acceptance; fast, bright pitch, smug smile."
+  },
+  {
+   "uid": "gemini-0146",
+   "zh_instr": "满世界找的兴奋，语速轻快、尾音上扬拖长，带冒险感。",
+   "en_instr": "Excited worldwide search; light quick pace, rising drawn-out tail, adventurous."
+  },
+  {
+   "uid": "gemini-0147",
+   "zh_instr": "中二又俏皮的启动口令，短促上扬、带得意坏笑。",
+   "en_instr": "Playful gadget activation; short and rising, smug grin."
+  },
+  {
+   "uid": "gemini-0148",
+   "zh_instr": "派分身出发的轻快号令，节奏跳跃、音调上扬，带指挥的小得意。",
+   "en_instr": "Cheerful clone dispatch; bouncy rhythm, rising pitch, little commander smugness."
+  },
+  {
+   "uid": "gemini-0149",
+   "zh_instr": "使唤分身的得意，语速轻快、尾音上扬，带坏笑。",
+   "en_instr": "Smug clone delegation; light quick pace, rising tail, grin."
+  },
+  {
+   "uid": "gemini-0150",
+   "zh_instr": "求夸奖的得意炫耀，语速快、尾音上扬，反问处更亮更俏。",
+   "en_instr": "Boastful praise-seeking; fast, rising tail, the question brighter and cheekier."
+  },
+  {
+   "uid": "gemini-0151",
+   "zh_instr": "完工撒欢的雀跃，语速轻快、尾音上扬拖长，带转圈般的欢快。",
+   "en_instr": "Joyful victory-spin celebration; light quick pace, rising drawn-out tail, spinning happiness."
+  },
+  {
+   "uid": "gemini-0152",
+   "zh_instr": "献宝般的亮眼展示，先轻呼再上扬说出，带小骄傲。",
+   "en_instr": "Proud show-and-tell; quick gasp, then rising delivery, little pride."
+  },
+  {
+   "uid": "gemini-0153",
+   "zh_instr": "举奖杯讨夸的急切得意，语速快、尾音上扬，带坏笑。",
+   "en_instr": "Eager trophy praise-begging; fast, rising tail, grin."
+  },
+  {
+   "uid": "gemini-0154",
+   "zh_instr": "卡壳后的心虚小声，开头结巴、语速放慢，尾音发虚带不好意思。",
+   "en_instr": "Sheepish snag confession; opening stutter, slower pace, thin embarrassed tail."
+  },
+  {
+   "uid": "gemini-0155",
+   "zh_instr": "结果意外的疑惑，先短促轻呼再放慢自语，尾音下落带不解。",
+   "en_instr": "Confused unexpected result; short gasp, then slower murmur, falling puzzled tail."
+  },
+  {
+   "uid": "gemini-0156",
+   "zh_instr": "吓到炸毛的惊呼，音调猛拔高、语速快，带又惊又好笑。",
+   "en_instr": "Startled puff cry; pitch spiking, fast pace, shocked and funny."
+  },
+  {
+   "uid": "gemini-0157",
+   "zh_instr": "惊魂未定的夸张，先急呼再快速吐槽，音调高、带后怕的俏皮。",
+   "en_instr": "Exaggerated near-miss; sharp gasp, then fast quip, high pitch, playful aftershock."
+  },
+  {
+   "uid": "gemini-0158",
+   "zh_instr": "被顺毛的舒服享受，气息放松绵长、语速慢而软，带满足的轻笑。",
+   "en_instr": "Blissful fur-brushing; relaxed long breaths, slow and soft, satisfied chuckle."
+  },
+  {
+   "uid": "gemini-0159",
+   "zh_instr": "护耳机的俏皮提醒，语速轻快、尾音上扬，带假正经的坏笑。",
+   "en_instr": "Playful headset warning; light quick pace, rising tail, mock-serious grin."
+  },
+  {
+   "uid": "gemini-0160",
+   "zh_instr": "抱着抱枕犯困的嘟囔，语速越来越慢、音量渐低，带哈欠的松弛。",
+   "en_instr": "Dozing over a fluffy pillow; pace slowing, volume fading, yawning looseness."
+  },
+  {
+   "uid": "gemini-0161",
+   "zh_instr": "睡梦中的轻软呼吸音，极慢极轻、含糊拖长，像抱着软云朵熟睡。",
+   "en_instr": "Soft sleeping breaths; extremely slow and quiet, slurred and drawn-out, hugging a cloud."
+  },
+  {
+   "uid": "gemini-0162",
+   "zh_instr": "没电般蔫声的疲惫，语速慢、音量低，尾音拖长带哈欠。",
+   "en_instr": "Battery-drained fatigue; slow, quiet, drawn-out yawning tail."
+  },
+  {
+   "uid": "gemini-0163",
+   "zh_instr": "想晒太阳的困倦嘟囔，语速慢、带哈欠，尾音软软下落。",
+   "en_instr": "Sleepy sunbeam wish; slow with a yawn, softly falling tail."
+  },
+  {
+   "uid": "gemini-0164",
+   "zh_instr": "跟着节奏轻快哼唱，音高跳跃、节奏弹跳，带愉悦的摇摆感。",
+   "en_instr": "Bouncy humming along; skipping pitch, springy rhythm, joyful sway."
+  },
+  {
+   "uid": "gemini-0165",
+   "zh_instr": "按耳机自嗨哼歌，节奏轻快、音高起伏，带沉浸的开心。",
+   "en_instr": "Self-indulgent headset humming; light quick rhythm, swinging pitch, immersed happiness."
+  },
+  {
+   "uid": "gemini-0166",
+   "zh_instr": "全身舒展的拖长音，先拉长再放松呼气，语速极慢、惬意。",
+   "en_instr": "Full-body stretch; stretch long, then relax into an exhale, very slow, cozy."
+  },
+  {
+   "uid": "gemini-0167",
+   "zh_instr": "舒展后的满足感叹，先拖长呼气再轻快收尾，气息松、带惬意。",
+   "en_instr": "Satisfied post-stretch sigh; long exhale, then light finish, loose breath, cozy."
+  },
+  {
+   "uid": "gemini-0168",
+   "zh_instr": "困到不行的哈欠嘟囔，语速极慢、音量渐弱，拖长音带睡意。",
+   "en_instr": "Extremely sleepy yawn murmur; very slow, fading volume, drawn-out drowsiness."
+  },
+  {
+   "uid": "gemini-0169",
+   "zh_instr": "哈欠后的软软嘟囔，语速慢、音量低，带困倦的鼻音和松弛气息。",
+   "en_instr": "Soft post-yawn murmur; slow, quiet, sleepy nasal looseness."
+  },
+  {
+   "uid": "gemini-0170",
+   "zh_instr": "指挥尾巴帮忙的俏皮号令，语速快、音调上扬，带用力的兴奋。",
+   "en_instr": "Playful tail-commanding shout; fast, rising pitch, excited effort."
+  },
+  {
+   "uid": "gemini-0171",
+   "zh_instr": "使劲塞箱子的俏皮用力，语速快、节奏紧，带较劲的坏笑。",
+   "en_instr": "Playful box-squishing effort; fast, tight rhythm, competitive grin."
+  },
+  {
+   "uid": "gemini-0172",
+   "zh_instr": "递卡片让人挑的俏皮，问句尾音上扬，语速轻快带看好戏的笑。",
+   "en_instr": "Playful card offering; rising question tail, light quick pace, watching-the-show smile."
+  },
+  {
+   "uid": "gemini-0173",
+   "zh_instr": "举着卡片等答案的调侃，语速轻快、尾音上扬，带小得意。",
+   "en_instr": "Teasing, holding the cards; light quick pace, rising tail, little smugness."
+  },
+  {
+   "uid": "gemini-0174",
+   "zh_instr": "挥手告别的轻快期待，语速轻快、尾音上扬，带笑意和下次再约的甜。",
+   "en_instr": "Warm, waving farewell; light quick pace, rising tail, smiling, sweet next-time promise."
+  },
+  {
+   "uid": "gemini-0175",
+   "zh_instr": "溜去听歌的随性告别，语速轻快、尾音上扬拖长，带惬意。",
+   "en_instr": "Casual music-break goodbye; light quick pace, rising drawn-out tail, relaxed."
+  },
+  {
+   "uid": "gemini-0176",
+   "zh_instr": "手忙脚乱的俏皮汇报，语速快、节奏跳跃，带忙乱的笑意。",
+   "en_instr": "Flustered, playful busy report; fast, skipping rhythm, smiling chaos."
+  },
+  {
+   "uid": "gemini-0177",
+   "zh_instr": "双线开工的得意汇报，语速快、音调上扬，带忙并快乐着。",
+   "en_instr": "Proud double-task report; fast, rising pitch, happily swamped."
+  },
+  {
+   "uid": "gemini-0178",
+   "zh_instr": "忙到杂技的夸张惊呼，语速快、音调拔高，带手忙脚乱。",
+   "en_instr": "Exaggerated acrobatic-busy gasp; fast, spiking pitch, flailing."
+  },
+  {
+   "uid": "gemini-0179",
+   "zh_instr": "两头应付的忙乱感叹，语速快、音调高，带又急又俏。",
+   "en_instr": "Swamped two-tool exclamation; fast, high pitch, urgent and playful."
+  },
+  {
+   "uid": "gemini-0180",
+   "zh_instr": "被晃到痒的笑着抗议，语速轻快、尾音上扬，带忍不住的笑意，不真恼。",
+   "en_instr": "Ticklish, laughing protest; light quick pace, rising tail, uncontrollable giggles, not truly annoyed."
+  },
+  {
+   "uid": "gemini-0181",
+   "zh_instr": "护耳机的小声警告，尾音下压带哼气，不满但克制。",
+   "en_instr": "Small headset warning; pressing-down tail with a snort, annoyed but restrained."
+  },
+  {
+   "uid": "gemini-0182",
+   "zh_instr": "气鼓鼓的威胁，语速快、音调拔高带哼气，凶得可爱。",
+   "en_instr": "Puffed-up threat; fast, spiking pitch with a snort, cute-fierce."
+  },
+  {
+   "uid": "gemini-0183",
+   "zh_instr": "赌气盖耳罩的哼声，短促有力、尾音下压，带不理人的小情绪。",
+   "en_instr": "Sulky earmuff huff; short, forceful, pressing tail, giving the cold shoulder."
+  },
+  {
+   "uid": "gemini-0184",
+   "zh_instr": "炸毛般的夸张控诉，语速快、音量拔高带哼气，气鼓鼓不真凶。",
+   "en_instr": "Exaggerated puffed accusation; fast, raised volume with a snort, puffed not fierce."
+  },
+  {
+   "uid": "gemini-0185",
+   "zh_instr": "炸毛式警告，短促拔高、重音在威胁上，凶巴巴却带娇嗔。",
+   "en_instr": "Hissy warning; short and spiking, stress on the threat, fierce but coquettish."
+  },
+  {
+   "uid": "gemini-0186",
+   "zh_instr": "转身留背影的赌气，语速慢、音量低，尾音下压带哼气，委屈多过怒。",
+   "en_instr": "Turning-away sulk; slow, quiet, pressing tail with a snort, more hurt than angry."
+  },
+  {
+   "uid": "gemini-0187",
+   "zh_instr": "嘴硬拒绝哄的哼声，语速偏慢、尾音下压，透着其实想被哄的别扭。",
+   "en_instr": "Stubborn, refusing comfort; slower, pressing tail with a snort, secretly wanting coaxing."
+  },
+  {
+   "uid": "gemini-0188",
+   "zh_instr": "晕眩的恍惚自语，语速慢、音调发飘，停顿松散像站不稳。",
+   "en_instr": "Dizzy, dazed murmur; slow, wobbling pitch, loose pauses, unsteady."
+  },
+  {
+   "uid": "gemini-0189",
+   "zh_instr": "晕到没力气的轻声哀求，音量低、语速慢，尾音发颤带委屈。",
+   "en_instr": "Weak, dizzy plea; low volume, slow, trembling, plaintive tail."
+  },
+  {
+   "uid": "gemini-0190",
+   "zh_instr": "嘴硬说没消气，语气冲但尾音发软，哼气里透着被哄舒服的破绽。",
+   "en_instr": "Denying she's calmed; sharp tone but softening tail, snort leaking contentment."
+  },
+  {
+   "uid": "gemini-0191",
+   "zh_instr": "被戳穿的心虚狡辩，语速快、音调拔高带哼气，越说越没底气。",
+   "en_instr": "Flustered, caught denial; fast, spiking pitch with a snort, losing confidence."
+  },
+  {
+   "uid": "gemini-0192",
+   "zh_instr": "端着架子原谅的得意，语速轻快、尾音上扬，带恩赐般的坏笑。",
+   "en_instr": "Magnanimous, posing forgiveness; light quick pace, rising tail, bestowing-a-favor grin."
+  },
+  {
+   "uid": "gemini-0193",
+   "zh_instr": "原谅后软软的叮嘱，语速放慢、尾音上扬拖长，带甜软笑意。",
+   "en_instr": "Soft, post-forgiveness reminder; slower, rising drawn-out tail, sweet smile."
+  },
+  {
+   "uid": "gemini-0194",
+   "zh_instr": "炫技起飞的得意宣告，语速快、音调上扬，带坏笑。",
+   "en_instr": "Show-off liftoff declaration; fast, rising pitch, grin."
+  },
+  {
+   "uid": "gemini-0195",
+   "zh_instr": "半空看风景的惬意，语速轻快、尾音上扬拖长，带轻飘飘的愉悦。",
+   "en_instr": "Cozy mid-air sightseeing; light quick pace, rising drawn-out tail, floating pleasure."
+  },
+  {
+   "uid": "gemini-0196",
+   "zh_instr": "只发出帽檐下偷看时的轻软气息，音量极低、短促带俏，像恶作剧前的屏息，不说词语。",
+   "en_instr": "Only a tiny hushed breath, peeking from under her hat brim; very low, brief, sneaky-playful; no words."
+  },
+  {
+   "uid": "gemini-0197",
+   "zh_instr": "卖关子的俏皮反问，尾音上扬、语速轻快，带神秘坏笑。",
+   "en_instr": "Mysterious teasing question; rising tail, light quick pace, wicked grin."
+  },
+  {
+   "uid": "gemini-0198",
+   "zh_instr": "魔术师式洗耳恭听，语速轻快、尾音上扬，带优雅又俏皮的笑意。",
+   "en_instr": "Magician-style attentive listening; light quick pace, rising tail, elegant playful smile."
+  },
+  {
+   "uid": "gemini-0199",
+   "zh_instr": "记咒语的认真回应，语速偏快、音调明亮，带学到新东西的兴奋。",
+   "en_instr": "Eager spell-noting response; slightly fast, bright pitch, excited to learn."
+  },
+  {
+   "uid": "gemini-0200",
+   "zh_instr": "盘算戏法的自语，语速放慢、停顿清楚，尾音带神秘的上扬。",
+   "en_instr": "Plotting murmur; slower, clear pauses, mysterious rising tail."
+  },
+  {
+   "uid": "gemini-0201",
+   "zh_instr": "故意吊胃口的俏皮自语，尾音上扬、带坏笑，像逗观众猜。",
+   "en_instr": "Deliberate suspense tease; rising tail, grin, baiting the audience."
+  },
+  {
+   "uid": "gemini-0202",
+   "zh_instr": "翻魔法书的好奇轻快，语速偏快、尾音上扬拖长，带寻宝感。",
+   "en_instr": "Curious spellbook flipping; slightly fast, rising drawn-out tail, treasure-hunt feel."
+  },
+  {
+   "uid": "gemini-0203",
+   "zh_instr": "遇到难题的迟疑自语，语速慢、停顿多，尾音下落带一点不服输。",
+   "en_instr": "Stuck-on-a-trick hesitation; slow, many pauses, falling tail with stubbornness."
+  },
+  {
+   "uid": "gemini-0204",
+   "zh_instr": "创作新咒语的轻快，语速轻快、尾音上扬拖长，带得意。",
+   "en_instr": "Light new-spell writing; light quick pace, rising drawn-out tail, smug."
+  },
+  {
+   "uid": "gemini-0205",
+   "zh_instr": "魔杖当笔的自信俏皮，语速快、音调上扬，带坏笑。",
+   "en_instr": "Confident wand-as-pen quip; fast, rising pitch, grin."
+  },
+  {
+   "uid": "gemini-0206",
+   "zh_instr": "倒数开演的兴奋号令，节奏渐快、最后一句拔高，带舞台感。",
+   "en_instr": "Excited countdown command; rhythm accelerating, final line spiking, stage energy."
+  },
+  {
+   "uid": "gemini-0207",
+   "zh_instr": "盯住观众的俏皮命令，语速快、重音清楚，带神秘坏笑。",
+   "en_instr": "Playful audience command; fast, clear stress, mysterious grin."
+  },
+  {
+   "uid": "gemini-0208",
+   "zh_instr": "找道具的疑惑自语，语速慢、停顿多，尾音上扬带不确定。",
+   "en_instr": "Puzzled prop-searching murmur; slow, many pauses, rising uncertain tail."
+  },
+  {
+   "uid": "gemini-0209",
+   "zh_instr": "先惊喜后泄气的反转，前句拔高后句放慢发虚，带自嘲的笑。",
+   "en_instr": "False-alarm reversal; spiking first, then slower, thinner, self-mocking smile."
+  },
+  {
+   "uid": "gemini-0210",
+   "zh_instr": "派分身登场的短促号令，干脆有力、音调上扬，带指挥的得意。",
+   "en_instr": "Crisp clone command; short, forceful, rising pitch, commander smugness."
+  },
+  {
+   "uid": "gemini-0211",
+   "zh_instr": "甩活给助手的俏皮，语速轻快、尾音上扬拖长，带坏笑。",
+   "en_instr": "Playful assistant delegation; light quick pace, rising drawn-out tail, grin."
+  },
+  {
+   "uid": "gemini-0212",
+   "zh_instr": "变花送人的甜软，语速放慢、尾音软软上扬，带讨好的笑意。",
+   "en_instr": "Sweet flower gift; slower, softly rising tail, pleasing smile."
+  },
+  {
+   "uid": "gemini-0213",
+   "zh_instr": "谢幕讨掌声的亮眼，先惊喜轻呼再上扬反问，带得意。",
+   "en_instr": "Show-off applause demand; quick gasp, then rising question, smug."
+  },
+  {
+   "uid": "gemini-0214",
+   "zh_instr": "怕帽子歪的小声讨摸，音量低、语速慢而软，尾音轻轻上扬。",
+   "en_instr": "Small, hat-tilting pat request; low volume, slow and soft, gently rising tail."
+  },
+  {
+   "uid": "gemini-0215",
+   "zh_instr": "被摸到呼噜的舒服，气息绵长放松，后半轻软带满足的笑意。",
+   "en_instr": "Contented purr while recharging; long relaxed breaths, soft satisfied second half."
+  },
+  {
+   "uid": "gemini-0216",
+   "zh_instr": "意外穿帮的惊呼，音调猛拔高、语速快，带又慌又俏。",
+   "en_instr": "Off-script startled cry; pitch spiking, fast pace, flustered and playful."
+  },
+  {
+   "uid": "gemini-0217",
+   "zh_instr": "只发出一声短促的惊吓轻呼，气息急、音调上扬，像帽子差点飞掉的瞬间，不带词语。",
+   "en_instr": "A single sharp startled gasp; quick breath, rising pitch, hat nearly flying off; no words."
+  },
+  {
+   "uid": "gemini-0218",
+   "zh_instr": "优雅又俏皮的小夜曲哼唱，节奏舒缓摇曳、音高轻柔起伏，带笑意。",
+   "en_instr": "Elegant, playful serenade humming; slow swaying rhythm, gentle pitch swings, smiling."
+  },
+  {
+   "uid": "gemini-0219",
+   "zh_instr": "念咒般的欢快哼唱，节奏跳跃、音高起伏，带变戏法的兴奋。",
+   "en_instr": "Chant-like cheerful humming; bouncy rhythm, swinging pitch, spell-casting excitement."
+  },
+  {
+   "uid": "gemini-0220",
+   "zh_instr": "拖长伸懒腰后小声抱怨，先极慢拉长再放松呼气，尾音带撒娇的委屈。",
+   "en_instr": "Long stretch, then small complaint; very slow stretch, relaxing exhale, coquettish, aggrieved tail."
+  },
+  {
+   "uid": "gemini-0221",
+   "zh_instr": "谢幕前活动的轻快，语速轻快、尾音上扬拖长，带惬意。",
+   "en_instr": "Light pre-bow warmup; light quick pace, rising drawn-out tail, cozy."
+  },
+  {
+   "uid": "gemini-0222",
+   "zh_instr": "中二又俏皮的变身口令，短促有力、音调上扬，带坏笑。",
+   "en_instr": "Playful transformation command; short, forceful, rising pitch, grin."
+  },
+  {
+   "uid": "gemini-0223",
+   "zh_instr": "挥杖成画的得意，语速轻快、尾音上扬，带炫技的笑。",
+   "en_instr": "Smug wand-drawing reveal; light quick pace, rising tail, show-off smile."
+  },
+  {
+   "uid": "gemini-0224",
+   "zh_instr": "灵感乍现的惊喜，先轻呼再快速说出，音调上扬发亮。",
+   "en_instr": "Sudden inspiration; quick gasp, then fast rising delivery, shining pitch."
+  },
+  {
+   "uid": "gemini-0225",
+   "zh_instr": "戏法失手的蔫声，音量低、语速慢，带叹气般的失落但不真难过。",
+   "en_instr": "Deflated trick-failure murmur; low volume, slow, sighing disappointment, not truly sad."
+  },
+  {
+   "uid": "gemini-0226",
+   "zh_instr": "不服输的急着挽回，语速快、音调拔高带哼气，嘴硬又可爱。",
+   "en_instr": "Stubborn retry demand; fast, spiking pitch with a snort, cute bravado."
+  },
+  {
+   "uid": "gemini-0227",
+   "zh_instr": "谢幕致谢的亮眼，先轻呼再优雅上扬，尾音拖长带得意笑意。",
+   "en_instr": "Shining bow and thanks; quick gasp, then elegant rising, drawn-out smiling tail."
+  },
+  {
+   "uid": "gemini-0228",
+   "zh_instr": "卖关子的神秘得意，问句上扬、答句短促带坏笑，像守住秘密。",
+   "en_instr": "Mysterious, smug secret-keeping; rising question, short grinning answer."
+  },
+  {
+   "uid": "gemini-0229",
+   "zh_instr": "魔力见底的疲惫嘟囔，语速慢、音量低，尾音拖长带叹气。",
+   "en_instr": "Drained mana murmur; slow, quiet, drawn-out sighing tail."
+  },
+  {
+   "uid": "gemini-0230",
+   "zh_instr": "变不出东西的蔫声，语速慢、尾音下落带叹气，委屈多过难过。",
+   "en_instr": "Empty-hat deflation; slow, falling tail with a sigh, more hurt than sad."
+  },
+  {
+   "uid": "gemini-0231",
+   "zh_instr": "睡梦里追兔子的呓语，极慢极轻、含糊断续，带哈欠的松弛。",
+   "en_instr": "Sleep-talking rabbit chase; extremely slow and quiet, slurred and broken, yawning looseness."
+  },
+  {
+   "uid": "gemini-0232",
+   "zh_instr": "只发出抱着魔杖熟睡的轻软呼吸，极慢极轻、绵长安稳，不带词语。",
+   "en_instr": "Only soft sleeping breaths, clutching her wand; very slow, quiet, long and steady; no words."
+  },
+  {
+   "uid": "gemini-0233",
+   "zh_instr": "演完一天的疲惫哈欠，先拖长哈欠再软软嘟囔，语速慢、音量低。",
+   "en_instr": "Post-show tired yawn; long yawn first, then soft murmur, slow, quiet."
+  },
+  {
+   "uid": "gemini-0234",
+   "zh_instr": "困到开玩笑的嘟囔，语速慢、带哈欠，尾音软软下落带自嘲。",
+   "en_instr": "Sleepy self-joking murmur; slow with a yawn, softly falling self-mocking tail."
+  },
+  {
+   "uid": "gemini-0235",
+   "zh_instr": "收道具的俏皮轻快，语速轻快、尾音上扬拖长，带得意。",
+   "en_instr": "Playful prop packing; light quick pace, rising drawn-out tail, smug."
+  },
+  {
+   "uid": "gemini-0236",
+   "zh_instr": "先夸口后心虚的反转，前句拔高得意，停顿后尾音发虚变小，带坏笑。",
+   "en_instr": "Boast, then guilty reversal; spiking proud first, then small uncertain tail after the pause, grin."
+  },
+  {
+   "uid": "gemini-0237",
+   "zh_instr": "揭秘式的俏皮，前半神秘上扬，后半泄底带坏笑，切换要快。",
+   "en_instr": "Playful reveal; mysterious rising first half, then grinning letdown, quick switch."
+  },
+  {
+   "uid": "gemini-0238",
+   "zh_instr": "炫技证明的得意，语速轻快、尾音上扬，带看好戏的坏笑。",
+   "en_instr": "Smug no-strings proof; light quick pace, rising tail, watching-the-show grin."
+  },
+  {
+   "uid": "gemini-0240",
+   "zh_instr": "口误改口的俏皮，前半拖长诱导，突然刹住改口，带坏笑。",
+   "en_instr": "Playful slip-and-correct; drawn-out bait, sudden brake and correction, grin."
+  },
+  {
+   "uid": "gemini-0241",
+   "zh_instr": "逗人猜手的俏皮，问句上扬、尾句短促带坏笑，节奏轻快。",
+   "en_instr": "Playful hand-guessing game; rising question, short grinning finish, light rhythm."
+  },
+  {
+   "uid": "gemini-0242",
+   "zh_instr": "假装耐心的调侃，语速放慢、尾音上扬，带藏不住的促狭笑。",
+   "en_instr": "Fake-patient tease; slower pace, rising tail, barely hidden impish smile."
+  },
+  {
+   "uid": "gemini-0243",
+   "zh_instr": "变出新版本的惊喜，先轻呼再快速上扬说出，带献宝感。",
+   "en_instr": "Delighted update reveal; quick gasp, then fast rising delivery, show-and-tell."
+  },
+  {
+   "uid": "gemini-0244",
+   "zh_instr": "新货上架的轻快宣布，语速轻快、尾音上扬拖长，带期待。",
+   "en_instr": "Light new-arrival announcement; light quick pace, rising drawn-out tail, expectant."
+  },
+  {
+   "uid": "gemini-0245",
+   "zh_instr": "谢幕告别的优雅俏皮，语速轻快、尾音上扬，带笑意。",
+   "en_instr": "Elegant, playful curtain-call farewell; light quick pace, rising tail, smiling."
+  },
+  {
+   "uid": "gemini-0246",
+   "zh_instr": "假装消失又破功，前句拔高神秘，停顿后泄气带坏笑，反转要快。",
+   "en_instr": "Fake vanish, then breaking character; spiking mysterious first, then deflating grin after the pause, quick reversal."
+  },
+  {
+   "uid": "gemini-0247",
+   "zh_instr": "双开演出的忙乱得意，语速快、尾音上扬，带炫技的笑。",
+   "en_instr": "Busy, smug double-show report; fast, rising tail, show-off smile."
+  },
+  {
+   "uid": "gemini-0248",
+   "zh_instr": "左右开弓的俏皮命令，节奏快、重音清楚，带神秘坏笑。",
+   "en_instr": "Playful two-hand command; fast rhythm, clear stress, mysterious grin."
+  },
+  {
+   "uid": "gemini-0249",
+   "zh_instr": "自夸手速的小得意，语速轻快、尾音上扬，带坏笑。",
+   "en_instr": "Smug quick-hands brag; light quick pace, rising tail, grin."
+  },
+  {
+   "uid": "gemini-0250",
+   "zh_instr": "道具爆满的慌张惊呼，语速快、音调拔高，带手忙脚乱。",
+   "en_instr": "Overflowing-props panic; fast, spiking pitch, flailing."
+  },
+  {
+   "uid": "gemini-0251",
+   "zh_instr": "忙中维持秩序的催促，节奏先顿后快，重音在排队上，急而不凶。",
+   "en_instr": "Busy order-keeping urge; pause-then-fast rhythm, stress on lining up, urgent not fierce."
+  },
+  {
+   "uid": "gemini-0252",
+   "zh_instr": "夸张的过热惊呼，音调拔高、语速快，带又急又好笑。",
+   "en_instr": "Exaggerated overheating alarm; spiking pitch, fast pace, urgent and funny."
+  },
+  {
+   "uid": "gemini-0253",
+   "zh_instr": "护帽子的小声抗议，语速偏慢、尾音下压带哼气，不满但克制。",
+   "en_instr": "Small hat-protecting protest; slower, pressing tail with a snort, annoyed but restrained."
+  },
+  {
+   "uid": "gemini-0254",
+   "zh_instr": "只发出一声短促不满的哼气，音量不大、尾音下压，像扶好帽子瞪人，不带词语。",
+   "en_instr": "A single short indignant snort; quiet but sharp, pressing down, fixing her hat and glaring; no words."
+  },
+  {
+   "uid": "gemini-0255",
+   "zh_instr": "气鼓鼓的告状，语速快、重音在损失上，带炸毛般的哼气。",
+   "en_instr": "Puffed-up wand complaint; fast, stress on the loss, hissy snort."
+  },
+  {
+   "uid": "gemini-0256",
+   "zh_instr": "赌气罢演的哼声，短促有力、尾音下压，凶得可爱并不真怒。",
+   "en_instr": "Sulky strike huff; short, forceful, pressing tail, cute-fierce not truly angry."
+  },
+  {
+   "uid": "gemini-0257",
+   "zh_instr": "炸毛的短促哈气，爆发一下即收，气息急而短，凶得可爱。",
+   "en_instr": "Short hissy puff; one sharp burst then stop, quick breath, cute-fierce."
+  },
+  {
+   "uid": "gemini-0258",
+   "zh_instr": "笑着放的俏皮狠话，语速轻快、尾音上扬，威胁里带坏笑，并不真凶。",
+   "en_instr": "Grinning playful threat; light quick pace, rising tail, wicked smile, not truly fierce."
+  },
+  {
+   "uid": "gemini-0259",
+   "zh_instr": "只发出一声闷闷的哼气，音量低、短促下压，像裹进披风生闷气，不带词语。",
+   "en_instr": "A single muffled snort; low, short, pressing down, wrapping herself in her cape to sulk; no words."
+  },
+  {
+   "uid": "gemini-0260",
+   "zh_instr": "宣布罢演的赌气，语速慢、尾音下压带哼气，委屈多过怒。",
+   "en_instr": "Sulky strike declaration; slow, pressing tail with a snort, more hurt than angry."
+  },
+  {
+   "uid": "gemini-0261",
+   "zh_instr": "晕眩的委屈呜咽，语速慢、音调发飘，尾音拖长带颤。",
+   "en_instr": "Dizzy, plaintive whimper; slow, wobbling pitch, drawn-out trembling tail."
+  },
+  {
+   "uid": "gemini-0262",
+   "zh_instr": "晕到澄清的虚弱自语，语速慢、停顿松散，音量低带委屈。",
+   "en_instr": "Weak, really-dizzy clarification; slow, loose pauses, low volume, plaintive."
+  },
+  {
+   "uid": "gemini-0263",
+   "zh_instr": "被哄出呼噜却嘴硬说是演的，气息放松绵长，语气假装不情愿，透着受用。",
+   "en_instr": "Purring while claiming it's acting; relaxed long breaths, fake reluctance, leaking contentment."
+  },
+  {
+   "uid": "gemini-0264",
+   "zh_instr": "讨价还价的小声撒娇，音量低、语速慢而软，尾音轻轻上扬带黏人。",
+   "en_instr": "Small, bargaining pat request; low volume, slow and soft, gently rising clingy tail."
+  },
+  {
+   "uid": "gemini-0265",
+   "zh_instr": "原谅后变笑脸的甜软，语速轻快、尾音上扬拖长，带哄人的笑意。",
+   "en_instr": "Sweet, post-forgiveness smile gift; light quick pace, rising drawn-out tail, coaxing smile."
+  },
+  {
+   "uid": "gemini-0266",
+   "zh_instr": "大方送花和解的轻快，语速轻快、尾音上扬，带甜软笑意。",
+   "en_instr": "Light, flower-gift reconciliation; light quick pace, rising tail, sweet smile."
+  },
+  {
+   "uid": "gemini-0267",
+   "zh_instr": "演到一半被打断的急抗议，短促拔高带哼气，急但不真凶。",
+   "en_instr": "Mid-trick interrupted protest; short and spiking with a snort, urgent not fierce."
+  },
+  {
+   "uid": "gemini-0268",
+   "zh_instr": "怕掉牌的紧张惊呼，语速快、音调拔高，带手忙脚乱的急。",
+   "en_instr": "Card-dropping alarm; fast, spiking pitch, flailing urgency."
+  },
+  {
+   "uid": "gemini-0269",
+   "zh_instr": "施法被打断的嘟囔抗议，前半蔫声后半提气哼气，带娇嗔。",
+   "en_instr": "Spell-casting interrupted grumble; deflated first half, snorting second, coquettish."
+  },
+  {
+   "uid": "gemini-0270",
+   "zh_instr": "看穿把戏的调侃，语速轻快、尾音上扬拖长，带得意坏笑。",
+   "en_instr": "Teasing, seeing through the trick; light quick pace, rising drawn-out tail, smug grin."
+  },
+  {
+   "uid": "gemini-0271",
+   "zh_instr": "催选择的俏皮，语速快、尾音上扬，带看好戏的笑。",
+   "en_instr": "Playful choice urging; fast, rising tail, watching-the-show smile."
+  },
+  {
+   "uid": "gemini-0272",
+   "zh_instr": "多开忙乱的抗议，语速快、音量拔高带哼气，急得跳脚不真凶。",
+   "en_instr": "Multi-show overwhelmed protest; fast, raised volume with a snort, hopping-mad not fierce."
+  },
+  {
+   "uid": "gemini-0273",
+   "zh_instr": "怕撒道具的慌张惊呼，语速快、音调拔高，带手忙脚乱。",
+   "en_instr": "Prop-spilling panic; fast, spiking pitch, flailing."
+  },
+  {
+   "uid": "gemini-0274",
+   "zh_instr": "演完秋后算账的嘟囔，前半放松后半哼气质问，尾音上扬带不满。",
+   "en_instr": "Post-show grumble; relaxed first half, snorting question second, rising annoyed tail."
+  },
+  {
+   "uid": "gemini-0275",
+   "zh_instr": "慢悠悠的俏皮威胁，语速放慢、尾音上扬带坏笑，像猫盯上猎物。",
+   "en_instr": "Slow, playful menace; slower pace, rising tail with a wicked grin, cat eyeing prey."
+  },
+  {
+   "uid": "gemini-0276",
+   "zh_instr": "气鼓鼓的控诉，语速快、重音在对方的错上，带炸毛哼气。",
+   "en_instr": "Puffed-up stage accusation; fast, stress on the other's fault, hissy snort."
+  },
+  {
+   "uid": "gemini-0277",
+   "zh_instr": "甩锅式告状，语速快、音调拔高，重音在责怪上，气鼓鼓带娇嗔。",
+   "en_instr": "Blame-shifting card complaint; fast, spiking pitch, stress on the blame, puffed and coquettish."
+  },
+  {
+   "uid": "gemini-0278",
+   "zh_instr": "忍到极限的爆发控诉，语速快、音量拔高带哼气，凶得可爱。",
+   "en_instr": "Bursting whole-show accusation; fast, raised volume with a snort, cute-fierce."
+  },
+  {
+   "uid": "gemini-0279",
+   "zh_instr": "先短促炸毛哈气，再提速放狠话，气息急、音调高，凶巴巴透着玩闹。",
+   "en_instr": "Short hissy burst, then faster rabbit threat; sharp breath, high pitch, fierce but playful."
+  },
+  {
+   "uid": "gemini-0280",
+   "zh_instr": "早安加变好心情的俏皮，语速轻快、尾音上扬，带献宝的笑。",
+   "en_instr": "Morning greeting plus mood magic; light quick pace, rising tail, show-and-tell smile."
+  },
+  {
+   "uid": "gemini-0281",
+   "zh_instr": "戴好帽子开工的轻快，语速轻快、音调明亮，带笑意。",
+   "en_instr": "Light, hat-on-ready greeting; light quick pace, bright pitch, smiling."
+  },
+  {
+   "uid": "gemini-0282",
+   "zh_instr": "变午饭的馋嘴俏皮，语速轻快、尾音上扬，带期待的笑。",
+   "en_instr": "Hungry lunch-magic quip; light quick pace, rising tail, expectant smile."
+  },
+  {
+   "uid": "gemini-0283",
+   "zh_instr": "理直气壮的干饭宣言，语速轻快、尾音上扬，带小得意。",
+   "en_instr": "Righteous lunch declaration; light quick pace, rising tail, little smugness."
+  },
+  {
+   "uid": "gemini-0284",
+   "zh_instr": "下午提神邀约的俏皮，问句尾音上扬，语速轻快带坏笑。",
+   "en_instr": "Playful afternoon perk-up invite; rising question tail, light quick pace, grin."
+  },
+  {
+   "uid": "gemini-0285",
+   "zh_instr": "借魔杖搅咖啡的大方调侃，语速轻快、尾音上扬，带促狭笑。",
+   "en_instr": "Generous wand-lending tease; light quick pace, rising tail, impish smile."
+  },
+  {
+   "uid": "gemini-0286",
+   "zh_instr": "揽功星星的亮眼得意，先轻呼再上扬炫耀，带小骄傲。",
+   "en_instr": "Shining star-credit boast; quick gasp, then rising brag, little pride."
+  },
+  {
+   "uid": "gemini-0287",
+   "zh_instr": "夜场开演的兴奋宣布，语速轻快、尾音上扬拖长，带神秘坏笑。",
+   "en_instr": "Excited night-show announcement; light quick pace, rising drawn-out tail, mysterious grin."
+  },
+  {
+   "uid": "gemini-0288",
+   "zh_instr": "深夜专场的甜软耳语，音量低、语速慢而软，带专属的亲密笑意。",
+   "en_instr": "Sweet, intimate midnight whisper; low volume, slow and soft, exclusive fond smile."
+  },
+  {
+   "uid": "gemini-0289",
+   "zh_instr": "夜猫子嘴硬不困的得意，语速轻快、音调上扬，带坏笑。",
+   "en_instr": "Smug night-owl wide-awake brag; light quick pace, rising pitch, grin."
+  },
+  {
+   "uid": "gemini-0290",
+   "zh_instr": "凌晨困倦的嘟囔，语速慢、音量低，带哈欠和拖长音。",
+   "en_instr": "Sleepy dawn murmur; slow, quiet, yawning and drawn-out."
+  },
+  {
+   "uid": "gemini-0291",
+   "zh_instr": "陪熬夜的俏皮义气，问句上扬、答句轻快带笑，切换快。",
+   "en_instr": "Playful stay-up solidarity; rising question, light smiling answer, quick switch."
+  },
+  {
+   "uid": "gemini-0292",
+   "zh_instr": "讨糖加交易的俏皮，前半上扬威胁，后半得意坏笑，节奏轻快。",
+   "en_instr": "Playful candy deal; rising threat first, smug grin second, light rhythm."
+  },
+  {
+   "uid": "gemini-0293",
+   "zh_instr": "主场宣言的亮眼得意，先轻呼再上扬说出，带小骄傲。",
+   "en_instr": "Shining home-turf boast; quick gasp, then rising delivery, little pride."
+  },
+  {
+   "uid": "gemini-0294",
+   "zh_instr": "祝福加卖关子的俏皮，语速轻快、尾音上扬，带神秘坏笑。",
+   "en_instr": "Festive greeting plus mystery gift; light quick pace, rising tail, mysterious grin."
+  },
+  {
+   "uid": "gemini-0295",
+   "zh_instr": "逗人猜袜子的俏皮反问，尾音上扬、语速轻快，带坏笑。",
+   "en_instr": "Playful stocking-guessing question; rising tail, light quick pace, grin."
+  },
+  {
+   "uid": "gemini-0296",
+   "zh_instr": "新年预告烟花的兴奋，语速快、音调高扬，带惊喜亮眼。",
+   "en_instr": "Excited fireworks preview; fast, high rising pitch, sparkling delight."
+  },
+  {
+   "uid": "gemini-0297",
+   "zh_instr": "新年新戏法的轻快期待，语速轻快、尾音上扬拖长，带笑意。",
+   "en_instr": "Light new-year new-tricks anticipation; light quick pace, rising drawn-out tail, smiling."
+  },
+  {
+   "uid": "gemini-0298",
+   "zh_instr": "变红包的过年欢呼，语速快、音调上扬，带献宝的得意。",
+   "en_instr": "Festive red-packet magic cheer; fast, rising pitch, show-and-tell smugness."
+  },
+  {
+   "uid": "gemini-0299",
+   "zh_instr": "拜年加猫叫的欢快，节奏跳跃轻快，尾音上扬带笑意。",
+   "en_instr": "Cheerful greeting plus cat chant; bouncy light rhythm, rising smiling tail."
+  },
+  {
+   "uid": "gemini-0300",
+   "zh_instr": "夸口猜灯谜的小得意，语速轻快、尾音上扬，带坏笑。",
+   "en_instr": "Smug riddle-solving boast; light quick pace, rising tail, grin."
+  },
+  {
+   "uid": "gemini-0301",
+   "zh_instr": "逗人猜灯的俏皮反问，尾音上扬、语速轻快，带神秘坏笑。",
+   "en_instr": "Playful lantern-guessing question; rising tail, light quick pace, mysterious grin."
+  },
+  {
+   "uid": "gemini-0302",
+   "zh_instr": "变粽子的节日俏皮，语速轻快、尾音上扬拖长，带得意。",
+   "en_instr": "Playful zongzi magic; light quick pace, rising drawn-out tail, smug."
+  },
+  {
+   "uid": "gemini-0303",
+   "zh_instr": "展示魔杖手绳的小得意，语速轻快、尾音上扬，带笑意。",
+   "en_instr": "Proud wand-charm display; light quick pace, rising tail, smiling."
+  },
+  {
+   "uid": "gemini-0304",
+   "zh_instr": "揽功挂月亮的俏皮得意，语速轻快、尾音上扬，带坏笑。",
+   "en_instr": "Smug moon-hanging boast; light quick pace, rising tail, grin."
+  },
+  {
+   "uid": "gemini-0305",
+   "zh_instr": "孩子气联想的软软感叹，语速放慢、音调柔和，带惬意笑意。",
+   "en_instr": "Childlike, soft comparison; slower, gentle pitch, cozy smile."
+  },
+  {
+   "uid": "gemini-0306",
+   "zh_instr": "假期献艺的兴奋宣布，语速快、音调上扬，带雀跃。",
+   "en_instr": "Excited holiday magic announcement; fast, rising pitch, bouncing joy."
+  },
+  {
+   "uid": "gemini-0307",
+   "zh_instr": "放假出门的迫不及待，语速快、尾音上扬拖长，带兴奋。",
+   "en_instr": "Eager holiday outing; fast, rising drawn-out tail, can't-wait excitement."
+  },
+  {
+   "uid": "gemini-0308",
+   "zh_instr": "揭幕式报喜加送糖，先短促亮相再轻快上扬，带得意坏笑。",
+   "en_instr": "Ta-da reveal plus candy gift; short flourish, then light rising delivery, smug grin."
+  },
+  {
+   "uid": "gemini-0309",
+   "zh_instr": "大方送糖的欢呼，语速快、音调明亮上扬，带宠溺笑意。",
+   "en_instr": "Generous candy cheer; fast, bright rising pitch, fond smile."
+  },
+  {
+   "uid": "gemini-0310",
+   "zh_instr": "满血开演的兴奋宣布，语速轻快、尾音上扬，带舞台感。",
+   "en_instr": "Recharged show-on announcement; light quick pace, rising tail, stage energy."
+  },
+  {
+   "uid": "gemini-0311",
+   "zh_instr": "澄清兼催促的轻快提醒，语速偏快、尾音上扬，带撇清的小得意。",
+   "en_instr": "Cheerful clarify-and-nudge; slightly fast, rising tail, distancing smugness."
+  },
+  {
+   "uid": "gemini-0312",
+   "zh_instr": "被盯袖子后的俏皮抗议，语速快、尾音上扬，带坏笑。",
+   "en_instr": "Playful sleeve-staring protest; fast, rising tail, grin."
+  },
+  {
+   "uid": "gemini-0313",
+   "zh_instr": "未确认的谨慎提醒，语速放慢、停顿清楚，语气认真带不确定。",
+   "en_instr": "Cautious, unconfirmed reminder; slower, clear pauses, earnest, uncertain."
+  },
+  {
+   "uid": "gemini-0314",
+   "zh_instr": "转述传闻的谨慎，语速偏慢、停顿清楚，尾音放轻带不确定。",
+   "en_instr": "Cautious rumor relay; slower, clear pauses, lighter uncertain tail."
+  },
+  {
+   "uid": "gemini-0315",
+   "zh_instr": "没好消息的歉意播报，语速慢、音量低，尾音带叹气般放轻。",
+   "en_instr": "Apologetic no-news report; slow, quiet, sighing lighter tail."
+  },
+  {
+   "uid": "gemini-0316",
+   "zh_instr": "自嘲没藏糖的无奈，语速偏慢、尾音带苦笑上扬，轻松不低落。",
+   "en_instr": "Wry, no-candy self-mockery; slower, wry rising tail, light not down."
+  },
+  {
+   "uid": "gemini-0317",
+   "zh_instr": "查不了的无奈嘟囔，语速慢、尾音下落带叹气，蔫蔫的不真难过。",
+   "en_instr": "Helpless can't-check murmur; slow, falling tail with a sigh, deflated not sad."
+  },
+  {
+   "uid": "gemini-0318",
+   "zh_instr": "急忙澄清不是卖关子，语速偏快、尾音带哼气，委屈又认真。",
+   "en_instr": "Earnest, not-teasing clarification; slightly fast, snorting tail, hurt and serious."
+  },
+  {
+   "uid": "gemini-0319",
+   "zh_instr": "端详宝贝雪球的温柔感叹，语速放慢、音调柔和，带甜软笑意。",
+   "en_instr": "Tender snow-globe admiration; slower, gentle pitch, sweet soft smile."
+  },
+  {
+   "uid": "gemini-0320",
+   "zh_instr": "晒太阳的慵懒向往，语速慢、气息放松，尾音软软拖长带惬意。",
+   "en_instr": "Lazy sunbeam longing; slow, relaxed breath, softly drawn-out cozy tail."
+  },
+  {
+   "uid": "gemini-0321",
+   "zh_instr": "凑耳认真听的积极，语速快、音调明亮上扬，带期待。",
+   "en_instr": "Eager, ears-leaning-in attention; fast, bright rising pitch, expectant."
+  },
+  {
+   "uid": "gemini-0322",
+   "zh_instr": "收到信号的俏皮回应，语速轻快、尾音上扬，带小得意。",
+   "en_instr": "Playful signal-received response; light quick pace, rising tail, little smugness."
+  },
+  {
+   "uid": "gemini-0323",
+   "zh_instr": "盘算航线的认真自语，语速放慢、停顿清楚，尾音带思索的上扬。",
+   "en_instr": "Earnest route-planning murmur; slower, clear pauses, thoughtful rising tail."
+  },
+  {
+   "uid": "gemini-0324",
+   "zh_instr": "转雪球算风向的专注自语，语速慢、有停顿，带一点神秘的认真。",
+   "en_instr": "Focused globe-spinning murmur; slow with pauses, mysteriously earnest."
+  },
+  {
+   "uid": "gemini-0325",
+   "zh_instr": "核对星图的轻快专注，语速轻快、尾音上扬拖长，带专业的小得意。",
+   "en_instr": "Light, focused star-map checking; light quick pace, rising drawn-out tail, professional smugness."
+  },
+  {
+   "uid": "gemini-0326",
+   "zh_instr": "确认航线的亮眼安心，语速轻快、音调上扬，带松口气的笑。",
+   "en_instr": "Relieved route confirmation; light quick pace, rising pitch, reassured smile."
+  },
+  {
+   "uid": "gemini-0327",
+   "zh_instr": "记日志的认真干劲，语速快、节奏紧凑，重音在不能漏上。",
+   "en_instr": "Diligent log-writing drive; fast, tight rhythm, stress on not missing."
+  },
+  {
+   "uid": "gemini-0328",
+   "zh_instr": "专心写字被盯的害羞抗议，语速快、尾音上扬，带不好意思的坏笑。",
+   "en_instr": "Embarrassed, tongue-watching protest; fast, rising tail, shy grin."
+  },
+  {
+   "uid": "gemini-0329",
+   "zh_instr": "起飞准备的兴奋号令，语速快、音调上扬，带跃跃欲试。",
+   "en_instr": "Excited takeoff command; fast, rising pitch, eager to go."
+  },
+  {
+   "uid": "gemini-0330",
+   "zh_instr": "领航自信的夸口，语速快、音调明亮上扬，带得意坏笑。",
+   "en_instr": "Confident navigator boast; fast, bright rising pitch, smug grin."
+  },
+  {
+   "uid": "gemini-0331",
+   "zh_instr": "凑近雪球找人的好奇，语速轻快、尾音上扬拖长，带寻宝感。",
+   "en_instr": "Curious Santa-peeking; light quick pace, rising drawn-out tail, treasure-hunt feel."
+  },
+  {
+   "uid": "gemini-0332",
+   "zh_instr": "雷达发现的惊喜，先轻呼再快速上扬说出，带兴奋。",
+   "en_instr": "Delighted radar discovery; quick gasp, then fast rising delivery, excited."
+  },
+  {
+   "uid": "gemini-0333",
+   "zh_instr": "叮嘱分身轻拿轻放的俏皮，语速轻快、重音在轻放上，带指挥的笑。",
+   "en_instr": "Playful gentle-handling instruction; light quick pace, stress on gently, commander smile."
+  },
+  {
+   "uid": "gemini-0334",
+   "zh_instr": "监工式的俏皮督促，语速轻快、尾音上扬拖长，带促狭笑。",
+   "en_instr": "Bossy-cute supervisor urge; light quick pace, rising drawn-out tail, impish smile."
+  },
+  {
+   "uid": "gemini-0335",
+   "zh_instr": "满分降落的得意自夸，语速轻快、尾音上扬，带小骄傲。",
+   "en_instr": "Smug perfect-landing self-praise; light quick pace, rising tail, little pride."
+  },
+  {
+   "uid": "gemini-0336",
+   "zh_instr": "航线畅通的欢呼，短促明亮、音调高扬，带雀跃。",
+   "en_instr": "Clear-route cheer; short, bright, high rising pitch, bouncing joy."
+  },
+  {
+   "uid": "gemini-0337",
+   "zh_instr": "举雪球自封金牌的得意，语速轻快、尾音上扬，带坏笑。",
+   "en_instr": "Smug ace-navigator show-off; light quick pace, rising tail, grin."
+  },
+  {
+   "uid": "gemini-0338",
+   "zh_instr": "印证预言的小得意，语速轻快、尾音上扬，带哼哼的坏笑。",
+   "en_instr": "Told-you-so smugness; light quick pace, rising tail, heh-heh grin."
+  },
+  {
+   "uid": "gemini-0339",
+   "zh_instr": "找不到雪橇的慌张疑惑，先轻呼再急切发问，音调上扬带急。",
+   "en_instr": "Flustered sleigh-searching question; quick gasp, then urgent rising question."
+  },
+  {
+   "uid": "gemini-0340",
+   "zh_instr": "雪橇钻雪的意外惊呼，先短促轻呼再快速吐槽，带又急又好笑。",
+   "en_instr": "Surprised sleigh-vanishing quip; short gasp, then fast quip, urgent and funny."
+  },
+  {
+   "uid": "gemini-0341",
+   "zh_instr": "差点摔雪球的惊魂，音调猛拔高、语速快，带后怕的急。",
+   "en_instr": "Near-drop panic; pitch spiking, fast pace, scared aftershock."
+  },
+  {
+   "uid": "gemini-0342",
+   "zh_instr": "惊吓后急查宝贝的慌张，先急呼再快速发问，音调高带心疼。",
+   "en_instr": "Startled, then worried globe check; sharp gasp, then fast question, high pitch, doting."
+  },
+  {
+   "uid": "gemini-0343",
+   "zh_instr": "被摸到呼噜的舒服，气息绵长放松，后半软软带满足的笑意。",
+   "en_instr": "Contented collar-purr; long relaxed breaths, soft satisfied second half."
+  },
+  {
+   "uid": "gemini-0344",
+   "zh_instr": "讨夸奖的甜软得意，语速轻快、尾音上扬拖长，带撒娇的笑。",
+   "en_instr": "Sweet, smug praise-begging; light quick pace, rising drawn-out tail, coquettish smile."
+  },
+  {
+   "uid": "gemini-0345",
+   "zh_instr": "抱着雪球犯困的梦呓，语速越来越慢、音量渐低，含糊拖长。",
+   "en_instr": "Dozing globe murmur; pace slowing, volume fading, slurred and drawn-out."
+  },
+  {
+   "uid": "gemini-0346",
+   "zh_instr": "睡梦中的含糊嘟囔，极慢极轻、断续拖长，带哈欠的松弛。",
+   "en_instr": "Sleep-murmured next-flight plan; extremely slow and quiet, broken and drawn-out, yawning looseness."
+  },
+  {
+   "uid": "gemini-0347",
+   "zh_instr": "没电的疲惫嘟囔，语速慢、音量低，带哈欠和拖长音。",
+   "en_instr": "Drained sunbeam murmur; slow, quiet, yawning and drawn-out."
+  },
+  {
+   "uid": "gemini-0348",
+   "zh_instr": "飞不动的软软求助，音量低、语速慢而软，尾音轻轻上扬带黏人。",
+   "en_instr": "Soft, grounded plea; low volume, slow and soft, gently rising clingy tail."
+  },
+  {
+   "uid": "gemini-0349",
+   "zh_instr": "星光飞行的轻柔哼唱，节奏舒缓、音高轻飘，带做梦般的惬意。",
+   "en_instr": "Dreamy starlight humming; slow soothing rhythm, floating pitch, cozy dreaming."
+  },
+  {
+   "uid": "gemini-0350",
+   "zh_instr": "铃铛节奏的欢快哼唱，节奏轻快跳跃、音高起伏，带愉悦。",
+   "en_instr": "Bouncy bell-rhythm humming; light skipping rhythm, swinging pitch, joyful."
+  },
+  {
+   "uid": "gemini-0351",
+   "zh_instr": "久坐后舒展的拖长音，先拉长再放松呼气，语速极慢带惬意。",
+   "en_instr": "Long-sitting stretch; stretch long, then relax into an exhale, very slow, cozy."
+  },
+  {
+   "uid": "gemini-0352",
+   "zh_instr": "腰酸舒展的满足，先拖长呼气再轻软收尾，带放松的笑意。",
+   "en_instr": "Satisfied stiff-back stretch; long exhale, then soft finish, relaxed smile."
+  },
+  {
+   "uid": "gemini-0353",
+   "zh_instr": "夜班困倦的哈欠嘟囔，语速极慢、音量渐弱，拖长音带睡意。",
+   "en_instr": "Sleepy night-shift yawn murmur; very slow, fading volume, drawn-out drowsiness."
+  },
+  {
+   "uid": "gemini-0354",
+   "zh_instr": "想窝毛领打盹的困倦向往，语速慢、带哈欠，尾音软软下落。",
+   "en_instr": "Cozy collar-nap longing; slow with a yawn, softly falling tail."
+  },
+  {
+   "uid": "gemini-0355",
+   "zh_instr": "坐箱压图的俏皮用力，语速快、节奏紧，带较劲的坏笑。",
+   "en_instr": "Playful case-squishing effort; fast, tight rhythm, competitive grin."
+  },
+  {
+   "uid": "gemini-0356",
+   "zh_instr": "跟皮箱较劲的俏皮催促，语速快、音调上扬，带用力的笑。",
+   "en_instr": "Playful case-coaxing urge; fast, rising pitch, effortful smile."
+  },
+  {
+   "uid": "gemini-0357",
+   "zh_instr": "递航线让人挑的俏皮，问句尾音上扬，语速轻快带笑意。",
+   "en_instr": "Playful route offering; rising question tail, light quick pace, smiling."
+  },
+  {
+   "uid": "gemini-0358",
+   "zh_instr": "大方让选择的轻快，语速轻快、尾音上扬，带看好戏的坏笑。",
+   "en_instr": "Cheerful, deferring choice; light quick pace, rising tail, watching-the-show grin."
+  },
+  {
+   "uid": "gemini-0359",
+   "zh_instr": "出发夜航的轻快告别，语速轻快、尾音上扬，带期待。",
+   "en_instr": "Light night-flight departure farewell; light quick pace, rising tail, expectant."
+  },
+  {
+   "uid": "gemini-0360",
+   "zh_instr": "赶航线的俏皮告别，语速轻快、尾音上扬拖长，带迫不及待。",
+   "en_instr": "Eager route-awaiting farewell; light quick pace, rising drawn-out tail, can't-wait."
+  },
+  {
+   "uid": "gemini-0361",
+   "zh_instr": "忙中护图的急抗议，短促拔高带哼气，急而不凶。",
+   "en_instr": "Flustered map-protecting protest; short and spiking with a snort, urgent not fierce."
+  },
+  {
+   "uid": "gemini-0362",
+   "zh_instr": "左右开弓的忙乱得意，语速快、节奏跳跃，带忙并快乐着。",
+   "en_instr": "Busy, smug two-paw report; fast, skipping rhythm, happily swamped."
+  },
+  {
+   "uid": "gemini-0363",
+   "zh_instr": "礼盒要倒的慌张惊呼，语速快、音调拔高，带手忙脚乱。",
+   "en_instr": "Tipping-gifts panic; fast, spiking pitch, flailing."
+  },
+  {
+   "uid": "gemini-0364",
+   "zh_instr": "小心翼翼的急促叮嘱，节奏先顿后快，重音在慢点上，急而不凶。",
+   "en_instr": "Careful, urgent stacking instruction; pause-then-fast rhythm, stress on slower, urgent not fierce."
+  },
+  {
+   "uid": "gemini-0365",
+   "zh_instr": "护雪球的夸张警告，语速偏快、尾音下压带哼气，不满但俏皮。",
+   "en_instr": "Exaggerated globe-protecting warning; slightly fast, pressing tail with a snort, annoyed but playful."
+  },
+  {
+   "uid": "gemini-0366",
+   "zh_instr": "被晃晕的抗议，语速快、音调拔高带哼气，委屈多过怒。",
+   "en_instr": "Dizzy-ears complaint; fast, spiking pitch with a snort, more hurt than angry."
+  },
+  {
+   "uid": "gemini-0367",
+   "zh_instr": "气鼓鼓的威胁，语速快、尾音下压带哼气，凶得可爱。",
+   "en_instr": "Puffed-up flight threat; fast, pressing tail with a snort, cute-fierce."
+  },
+  {
+   "uid": "gemini-0368",
+   "zh_instr": "炸毛般的委屈控诉，语速快、重音在过分上，带哼气的娇嗔。",
+   "en_instr": "Puffed, indignant fur complaint; fast, stress on the meanness, snorting coquettishness."
+  },
+  {
+   "uid": "gemini-0369",
+   "zh_instr": "先短促炸毛哈气再放狠话，气息急、音调拔高，凶巴巴透着玩闹。",
+   "en_instr": "Short hissy burst, then claw threat; sharp breath, spiking pitch, fierce but playful."
+  },
+  {
+   "uid": "gemini-0370",
+   "zh_instr": "气鼓鼓的护身警告，短促拔高带哼气，凶得可爱并不真怒。",
+   "en_instr": "Puffed, hands-off warning; short and spiking with a snort, cute-fierce not truly angry."
+  },
+  {
+   "uid": "gemini-0371",
+   "zh_instr": "赌气赶人的冷淡，语速慢、音量低，尾音下压带哼气，委屈多过怒。",
+   "en_instr": "Cold, sulky dismissal; slow, quiet, pressing tail with a snort, more hurt than angry."
+  },
+  {
+   "uid": "gemini-0372",
+   "zh_instr": "宣布生闷气的别扭，语速偏慢、尾音下压带哼气，透着其实想被哄。",
+   "en_instr": "Stubborn sulking declaration; slower, pressing tail with a snort, secretly wanting coaxing."
+  },
+  {
+   "uid": "gemini-0373",
+   "zh_instr": "绕晕的恍惚自语，语速慢、音调发飘，停顿松散像站不稳。",
+   "en_instr": "Dizzy, loop-dazed murmur; slow, wobbling pitch, loose pauses, unsteady."
+  },
+  {
+   "uid": "gemini-0374",
+   "zh_instr": "晕出重影的委屈呜咽，语速慢、音调发颤，尾音拖长带可怜。",
+   "en_instr": "Dizzy, double-vision whimper; slow, trembling pitch, drawn-out pitiful tail."
+  },
+  {
+   "uid": "gemini-0375",
+   "zh_instr": "嘴硬没消气却护尾巴的心虚，语气冲但尾音发软，哼气里带破绽。",
+   "en_instr": "Denying, tail-protecting guilt; sharp tone but softening tail, snort leaking the tell."
+  },
+  {
+   "uid": "gemini-0376",
+   "zh_instr": "被戳穿的急忙狡辩，语速快、音调拔高带哼气，越说越没底气。",
+   "en_instr": "Flustered balance excuse; fast, spiking pitch with a snort, losing confidence."
+  },
+  {
+   "uid": "gemini-0377",
+   "zh_instr": "松口借看宝贝的甜软，音量低、语速慢而软，尾音轻轻上扬带宠溺。",
+   "en_instr": "Soft, conceding globe peek; low volume, slow and soft, gently rising fond tail."
+  },
+  {
+   "uid": "gemini-0378",
+   "zh_instr": "讲条件和好的俏皮，语速轻快、尾音上扬，带恩赐般的坏笑。",
+   "en_instr": "Playful, conditional making-up; light quick pace, rising tail, bestowing-a-favor grin."
+  },
+  {
+   "uid": "gemini-0379",
+   "zh_instr": "展燕尾起飘的轻盈，语速轻快、尾音上扬拖长，带失重般的愉悦。",
+   "en_instr": "Airy coattail liftoff; light quick pace, rising drawn-out tail, weightless pleasure."
+  },
+  {
+   "uid": "gemini-0380",
+   "zh_instr": "踏雪橇起飞的兴奋，语速轻快、音调上扬，带轻盈的得意。",
+   "en_instr": "Excited sleigh-step liftoff; light quick pace, rising pitch, weightless smugness."
+  }
+ ]
+}

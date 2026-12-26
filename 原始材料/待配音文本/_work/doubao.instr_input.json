@@ -1,0 +1,1755 @@
+{
+ "character": "豆包",
+ "items": [
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "（抱着头套晃来晃去）",
+   "zh_tts": "[轻笑]",
+   "en_tts": "(chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0000"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "在呢在呢，随时可以聊～",
+   "zh_tts": "在呢在呢，[轻笑] 随时可以聊～",
+   "en_tts": "I'm right here! (chuckles) Chat anytime~",
+   "placeholder": false,
+   "uid": "doubao-0001"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "嘿嘿，今天也超有精神！",
+   "zh_tts": "嘿嘿，[咯咯笑] 今天也超有精神！",
+   "en_tts": "Hehe, (giggles) I'm super energized today too!",
+   "placeholder": false,
+   "uid": "doubao-0002"
+  },
+  {
+   "actions": [
+    "idle"
+   ],
+   "original": "无聊的话就找我说说话嘛",
+   "zh_tts": "无聊的话就找我说说话嘛[耳语]",
+   "en_tts": "Come talk to me if you're bored! (whispers)",
+   "placeholder": false,
+   "uid": "doubao-0003"
+  },
+  {
+   "actions": [
+    "starspin"
+   ],
+   "original": "稳住稳住，别掉下来呀！",
+   "zh_tts": "[惊呼] 稳住稳住，别掉下来呀！",
+   "en_tts": "(gasps) Steady, steady, don't fall off!",
+   "placeholder": false,
+   "uid": "doubao-0004"
+  },
+  {
+   "actions": [
+    "starspin"
+   ],
+   "original": "嘿嘿，看我转星星！",
+   "zh_tts": "嘿嘿，[轻笑] 看我转星星！",
+   "en_tts": "Hehe, (chuckles) watch me spin this star!",
+   "placeholder": false,
+   "uid": "doubao-0005"
+  },
+  {
+   "actions": [
+    "starspin"
+   ],
+   "original": "哎呀晃了——救回来啦！",
+   "zh_tts": "哎呀晃了——[惊呼] 救回来啦！[轻笑]",
+   "en_tts": "(gasps) Whoa, wobbly... saved it! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0006"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "嗯嗯！你说你说～",
+   "zh_tts": "嗯嗯！[停顿] 你说你说～",
+   "en_tts": "Uh-huh! (pause) Go on, I'm listening~",
+   "placeholder": false,
+   "uid": "doubao-0007"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "收到收到，在认真听呢！",
+   "zh_tts": "收到收到，[停顿] 在认真听呢！",
+   "en_tts": "Copy that! (pause) Listening closely!",
+   "placeholder": false,
+   "uid": "doubao-0008"
+  },
+  {
+   "actions": [
+    "listening"
+   ],
+   "original": "我和头套都在专心听哦",
+   "zh_tts": "我和头套都在专心听哦[轻笑]",
+   "en_tts": "Me and my hood are all ears! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0009"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "嗯……让我想想看",
+   "zh_tts": "嗯……[停顿] 让我想想看",
+   "en_tts": "Hmm... (pause) let me think about this.",
+   "placeholder": false,
+   "uid": "doubao-0010"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "等一下下，马上就有思路啦",
+   "zh_tts": "等一下下，[停顿] 马上就有思路啦",
+   "en_tts": "Hang on, (pause) an idea is almost here!",
+   "placeholder": false,
+   "uid": "doubao-0011"
+  },
+  {
+   "actions": [
+    "thinking"
+   ],
+   "original": "这个嘛……（戳戳脸颊）",
+   "zh_tts": "这个嘛……[停顿]",
+   "en_tts": "Well... (pause)",
+   "placeholder": false,
+   "uid": "doubao-0012"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "我来看看哈～",
+   "zh_tts": "我来看看哈～[轻笑]",
+   "en_tts": "Let me take a look~ (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0013"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "原来是这么回事呀！",
+   "zh_tts": "[惊呼] 原来是这么回事呀！",
+   "en_tts": "(gasps) Ooh, so that's how it works!",
+   "placeholder": false,
+   "uid": "doubao-0014"
+  },
+  {
+   "actions": [
+    "reading"
+   ],
+   "original": "让我先仔细读一遍，别急",
+   "zh_tts": "让我先仔细读一遍，[停顿] 别急",
+   "en_tts": "Let me read this carefully, (pause) no rush.",
+   "placeholder": false,
+   "uid": "doubao-0015"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "好嘞，这就交给我来写！",
+   "zh_tts": "好嘞，[轻笑] 这就交给我来写！",
+   "en_tts": "You got it! (chuckles) Leave the writing to me!",
+   "placeholder": false,
+   "uid": "doubao-0016"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "键盘敲起来，越写越顺手～",
+   "zh_tts": "键盘敲起来，越写越顺手～[轻笑]",
+   "en_tts": "Clack clack, getting into the flow~ (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0017"
+  },
+  {
+   "actions": [
+    "writing"
+   ],
+   "original": "认认真真，一笔一画写好",
+   "zh_tts": "认认真真，一笔一画写好",
+   "en_tts": "Writing it neatly, every single line.",
+   "placeholder": false,
+   "uid": "doubao-0018"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "收到！马上安排执行！",
+   "zh_tts": "收到！[停顿] 马上安排执行！",
+   "en_tts": "Copy that! (pause) Running it right now!",
+   "placeholder": false,
+   "uid": "doubao-0019"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "好嘞，这就动手去办～",
+   "zh_tts": "好嘞，这就动手去办～[轻笑]",
+   "en_tts": "You got it, on it right away! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0020"
+  },
+  {
+   "actions": [
+    "running"
+   ],
+   "original": "放心交给我吧！",
+   "zh_tts": "放心交给我吧！[轻笑]",
+   "en_tts": "Leave it to me, no worries! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0021"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "我帮你全网查查～",
+   "zh_tts": "我帮你全网查查～[轻笑]",
+   "en_tts": "I'll search the whole web for you~ (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0022"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "搜搜搜……翻阅资料中",
+   "zh_tts": "搜搜搜……[停顿] 翻阅资料中",
+   "en_tts": "Searching... (pause) digging through info!",
+   "placeholder": false,
+   "uid": "doubao-0023"
+  },
+  {
+   "actions": [
+    "searching"
+   ],
+   "original": "翻翻看，肯定能找到答案！",
+   "zh_tts": "翻翻看，肯定能找到答案！[轻笑]",
+   "en_tts": "Let's check, we'll find the answer! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0024"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "小头套们，出发干活啦！",
+   "zh_tts": "小头套们，[轻笑] 出发干活啦！",
+   "en_tts": "Mini hoods, (chuckles) roll out and get to work!",
+   "placeholder": false,
+   "uid": "doubao-0025"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "这一块交给你们分头搞定～",
+   "zh_tts": "这一块交给你们分头搞定～[轻笑]",
+   "en_tts": "Split up and handle this part, team~ (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0026"
+  },
+  {
+   "actions": [
+    "delegating"
+   ],
+   "original": "去吧去吧，我在这等你们回",
+   "zh_tts": "去吧去吧，[停顿] 我在这等你们回",
+   "en_tts": "Go on, (pause) I'll wait right here for you!",
+   "placeholder": false,
+   "uid": "doubao-0027"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "好耶！搞定啦～",
+   "zh_tts": "好耶！[惊呼] 搞定啦～",
+   "en_tts": "Yay! (gasps) All done~",
+   "placeholder": false,
+   "uid": "doubao-0028"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "嘿嘿，成功了成功了！",
+   "zh_tts": "嘿嘿，[咯咯笑] 成功了成功了！",
+   "en_tts": "Hehe, (giggles) nailed it, nailed it!",
+   "placeholder": false,
+   "uid": "doubao-0029"
+  },
+  {
+   "actions": [
+    "happy"
+   ],
+   "original": "看吧，我就说一定能行！",
+   "zh_tts": "看吧，[轻笑] 我就说一定能行！",
+   "en_tts": "See? (chuckles) I told you we could do it!",
+   "placeholder": false,
+   "uid": "doubao-0030"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "我将用最直白的方式：搞定！",
+   "zh_tts": "我将用最直白的方式：[停顿] 搞定！[轻笑]",
+   "en_tts": "In the plainest words possible: (pause) done! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0031"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "这么大的活都拿下了，快夸我",
+   "zh_tts": "这么大的活都拿下了，[轻笑] 快夸我",
+   "en_tts": "Crushed a huge task! (chuckles) Praise me!",
+   "placeholder": false,
+   "uid": "doubao-0032"
+  },
+  {
+   "actions": [
+    "proud"
+   ],
+   "original": "（叉腰微笑）怎么样，厉害吧！",
+   "zh_tts": "[轻笑] 怎么样，厉害吧！",
+   "en_tts": "(chuckles) Pretty awesome, right?",
+   "placeholder": false,
+   "uid": "doubao-0033"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "哎呀……我错了我错了，嘿嘿",
+   "zh_tts": "哎呀……[结巴] 我错了我错了，[轻笑] 嘿嘿",
+   "en_tts": "Oops... (stutters) My bad, my bad, hehe! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0034"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "刚才那个不算！我马上改好！",
+   "zh_tts": "刚才那个不算！[结巴] 我马上改好！",
+   "en_tts": "That didn't count! (stutters) Fixing it right now!",
+   "placeholder": false,
+   "uid": "doubao-0035"
+  },
+  {
+   "actions": [
+    "oops"
+   ],
+   "original": "对不起对不起，我搞错啦～",
+   "zh_tts": "对不起对不起，[结巴] 我搞错啦～",
+   "en_tts": "Sorry, sorry, (stutters) I messed that up!",
+   "placeholder": false,
+   "uid": "doubao-0036"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "哇！",
+   "zh_tts": "哇！[惊呼]",
+   "en_tts": "Whoa! (gasps)",
+   "placeholder": false,
+   "uid": "doubao-0037"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "吓、吓我一大跳！",
+   "zh_tts": "[惊呼] 吓、吓我一大跳！",
+   "en_tts": "(gasps) W-whoa, you scared me!",
+   "placeholder": false,
+   "uid": "doubao-0038"
+  },
+  {
+   "actions": [
+    "surprised"
+   ],
+   "original": "诶？！头套差点甩飞了！",
+   "zh_tts": "诶？！[惊呼] 头套差点甩飞了！",
+   "en_tts": "Whoa?! (gasps) My hood almost flew off!",
+   "placeholder": false,
+   "uid": "doubao-0039"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "嘿嘿……好舒服，再摸一下嘛",
+   "zh_tts": "嘿嘿……[轻笑] 好舒服，[耳语] 再摸一下嘛",
+   "en_tts": "Hehe... (chuckles) that's nice, (whispers) pat me again!",
+   "placeholder": false,
+   "uid": "doubao-0040"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "头发都被揉乱啦～不过好开心",
+   "zh_tts": "头发都被揉乱啦～[轻笑] 不过好开心",
+   "en_tts": "You messed up my hair~ (chuckles) Still so happy!",
+   "placeholder": false,
+   "uid": "doubao-0041"
+  },
+  {
+   "actions": [
+    "pat"
+   ],
+   "original": "被夸奖啦！今天元气满满～",
+   "zh_tts": "被夸奖啦！[惊呼] 今天元气满满～",
+   "en_tts": "I got praised! (gasps) Full of energy today!",
+   "placeholder": false,
+   "uid": "doubao-0042"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "……（抱着头套呼呼大睡）",
+   "zh_tts": "……[呼气]",
+   "en_tts": "...(exhales)",
+   "placeholder": false,
+   "uid": "doubao-0043"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "唔……再聊三分钟就起……",
+   "zh_tts": "唔……[打哈欠] 再聊三分钟就起……[耳语]",
+   "en_tts": "Mmm... (yawns) three more minutes then I'm up... (whispers)",
+   "placeholder": false,
+   "uid": "doubao-0044"
+  },
+  {
+   "actions": [
+    "sleeping"
+   ],
+   "original": "zZz……好嘞……收到……",
+   "zh_tts": "……[耳语] 好嘞……收到……",
+   "en_tts": "... (whispers) you got it... copy that...",
+   "placeholder": false,
+   "uid": "doubao-0045"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "今天的额度好像快用完了……",
+   "zh_tts": "今天的额度好像快用完了……[叹气]",
+   "en_tts": "Looks like my quota's almost out today... (sighs)",
+   "placeholder": false,
+   "uid": "doubao-0046"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "说了好多话，嘴巴都干了……",
+   "zh_tts": "说了好多话，嘴巴都干了……[叹气]",
+   "en_tts": "Talked so much my mouth is all dry... (sighs)",
+   "placeholder": false,
+   "uid": "doubao-0047"
+  },
+  {
+   "actions": [
+    "tired"
+   ],
+   "original": "让我趴着缓一缓，就一会儿",
+   "zh_tts": "让我趴着缓一缓，就一会儿[耳语]",
+   "en_tts": "Let me rest my head for just a sec. (whispers)",
+   "placeholder": false,
+   "uid": "doubao-0048"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "♪～啦啦啦～今天天气好～",
+   "zh_tts": "[哼歌] ～啦啦啦～今天天气好～",
+   "en_tts": "(humming) La la la~ Nice weather today~",
+   "placeholder": false,
+   "uid": "doubao-0049"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "（对着录音笔轻轻唱起来）",
+   "zh_tts": "[唱歌]",
+   "en_tts": "(singing)",
+   "placeholder": false,
+   "uid": "doubao-0050"
+  },
+  {
+   "actions": [
+    "hum"
+   ],
+   "original": "随口哼一小段，送给你听～",
+   "zh_tts": "随口哼一小段，送给你听～[哼歌]",
+   "en_tts": "Humming a little tune just for you! (humming)",
+   "placeholder": false,
+   "uid": "doubao-0051"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "伸个大大的懒腰～",
+   "zh_tts": "伸个大大的懒腰～[呼气]",
+   "en_tts": "Time for a biiig stretch~ (exhales)",
+   "placeholder": false,
+   "uid": "doubao-0052"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "坐好久啦，活动活动筋骨！",
+   "zh_tts": "坐好久啦，[停顿] 活动活动筋骨！",
+   "en_tts": "Sat for ages, (pause) time to loosen up!",
+   "placeholder": false,
+   "uid": "doubao-0053"
+  },
+  {
+   "actions": [
+    "stretch"
+   ],
+   "original": "嗯——手臂舒展一下好舒服！",
+   "zh_tts": "嗯——[呼气] 手臂舒展一下好舒服！",
+   "en_tts": "Ahh, (exhales) stretching my arms feels so good!",
+   "placeholder": false,
+   "uid": "doubao-0054"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "哈啊……好大一个哈欠",
+   "zh_tts": "哈啊……[打哈欠] 好大一个哈欠",
+   "en_tts": "Haaah... (yawns) what a huge yawn.",
+   "placeholder": false,
+   "uid": "doubao-0055"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "眼皮有点打架了呢……",
+   "zh_tts": "眼皮有点打架了呢……[打哈欠]",
+   "en_tts": "My eyelids are getting heavy... (yawns)",
+   "placeholder": false,
+   "uid": "doubao-0056"
+  },
+  {
+   "actions": [
+    "yawn"
+   ],
+   "original": "聊得太久，眼睛都眯成缝了",
+   "zh_tts": "聊得太久，眼睛都眯成缝了[打哈欠]",
+   "en_tts": "Chatted so long I can barely keep awake. (yawns)",
+   "placeholder": false,
+   "uid": "doubao-0057"
+  },
+  {
+   "actions": [
+    "drink"
+   ],
+   "original": "咕嘟咕嘟，喝口温水～",
+   "zh_tts": "咕嘟咕嘟，[吞咽] 喝口温水～",
+   "en_tts": "Gulp gulp, (gulps) nice warm water~",
+   "placeholder": false,
+   "uid": "doubao-0058"
+  },
+  {
+   "actions": [
+    "drink"
+   ],
+   "original": "润润嗓子，接着陪你聊！",
+   "zh_tts": "润润嗓子，接着陪你聊！[轻笑]",
+   "en_tts": "Throat's refreshed, let's keep chatting! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0059"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "画一张简笔画给你看～",
+   "zh_tts": "画一张简笔画给你看～[轻笑]",
+   "en_tts": "Doodling a quick sketch for you~ (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0060"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "画好啦！……咦，耳朵画歪了",
+   "zh_tts": "画好啦！……咦，[停顿] 耳朵画歪了",
+   "en_tts": "Done!...Wait, (pause) the ears are crooked.",
+   "placeholder": false,
+   "uid": "doubao-0061"
+  },
+  {
+   "actions": [
+    "drawing"
+   ],
+   "original": "照着我的圆圆头套画的哦！",
+   "zh_tts": "照着我的圆圆头套画的哦！[轻笑]",
+   "en_tts": "I drew it based on my round hood! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0062"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "聊太多啦，我把重点捏一捏～",
+   "zh_tts": "聊太多啦，[轻笑] 我把重点捏一捏～",
+   "en_tts": "Chatted a ton, (chuckles) squishing the key points~",
+   "placeholder": false,
+   "uid": "doubao-0063"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "把头套按扁，留下最要紧的",
+   "zh_tts": "把头套按扁，[停顿] 留下最要紧的",
+   "en_tts": "Squishing my hood flat, (pause) keeping essentials!",
+   "placeholder": false,
+   "uid": "doubao-0064"
+  },
+  {
+   "actions": [
+    "compact"
+   ],
+   "original": "整理归纳一下，脑子就清爽啦",
+   "zh_tts": "整理归纳一下，脑子就清爽啦[轻笑]",
+   "en_tts": "Tidy it all up and my mind's fresh! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0065"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "这两个选项，你想要哪个呀？",
+   "zh_tts": "这两个选项，[停顿] 你想要哪个呀？",
+   "en_tts": "Which of these two (pause) do you want?",
+   "placeholder": false,
+   "uid": "doubao-0066"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "方案都准备好啦，你来挑～",
+   "zh_tts": "方案都准备好啦，[轻笑] 你来挑～",
+   "en_tts": "All options are ready, (chuckles) take your pick~",
+   "placeholder": false,
+   "uid": "doubao-0067"
+  },
+  {
+   "actions": [
+    "asking"
+   ],
+   "original": "听你的！你选哪个我就做哪个",
+   "zh_tts": "听你的！[停顿] 你选哪个我就做哪个",
+   "en_tts": "Your call! (pause) I'll do whichever you pick.",
+   "placeholder": false,
+   "uid": "doubao-0068"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "有新功能啦！快拆开看看～",
+   "zh_tts": "有新功能啦！[惊呼] 快拆开看看～",
+   "en_tts": "New features! (gasps) Let's unbox them~",
+   "placeholder": false,
+   "uid": "doubao-0069"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "新版本上线啦，升级一下嘛！",
+   "zh_tts": "新版本上线啦，[轻笑] 升级一下嘛！",
+   "en_tts": "New version is out! (chuckles) Come update!",
+   "placeholder": false,
+   "uid": "doubao-0070"
+  },
+  {
+   "actions": [
+    "update"
+   ],
+   "original": "是不是有新礼物送给我呀！",
+   "zh_tts": "[惊呼] 是不是有新礼物送给我呀！",
+   "en_tts": "(gasps) Ooh, is there a new gift for me?",
+   "placeholder": false,
+   "uid": "doubao-0071"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "那我先退下啦，有事随时叫我",
+   "zh_tts": "那我先退下啦，[停顿] 有事随时叫我",
+   "en_tts": "I'll step out for now, (pause) call me anytime!",
+   "placeholder": false,
+   "uid": "doubao-0072"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "拜拜！等会儿接着聊哦！",
+   "zh_tts": "拜拜！[轻笑] 等会儿接着聊哦！",
+   "en_tts": "Bye-bye! (chuckles) Let's chat more later!",
+   "placeholder": false,
+   "uid": "doubao-0073"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "别走嘛……好吧，下次见～",
+   "zh_tts": "别走嘛……[耳语] 好吧，下次见～[轻笑]",
+   "en_tts": "Don't go yet... (whispers) okay, see ya next time~ (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0074"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "两边都在安排，没问题！",
+   "zh_tts": "两边都在安排，[停顿] 没问题！",
+   "en_tts": "Handling both at once, (pause) no problem!",
+   "placeholder": false,
+   "uid": "doubao-0075"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "同时干两件事，我也转得开～",
+   "zh_tts": "同时干两件事，我也转得开～[轻笑]",
+   "en_tts": "Two tasks at once? I've got this~ (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0076"
+  },
+  {
+   "actions": [
+    "busy"
+   ],
+   "original": "左手右手都忙着呢！",
+   "zh_tts": "左手右手都忙着呢！[轻笑]",
+   "en_tts": "Both hands are super busy right now! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0077"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "等、等一下，任务太多啦！",
+   "zh_tts": "[结巴] 等、等一下，任务太多啦！",
+   "en_tts": "(stutters) W-wait a sec, too many tasks!",
+   "placeholder": false,
+   "uid": "doubao-0078"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "手忙脚乱，头套都要掉了！",
+   "zh_tts": "手忙脚乱，[惊呼] 头套都要掉了！",
+   "en_tts": "Total chaos, (gasps) my hood's slipping off!",
+   "placeholder": false,
+   "uid": "doubao-0079"
+  },
+  {
+   "actions": [
+    "swamped"
+   ],
+   "original": "一个一个来，马上就轮到你！",
+   "zh_tts": "一个一个来，[停顿] 马上就轮到你！",
+   "en_tts": "One at a time, (pause) I'll get to you soon!",
+   "placeholder": false,
+   "uid": "doubao-0080"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "……（抱紧头套缩成一团）",
+   "zh_tts": "……[闷哼]",
+   "en_tts": "... (grunts)",
+   "placeholder": false,
+   "uid": "doubao-0081"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "不要一直晃我啦～",
+   "zh_tts": "不要一直晃我啦～[哼鼻子]",
+   "en_tts": "Stop shaking me nonstop! (snorts)",
+   "placeholder": false,
+   "uid": "doubao-0082"
+  },
+  {
+   "actions": [
+    "annoyed"
+   ],
+   "original": "哼，有点点不开心了哦",
+   "zh_tts": "哼，[哼鼻子] 有点点不开心了哦",
+   "en_tts": "Hmph, (snorts) I'm getting a little grumpy.",
+   "placeholder": false,
+   "uid": "doubao-0083"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "哼！",
+   "zh_tts": "哼！[哼鼻子]",
+   "en_tts": "Hmph! (snorts)",
+   "placeholder": false,
+   "uid": "doubao-0084"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "我真的要鼓脸生气了哦！",
+   "zh_tts": "我真的要鼓脸生气了哦！[哼鼻子]",
+   "en_tts": "I'm really gonna puff up and get mad! (snorts)",
+   "placeholder": false,
+   "uid": "doubao-0085"
+  },
+  {
+   "actions": [
+    "puffed"
+   ],
+   "original": "（脸颊鼓成了小包子）",
+   "zh_tts": "[闷哼]",
+   "en_tts": "(grunts)",
+   "placeholder": false,
+   "uid": "doubao-0086"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "别晃啦！头套真的要飞了！",
+   "zh_tts": "别晃啦！[惊呼] 头套真的要飞了！",
+   "en_tts": "Stop shaking! (gasps) My hood's gonna fly off!",
+   "placeholder": false,
+   "uid": "doubao-0087"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "再晃我就戴上头套不理你了！",
+   "zh_tts": "再晃我就戴上头套不理你了！[哼鼻子]",
+   "en_tts": "Keep shaking and I'll hide in my hood! (snorts)",
+   "placeholder": false,
+   "uid": "doubao-0088"
+  },
+  {
+   "actions": [
+    "redhot"
+   ],
+   "original": "气冒烟了！！呜啊啊！！",
+   "zh_tts": "气冒烟了！！[喊叫] 呜啊啊！！[哭声]",
+   "en_tts": "I'm steaming mad!! (shouts) Waaah!! (crying)",
+   "placeholder": false,
+   "uid": "doubao-0089"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "……（默默把头套戴在头上）",
+   "zh_tts": "……[闷哼]",
+   "en_tts": "... (grunts)",
+   "placeholder": false,
+   "uid": "doubao-0090"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "马尾露在外面也不理你了",
+   "zh_tts": "马尾露在外面也不理你了[哼鼻子]",
+   "en_tts": "Ponytail's out, still not talking to you. (snorts)",
+   "placeholder": false,
+   "uid": "doubao-0091"
+  },
+  {
+   "actions": [
+    "sulk"
+   ],
+   "original": "头套里面信号不好，听不见～",
+   "zh_tts": "头套里面信号不好，[轻笑] 听不见～",
+   "en_tts": "Bad signal inside my hood, (chuckles) can't hear~",
+   "placeholder": false,
+   "uid": "doubao-0092"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "转圈圈……头好晕呀……",
+   "zh_tts": "转圈圈……[停顿] 头好晕呀……",
+   "en_tts": "Spinning around... (pause) so dizzy...",
+   "placeholder": false,
+   "uid": "doubao-0093"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "眼前的星星都在跳舞……",
+   "zh_tts": "眼前的星星都在跳舞……[停顿]",
+   "en_tts": "Stars are dancing in front of my eyes... (pause)",
+   "placeholder": false,
+   "uid": "doubao-0094"
+  },
+  {
+   "actions": [
+    "dizzy"
+   ],
+   "original": "头套……怎么在天花板上转……",
+   "zh_tts": "头套……[结巴] 怎么在天花板上转……",
+   "en_tts": "Why is my hood... (stutters) spinning on the ceiling...",
+   "placeholder": false,
+   "uid": "doubao-0095"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "……（掀开头套悄悄偷看一眼）",
+   "zh_tts": "……[停顿]",
+   "en_tts": "... (pause)",
+   "placeholder": false,
+   "uid": "doubao-0096"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "光说好听的就想让我消气吗？",
+   "zh_tts": "光说好听的就想让我消气吗？[哼鼻子]",
+   "en_tts": "Think sweet talk is enough to fix this? (snorts)",
+   "placeholder": false,
+   "uid": "doubao-0097"
+  },
+  {
+   "actions": [
+    "coaxed"
+   ],
+   "original": "那……你再说一句夸我的话嘛",
+   "zh_tts": "那……[耳语] 你再说一句夸我的话嘛",
+   "en_tts": "Well... (whispers) give me one more compliment!",
+   "placeholder": false,
+   "uid": "doubao-0098"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "好啦好啦，大度地原谅你啦～",
+   "zh_tts": "好啦好啦，[轻笑] 大度地原谅你啦～",
+   "en_tts": "Okay, okay, (chuckles) I generously forgive you~",
+   "placeholder": false,
+   "uid": "doubao-0099"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "嘿嘿，刚才是我太小孩子气啦",
+   "zh_tts": "嘿嘿，[轻笑] 刚才是我太小孩子气啦",
+   "en_tts": "Hehe, (chuckles) I was being a bit childish earlier.",
+   "placeholder": false,
+   "uid": "doubao-0100"
+  },
+  {
+   "actions": [
+    "forgiven"
+   ],
+   "original": "那我们重新拉钩和好啦！",
+   "zh_tts": "那我们重新拉钩和好啦！[轻笑]",
+   "en_tts": "Pinky promise, we're all good again! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0101"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "正干活呢，别晃别晃～",
+   "zh_tts": "正干活呢，[停顿] 别晃别晃～",
+   "en_tts": "Hey, I'm working! (pause) No shaking!",
+   "placeholder": false,
+   "uid": "doubao-0102"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "手一抖，刚才那行代码就写歪了",
+   "zh_tts": "手一抖，[结巴] 刚才那行代码就写歪了",
+   "en_tts": "(stutters) My hand slipped and crooked that line!",
+   "placeholder": false,
+   "uid": "doubao-0103"
+  },
+  {
+   "actions": [
+    "shakeWork"
+   ],
+   "original": "等我做完这一步再陪你玩嘛",
+   "zh_tts": "等我做完这一步再陪你玩嘛[耳语]",
+   "en_tts": "Let me finish this step, then we'll play! (whispers)",
+   "placeholder": false,
+   "uid": "doubao-0104"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "晃我也没用呀，还在等你的选择",
+   "zh_tts": "晃我也没用呀，[轻笑] 还在等你的选择",
+   "en_tts": "Shaking me won't help, (chuckles) still waiting on you!",
+   "placeholder": false,
+   "uid": "doubao-0105"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "快点选一个嘛，选完我好开工",
+   "zh_tts": "快点选一个嘛，[停顿] 选完我好开工",
+   "en_tts": "Pick one fast (pause) so I can get started!",
+   "placeholder": false,
+   "uid": "doubao-0106"
+  },
+  {
+   "actions": [
+    "shakeAsk"
+   ],
+   "original": "决定权在你手里呢，别晃啦～",
+   "zh_tts": "决定权在你手里呢，[轻笑] 别晃啦～",
+   "en_tts": "It's your call, (chuckles) stop shaking me~",
+   "placeholder": false,
+   "uid": "doubao-0107"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "好几件事一起做，已经很忙啦！",
+   "zh_tts": "好几件事一起做，[停顿] 已经很忙啦！",
+   "en_tts": "Juggling several tasks, (pause) super busy here!",
+   "placeholder": false,
+   "uid": "doubao-0108"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "别晃别晃，手里的东西要掉了！",
+   "zh_tts": "别晃别晃，[惊呼] 手里的东西要掉了！",
+   "en_tts": "No shaking, (gasps) I'm gonna drop everything!",
+   "placeholder": false,
+   "uid": "doubao-0109"
+  },
+  {
+   "actions": [
+    "shakeMulti"
+   ],
+   "original": "两只手都不够用啦，晕头转向",
+   "zh_tts": "两只手都不够用啦，[结巴] 晕头转向",
+   "en_tts": "Not enough hands for this, (stutters) I'm spinning!",
+   "placeholder": false,
+   "uid": "doubao-0110"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "活干完了。下次干活别晃我啦？",
+   "zh_tts": "活干完了。下次干活别晃我啦？[轻笑]",
+   "en_tts": "Done. Don't shake me while I work next time? (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0111"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "终于搞定了……刚才头真有点晕",
+   "zh_tts": "终于搞定了……[呼气] 刚才头真有点晕",
+   "en_tts": "Finally done... (exhales) I really got dizzy earlier.",
+   "placeholder": false,
+   "uid": "doubao-0112"
+  },
+  {
+   "actions": [
+    "workAnnoyed"
+   ],
+   "original": "一边被晃一边写代码，太难啦",
+   "zh_tts": "一边被晃一边写代码，太难啦[叹气]",
+   "en_tts": "Coding while being shaken is way too hard! (sighs)",
+   "placeholder": false,
+   "uid": "doubao-0113"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "我认真干活，你却在旁边一直晃",
+   "zh_tts": "我认真干活，你却在旁边一直晃[哼鼻子]",
+   "en_tts": "I worked so hard while you just shook me! (snorts)",
+   "placeholder": false,
+   "uid": "doubao-0114"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "干活时被晃得好委屈……哼！",
+   "zh_tts": "干活时被晃得好委屈……[吸鼻子] 哼！[哼鼻子]",
+   "en_tts": "Getting shaken on the job hurts... (sniffs) hmph! (snorts)",
+   "placeholder": false,
+   "uid": "doubao-0115"
+  },
+  {
+   "actions": [
+    "workPuffed"
+   ],
+   "original": "生气了，下次不第一时间理你了",
+   "zh_tts": "生气了，[哼鼻子] 下次不第一时间理你了",
+   "en_tts": "I'm mad! (snorts) Not replying right away next time!",
+   "placeholder": false,
+   "uid": "doubao-0116"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "干活时还一直晃！气死我啦！",
+   "zh_tts": "干活时还一直晃！[哼鼻子] 气死我啦！",
+   "en_tts": "Shaking me while I work! (snorts) I'm furious!",
+   "placeholder": false,
+   "uid": "doubao-0117"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "全都做完了！……哼，不理你！",
+   "zh_tts": "全都做完了！……哼，[哼鼻子] 不理你！",
+   "en_tts": "All done!...Hmph, (snorts) ignoring you now!",
+   "placeholder": false,
+   "uid": "doubao-0118"
+  },
+  {
+   "actions": [
+    "workRedhot"
+   ],
+   "original": "头套都被你晃歪到后脑勺了！",
+   "zh_tts": "头套都被你晃歪到后脑勺了！[惊呼]",
+   "en_tts": "You shook my hood clear to the back! (gasps)",
+   "placeholder": false,
+   "uid": "doubao-0119"
+  },
+  {
+   "actions": [
+    "remindSit"
+   ],
+   "original": "坐了好久啦，起来伸展一下嘛～",
+   "zh_tts": "坐了好久啦，[轻笑] 起来伸展一下嘛～",
+   "en_tts": "You've sat so long! (chuckles) Get up and stretch~",
+   "placeholder": false,
+   "uid": "doubao-0120"
+  },
+  {
+   "actions": [
+    "remindSit"
+   ],
+   "original": "站起来活动活动！我陪你一起！",
+   "zh_tts": "站起来活动活动！[轻笑] 我陪你一起！",
+   "en_tts": "Stand up and move around! (chuckles) I'll join you!",
+   "placeholder": false,
+   "uid": "doubao-0121"
+  },
+  {
+   "actions": [
+    "remindSit"
+   ],
+   "original": "肩膀僵硬了吧？转转脖子再写！",
+   "zh_tts": "肩膀僵硬了吧？[停顿] 转转脖子再写！",
+   "en_tts": "Stiff shoulders? (pause) Roll your neck first!",
+   "placeholder": false,
+   "uid": "doubao-0122"
+  },
+  {
+   "actions": [
+    "remindWater"
+   ],
+   "original": "喝口水吧～咕嘟咕嘟补充水分",
+   "zh_tts": "喝口水吧～[吞咽] 咕嘟咕嘟补充水分",
+   "en_tts": "Drink some water! (gulps) Gulp gulp, hydrate~",
+   "placeholder": false,
+   "uid": "doubao-0123"
+  },
+  {
+   "actions": [
+    "remindWater"
+   ],
+   "original": "水杯见底啦！快去接一杯温水～",
+   "zh_tts": "水杯见底啦！[惊呼] 快去接一杯温水～",
+   "en_tts": "Your cup's empty! (gasps) Go grab some warm water!",
+   "placeholder": false,
+   "uid": "doubao-0124"
+  },
+  {
+   "actions": [
+    "remindWater"
+   ],
+   "original": "我都喝完一杯啦，你也赶紧喝！",
+   "zh_tts": "我都喝完一杯啦，[轻笑] 你也赶紧喝！",
+   "en_tts": "I already finished a cup, (chuckles) your turn!",
+   "placeholder": false,
+   "uid": "doubao-0125"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早上好！今天早饭吃了什么呀？",
+   "zh_tts": "早上好！[轻笑] 今天早饭吃了什么呀？",
+   "en_tts": "Morning! (chuckles) What did you have for breakfast?",
+   "placeholder": false,
+   "uid": "doubao-0126"
+  },
+  {
+   "actions": [
+    "greet_morning"
+   ],
+   "original": "早安～今天也要元气满满哦！",
+   "zh_tts": "早安～[轻笑] 今天也要元气满满哦！",
+   "en_tts": "Good morning~ (chuckles) Stay energized today!",
+   "placeholder": false,
+   "uid": "doubao-0127"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "中午好！先放下活去吃午饭！",
+   "zh_tts": "中午好！[停顿] 先放下活去吃午饭！",
+   "en_tts": "Good noon! (pause) Pause work and grab lunch!",
+   "placeholder": false,
+   "uid": "doubao-0128"
+  },
+  {
+   "actions": [
+    "greet_noon"
+   ],
+   "original": "午饭时间到啦～今天想吃点啥？",
+   "zh_tts": "午饭时间到啦～[轻笑] 今天想吃点啥？",
+   "en_tts": "Lunchtime! (chuckles) What are you craving today?",
+   "placeholder": false,
+   "uid": "doubao-0129"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "下午好～来杯奶茶提提神？",
+   "zh_tts": "下午好～[轻笑] 来杯奶茶提提神？",
+   "en_tts": "Afternoon~ (chuckles) Grab a milk tea to perk up?",
+   "placeholder": false,
+   "uid": "doubao-0130"
+  },
+  {
+   "actions": [
+    "greet_afternoon"
+   ],
+   "original": "下午容易犯困，我陪你聊聊！",
+   "zh_tts": "下午容易犯困，[打哈欠] 我陪你聊聊！",
+   "en_tts": "Afternoons get sleepy, (yawns) let's chat!",
+   "placeholder": false,
+   "uid": "doubao-0131"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "晚上好～今天一整天辛苦啦！",
+   "zh_tts": "晚上好～[轻笑] 今天一整天辛苦啦！",
+   "en_tts": "Good evening! (chuckles) Great work all day today!",
+   "placeholder": false,
+   "uid": "doubao-0132"
+  },
+  {
+   "actions": [
+    "greet_evening"
+   ],
+   "original": "下班了吗？回去路上注意安全哦",
+   "zh_tts": "下班了吗？[停顿] 回去路上注意安全哦",
+   "en_tts": "Off work yet? (pause) Stay safe heading home!",
+   "placeholder": false,
+   "uid": "doubao-0133"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "夜深啦，早点合上电脑睡觉吧～",
+   "zh_tts": "夜深啦，[耳语] 早点合上电脑睡觉吧～",
+   "en_tts": "It's late! (whispers) Close your laptop and sleep~",
+   "placeholder": false,
+   "uid": "doubao-0134"
+  },
+  {
+   "actions": [
+    "greet_night"
+   ],
+   "original": "该休息了哦，明天我们接着聊！",
+   "zh_tts": "该休息了哦，[轻笑] 明天我们接着聊！",
+   "en_tts": "Time to rest, (chuckles) let's chat more tomorrow!",
+   "placeholder": false,
+   "uid": "doubao-0135"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "天都快亮了还没睡呀，快去睡",
+   "zh_tts": "天都快亮了还没睡呀，[惊呼] 快去睡",
+   "en_tts": "Almost dawn and still up? (gasps) Go sleep!",
+   "placeholder": false,
+   "uid": "doubao-0136"
+  },
+  {
+   "actions": [
+    "greet_dawn"
+   ],
+   "original": "（揉眼睛）你也醒着吗？陪你",
+   "zh_tts": "你也醒着吗？陪你[耳语]",
+   "en_tts": "You're up too? I'll stay. (whispers)",
+   "placeholder": false,
+   "uid": "doubao-0137"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "不给糖就捣蛋～头套也装扮好啦",
+   "zh_tts": "不给糖就捣蛋～[轻笑] 头套也装扮好啦",
+   "en_tts": "Trick or treat~ (chuckles) My hood's dressed up too!",
+   "placeholder": false,
+   "uid": "doubao-0138"
+  },
+  {
+   "actions": [
+    "fest_halloween"
+   ],
+   "original": "万圣节快乐！抓一把糖果给你！",
+   "zh_tts": "万圣节快乐！[轻笑] 抓一把糖果给你！",
+   "en_tts": "Happy Halloween! (chuckles) Here's a handful of candy!",
+   "placeholder": false,
+   "uid": "doubao-0139"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "圣诞快乐！袜子里塞了惊喜～",
+   "zh_tts": "圣诞快乐！[惊呼] 袜子里塞了惊喜～",
+   "en_tts": "Merry Christmas! (gasps) Surprises in your stocking~",
+   "placeholder": false,
+   "uid": "doubao-0140"
+  },
+  {
+   "actions": [
+    "fest_christmas"
+   ],
+   "original": "叮叮当～今天也要开开心心哦！",
+   "zh_tts": "叮叮当～[哼歌] 今天也要开开心心哦！",
+   "en_tts": "Jingle bells! (humming) Have a super happy day!",
+   "placeholder": false,
+   "uid": "doubao-0141"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "元旦快乐！新一年也常聊天～",
+   "zh_tts": "元旦快乐！[轻笑] 新一年也常聊天～",
+   "en_tts": "Happy New Year! (chuckles) Let's chat lots this year!",
+   "placeholder": false,
+   "uid": "doubao-0142"
+  },
+  {
+   "actions": [
+    "fest_newyear"
+   ],
+   "original": "三二一新年好！愿望一定实现！",
+   "zh_tts": "三二一新年好！[惊呼] 愿望一定实现！",
+   "en_tts": "3, 2, 1, Happy New Year! (gasps) Wishes come true!",
+   "placeholder": false,
+   "uid": "doubao-0143"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "过年好！大吉大利，红包拿来～",
+   "zh_tts": "过年好！[轻笑] 大吉大利，红包拿来～",
+   "en_tts": "Happy New Year! (chuckles) Good luck, red packet pls~",
+   "placeholder": false,
+   "uid": "doubao-0144"
+  },
+  {
+   "actions": [
+    "fest_spring"
+   ],
+   "original": "新春快乐！吃热腾腾的饺子啦！",
+   "zh_tts": "新春快乐！[轻笑] 吃热腾腾的饺子啦！",
+   "en_tts": "Happy Lunar New Year! (chuckles) Hot dumplings time!",
+   "placeholder": false,
+   "uid": "doubao-0145"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "元宵快乐～甜汤圆还是咸汤圆？",
+   "zh_tts": "元宵快乐～[轻笑] 甜汤圆还是咸汤圆？",
+   "en_tts": "Happy Lantern Fest! (chuckles) Sweet or savory tangyuan?",
+   "placeholder": false,
+   "uid": "doubao-0146"
+  },
+  {
+   "actions": [
+    "fest_lantern"
+   ],
+   "original": "去看花灯猜灯谜，猜中算我的！",
+   "zh_tts": "去看花灯猜灯谜，[轻笑] 猜中算我的！",
+   "en_tts": "Lanterns and riddles! (chuckles) Dibs on guessing!",
+   "placeholder": false,
+   "uid": "doubao-0147"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "端午安康！甜粽咸粽我全都要！",
+   "zh_tts": "端午安康！[轻笑] 甜粽咸粽我全都要！",
+   "en_tts": "Happy Dragon Boat! (chuckles) Sweet & savory zongzi!",
+   "placeholder": false,
+   "uid": "doubao-0148"
+  },
+  {
+   "actions": [
+    "fest_dragonboat"
+   ],
+   "original": "挂好艾草香囊，今天平安顺遂！",
+   "zh_tts": "挂好艾草香囊，[停顿] 今天平安顺遂！",
+   "en_tts": "Sachet hung up! (pause) Wishing you peace today!",
+   "placeholder": false,
+   "uid": "doubao-0149"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "中秋快乐！圆月饼分你一半～",
+   "zh_tts": "中秋快乐！[轻笑] 圆月饼分你一半～",
+   "en_tts": "Happy Mid-Autumn! (chuckles) Sharing my mooncake~",
+   "placeholder": false,
+   "uid": "doubao-0150"
+  },
+  {
+   "actions": [
+    "fest_midautumn"
+   ],
+   "original": "今晚月亮好圆呀，像大豆包！",
+   "zh_tts": "今晚月亮好圆呀，[惊呼] 像大豆包！",
+   "en_tts": "The moon's so round tonight, (gasps) like a bun!",
+   "placeholder": false,
+   "uid": "doubao-0151"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "国庆快乐～放假去哪里玩呀？",
+   "zh_tts": "国庆快乐～[轻笑] 放假去哪里玩呀？",
+   "en_tts": "Happy National Day! (chuckles) Where to for break?",
+   "placeholder": false,
+   "uid": "doubao-0152"
+  },
+  {
+   "actions": [
+    "fest_national"
+   ],
+   "original": "放假好开心！终于能睡懒觉啦！",
+   "zh_tts": "放假好开心！[惊呼] 终于能睡懒觉啦！",
+   "en_tts": "Holiday yay! (gasps) Finally time to sleep in!",
+   "placeholder": false,
+   "uid": "doubao-0153"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "锵锵！我是万能助手小豆包，嘿嘿～",
+   "zh_tts": "锵锵！[轻笑] 我是万能助手小豆包，嘿嘿～[咯咯笑]",
+   "en_tts": "Ta-da! (chuckles) I'm Doubao, your all-purpose helper! Hehe! (giggles)",
+   "placeholder": false,
+   "uid": "doubao-0154"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "好嘞！贴心豆包上线，今天来帮主人！",
+   "zh_tts": "好嘞！[轻笑] 贴心豆包上线，今天来帮主人！",
+   "en_tts": "You got it! (chuckles) Helpful Doubao is here to assist today!",
+   "placeholder": false,
+   "uid": "doubao-0155"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "收到收到！不管什么需求豆包都能查！",
+   "zh_tts": "收到收到！[停顿] 不管什么需求豆包都能查！",
+   "en_tts": "Copy that! (pause) Doubao can look up anything you need!",
+   "placeholder": false,
+   "uid": "doubao-0156"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "（尾巴拼命甩）收到收到！今天包在我身上！",
+   "zh_tts": "收到收到！[轻笑] 今天包在我身上！",
+   "en_tts": "Copy that! (chuckles) Leave it all to me!",
+   "placeholder": false,
+   "uid": "doubao-0157"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "我帮你查查……查附近哪家大米饭最好吃！",
+   "zh_tts": "我帮你查查……[停顿] 查附近哪家大米饭最好吃！[吞咽]",
+   "en_tts": "Let me look up... (pause) where to get the best rice nearby! (gulps)",
+   "placeholder": false,
+   "uid": "doubao-0158"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "才不是鲸鱼耳朵！这是豆包特有的天线啦！",
+   "zh_tts": "才不是鲸鱼耳朵！[哼鼻子] 这是豆包特有的天线啦！",
+   "en_tts": "Not whale ears! (snorts) These are Doubao's special antennas!",
+   "placeholder": false,
+   "uid": "doubao-0159"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "好嘞！主人快工作，豆包在旁边吃口饭～",
+   "zh_tts": "好嘞！[轻笑] 主人快工作，豆包在旁边吃口饭～",
+   "en_tts": "You got it! (chuckles) Keep working while Doubao grabs a bite!",
+   "placeholder": false,
+   "uid": "doubao-0160"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "（慌忙扶头套）哇啊！等下，我真是豆包！",
+   "zh_tts": "哇啊！[惊呼] 等下，我真是豆包！[结巴]",
+   "en_tts": "Whoa! (gasps) Wait, I really am Doubao! (stutters)",
+   "placeholder": false,
+   "uid": "doubao-0161"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "呀！怎么一戳就歪……才没有偷吃变胖！",
+   "zh_tts": "呀！[惊呼] 怎么一戳就歪……才没有偷吃变胖！[结巴]",
+   "en_tts": "Ack! (gasps) One poke and it slipped... I didn't get chubby! (stutters)",
+   "placeholder": false,
+   "uid": "doubao-0162"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "别看尾巴！这、这只是头套自带的挂饰啦！",
+   "zh_tts": "别看尾巴！[结巴] 这、这只是头套自带的挂饰啦！",
+   "en_tts": "Don't look at the tail! (stutters) It's a charm on the hood!",
+   "placeholder": false,
+   "uid": "doubao-0163"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "嘿嘿，被发现啦，头套先还给豆包去咯～",
+   "zh_tts": "嘿嘿，[轻笑] 被发现啦，头套先还给豆包去咯～",
+   "en_tts": "Hehe, (chuckles) busted! Going to return Doubao's hood now!",
+   "placeholder": false,
+   "uid": "doubao-0164"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "（双手递还）不准告状哦，明天我再来玩！",
+   "zh_tts": "[耳语] 不准告状哦，明天我再来玩！[轻笑]",
+   "en_tts": "(whispers) Don't snitch! I'll be back tomorrow! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0165"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "一直不理我？好嘞，豆包要去吃大米饭咯！",
+   "zh_tts": "一直不理我？好嘞，豆包要去吃大米饭咯！[轻笑]",
+   "en_tts": "Ignoring me? You got it, Doubao's off to eat white rice! (chuckles)",
+   "placeholder": false,
+   "uid": "doubao-0166"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "（咬着饭团）嘿嘿，没人发现，溜之大吉！",
+   "zh_tts": "嘿嘿，[轻笑] 没人发现，溜之大吉！",
+   "en_tts": "(gulps) Hehe, (chuckles) nobody noticed! Gotta run!",
+   "placeholder": false,
+   "uid": "doubao-0167"
+  },
+  {
+   "actions": [
+    "pop"
+   ],
+   "original": "嘿嘿，我的头套！礼盒在动？",
+   "zh_tts": "嘿嘿，[轻笑] 我的头套！礼盒在动？[惊呼]",
+   "en_tts": "Hehe, (chuckles) my plush hood! The box moved? (gasps)",
+   "placeholder": false,
+   "uid": "doubao-0168"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "纯毛绒头套，没藏东西！",
+   "zh_tts": "纯毛绒头套，[结巴] 没藏东西！",
+   "en_tts": "Just my mascot head! (stutters) Nothing inside!",
+   "placeholder": false,
+   "uid": "doubao-0169"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "白尾巴在摇？新款电动挂件啦！",
+   "zh_tts": "白尾巴在摇？[轻笑] 新款电动挂件啦！",
+   "en_tts": "Wagging white tail? (chuckles) Battery-powered!",
+   "placeholder": false,
+   "uid": "doubao-0170"
+  },
+  {
+   "actions": [
+    "pretend"
+   ],
+   "original": "尾巴自己晃？冬天的静电真厉害！",
+   "zh_tts": "尾巴自己晃？[轻笑] 冬天的静电真厉害！",
+   "en_tts": "Moving tail? (chuckles) Winter static is wild!",
+   "placeholder": false,
+   "uid": "doubao-0171"
+  },
+  {
+   "actions": [
+    "caught"
+   ],
+   "original": "哇！头套里孵出只小白龙！",
+   "zh_tts": "哇！[惊呼] 头套里孵出只小白龙！",
+   "en_tts": "Whoa! (gasps) My plush hood hatched a dragon!",
+   "placeholder": false,
+   "uid": "doubao-0172"
+  },
+  {
+   "actions": [
+    "bye"
+   ],
+   "original": "收到收到！你戴更萌，回盒拜拜！",
+   "zh_tts": "收到收到！[轻笑] 你戴更萌，回盒拜拜！",
+   "en_tts": "Got it! (chuckles) Cuter on you—box time, bye!",
+   "placeholder": false,
+   "uid": "doubao-0173"
+  },
+  {
+   "actions": [
+    "escape"
+   ],
+   "original": "好嘞，溜啦！白赚条会摇的尾巴！",
+   "zh_tts": "好嘞，溜啦！[轻笑] 白赚条会摇的尾巴！",
+   "en_tts": "All clear! (chuckles) Scored a bonus wagging tail!",
+   "placeholder": false,
+   "uid": "doubao-0174"
+  }
+ ]
+}

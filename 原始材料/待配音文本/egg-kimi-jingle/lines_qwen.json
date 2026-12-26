@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "folder": "egg-kimi-jingle",
+  "character": "Kimi",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "qwen-audio-3.1-tts-plus-kimi-f23f1c8336574844afbb4ffda8a22826",
+  "source": "lines_breeze.json"
+ },
+ "entries": [
+  {
+   "id": "egg-kimi-jingle/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "红格围巾配小铃铛，一摇就是前奏呀！",
+   "tts_text": "[excited]红格围巾配小铃铛，一摇就是前奏呀！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文兴奋介绍新装扮的音乐妙用，像发现新乐器般惊喜，语调上扬。"
+  },
+  {
+   "id": "egg-kimi-jingle/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "铃铛系在弓尖，月光和雪花都能和声！",
+   "tts_text": "铃铛系在弓尖， 月光和雪花都能和声！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文梦幻地描述音乐奇想，前半轻快，停顿后拖长，语气陶醉向往。"
+  },
+  {
+   "id": "egg-kimi-jingle/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "悄悄开场圣诞独奏，雪夜正好当指挥！",
+   "tts_text": "[whispers] 悄悄开场圣诞独奏，雪夜正好当指挥！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语分享秘密计划，轻而急切，后半稍扬带梦幻笑意。"
+  },
+  {
+   "id": "egg-kimi-jingle/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "借颗铃铛配琴弓，连风都踩着圆舞曲！",
+   "tts_text": "[excited]借颗铃铛配琴弓，连风都踩着圆舞曲！[laughing]",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文越说越兴奋的奇想，音调逐句上扬，末尾一声畅快地大笑。"
+  },
+  {
+   "id": "egg-kimi-jingle/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "坏了捂不住！这铃铛自己唱上高音啦！",
+   "tts_text": "坏了捂不住！[gasp] 这铃铛自己唱上高音啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文捂不住铃铛的慌张惊呼，又急又好笑，音调高，不带真怒。"
+  },
+  {
+   "id": "egg-kimi-jingle/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "铃铛还回去啦，谢谢聆听，认真谢幕！",
+   "tts_text": "[excited]铃铛还回去啦，谢谢聆听，认真谢幕！[laughing]",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文像正式谢幕般明快宣布，字字清晰，末尾一声灿烂地大笑。"
+  },
+  {
+   "id": "egg-kimi-jingle/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "围巾裹铃全静音，踮脚回月亮写新曲！",
+   "tts_text": "围巾裹铃全静音，[whispers] 踮脚回月亮写新曲！",
+   "lang": "zh",
+   "file": "../../音频/egg-kimi-jingle/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文踮脚溜走的耳语，极轻极快，末尾带梦幻的雀跃。"
+  }
+ ]
+}
