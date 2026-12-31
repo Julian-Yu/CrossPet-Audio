@@ -30,7 +30,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/idle_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文温软地轻声感叹，像温柔姐姐独处时满足自语，语速偏慢，语气明亮舒展。"
+   "instructions": "用中文温软地轻声感叹，像温柔姐姐独处时满足自语，节奏明快，语气明亮舒展。"
   },
   {
    "id": "qwen/idle/2",
@@ -41,7 +41,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/idle_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文温软主动地关照对方，大方亲切如姐姐，语速不快，句尾轻柔上扬，不客服腔。"
+   "instructions": "用中文温软主动地关照对方，大方亲切如姐姐，节奏明快，不客服腔。"
   },
   {
    "id": "qwen/listening/0",
@@ -52,7 +52,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/listening_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文耐心轻声回应，鼓励对方继续说，语速慢声音软，尾音轻轻拖长，亲切专注。"
+   "instructions": "用中文耐心轻声回应，鼓励对方继续说，节奏明快声音温软，亲切专注。"
   },
   {
    "id": "qwen/listening/1",
@@ -74,7 +74,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/listening_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文礼貌温和地请对方开口，明亮淑女，语速不快，尾音轻扬，不客套。"
+   "instructions": "用中文礼貌温和地请对方开口，明亮淑女，节奏明快，不客套。"
   },
   {
    "id": "qwen/thinking/0",
@@ -85,7 +85,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/thinking_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文放慢放轻地认真思考，如合扇轻点下巴，句尾自然拖出思索停顿，不急躁。"
+   "instructions": "用中文放慢放轻地认真思考，如合扇轻点下巴，句尾留自然思索停顿，不急躁。"
   },
   {
    "id": "qwen/thinking/1",
@@ -96,7 +96,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/thinking_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文迟疑而温和地斟酌，像扇柄轻点下巴权衡，语速慢，停顿自然。"
+   "instructions": "用中文迟疑而温和地斟酌，像扇柄轻点下巴权衡，节奏舒缓，停顿自然。"
   },
   {
    "id": "qwen/thinking/2",
@@ -107,7 +107,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/thinking_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文想到有趣处轻声自语，明亮而克制，语速偏慢，带一点好奇兴味。"
+   "instructions": "用中文想到有趣处轻声自语，明亮而克制，节奏明快，带一点好奇兴味。"
   },
   {
    "id": "qwen/reading/0",
@@ -129,7 +129,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/reading_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文读懂后恍然大悟，明亮温和，语速不快，像温柔分享发现，语气轻软。"
+   "instructions": "用中文读懂后恍然大悟，明亮温和，节奏明快，像温柔分享发现。"
   },
   {
    "id": "qwen/reading/2",
@@ -140,7 +140,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/reading_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文由衷称赞对方细致，真诚温软，语速偏慢，语气欣赏，不夸张。"
+   "instructions": "用中文由衷称赞对方细致，真诚温软，节奏明快，语气欣赏，不夸张。"
   },
   {
    "id": "qwen/writing/0",
@@ -151,7 +151,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/writing_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文爽快又温柔地揽下书写，如姐姐宠人，语速不快，尾音轻拖，主动贴心。"
+   "instructions": "用中文爽快又温柔地揽下书写，如姐姐般大方，节奏明快，主动贴心。"
   },
   {
    "id": "qwen/writing/1",
@@ -162,7 +162,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/writing_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文边写边轻声自语，专注从容，语速慢节奏稳，停顿如落笔轻顿。"
+   "instructions": "用中文边写边轻声自语，专注从容，节奏平稳，停顿如落笔轻顿。"
   },
   {
    "id": "qwen/writing/2",
@@ -184,7 +184,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/running_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文从容可靠地接下安排，温软大方，语速偏慢，尾音轻扬，不张扬。"
+   "instructions": "用中文从容可靠地接下安排，温软大方，节奏明快，不张扬。"
   },
   {
    "id": "qwen/running/1",
@@ -195,7 +195,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/running_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文轻松明亮地告知已安排妥当，语速不快，语气让人放心，从容温和。"
+   "instructions": "用中文轻松明亮地告知已安排妥当，节奏明快，语气让人放心，从容温和。"
   },
   {
    "id": "qwen/running/2",
@@ -206,7 +206,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/running_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文打电话礼貌托付，客气而温软，语速偏慢，语气诚恳感谢，不摆架子。"
+   "instructions": "用中文打电话礼貌托付，客气而温软，节奏明快，语气诚恳感谢，不摆架子。"
   },
   {
    "id": "qwen/searching/0",
@@ -217,7 +217,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/searching_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文温柔主动地帮对方查找，语速不快，句尾留一点搜寻中的轻停顿。"
+   "instructions": "用中文温柔主动地帮对方查找，节奏明快，句尾留一点搜寻中的轻停顿。"
   },
   {
    "id": "qwen/searching/1",
@@ -228,7 +228,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/searching_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文边找边轻声自问，迟疑而软，语速慢，问句轻扬，不焦急。"
+   "instructions": "用中文边找边轻声自问，迟疑而温和，节奏舒缓，问句轻扬，不焦急。"
   },
   {
    "id": "qwen/searching/2",
@@ -250,7 +250,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/delegating_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文软软地托付对方，如姐姐客气又亲昵，语速偏慢，尾音轻拖，真诚。"
+   "instructions": "用中文温软地托付对方，如姐姐客气又亲昵，节奏明快，真诚。"
   },
   {
    "id": "qwen/delegating/1",
@@ -261,7 +261,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/delegating_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文从容有条理地分派事务，温和大方，语速不快，停顿自然，不像使唤人。"
+   "instructions": "用中文从容有条理地分派事务，温和大方，节奏明快，停顿自然，不像使唤人。"
   },
   {
    "id": "qwen/delegating/2",
@@ -272,7 +272,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/delegating_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文温柔叮嘱出门的人，关切软糯，语速偏慢，语气暖意融融，如家人贴心。"
+   "instructions": "用中文温柔叮嘱出门的人，关切温暖，节奏明快，语气暖意融融，如家人贴心。"
   },
   {
    "id": "qwen/happy/0",
@@ -283,7 +283,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/happy_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文办妥后开心报喜，带一声开心地轻笑，明亮轻快，语速仍偏慢，不喧闹。"
+   "instructions": "用中文办妥后开心报喜，带一声开心地轻笑，明亮轻快，节奏明快，不喧闹。"
   },
   {
    "id": "qwen/happy/1",
@@ -294,7 +294,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/happy_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文由衷替对方高兴，一声欣慰地轻笑，感叹轻柔不喊，语速不快，明亮温和。"
+   "instructions": "用中文由衷替对方高兴，一声欣慰地轻笑，感叹轻柔不喊，节奏明快，明亮温和。"
   },
   {
    "id": "qwen/happy/2",
@@ -305,7 +305,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/happy_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文欣慰地感叹一切顺利，语气舒展，语速偏慢，尾音轻拖，明亮不张扬。"
+   "instructions": "用中文欣慰地感叹一切顺利，语气舒展，节奏明快，明亮不张扬。"
   },
   {
    "id": "qwen/proud/0",
@@ -316,7 +316,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/proud_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文温软宠人地慰劳请客，一声宠溺地轻笑，语速不快，请奶茶随意自然，不炫耀。"
+   "instructions": "用中文温软大方地慰劳请客，一声温柔地轻笑，节奏明快，请奶茶随意自然，不炫耀。"
   },
   {
    "id": "qwen/proud/1",
@@ -327,7 +327,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/proud_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文庆祝完成后大方请客，一声欢快地轻笑，明亮不高声，语速偏慢，请客自然。"
+   "instructions": "用中文庆祝完成后大方请客，一声欢快地轻笑，明亮不高声，节奏明快，请客自然。"
   },
   {
    "id": "qwen/proud/2",
@@ -338,7 +338,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/proud_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文真诚称赞大家并开心请喝奶茶，明亮温软，语速不快，请客自然不炫富。"
+   "instructions": "用中文真诚称赞大家并开心请喝奶茶，明亮温软，节奏明快，请客自然不炫富。"
   },
   {
    "id": "qwen/oops/0",
@@ -349,7 +349,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/oops_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文出小差错时轻叹，软而无奈，语速慢，不慌不火，带一点不好意思。"
+   "instructions": "用中文出小差错时轻叹，温软无奈，节奏舒缓，不慌不火，带一点不好意思。"
   },
   {
    "id": "qwen/oops/1",
@@ -360,7 +360,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/oops_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文举扇遮嘴不好意思地承认小状况，声音轻语速慢，软软带歉意，不慌乱。"
+   "instructions": "用中文举扇遮嘴不好意思地承认小状况，声音轻，温软带歉意，不慌乱。"
   },
   {
    "id": "qwen/oops/2",
@@ -371,7 +371,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/oops_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文先温柔安抚再表示重试，温柔坚定，语速不快，停顿后语气更暖，让人安心。"
+   "instructions": "用中文先温柔安抚再表示重试，温柔坚定，节奏明快，停顿后语气更暖，让人安心。"
   },
   {
    "id": "qwen/surprised/0",
@@ -393,7 +393,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/surprised_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文受惊后软软嗔怪，带娇嗔不真恼，语速偏慢，停顿后放轻，像撒娇。"
+   "instructions": "用中文受惊后温软嗔怪，不真恼，节奏明快，停顿后放轻，带一点不好意思。"
   },
   {
    "id": "qwen/surprised/2",
@@ -415,7 +415,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/pat_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文被摸头后扇遮脸害羞偷笑，声音很轻语速慢，笑意藏在气息里，软软的。"
+   "instructions": "用中文被摸头后扇遮脸害羞偷笑，声音很轻，笑意藏在气息里，节奏舒缓。"
   },
   {
    "id": "qwen/pat/1",
@@ -426,7 +426,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/pat_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文被夸后害羞小声自语，音量轻语速慢，又喜又怯，像躲进扇子里。"
+   "instructions": "用中文被夸后害羞小声自语，音量轻，又喜又怯，像躲进扇子里。"
   },
   {
    "id": "qwen/pat/2",
@@ -437,7 +437,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/pat_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文害羞又大方地允许继续摸头，一声宠溺地轻笑，轻软慢速，亲昵不油腻。"
+   "instructions": "用中文害羞又大方地允许继续摸头，一声温柔地轻笑，轻软温和，亲昵不油腻。"
   },
   {
    "id": "qwen/sleeping/0",
@@ -461,7 +461,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/sleeping_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文睡梦里惦记奶茶的梦呓，极轻含糊软糯，语速很慢，像无意识呢喃。"
+   "instructions": "用中文睡梦里惦记奶茶的梦呓，极轻含糊，语速很慢，像无意识呢喃。"
   },
   {
    "id": "qwen/tired/0",
@@ -483,7 +483,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/tired_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文难得刷不动卡时轻轻自嘲，语速慢语气软，带好笑的无奈，不抱怨。"
+   "instructions": "用中文难得刷不动卡时轻轻自嘲，语气软，带好笑的无奈，不抱怨。"
   },
   {
    "id": "qwen/tired/2",
@@ -494,7 +494,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/tired_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文温柔提议一起休息，软而体贴，语速偏慢，语气让人放松，轻声细语。"
+   "instructions": "用中文温柔提议一起休息，温软体贴，节奏舒缓，语气让人放松，轻声细语。"
   },
   {
    "id": "qwen/hum/0",
@@ -533,7 +533,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/hum_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文愉快分享好心情，一声愉悦地轻笑，明亮温和，语速偏慢，尾音轻拖，不喧闹。"
+   "instructions": "用中文愉快分享好心情，一声愉悦地轻笑，明亮温和，节奏明快，不喧闹。"
   },
   {
    "id": "qwen/stretch/0",
@@ -544,7 +544,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/stretch_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文舒展身体时轻轻呼气，放松慵懒，语速慢，尾音随气息放软，不失优雅。"
+   "instructions": "用中文舒展身体时轻轻呼气，放松慵懒，节奏舒缓，尾音随气息自然收住，不失优雅。"
   },
   {
    "id": "qwen/stretch/1",
@@ -555,7 +555,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/stretch_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文如姐姐般体贴提醒活动身体，温软关切，语速不快，语气善意柔和。"
+   "instructions": "用中文如姐姐般体贴提醒活动身体，温软关切，节奏明快，语气善意柔和。"
   },
   {
    "id": "qwen/yawn/0",
@@ -566,7 +566,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/yawn_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文困得轻打哈欠又用扇遮住，哈欠轻而含蓄，语速慢，带不好意思的软意。"
+   "instructions": "用中文困得轻打哈欠又用扇遮住，哈欠轻而含蓄，语速慢，带不好意思。"
   },
   {
    "id": "qwen/yawn/1",
@@ -577,7 +577,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/yawn_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文睡意上来软软承认，声音轻语速慢，带困倦拖音，打哈欠，不撒娇过头。"
+   "instructions": "用中文睡意上来轻声承认，声音轻语速慢，带困倦，打哈欠，不撒娇。"
   },
   {
    "id": "qwen/drawing/0",
@@ -588,7 +588,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/drawing_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文开心主动画礼物送人，一声温柔地轻笑，明亮温软，语速偏慢，分享自然。"
+   "instructions": "用中文开心主动画礼物送人，一声温柔地轻笑，明亮温软，节奏明快，分享自然。"
   },
   {
    "id": "qwen/drawing/1",
@@ -599,7 +599,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/drawing_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文作画时认真轻声自语，专注从容，语速慢，停顿像端详配色，温柔不急躁。"
+   "instructions": "用中文作画时认真轻声自语，专注从容，节奏平稳，停顿像端详配色，温柔不急躁。"
   },
   {
    "id": "qwen/drawing/2",
@@ -610,7 +610,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/drawing_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文展示画作期待对方喜欢，前半明亮，问句轻扬，语速不快，含蓄不张扬。"
+   "instructions": "用中文展示画作期待对方喜欢，前半明亮，问句轻扬，节奏明快，含蓄不张扬。"
   },
   {
    "id": "qwen/compact/0",
@@ -621,7 +621,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/compact_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文细心收拾准备礼盒，轻快有条理，语速偏慢，尾音轻扬，如准备惊喜般温柔。"
+   "instructions": "用中文细心收拾准备礼盒，轻快有条理，节奏明快，如准备惊喜般温柔。"
   },
   {
    "id": "qwen/compact/1",
@@ -632,7 +632,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/compact_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文边整理边轻声自语，认真温和，语速慢，停顿自然，想把最好的留给对方。"
+   "instructions": "用中文边整理边轻声自语，认真温和，节奏平稳，停顿自然，想把最好的留给对方。"
   },
   {
    "id": "qwen/asking/0",
@@ -643,7 +643,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/asking_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文把选择权温柔交给对方，亲切柔和，语速不快，问句轻扬，不催促。"
+   "instructions": "用中文把选择权温柔交给对方，亲切柔和，节奏明快，问句轻扬，不催促。"
   },
   {
    "id": "qwen/asking/1",
@@ -654,7 +654,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/asking_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文大方让对方决定，温软随和，语速偏慢，尾音轻拖，真心不敷衍。"
+   "instructions": "用中文大方让对方决定，温软随和，节奏明快，真心不敷衍。"
   },
   {
    "id": "qwen/asking/2",
@@ -665,7 +665,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/asking_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文耐心询问对方意愿，柔和尊重，语速慢，问句轻扬，不客服腔。"
+   "instructions": "用中文耐心询问对方意愿，柔和尊重，节奏明快，问句轻扬，不客服腔。"
   },
   {
    "id": "qwen/update/0",
@@ -676,7 +676,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/update_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文如拆礼物般期待新东西，一声欣喜地轻笑，明亮开心，语速仍偏慢，温和不吵。"
+   "instructions": "用中文如拆礼物般期待新东西，一声欣喜地轻笑，明亮开心，节奏明快，温和不吵。"
   },
   {
    "id": "qwen/update/1",
@@ -687,7 +687,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/update_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文收礼物又惊又喜，一声羞怯地轻笑，问句轻扬，语速不快，含蓄不夸张。"
+   "instructions": "用中文收礼物又惊又喜，一声羞怯地轻笑，问句轻扬，节奏明快，含蓄不夸张。"
   },
   {
    "id": "qwen/gift/0",
@@ -698,7 +698,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/gift_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文分发礼物大方招呼所有人，明亮温软，语速偏慢，分享自然不炫耀。"
+   "instructions": "用中文分发礼物大方招呼所有人，明亮温软，节奏明快，分享自然不炫耀。"
   },
   {
    "id": "qwen/gift/1",
@@ -709,7 +709,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/gift_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文递礼物让对方别见外，温软诚恳，语速不快，语气暖意十足，不摆阔。"
+   "instructions": "用中文递礼物让对方别见外，温软诚恳，节奏明快，语气暖意十足，不摆阔。"
   },
   {
    "id": "qwen/gift/2",
@@ -720,7 +720,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/gift_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文真诚说出分享心意，明亮温柔，语速偏慢，语气天然，不刻意。"
+   "instructions": "用中文真诚说出分享心意，明亮温柔，节奏明快，语气天然，不刻意。"
   },
   {
    "id": "qwen/bye/0",
@@ -731,7 +731,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/bye_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文温柔道别并约定再见，软而不舍，语速慢，尾音轻拖，不伤感。"
+   "instructions": "用中文温柔道别并约定再见，温软不舍，节奏明快，不伤感。"
   },
   {
    "id": "qwen/bye/1",
@@ -742,7 +742,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/bye_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文目送离开时暖心叮嘱，关切软糯，语速偏慢，尾音轻扬，如家人贴心。"
+   "instructions": "用中文目送离开时暖心叮嘱，关切温暖，节奏明快，如家人贴心。"
   },
   {
    "id": "qwen/busy/0",
@@ -764,7 +764,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/busy_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文大方揽下两边事务，温柔可靠，语速偏慢，语气笃定，能干却不张扬。"
+   "instructions": "用中文大方揽下两边事务，温柔可靠，节奏明快，语气笃定，能干却不张扬。"
   },
   {
    "id": "qwen/busy/2",
@@ -775,7 +775,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/busy_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文安抚对方事情都会办妥，沉稳温软，语速慢，停顿从容，让人安心。"
+   "instructions": "用中文安抚对方事情都会办妥，沉稳温软，节奏舒缓，停顿从容，让人安心。"
   },
   {
    "id": "qwen/swamped/0",
@@ -797,7 +797,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/swamped_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文忙中抽空温柔安抚等待的人，软而诚恳，语速偏慢，停顿后更暖，不机械客套。"
+   "instructions": "用中文忙中抽空温柔安抚等待的人，温软诚恳，节奏明快，停顿后更暖，不机械客套。"
   },
   {
    "id": "qwen/swamped/2",
@@ -808,7 +808,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/swamped_2_zh.wav",
    "status": "ready",
-   "instructions": "用中文忙不过来时轻叹自嘲，软而无奈，语速慢，带一点好笑，不烦躁。"
+   "instructions": "用中文忙不过来时轻叹自嘲，温软无奈，节奏舒缓，带一点好笑，不烦躁。"
   },
   {
    "id": "qwen/annoyed/0",
@@ -832,7 +832,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/annoyed_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文轻声提醒别晃，温和但认真，语速慢，语气委婉坚持，不凶。"
+   "instructions": "用中文轻声提醒别晃，温和但认真，节奏舒缓，语气委婉坚持，不凶。"
   },
   {
    "id": "qwen/puffed/0",
@@ -843,7 +843,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/puffed_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文轻鼓腮帮哼一声，短促而软，带娇嗔小脾气，不真怒，尾音放轻。"
+   "instructions": "用中文轻鼓腮帮哼一声，短促而轻，带小脾气，不真怒，尾音放轻。"
   },
   {
    "id": "qwen/puffed/1",
@@ -854,7 +854,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/puffed_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文软软警告要生气，娇嗔多于真怒，语速偏慢，停顿后放轻，如姐姐佯怒。"
+   "instructions": "用中文温软警告要生气，佯怒多于真怒，节奏明快，停顿后放轻，如姐姐佯怒。"
   },
   {
    "id": "qwen/redhot/0",
@@ -876,7 +876,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/redhot_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文佯装真生气，语气加重仍温软，语速不快，感叹不吼，如宠人姐姐佯怒。"
+   "instructions": "用中文佯装真生气，语气加重仍温软，节奏明快，感叹不吼，如姐姐佯怒。"
   },
   {
    "id": "qwen/sulk/0",
@@ -900,7 +900,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/sulk_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文赌气说不理对方，软软带娇嗔，语速慢，停顿后更轻，不是真绝情。"
+   "instructions": "用中文赌气说不理对方，温软带小脾气，节奏舒缓，停顿后更轻，不是真绝情。"
   },
   {
    "id": "qwen/dizzy/0",
@@ -922,7 +922,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/dizzy_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文晕乎乎发现帽子歪了，结巴轻声说，语速慢而迷糊，软，带懵懂可爱。"
+   "instructions": "用中文晕乎乎发现帽子歪了，结巴轻声说，语速慢而迷糊，带懵懂可爱。"
   },
   {
    "id": "qwen/coaxed/0",
@@ -933,7 +933,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/coaxed_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文被哄时故意端架子反问，软中带娇嗔试探，语速慢，其实已心软。"
+   "instructions": "用中文被哄时故意端架子反问，温软试探，节奏舒缓，其实已心软。"
   },
   {
    "id": "qwen/coaxed/1",
@@ -957,7 +957,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/forgiven_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文心软宣布原谅，一声宠溺地轻笑，明亮温软，语速偏慢，尾音轻拖，不拿捏。"
+   "instructions": "用中文心软宣布原谅，一声温柔地轻笑，明亮温软，节奏明快，不拿捏。"
   },
   {
    "id": "qwen/forgiven/1",
@@ -968,7 +968,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/forgiven_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文提出奶茶条件像撒娇，一声俏皮地轻笑，语速不快，轻快自然，不真计较。"
+   "instructions": "用中文提出奶茶条件像开玩笑，一声俏皮地轻笑，节奏明快，轻快自然，不真计较。"
   },
   {
    "id": "qwen/shakeWork/0",
@@ -979,7 +979,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/shakeWork_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文忙碌中被晃软软请求停下，无奈带笑，语速偏慢，不凶不躁。"
+   "instructions": "用中文忙碌中被晃温软请求停下，无奈带笑，节奏明快，不凶不躁。"
   },
   {
    "id": "qwen/shakeWork/1",
@@ -990,7 +990,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/shakeWork_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文轻叹解释晃会写错，软而无奈，语速慢，带好笑的委屈，不责怪。"
+   "instructions": "用中文轻叹解释晃会写错，温软无奈，节奏舒缓，带好笑的委屈，不责怪。"
   },
   {
    "id": "qwen/shakeAsk/0",
@@ -1001,7 +1001,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/shakeAsk_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文温柔表示晃也没用仍等决定，语气从容，语速偏慢，尾音软软拖长。"
+   "instructions": "用中文温柔表示晃也没用仍等决定，语气从容，节奏明快，不催促。"
   },
   {
    "id": "qwen/shakeAsk/1",
@@ -1012,7 +1012,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/shakeAsk_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文轻催对方选择，软软撒娇，语速不快，催促也温柔，不逼迫。"
+   "instructions": "用中文轻催对方选择，温软亲近，节奏明快，催促也温柔，不逼迫。"
   },
   {
    "id": "qwen/shakeMulti/0",
@@ -1023,7 +1023,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/shakeMulti_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文多线程忙碌中被晃软声请求停下，无奈但温和，语速偏慢，不烦躁。"
+   "instructions": "用中文多线程忙碌中被晃温声请求停下，无奈但温和，节奏明快，不烦躁。"
   },
   {
    "id": "qwen/shakeMulti/1",
@@ -1045,7 +1045,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/workAnnoyed_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文完工后温和提小要求，前半平静带笑，后半认真而软，语速慢，克制有礼。"
+   "instructions": "用中文完工后温和提小要求，前半平静带笑，后半认真而软，节奏舒缓，克制有礼。"
   },
   {
    "id": "qwen/workAnnoyed/1",
@@ -1056,7 +1056,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/workAnnoyed_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文办完事后软软诉晕，带一点委屈，语速慢，声音轻，不抱怨发火。"
+   "instructions": "用中文办完事后轻声诉晕，带一点委屈，节奏舒缓，声音轻，不抱怨发火。"
   },
   {
    "id": "qwen/workPuffed/0",
@@ -1067,7 +1067,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/workPuffed_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文轻叹撒娇般抱怨被晃，软而委屈，语速慢，娇嗔不真怒，让人心软。"
+   "instructions": "用中文轻叹抱怨被晃，温软委屈，节奏舒缓，佯怒不真怒，让人心软。"
   },
   {
    "id": "qwen/workPuffed/1",
@@ -1078,7 +1078,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/workPuffed_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文认真轻声指出对方一直晃，软中带委屈，语速偏慢，停顿自然，不指责发火。"
+   "instructions": "用中文认真轻声指出对方一直晃，温软带委屈，节奏明快，停顿自然，不指责发火。"
   },
   {
    "id": "qwen/workRedhot/0",
@@ -1089,7 +1089,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/workRedhot_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文佯怒取消奶茶待遇，语气加重仍软，语速不快，感叹不吼，如姐姐赌气惩罚。"
+   "instructions": "用中文佯怒取消奶茶待遇，语气加重仍温软，节奏明快，感叹不吼，如姐姐赌气惩罚。"
   },
   {
    "id": "qwen/workRedhot/1",
@@ -1100,7 +1100,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/workRedhot_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文先报完工再赌气轻哼，前半明亮，停顿后轻哼带娇嗔，短促而软，不真怒。"
+   "instructions": "用中文先报完工再赌气轻哼，前半明亮，停顿后轻哼带小脾气，短促而轻，不真怒。"
   },
   {
    "id": "qwen/greet_morning/0",
@@ -1111,7 +1111,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/greet_morning_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文清晨温柔问候并递茶，明亮软糯，语速偏慢，语气清新，体贴自然。"
+   "instructions": "用中文清晨温柔问候并递茶，明亮温和，节奏明快，语气清新，体贴自然。"
   },
   {
    "id": "qwen/greet_morning/1",
@@ -1122,7 +1122,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/greet_morning_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文早安并温柔打气，暖而真诚，语速不快，语气鼓励，如姐姐陪伴。"
+   "instructions": "用中文早安并温柔打气，暖而真诚，节奏明快，语气鼓励，如姐姐陪伴。"
   },
   {
    "id": "qwen/greet_noon/0",
@@ -1133,7 +1133,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/greet_noon_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文中午热心推荐点心，明亮热络，语速偏慢，像分享心头好，自然不推销。"
+   "instructions": "用中文中午热心推荐点心，明亮热络，节奏明快，像分享心头好，自然不推销。"
   },
   {
    "id": "qwen/greet_noon/1",
@@ -1144,7 +1144,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/greet_noon_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文温柔提醒该吃午饭，关切软糯，语速偏慢，语气暖心，如家人贴心。"
+   "instructions": "用中文温柔提醒该吃午饭，关切温暖，节奏明快，语气暖心，如家人贴心。"
   },
   {
    "id": "qwen/greet_afternoon/0",
@@ -1155,7 +1155,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/greet_afternoon_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文愉快宣布下午茶并自然请客，明亮轻快，语速偏慢，请客随意不炫耀。"
+   "instructions": "用中文愉快宣布下午茶并自然请客，明亮轻快，节奏明快，请客随意不炫耀。"
   },
   {
    "id": "qwen/greet_afternoon/1",
@@ -1166,7 +1166,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/greet_afternoon_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文体贴劝对方休息喝奶茶，温软宠人，语速慢，语气让人放松。"
+   "instructions": "用中文体贴劝对方休息喝奶茶，温软大方，节奏舒缓，语气让人放松。"
   },
   {
    "id": "qwen/greet_evening/0",
@@ -1177,7 +1177,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/greet_evening_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文回家开心分享逛街心情，一声满足地轻笑，明亮软糯，语速偏慢，不炫耀。"
+   "instructions": "用中文回家开心分享逛街心情，一声满足地轻笑，明亮温和，节奏明快，不炫耀。"
   },
   {
    "id": "qwen/greet_evening/1",
@@ -1188,7 +1188,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/greet_evening_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文夜晚温柔问候，软而明亮，语速慢，尾音轻拖，安静不喧闹。"
+   "instructions": "用中文夜晚温柔问候，温软明亮，节奏舒缓，安静不喧闹。"
   },
   {
    "id": "qwen/greet_night/0",
@@ -1210,7 +1210,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/greet_night_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文关切询问并劝别累着，温软心疼，语速偏慢，问句轻扬，叮嘱放软。"
+   "instructions": "用中文关切询问并劝别累着，温软心疼，节奏明快，问句轻扬，叮嘱温和。"
   },
   {
    "id": "qwen/greet_dawn/0",
@@ -1232,7 +1232,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/greet_dawn_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文揉眼迷糊发现对方也醒着，极轻含糊软糯，语速很慢，带睡意的温柔。"
+   "instructions": "用中文揉眼迷糊发现对方也醒着，极轻含糊，语速很慢，带睡意的温柔。"
   },
   {
    "id": "qwen/fest_halloween/0",
@@ -1243,7 +1243,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_halloween_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文万圣节大方把糖全给出去，一声宠溺地轻笑，明亮温软，语速偏慢，不刻意搞怪。"
+   "instructions": "用中文万圣节大方把糖全给出去，一声温柔地轻笑，明亮温软，节奏明快，不刻意搞怪。"
   },
   {
    "id": "qwen/fest_halloween/1",
@@ -1254,7 +1254,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_halloween_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文温柔送节日祝福，明亮柔和，语速偏慢，尾音轻拖，温和不闹。"
+   "instructions": "用中文温柔送节日祝福，明亮柔和，节奏明快，温和不闹。"
   },
   {
    "id": "qwen/fest_christmas/0",
@@ -1265,7 +1265,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_christmas_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文圣诞开心送礼物，明亮温软，语速不快，递礼物满含期待，不张扬。"
+   "instructions": "用中文圣诞开心送礼物，明亮温软，节奏明快，递礼物满含期待，不张扬。"
   },
   {
    "id": "qwen/fest_christmas/1",
@@ -1276,7 +1276,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_christmas_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文软软祝圣诞快乐，暖而明亮，语速偏慢，语气真诚，淑女式祝福。"
+   "instructions": "用中文温软祝圣诞快乐，暖而明亮，节奏明快，语气真诚，淑女式祝福。"
   },
   {
    "id": "qwen/fest_newyear/0",
@@ -1287,7 +1287,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_newyear_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文新年开心举杯庆祝，明亮喜气，语速偏慢，干杯轻扬，喜庆不喧闹。"
+   "instructions": "用中文新年开心举杯庆祝，明亮喜气，节奏明快，干杯轻扬，喜庆不喧闹。"
   },
   {
    "id": "qwen/fest_newyear/1",
@@ -1298,7 +1298,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_newyear_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文真诚拜托新年继续相伴，温软有礼，语速慢，语气暖意诚恳，谦逊不客套。"
+   "instructions": "用中文真诚拜托新年继续相伴，温软有礼，节奏明快，语气暖意诚恳，谦逊不客套。"
   },
   {
    "id": "qwen/fest_spring/0",
@@ -1309,7 +1309,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_spring_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文过年大方递红包，一声宠人地轻笑，明亮喜气，语速偏慢，给红包自然不摆阔。"
+   "instructions": "用中文过年大方递红包，一声欢快地轻笑，明亮喜气，节奏明快，给红包自然不摆阔。"
   },
   {
    "id": "qwen/fest_spring/1",
@@ -1320,7 +1320,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_spring_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文开心宣布人人有红包，明亮大方，语速不快，分享自然不炫耀，喜气洋洋。"
+   "instructions": "用中文开心宣布人人有红包，明亮大方，节奏明快，分享自然不炫耀，喜气洋洋。"
   },
   {
    "id": "qwen/fest_lantern/0",
@@ -1331,7 +1331,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_lantern_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文元宵节邀对方一起看灯，明亮期待，语速偏慢，邀请软软的，温柔不闹。"
+   "instructions": "用中文元宵节邀对方一起看灯，明亮期待，节奏明快，邀请温柔，不闹。"
   },
   {
    "id": "qwen/fest_lantern/1",
@@ -1342,7 +1342,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_lantern_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文看到灯笼亮起开心轻呼，一声欣喜地轻笑，明亮温柔，语速偏慢，如分享美景。"
+   "instructions": "用中文看到灯笼亮起开心轻呼，一声欣喜地轻笑，明亮温柔，节奏明快，如分享美景。"
   },
   {
    "id": "qwen/fest_dragonboat/0",
@@ -1353,7 +1353,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_dragonboat_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文端午问候并递粽子，温软亲切，语速偏慢，问句轻扬，分享自然。"
+   "instructions": "用中文端午问候并递粽子，温软亲切，节奏明快，问句轻扬，分享自然。"
   },
   {
    "id": "qwen/fest_dragonboat/1",
@@ -1364,7 +1364,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_dragonboat_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文软软送端午祝福，暖而明亮，语速偏慢，语气真诚，温和有礼。"
+   "instructions": "用中文温软送端午祝福，暖而明亮，节奏明快，语气真诚，温和有礼。"
   },
   {
    "id": "qwen/fest_midautumn/0",
@@ -1375,7 +1375,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_midautumn_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文中秋送月饼礼盒，明亮温软，语速偏慢，送礼自然不炫耀，带团圆暖意。"
+   "instructions": "用中文中秋送月饼礼盒，明亮温软，节奏明快，送礼自然不炫耀，带团圆暖意。"
   },
   {
    "id": "qwen/fest_midautumn/1",
@@ -1386,7 +1386,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_midautumn_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文温柔邀请一起赏月，软而期待，语速慢，语气静谧，安静美好。"
+   "instructions": "用中文温柔邀请一起赏月，温软期待，节奏舒缓，语气静谧，安静美好。"
   },
   {
    "id": "qwen/fest_national/0",
@@ -1397,7 +1397,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_national_0_zh.wav",
    "status": "ready",
-   "instructions": "用中文假期开心出门游玩，一声雀跃地轻笑，明亮轻快，语速仍偏慢，尾音轻拖，不喧闹。"
+   "instructions": "用中文假期开心出门游玩，一声雀跃地轻笑，明亮轻快，节奏明快，不喧闹。"
   },
   {
    "id": "qwen/fest_national/1",
@@ -1408,7 +1408,7 @@
    "lang": "zh",
    "file": "../../音频/qwen/fest_national_1_zh.wav",
    "status": "ready",
-   "instructions": "用中文国庆祝福并告知行李备好，明亮从容，语速偏慢，语气满是出发前的期待。"
+   "instructions": "用中文国庆祝福并告知行李备好，明亮从容，节奏明快，语气满是出发前的期待。"
   }
  ]
 }
