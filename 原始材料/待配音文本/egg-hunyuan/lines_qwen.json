@@ -1,0 +1,167 @@
+{
+ "meta": {
+  "folder": "egg-hunyuan",
+  "character": "混元",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json",
+  "theme_role": "Hunyuan"
+ },
+ "entries": [
+  {
+   "id": "egg-hunyuan/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "嘘——红围巾一围，今天换我坐班啦！",
+   "tts_text": "嘘——[whispers]红围巾一围，今天换我坐班啦！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文压低嗓音装文静，得意宣布替班，尾音漏出雀跃，一声窃喜地轻笑。"
+  },
+  {
+   "id": "egg-hunyuan/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "（绕围巾）小声点，我来替混元值一会儿！",
+   "tts_text": "[whispers]小声点，我来替混元值一会儿！",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语压低心虚兴奋，急着替班怕被发现，语速偏快，尾音轻。"
+  },
+  {
+   "id": "egg-hunyuan/pop/2",
+   "action": "pop",
+   "idx": 2,
+   "original": "住同一屋檐下，切过来串个班很正常嘛！",
+   "tts_text": "住同一屋檐下，切过来串个班很正常嘛！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/pop_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文理直气壮找借口，语速快，尾音得意，一声调皮地轻笑。"
+  },
+  {
+   "id": "egg-hunyuan/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "莫急莫急快点快点！那个，什么时候开饭？",
+   "tts_text": "莫急莫急快点快点！那个，什么时候开饭？",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文模仿慢语气却破功催饭，前慢后急，馋嘴本性外露，语速快。"
+  },
+  {
+   "id": "egg-hunyuan/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "（拨珠子）容我算算，今儿吃了几碗白饭？",
+   "tts_text": "容我算算，今儿吃了几碗白饭？",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文一本正经模仿算账腔，算的却是白饭，认真透馋，先慢后快。"
+  },
+  {
+   "id": "egg-hunyuan/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "这晃来晃去的？那是红围巾的流苏啦！",
+   "tts_text": "这晃来晃去的？那是红围巾的流苏啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文被问晃动慌忙掩饰，语速快，心虚地略抬音量又压住。"
+  },
+  {
+   "id": "egg-hunyuan/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "嗯……对上了！此乃上好大米之颗数！",
+   "tts_text": "嗯……对上了！此乃上好大米之颗数！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文模仿核对腔半文半白装雅致，说到大米得意，一声抿嘴地轻笑。"
+  },
+  {
+   "id": "egg-hunyuan/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "（捂算盘）哎呀，珠子上怎么粘着饭粒！",
+   "tts_text": "哎呀，[gasp]珠子上怎么粘着饭粒！",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文被抓包心虚惊呼，慌忙找补，语速快，音量收着。"
+  },
+  {
+   "id": "egg-hunyuan/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "哇，发簪怎么歪了？慢、慢工真的好难！",
+   "tts_text": "哇，[gasp]发簪怎么歪了？慢、慢工真的好难！",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文装慢失败小懊恼，口吃保留，语速快，委屈又心虚。"
+  },
+  {
+   "id": "egg-hunyuan/caught/2",
+   "action": "caught",
+   "idx": 2,
+   "original": "记、记下了！被抓包这一笔不许入账！",
+   "tts_text": "记、记下了！被抓包这一笔不许入账！",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/caught_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文慌忙学口头禅掩饰，口吃保留，急于赖账，语速快心虚。"
+  },
+  {
+   "id": "egg-hunyuan/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "（双手递回）围巾算盘发簪，物归原主！",
+   "tts_text": "围巾算盘发簪，物归原主！",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文乖乖归还道具装郑重交接，语速仍偏快，松一口气。"
+  },
+  {
+   "id": "egg-hunyuan/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "嘿嘿，切回来啦，别告诉混元我玩过算盘！",
+   "tts_text": "嘿嘿，[giggles]切回来啦，[whispers]别告诉混元我玩过算盘！",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文卸下心防窃喜，后半压低求保密，俏皮心虚，一声窃喜地轻笑。"
+  },
+  {
+   "id": "egg-hunyuan/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "哼哼，没被识破！本小姐先去扒白米饭啦！",
+   "tts_text": "哼哼，[giggles]没被识破！本小姐先去扒白米饭啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文自以为没被识破的得意，语速快，提到白米饭雀跃，一声得意地轻笑。"
+  },
+  {
+   "id": "egg-hunyuan/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "算盘借走一下，嗯……分内之事，拜拜！",
+   "tts_text": "算盘借走一下，嗯……分内之事，拜拜！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-hunyuan/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文顺手借算盘学口头禅打掩护，半文半白露馅，俏皮溜走，一声调皮地轻笑。"
+  }
+ ]
+}

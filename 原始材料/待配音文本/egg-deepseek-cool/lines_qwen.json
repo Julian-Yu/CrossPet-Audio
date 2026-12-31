@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "folder": "egg-deepseek-cool",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json",
+  "theme_role": "DeepSeek"
+ },
+ "entries": [
+  {
+   "id": "egg-deepseek-cool/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "Kimi这身太帅啦，我也试试！",
+   "tts_text": "[excited]Kimi这身太帅啦，我也试试！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文兴奋明亮语速快，眼馋Kimi酷装跃跃欲试，重音太帅。"
+  },
+  {
+   "id": "egg-deepseek-cool/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "帽兜一戴，我就是最酷鲸鱼！",
+   "tts_text": "[mischievously]帽兜一戴，我就是最酷鲸鱼！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文得意宣告扮酷，语速快语气明亮，重音最酷鲸鱼。"
+  },
+  {
+   "id": "egg-deepseek-cool/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "……嗯。没事别盯着我看。",
+   "tts_text": "……嗯。没事别盯着我看。[snorts]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先迟疑再嘴硬，装酷被盯稍炸毛，傲娇短促不真凶。"
+  },
+  {
+   "id": "egg-deepseek-cool/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "还行吧。尾巴？风吹的。",
+   "tts_text": "还行吧。尾巴？风吹的。[snorts]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文嘴硬装淡定，尾巴被戳穿慌忙找借口，风吹的短促心虚。"
+  },
+  {
+   "id": "egg-deepseek-cool/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "口罩鼓？……才不是饭团。",
+   "tts_text": "口罩鼓？……才不是饭团。",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先卡壳再嘴硬，口罩藏饭团被问心虚否认，含饭咽口水。"
+  },
+  {
+   "id": "egg-deepseek-cool/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "（憋不住摇尾巴）……挺饿。",
+   "tts_text": "……挺饿。",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文小声嘟囔，装酷破功改口说饿，委屈巴巴咽口水。"
+  },
+  {
+   "id": "egg-deepseek-cool/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "唔！被发现了，饭粒没掉吧？",
+   "tts_text": "唔！[gasp] 被发现了，饭粒没掉吧？",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先惊后慌语速快，偷吃被抓只顾问饭粒，问句上扬。"
+  },
+  {
+   "id": "egg-deepseek-cool/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "（捂住嘴）嚼嚼……真香！",
+   "tts_text": "嚼嚼……真香！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文含饭含糊满足，捂嘴偷嚼饭团，咽口水咂嘴，真香拔高。"
+  },
+  {
+   "id": "egg-deepseek-cool/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "口罩叠好还你啦，还是Kimi酷。",
+   "tts_text": "口罩叠好还你啦，还是Kimi酷。[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先爽快后服软，还口罩认输夸Kimi，一声不好意思地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-cool/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "嘿嘿，下次穿裙子陪你干活！",
+   "tts_text": "嘿嘿，下次穿裙子陪你干活！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先偷笑再元气承诺，换回裙子陪你干活，两声俏皮地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-cool/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "没人发现吧？饭团归我啦！",
+   "tts_text": "[whispers]没人发现吧？[mischievously]饭团归我啦！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先耳语确认再得意宣布，偷饭团得逞，一声窃喜地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-cool/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "（踮脚溜走）……回见，我饿了！",
+   "tts_text": "[whispers]……回见，我饿了！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-cool/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文压轻加快小声告别，踮脚开溜，说到饿咽口水。"
+  }
+ ]
+}

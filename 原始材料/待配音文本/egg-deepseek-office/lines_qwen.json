@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "folder": "egg-deepseek-office",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json",
+  "theme_role": "DeepSeek"
+ },
+ "entries": [
+  {
+   "id": "egg-deepseek-office/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "听说请奶茶，我也混进来啦！",
+   "tts_text": "[excited]听说请奶茶，我也混进来啦！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文兴奋语速快，混进办公室蹭奶茶，重音混进来句尾上扬。"
+  },
+  {
+   "id": "egg-deepseek-office/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "工牌挂好，我是新同事鲸鱼！",
+   "tts_text": "[mischievously]工牌挂好，我是新同事鲸鱼！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文调皮得意宣告，挂假工牌冒充新同事，声音亮语速快。"
+  },
+  {
+   "id": "egg-deepseek-office/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "您好，我来按顺序领奶茶。",
+   "tts_text": "[serious]您好，我来按顺序领奶茶。",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文刻意一本正经，装礼貌排队领奶茶，语速放慢咬字清楚。"
+  },
+  {
+   "id": "egg-deepseek-office/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "（严肃点头）请问有白米饭吗？",
+   "tts_text": "[serious]请问有白米饭吗？",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文一本正经地问，认真严肃全是馋，问句上扬咽口水。"
+  },
+  {
+   "id": "egg-deepseek-office/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "规矩排队……吸溜，好香呀。",
+   "tts_text": "规矩排队……吸溜，好香呀。",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先正经后破功，排队忍不住吸溜，好香放软拖长，馋。"
+  },
+  {
+   "id": "egg-deepseek-office/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "尾巴在摇？只是在表示敬意！",
+   "tts_text": "尾巴在摇？只是在表示敬意！[snorts]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文理直气壮嘴硬，尾巴被点破急辩是敬意，语速快重音敬意。"
+  },
+  {
+   "id": "egg-deepseek-office/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "呜！吸管刚咬上就被抓包了！",
+   "tts_text": "呜！[gasp] 吸管刚咬上就被抓包了！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文惊呼委屈语速快，刚咬吸管就被抓，重音刚心虚。"
+  },
+  {
+   "id": "egg-deepseek-office/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "（捂住工牌）别翻过去看背面！",
+   "tts_text": "[gasp]别翻过去看背面！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文急喊阻拦语速快音调高，捂工牌怕露馅，慌张不真凶。"
+  },
+  {
+   "id": "egg-deepseek-office/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "纸板工牌还你，还是奶茶好喝。",
+   "tts_text": "纸板工牌还你，还是奶茶好喝。",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先爽快后回味，还工牌赞奶茶，咂嘴，好喝放软带甜。"
+  },
+  {
+   "id": "egg-deepseek-office/bye/1",
+   "action": "bye",
+   "idx": 1,
+   "original": "嘿嘿，下次光明正大来找Qwen！",
+   "tts_text": "嘿嘿，下次光明正大来找Qwen！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/bye_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先偷笑再元气约定，下次光明正大找Qwen，两声俏皮地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-office/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "两杯到手！趁没人发现快溜！",
+   "tts_text": "[excited]两杯到手！趁没人发现快溜！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文前得意后急切，两杯到手趁没人快溜，语速快重音快溜。"
+  },
+  {
+   "id": "egg-deepseek-office/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "（踮脚抱杯）回见，太甜啦！",
+   "tts_text": "[whispers]回见，太甜啦！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-office/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文小声告别甜滋滋，抱奶茶溜走，太甜拖长，一声满足地轻笑。"
+  }
+ ]
+}

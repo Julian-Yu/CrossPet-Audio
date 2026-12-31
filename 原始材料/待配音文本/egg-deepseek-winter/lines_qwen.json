@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "folder": "egg-deepseek-winter",
+  "character": "DeepSeek",
+  "engine": "qwen",
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice_id": "填入自己的音色",
+  "source": "lines_breeze.json",
+  "theme_role": "DeepSeek"
+ },
+ "entries": [
+  {
+   "id": "egg-deepseek-winter/pop/0",
+   "action": "pop",
+   "idx": 0,
+   "original": "嘘——趁她不在，红斗篷借本鱼穿穿！",
+   "tts_text": "嘘——[whispers]趁她不在，红斗篷借本鱼穿穿！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-winter/pop_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文耳语压低压快，偷借红斗篷心虚兴奋，重音借。"
+  },
+  {
+   "id": "egg-deepseek-winter/pop/1",
+   "action": "pop",
+   "idx": 1,
+   "original": "锵锵！贺岁冬装猫猫来讨红包和年夜饭咯！",
+   "tts_text": "[excited]锵锵！贺岁冬装猫猫来讨红包和年夜饭咯！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-winter/pop_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文得意亮相语速快，扮猫猫讨红包年夜饭，一声俏皮地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-winter/pretend/0",
+   "action": "pretend",
+   "idx": 0,
+   "original": "喵、喵喵！恭喜发财，红包和大米饭拿来喵！",
+   "tts_text": "[mischievously]喵、喵喵！恭喜发财，红包和大米饭拿来喵！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-winter/pretend_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先卖乖后理直气壮，学猫叫讨红包大米饭，语速快咽口水。"
+  },
+  {
+   "id": "egg-deepseek-winter/pretend/1",
+   "action": "pretend",
+   "idx": 1,
+   "original": "（偷偷扶歪了的猫耳发箍）这身红毛领暖烘烘的～",
+   "tts_text": "这身红毛领暖烘烘的～",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-winter/pretend_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文放慢拖长小声，蹭毛领暖得眯眼，满足惬意。"
+  },
+  {
+   "id": "egg-deepseek-winter/pretend/2",
+   "action": "pretend",
+   "idx": 2,
+   "original": "才不是撑圆了！是、是斗篷毛领本来就蓬松！",
+   "tts_text": "[angry]才不是撑圆了！是、是斗篷毛领本来就蓬松！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-winter/pretend_2_zh.wav",
+   "status": "ready",
+   "instructions": "用中文炸毛短促可爱不真凶，被说圆急辩毛领蓬松，语速快。"
+  },
+  {
+   "id": "egg-deepseek-winter/pretend/3",
+   "action": "pretend",
+   "idx": 3,
+   "original": "年夜饭准备好了吗喵？本猫要吃三大碗白米饭！",
+   "tts_text": "[curious]年夜饭准备好了吗喵？[excited]本猫要吃三大碗白米饭！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-winter/pretend_3_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先好奇催问再兴奋报饭量，三大碗重读咽口水。"
+  },
+  {
+   "id": "egg-deepseek-winter/caught/0",
+   "action": "caught",
+   "idx": 0,
+   "original": "哇啊！鲸鱼尾巴和鱼鳍耳朵露出来了？！不许看！",
+   "tts_text": "哇啊！[gasp] 鲸鱼尾巴和鱼鳍耳朵露出来了？！不许看！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-winter/caught_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先惊后慌语速快音调高，伪装败露急喊不许看。"
+  },
+  {
+   "id": "egg-deepseek-winter/caught/1",
+   "action": "caught",
+   "idx": 1,
+   "original": "才不是冒牌货！才没有胖到把猫耳发箍挤歪！",
+   "tts_text": "[angry]才不是冒牌货！才没有胖到把猫耳发箍挤歪！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-winter/caught_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文双重炸毛急辩，短促可爱不真凶，语速快重音才没有。"
+  },
+  {
+   "id": "egg-deepseek-winter/bye/0",
+   "action": "bye",
+   "idx": 0,
+   "original": "猫耳发箍也还她～明年本鱼再来蹭红包，溜了溜了！",
+   "tts_text": "猫耳发箍也还她～明年本鱼再来蹭红包，溜了溜了！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-winter/bye_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文脸皮厚得可爱，还发箍放话明年再来蹭，一声狡黠地轻笑。"
+  },
+  {
+   "id": "egg-deepseek-winter/escape/0",
+   "action": "escape",
+   "idx": 0,
+   "original": "没人发现～裹紧红斗篷抱走白米饭，完美收工！",
+   "tts_text": "[whispers]没人发现～[mischievously]裹紧红斗篷抱走白米饭，完美收工！",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-winter/escape_0_zh.wav",
+   "status": "ready",
+   "instructions": "用中文先耳语窃喜再得意，抱走白米饭咽口水，完美收工上扬。"
+  },
+  {
+   "id": "egg-deepseek-winter/escape/1",
+   "action": "escape",
+   "idx": 1,
+   "original": "（裹着斗篷抱紧饭碗蹦走）暖和又有饭吃，赚大啦！",
+   "tts_text": "[excited]暖和又有饭吃，赚大啦！[giggles]",
+   "lang": "zh",
+   "file": "../../音频/egg-deepseek-winter/escape_1_zh.wav",
+   "status": "ready",
+   "instructions": "用中文蹦跳节奏满足得意，暖和有饭赚大啦，咽口水，一声得意地轻笑。"
+  }
+ ]
+}
