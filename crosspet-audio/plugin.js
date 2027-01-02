@@ -103,6 +103,23 @@ CrossPet.register({
     }
     ctx.add('ui.settings', { id: 'muteCues', label: '替换任务提示音（抑制完成/等待蜂鸣）', type: 'boolean', default: true, group: NAME })
     ctx.add('ui.settings', { id: 'debugLog', label: '记录调试日志', type: 'boolean', default: true, group: NAME })
+    // 可选多语言与自定义音色包设置（默认保持中文，兼容旧宿主）
+    try {
+      ctx.add('ui.settings', {
+        id: 'audioLang', label: '配音语言（auto 跟随界面 / zh 中文 / ja 日语）',
+        type: 'select', default: 'zh',
+        options: [
+          { value: 'zh', label: '中文 (zh)' },
+          { value: 'ja', label: '日语 (ja)' },
+          { value: 'auto', label: '跟随界面 (auto)' },
+        ],
+        group: NAME,
+      })
+    } catch {
+      try { ctx.add('ui.settings', { id: 'audioLang', label: '配音语言（zh / ja / auto）', type: 'string', default: 'zh', group: NAME }) } catch {}
+    }
+    try { ctx.add('ui.settings', { id: 'fallbackToZh', label: '目标语言或音色包缺句时回退默认中文', type: 'boolean', default: true, group: NAME }) } catch {}
+    try { ctx.add('ui.settings', { id: 'voicePack', label: '自定义音色包目录名（位于 assets/packs/ 下，留空用默认）', type: 'string', default: '', group: NAME }) } catch {}
 
     // 提示音替换：启用期间抑制 done/ask 蜂鸣，停用自动恢复
     ctx.override('settings.overlay', () =>
@@ -125,15 +142,52 @@ CrossPet.register({
       const i = mapOf(folder, pose).get(text)
       return i === undefined ? -1 : i
     }
+    function sanitizePack(pack) {
+      if (typeof pack !== 'string') return ''
+      const name = pack.trim()
+      if (!name || name.includes('..') || !/^[A-Za-z0-9._-]{1,64}$/.test(name)) return ''
+      return name
+    }
+    function targetLang(c) {
+      const pref = String(c.audioLang || 'zh').trim().toLowerCase()
+      if (pref === 'ja' || pref === 'zh') return pref
+      const loc = ctx.read('locale.current') || 'zh-Hans'
+      return loc === 'ja' ? 'ja' : 'zh'
+    }
+    function candidates(folder, pose, idx, c) {
+      const lang = targetLang(c)
+      const pack = sanitizePack(c.voicePack)
+      const fallback = c.fallbackToZh !== false
+      const list = []
+      const push = (path, tag) => {
+        if (!list.some(item => item.path === path)) list.push({ path, lang: tag })
+      }
+      if (pack) push('assets/packs/' + pack + '/' + folder + '_' + pose + '_' + idx + '_' + lang + '.wav', lang)
+      push('assets/' + folder + '_' + pose + '_' + idx + '_' + lang + '.wav', lang)
+      if (lang !== 'zh' && fallback) {
+        if (pack) push('assets/packs/' + pack + '/' + folder + '_' + pose + '_' + idx + '_zh.wav', 'zh')
+        push('assets/' + folder + '_' + pose + '_' + idx + '_zh.wav', 'zh')
+      }
+      return list
+    }
     function stop() {
-      if (audio) { try { audio.pause(); audio.src = '' } catch {} audio = null }
+      if (audio) {
+        try { audio.onerror = null; audio.onended = null; audio.pause(); audio.removeAttribute('src') } catch {}
+        audio = null
+      }
     }
     function play(folder, pose, idx, why) {
       const c = cfg()
       if (!c.enabled) return
-      const name = 'assets/' + folder + '_' + pose + '_' + idx + '_zh.wav'
-      const url = ctx.read('assets.resolve', { path: name })
-      const rec = { ts: Date.now(), folder, pose, idx, name, why, ok: null }
+      const tries = candidates(folder, pose, idx, c)
+      let name = tries[0].path
+      let resolvedLang = tries[0].lang
+      let url = null
+      for (const item of tries) {
+        const hit = ctx.read('assets.resolve', { path: item.path })
+        if (hit) { url = hit; name = item.path; resolvedLang = item.lang; break }
+      }
+      const rec = { ts: Date.now(), folder, pose, idx, name, lang: resolvedLang, why, ok: null }
       if (!url) { rec.ok = false; rec.err = 'resolve-null'; addLog(rec); return }
       stop()
       try {
@@ -142,7 +196,11 @@ CrossPet.register({
         audio.onended = () => { if (lastPlay === rec) lastPlay = null }
         audio.onerror = () => { rec.ok = false; rec.err = 'load-error'; addLog(rec) }
         audio.play().then(() => { rec.ok = true; lastPlay = rec; addLog(rec) })
-          .catch(e => { rec.ok = false; rec.err = 'play-' + (e && e.name || 'error'); pendingRetry = { folder, pose, idx }; addLog(rec) })
+          .catch(e => {
+            if (e && e.name === 'AbortError') return
+            rec.ok = false; rec.err = 'play-' + (e && e.name || 'error')
+            pendingRetry = { folder, pose, idx }; addLog(rec)
+          })
       } catch (e) { rec.ok = false; rec.err = String(e); addLog(rec) }
     }
     const retry = () => {
@@ -155,8 +213,10 @@ CrossPet.register({
 
     // 主路径：台词气泡 → 配音（所有动作统一；动作门控默认仅 happy/proud/asking）
     ctx.on('pet.bubbleShown', e => {
+      const c = cfg()
       const loc = ctx.read('locale.current') || 'zh-Hans'
-      if (loc !== 'zh-Hans' && loc !== 'zh-Hant') return   // 一期中文（简繁共用），英文跳过
+      const pref = String(c.audioLang || 'zh').trim().toLowerCase()
+      if (pref === 'auto' && loc !== 'zh-Hans' && loc !== 'zh-Hant' && loc !== 'ja') return
       if (!poseOn(e.pose)) return
       const rt = runtime()
       if (rt.hidden || rt.paused || e.target?.hidden) return
@@ -197,6 +257,7 @@ CrossPet.register({
             { type: 'text', id: 'h', tone: 'title', text: ctx.t('name') + ' · 调试' },
             { type: 'text', id: 'status', tone: 'muted',
               text: '配音' + (c.enabled ? '开' : '关') + ' · 提示音替换' + (c.muteCues ? '开' : '关')
+                + ' · 语言 ' + (c.audioLang || 'zh') + (c.voicePack ? ' · 音色包 ' + (sanitizePack(c.voicePack) || '无效') : '')
                 + ' · 索引' + total + '句 · 最近播放' + (lastPlay ? lastPlay.name : '无')
                 + ' · 日志成功' + okN + '/失败' + badN },
             ...(hostNew

@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>CrossPet-Audio · 离线音色包试音台模板</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #f7f8f6; color: #20312e; font: 15px/1.6 "Microsoft YaHei", "PingFang SC", sans-serif }
+  main { max-width: 980px; margin: 24px auto 50px; padding: 0 18px }
+  header, .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px }
+  header small, .sub { color: #546460; font-size: 13px }
+  h1 { margin: 8px 0 4px; font-size: 28px }
+  h2 { margin: 0 0 8px; font-size: 18px }
+  .box { background: #fff; border: 1px solid #dce2df; border-radius: 16px; padding: 18px; margin-top: 14px }
+  .grid { display: grid; grid-template-columns: 1.7fr 1fr; gap: 14px }
+  button, select, input[type=text], textarea { font: inherit; color: inherit }
+  button { border: 1px solid #ccd5d2; background: #fff; border-radius: 10px; padding: 8px 14px; cursor: pointer }
+  button:hover { background: #eef3f1 }
+  button.primary { background: #27645c; border-color: #27645c; color: #fff }
+  button.primary:hover { background: #1e4f49 }
+  button:disabled { opacity: .48; cursor: not-allowed }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px }
+  .fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px }
+  label.field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #4a5955 }
+  select, textarea { border: 1px solid #cfd8d5; border-radius: 8px; padding: 8px 10px; background: #fbfcfb }
+  textarea { width: 100%; resize: vertical; margin-top: 6px }
+  .status { margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: #eef5f3; color: #1d4e47; font-size: 14px; min-height: 42px }
+  .row { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #edf0ee; padding: 6px 0; font-size: 14px }
+  .row:last-child { border-bottom: 0 }
+  .poses { max-height: 240px; overflow: auto }
+  .chip { background: #e3f0ec; color: #1d4e47; padding: 3px 10px; border-radius: 999px; font-weight: 600 }
+  #vol { width: 100% }
+  details { margin-top: 12px }
+  summary { cursor: pointer; font-weight: 600 }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; color: #4d5a57 }
+  @media (max-width: 720px) { .grid, .fields { grid-template-columns: 1fr } }
+</style>
+<main>
+  <header>
+    <span>CROSSPET-AUDIO · 音色包试音台模板</span>
+    <small class="chip">纯本地离线 · 不上传任何文件</small>
+  </header>
+  <h1>本地音色包试听与笔记工具</h1>
+  <p class="sub">选择一个合规音色包文件夹（内含 <code>&lt;folder&gt;_&lt;pose&gt;_&lt;idx&gt;_&lt;lang&gt;.wav</code>），即可离线试听、验证动作开关并汇总逐句听感笔记。本模板不含任何预设音频。</p>
+
+  <section class="box">
+    <div class="bar">
+      <label class="primary" style="display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;background:#27645c;color:#fff;cursor:pointer">
+        选择音色包文件夹
+        <input id="picker" type="file" webkitdirectory multiple accept=".wav,audio/wav" hidden>
+      </label>
+      <small id="summary" class="sub">尚未载入本地文件夹</small>
+    </div>
+    <div class="fields">
+      <label class="field">角色 / 皮肤文件夹
+        <select id="folder" disabled></select>
+      </label>
+      <label class="field">动作（pose）
+        <select id="pose" disabled></select>
+      </label>
+      <label class="field">序号与语种
+        <select id="item" disabled></select>
+      </label>
+    </div>
+  </section>
+
+  <div class="grid">
+    <section class="box">
+      <div class="bar">
+        <h2 id="currentLabel">等待载入音频</h2>
+        <label style="font-size:14px;cursor:pointer"><input id="power" type="checkbox" checked> 启用配音</label>
+      </div>
+      <div class="controls">
+        <button id="preview" class="primary" disabled>▶ 直接试听</button>
+        <button id="trigger" disabled>模拟弹出气泡</button>
+        <button id="stop" disabled>停止</button>
+      </div>
+      <div id="report" class="status" role="status">请选择符合命名规范的 WAV 文件夹。</div>
+      <label class="field" style="margin-top:12px"><b>这一句听起来怎么样？</b>
+        <textarea id="note" rows="3" placeholder="例如：角色辨识度不错，句尾停顿偏快。"></textarea>
+      </label>
+      <details>
+        <summary>本轮评价汇总（复制保存）</summary>
+        <textarea id="out" rows="5" readonly></textarea>
+        <div class="controls"><button id="copy">选中全部评价</button></div>
+      </details>
+    </section>
+
+    <aside class="box">
+      <div class="bar">
+        <h2>配音动作开关</h2>
+        <small class="sub">默认开 happy/proud/asking</small>
+      </div>
+      <div id="poses" class="poses"><p class="sub">载入文件夹后自动列出动作。</p></div>
+      <div class="controls">
+        <button id="all">全选</button>
+        <button id="none">全关</button>
+        <button id="reset">恢复默认</button>
+      </div>
+      <div class="bar" style="margin-top:14px"><b>试听音量</b><span id="level">80%</span></div>
+      <input id="vol" type="range" min="0" max="100" value="80" aria-label="试听音量">
+      <small class="sub">直接试听不受动作勾选影响；模拟弹出气泡会按当前开关与勾选判断是否出声。</small>
+    </aside>
+  </div>
+
+  <section class="box">
+    <details>
+      <summary>许可与来源说明</summary>
+      <p class="sub">交互与动作门控逻辑改编自 <a href="https://github.com/Julian-Yu/CrossPet-Audio">Julian-Yu/CrossPet-Audio</a>（MIT License）。请仅载入本人录制或已获合法授权的音频文件；本页面通过浏览器本地 Blob URL 播放，不发送网络请求。</p>
+      <pre>MIT License
+
+Copyright (c) 2026 Yu Yiran
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre>
+    </details>
+  </section>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const DEFAULT_POSES = new Set(['happy', 'proud', 'asking']);
+const PATTERN = /^(.+)_([^_]+)_(\d+)_(zh|ja)\.wav$/i;
+
+const entries = new Map(); // folder -> Map(pose -> Array<{idx, lang, file, url, key}>))
+const poseEnabled = new Map();
+const notes = new Map();
+const objectUrls = [];
+let player = null;
+
+function say(msg) { $('report').textContent = msg; }
+function stopAudio() {
+  if (player) {
+    try { player.onerror = null; player.onended = null; player.pause(); player.removeAttribute('src'); } catch {}
+    player = null;
+  }
+}
+function clearUrls() {
+  stopAudio();
+  while (objectUrls.length) URL.revokeObjectURL(objectUrls.pop());
+}
+window.addEventListener('pagehide', clearUrls);
+
+function currentEntry() {
+  const f = $('folder').value, p = $('pose').value, idx = Number($('item').value);
+  const list = entries.get(f)?.get(p) || [];
+  return list[idx] || null;
+}
+function refreshSummary() {
+  const lines = [];
+  for (const [key, text] of notes) {
+    if (text.trim()) lines.push(`[${key}] ${text.trim()}`);
+  }
+  $('out').value = lines.join('\n') || '暂无评价笔记。';
+}
+function renderPoses() {
+  const all = new Set();
+  for (const map of entries.values()) for (const p of map.keys()) all.add(p);
+  const sorted = [...all].sort((a, b) => Number(DEFAULT_POSES.has(b)) - Number(DEFAULT_POSES.has(a)) || a.localeCompare(b));
+  const box = $('poses');
+  box.innerHTML = '';
+  if (!sorted.length) { box.innerHTML = '<p class="sub">未识别到符合命名规范的 WAV 文件。</p>'; return; }
+  for (const p of sorted) {
+    if (!poseEnabled.has(p)) poseEnabled.set(p, DEFAULT_POSES.has(p));
+    const row = document.createElement('div');
+    row.className = 'row';
+    const label = document.createElement('label');
+    label.style.cursor = 'pointer';
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.checked = !!poseEnabled.get(p);
+    cb.onchange = () => poseEnabled.set(p, cb.checked);
+    label.append(cb, ' ' + p);
+    row.append(label);
+    box.append(row);
+  }
+}
+function populateItems() {
+  const f = $('folder').value, p = $('pose').value;
+  const list = entries.get(f)?.get(p) || [];
+  $('item').innerHTML = '';
+  list.forEach((it, i) => {
+    const opt = document.createElement('option');
+    opt.value = String(i);
+    opt.textContent = `#${it.idx} · ${it.lang} · ${it.file}`;
+    $('item').append(opt);
+  });
+  $('item').disabled = !list.length;
+  updateCurrent();
+}
+function populatePoses() {
+  const f = $('folder').value;
+  const pmap = entries.get(f);
+  $('pose').innerHTML = '';
+  if (pmap) {
+    for (const p of [...pmap.keys()].sort()) {
+      const opt = document.createElement('option');
+      opt.value = p;
+      opt.textContent = `${p} (${pmap.get(p).length})`;
+      $('pose').append(opt);
+    }
+  }
+  $('pose').disabled = !pmap || !pmap.size;
+  populateItems();
+}
+function updateCurrent() {
+  stopAudio();
+  const cur = currentEntry();
+  const ready = !!cur;
+  $('preview').disabled = $('trigger').disabled = $('stop').disabled = !ready;
+  $('currentLabel').textContent = cur ? `${cur.folder} / ${cur.pose} #${cur.idx} (${cur.lang})` : '等待载入音频';
+  $('note').value = cur ? (notes.get(cur.key) || '') : '';
+  if (cur) say(`已就绪：${cur.file}`);
+}
+function playEntry(cur, checkGate) {
+  if (!cur) return;
+  if (checkGate) {
+    if (!$('power').checked) { say('已跳过：当前总开关关闭。'); return; }
+    if (!poseEnabled.get(cur.pose)) { say(`已跳过：动作「${cur.pose}」未勾选。`); return; }
+  }
+  stopAudio();
+  player = new Audio(cur.url);
+  player.volume = Math.max(0, Math.min(1, Number($('vol').value) / 100));
+  player.onended = () => say(`已播完：${cur.file}`);
+  player.onerror = () => say(`无法播放：${cur.file}`);
+  player.play().then(() => say(`正在播放：${cur.file}`)).catch(e => {
+    if (e && e.name !== 'AbortError') say(`播放被阻止或失败：${e.name || e}`);
+  });
+}
+
+$('picker').onchange = e => {
+  clearUrls();
+  entries.clear();
+  poseEnabled.clear();
+  let matched = 0, skipped = 0;
+  for (const file of e.target.files || []) {
+    const m = file.name.match(PATTERN);
+    if (!m) { skipped++; continue; }
+    const [, folder, pose, idxStr, langRaw] = m;
+    const lang = langRaw.toLowerCase();
+    const url = URL.createObjectURL(file);
+    objectUrls.push(url);
+    if (!entries.has(folder)) entries.set(folder, new Map());
+    const pmap = entries.get(folder);
+    if (!pmap.has(pose)) pmap.set(pose, []);
+    pmap.get(pose).push({ folder, pose, idx: Number(idxStr), lang, file: file.name, url, key: `${folder}/${pose}/${idxStr}/${lang}` });
+    matched++;
+  }
+  for (const pmap of entries.values()) {
+    for (const list of pmap.values()) list.sort((a, b) => a.idx - b.idx || a.lang.localeCompare(b.lang));
+  }
+  $('folder').innerHTML = '';
+  for (const f of [...entries.keys()].sort()) {
+    const opt = document.createElement('option');
+    opt.value = f; opt.textContent = f;
+    $('folder').append(opt);
+  }
+  $('folder').disabled = !entries.size;
+  $('summary').textContent = `已识别 ${matched} 条 WAV（忽略 ${skipped} 个未匹配文件）`;
+  renderPoses();
+  populatePoses();
+  refreshSummary();
+};
+$('folder').onchange = populatePoses;
+$('pose').onchange = populateItems;
+$('item').onchange = updateCurrent;
+$('preview').onclick = () => playEntry(currentEntry(), false);
+$('trigger').onclick = () => playEntry(currentEntry(), true);
+$('stop').onclick = () => { stopAudio(); say('已停止播放。'); };
+$('note').oninput = () => {
+  const cur = currentEntry();
+  if (!cur) return;
+  notes.set(cur.key, $('note').value);
+  refreshSummary();
+};
+$('copy').onclick = () => { $('out').focus(); $('out').select(); };
+$('vol').oninput = () => {
+  $('level').textContent = $('vol').value + '%';
+  if (player) player.volume = Number($('vol').value) / 100;
+};
+$('all').onclick = () => { for (const k of poseEnabled.keys()) poseEnabled.set(k, true); renderPoses(); };
+$('none').onclick = () => { for (const k of poseEnabled.keys()) poseEnabled.set(k, false); renderPoses(); };
+$('reset').onclick = () => { for (const k of poseEnabled.keys()) poseEnabled.set(k, DEFAULT_POSES.has(k)); renderPoses(); };
+</script>
+</html>
