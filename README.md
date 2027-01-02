@@ -92,3 +92,9 @@ JSON 的 `meta` 记录角色、模型与音色信息；`entries` 每条台词记
 - 本项目以 **MIT License** 开源，见 [LICENSE](LICENSE)。
 - **作者承诺本项目自身不进行商用**：插件与音频免费提供，不用于收费产品或商业运营。
 - 非商用声明是作者对本项目的定位与承诺；MIT 许可证授予使用者的权利以 LICENSE 文本为准（MIT 本身允许他人自由使用，包括商用）。
+
+## 多语言与自定义音色包（扩展）
+
+- 插件现支持可选的配音语言切换（`zh` / `ja` / `auto`）、自定义音色包目录（`assets/packs/<pack-id>/`）以及缺句回退默认中文；默认设置与原版中文行为完全一致。
+- 音色包制作规范、路径约定、角色听感验收要点与授权红线见 [docs/VOICE_PACK_GUIDE.md](docs/VOICE_PACK_GUIDE.md)。
+- 本地离线试听与评价汇总模板见 [tools/audition-template.html](tools/audition-template.html)（不含音频文件，可在浏览器中选择本地合规 WAV 文件夹使用）。
